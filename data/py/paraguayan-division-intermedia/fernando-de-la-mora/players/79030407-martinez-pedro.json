@@ -1,0 +1,35 @@
+{
+  "id": 79030407,
+  "first_name": "Pedro",
+  "last_name": "Martínez",
+  "birth_date": "1995-11-24",
+  "country_id": 1655,
+  "club_id": 5280357,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "hea": 10, "mar": 9, "pas": 11, "tck": 10, "tec": 9},
+      "mental": {"otb": 13},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 11, "jum": 9, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 99,
+  "history": [
+    { "s": 2016, "c": 106072, "p": 1 },
+    { "s": 2018, "c": 106072, "p": 7 },
+    { "s": 2023, "c": 120939, "p": 7 },
+    { "s": 2024, "c": 79003052, "p": 13, "g": 1 },
+    { "s": 2024, "c": 79012073, "p": 12 }
+  ]
+}

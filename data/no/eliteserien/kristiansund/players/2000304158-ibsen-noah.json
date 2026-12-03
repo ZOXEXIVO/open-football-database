@@ -1,0 +1,41 @@
+{
+  "id": 2000304158,
+  "first_name": "Noah",
+  "last_name": "Ibsen",
+  "birth_date": "2006-03-09",
+  "country_id": 764,
+  "club_id": 763464,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 5, "hea": 12, "pas": 11, "pen": 2, "fir": 7, "tec": 12, "cor": 2, "fre": 2},
+      "mental": {"otb": 3, "vis": 11, "ant": 12, "fla": 3, "cnt": 8},
+      "physical": {"acc": 12, "str": 14, "sta": 12, "pac": 12, "jum": 18},
+      "hidden": {"inj": 5, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 480, "p": 0 },
+    { "s": 2023, "c": 480, "p": 1 },
+    { "s": 2024, "c": 480, "p": 17, "g": 2 },
+    { "s": 2025, "c": 480, "p": 20 },
+    { "s": 2026, "c": 480, "p": 1 },
+    { "s": 2026, "c": 763464, "p": 0 }
+  ]
+}

@@ -8,8 +8,8 @@
   "attrs": {
     "player": {
       "mental": {"dec": 9, "pos": 10, "bra": 11, "cnt": 10},
-      "physical": {"acc": 7, "str": 9, "pac": 8, "agi": 11},
-      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 9, "one": 8, "ref": 12}
+      "physical": {"acc": 7, "str": 9, "pac": 8, "jum": 15, "agi": 11},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 11, "com": 9, "one": 8, "ref": 12}
     }
   },
   "positions": [
@@ -38,7 +38,8 @@
     { "s": 2024, "c": 7521327, "p": 0 },
     { "s": 2024, "c": 38013513, "p": 9 },
     { "s": 2024, "c": 38013526, "p": 10 },
-    { "s": 2025, "c": 7521327, "p": 6 }
+    { "s": 2025, "c": 7521327, "p": 6 },
+    { "s": 2025, "c": 38013526, "p": 8 }
   ],
   "ids": {
     "transfermarkt.com": "933305"

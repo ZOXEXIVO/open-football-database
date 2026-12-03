@@ -1,0 +1,41 @@
+{
+  "id": 2000547785,
+  "first_name": "Tej",
+  "last_name": "Benedičič Bizjak",
+  "birth_date": "2006-06-14",
+  "country_id": 795,
+  "club_id": 7580943,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "tck": 10, "cor": 10},
+      "physical": {"acc": 11, "sta": 11, "pac": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2022, "c": 5777059, "p": 0 },
+    { "s": 2022, "c": 7580943, "p": 2 },
+    { "s": 2023, "c": 7580943, "p": 7 },
+    { "s": 2024, "c": 7580943, "p": 4 },
+    { "s": 2025, "c": 7580943, "p": 20 }
+  ]
+}

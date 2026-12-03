@@ -1,0 +1,47 @@
+{
+  "id": 22085811,
+  "first_name": "Olcay",
+  "last_name": "Aliev",
+  "birth_date": "1999-07-29",
+  "country_id": 760,
+  "club_id": 353,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 12, "lon": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 10, "pac": 11, "jum": 7, "bal": 9, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": 105,
+  "contract": {
+    "salary": 13364,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1300201, "p": 34, "g": 29 },
+    { "s": 2021, "c": 341, "p": 0 },
+    { "s": 2021, "c": 7500389, "p": 9 },
+    { "s": 2022, "c": 1300201, "p": 12, "g": 3 },
+    { "s": 2023, "c": 1300201, "p": 21, "g": 1 }
+  ]
+}

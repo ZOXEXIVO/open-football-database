@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"amb": 11, "loy": 12},
     "player": {
-      "technical": {"fin": 9},
+      "technical": {"fin": 9, "hea": 10, "tec": 9},
       "mental": {"det": 11},
-      "physical": {"str": 8, "jum": 9},
-      "hidden": {"dir": 9, "cns": 10, "ver": 6}
+      "physical": {"str": 8, "jum": 10},
+      "hidden": {"dir": 9, "cns": 10, "ver": 5}
     }
   },
   "positions": [
@@ -33,7 +33,8 @@
   "history": [
     { "s": 2022, "c": 1254, "p": 0 },
     { "s": 2023, "c": 1254, "p": 0 },
-    { "s": 2024, "c": 1254, "p": 0 }
+    { "s": 2024, "c": 1254, "p": 0 },
+    { "s": 2025, "c": 1254, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1232128"

@@ -1,0 +1,34 @@
+{
+  "id": 2000580513,
+  "first_name": "Mauro",
+  "last_name": "Prole",
+  "birth_date": "2010-02-27",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10},
+      "physical": {"str": 9, "pac": 11, "jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 }
+  ]
+}

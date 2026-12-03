@@ -10,8 +10,8 @@
     "player": {
       "technical": {"cro": 6, "dri": 7, "fin": 6, "hea": 12, "lon": 11, "mar": 11, "pas": 10, "pen": 5, "tck": 11, "fir": 7, "tec": 9, "cor": 7, "lth": 10, "fre": 5},
       "mental": {"otb": 7, "vis": 9, "ant": 13, "dec": 12, "pos": 12, "fla": 6, "tea": 12, "wor": 12, "ldr": 11, "bra": 12, "agg": 12, "det": 2, "cmp": 14, "cnt": 14},
-      "physical": {"acc": 12, "str": 13, "sta": 11, "pac": 11, "jum": 10, "bal": 11, "agi": 11, "nat": 12},
-      "hidden": {"dir": 8, "cns": 10, "imp": 11, "inj": 5, "ver": 10}
+      "physical": {"acc": 11, "str": 12, "sta": 11, "pac": 10, "jum": 9, "bal": 10, "agi": 10, "nat": 11},
+      "hidden": {"dir": 8, "cns": 10, "imp": 11, "inj": 4, "ver": 10}
     }
   },
   "positions": [
@@ -35,6 +35,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2012, "c": 1705, "p": 0 },
     { "s": 2013, "c": 2094, "p": 17 },

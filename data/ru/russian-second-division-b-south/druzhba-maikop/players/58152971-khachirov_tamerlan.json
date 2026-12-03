@@ -8,8 +8,10 @@
   "attrs": {
     "person": {"pro": 8},
     "player": {
-      "physical": {"str": 13, "jum": 13},
-      "goalkeeping": {"han": 11, "aer": 11, "cmd": 7, "one": 9, "ecc": 12}
+      "mental": {"ant": 8, "dec": 9, "pos": 9, "cmp": 8},
+      "physical": {"acc": 8, "str": 13, "pac": 10, "jum": 14, "bal": 13, "agi": 10},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 7, "com": 7, "kic": 12, "one": 9, "ecc": 11, "rus": 9},
+      "hidden": {"cns": 9}
     }
   },
   "positions": [

@@ -1,0 +1,33 @@
+{
+  "id": 2000587400,
+  "first_name": "Efe",
+  "last_name": "Karaaslan",
+  "birth_date": "2010-01-07",
+  "country_id": 757,
+  "club_id": 280,
+  "attrs": {
+    "person": {"ada": 11},
+    "player": {
+      "technical": {"hea": 12},
+      "mental": {"tea": 12},
+      "physical": {"bal": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

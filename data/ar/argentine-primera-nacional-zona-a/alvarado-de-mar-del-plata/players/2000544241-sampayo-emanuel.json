@@ -1,0 +1,30 @@
+{
+  "id": 2000544241,
+  "first_name": "Emanuel",
+  "last_name": "Sampayo",
+  "birth_date": "2005-05-09",
+  "country_id": 1649,
+  "club_id": 14004603,
+  "attrs": {
+    "player": {
+      "technical": {"fir": 10, "tec": 11},
+      "physical": {"acc": 10, "str": 12, "sta": 11, "pac": 10, "jum": 10, "bal": 11, "agi": 12},
+      "goalkeeping": {"han": 11, "aer": 8, "cmd": 9, "com": 9, "kic": 13, "thr": 11, "one": 10, "ref": 11, "rus": 10, "pun": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 107,
+  "history": [
+    { "s": 2026, "c": 14004603, "p": 0 }
+  ]
+}

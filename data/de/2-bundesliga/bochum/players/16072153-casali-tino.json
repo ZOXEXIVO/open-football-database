@@ -1,0 +1,55 @@
+{
+  "id": 16072153,
+  "first_name": "Tino",
+  "last_name": "Casali",
+  "birth_date": "1995-11-14",
+  "country_id": 755,
+  "club_id": 905,
+  "attrs": {
+    "person": {"ada": 8, "amb": 12, "loy": 4, "pre": 10, "pro": 16, "spo": 15, "tem": 16, "con": 5},
+    "player": {
+      "technical": {"cro": 3, "dri": 4, "fin": 2, "hea": 7, "lon": 6, "mar": 5, "pas": 9, "pen": 4, "tck": 6, "fir": 7, "tec": 8, "cor": 4, "lth": 7, "fre": 4},
+      "mental": {"otb": 4, "vis": 9, "ant": 11, "dec": 11, "pos": 12, "fla": 3, "tea": 13, "wor": 13, "ldr": 12, "bra": 13, "agg": 7, "det": 12, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 8, "str": 12, "sta": 10, "pac": 9, "jum": 16, "bal": 13, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 12, "aer": 14, "cmd": 12, "com": 12, "kic": 12, "thr": 13, "one": 13, "ref": 13, "ecc": 5, "rus": 12, "pun": 13},
+      "hidden": {"dir": 6, "cns": 10, "imp": 7, "inj": 10, "ver": 1}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 108,
+  "potential_ability": 119,
+  "contract": {
+    "salary": 171340,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2012, "c": 130838, "p": 1 },
+    { "s": 2013, "c": 137953, "p": 11 },
+    { "s": 2014, "c": 137953, "p": 11 },
+    { "s": 2015, "c": 137947, "p": 8 },
+    { "s": 2015, "c": 137953, "p": 1 },
+    { "s": 2016, "c": 137953, "p": 6 },
+    { "s": 2017, "c": 5606289, "p": 1 },
+    { "s": 2018, "c": 652653, "p": 5 },
+    { "s": 2019, "c": 652653, "p": 4 },
+    { "s": 2019, "c": 5606289, "p": 1 },
+    { "s": 2020, "c": 137973, "p": 5 },
+    { "s": 2021, "c": 137973, "p": 30 },
+    { "s": 2022, "c": 137973, "p": 23 },
+    { "s": 2023, "c": 2237, "p": 1 },
+    { "s": 2024, "c": 2237, "p": 0 },
+    { "s": 2025, "c": 2249, "p": 2 },
+    { "s": 2025, "c": 137973, "p": 0 }
+  ]
+}

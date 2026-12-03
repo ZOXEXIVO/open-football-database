@@ -1,0 +1,41 @@
+{
+  "id": 2000592706,
+  "first_name": "Boris",
+  "last_name": "Marković",
+  "birth_date": "2010-05-21",
+  "country_id": 802,
+  "club_id": 298,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11},
+      "mental": {"tea": 12},
+      "physical": {"str": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 2000371628, "p": 0 },
+    { "s": 2020, "c": 298, "p": 0 },
+    { "s": 2021, "c": 298, "p": 0 },
+    { "s": 2022, "c": 298, "p": 0 },
+    { "s": 2023, "c": 298, "p": 0 },
+    { "s": 2024, "c": 298, "p": 0 },
+    { "s": 2025, "c": 298, "p": 0 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2000396896,
+  "first_name": "Emin",
+  "last_name": "Bektaş",
+  "birth_date": "2006-07-01",
+  "country_id": 799,
+  "club_id": 130360,
+  "attrs": {
+    "person": {"amb": 15, "pre": 9, "pro": 14, "spo": 10, "tem": 12, "con": 6},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 13, "hea": 12, "lon": 8, "mar": 6, "pas": 10, "pen": 8, "tck": 7, "fir": 11, "tec": 11, "cor": 3, "lth": 8, "fre": 8},
+      "mental": {"otb": 11, "vis": 7, "ant": 11, "dec": 7, "pos": 5, "fla": 10, "tea": 13, "wor": 14, "ldr": 4, "bra": 11, "agg": 12, "det": 16, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 13, "jum": 12, "bal": 10, "agi": 11, "nat": 11},
+      "hidden": {"ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 70108468, "p": 21, "g": 7 },
+    { "s": 2025, "c": 70108468, "p": 28, "g": 9 }
+  ]
+}

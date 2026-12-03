@@ -11,7 +11,7 @@
       "mental": {"pos": 7, "cnt": 8},
       "physical": {"acc": 10, "str": 10, "bal": 6},
       "goalkeeping": {"aer": 16, "cmd": 3, "com": 2, "thr": 10, "ref": 12},
-      "hidden": {"cns": 16}
+      "hidden": {"cns": 14}
     }
   },
   "positions": [
@@ -35,7 +35,8 @@
   },
   "history": [
     { "s": 2024, "c": 1527, "p": 0 },
-    { "s": 2025, "c": 8064416, "p": 7 }
+    { "s": 2025, "c": 1527, "p": 0 },
+    { "s": 2025, "c": 8064416, "p": 6 }
   ],
   "ids": {
     "transfermarkt.com": "1286858"

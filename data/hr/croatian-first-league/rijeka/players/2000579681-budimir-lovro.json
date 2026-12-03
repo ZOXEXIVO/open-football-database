@@ -1,0 +1,35 @@
+{
+  "id": 2000579681,
+  "first_name": "Lovro",
+  "last_name": "Budimir",
+  "birth_date": "2010-02-12",
+  "country_id": 761,
+  "club_id": 441,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 10},
+      "mental": {"ldr": 10},
+      "physical": {"str": 10, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 441, "p": 0 },
+    { "s": 2025, "c": 441, "p": 0 }
+  ]
+}

@@ -7,8 +7,8 @@
   "club_id": 1009,
   "attrs": {
     "player": {
-      "technical": {"fin": 11, "lon": 11, "tec": 12},
-      "physical": {"acc": 12, "pac": 12}
+      "technical": {"fin": 11, "hea": 12, "lon": 11, "tec": 12},
+      "physical": {"acc": 12, "pac": 12, "jum": 14}
     }
   },
   "positions": [
@@ -45,6 +45,7 @@
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2024, "c": 1036, "p": 0 }
+    { "s": 2024, "c": 1036, "p": 0 },
+    { "s": 2025, "c": 1009, "p": 0 }
   ]
 }

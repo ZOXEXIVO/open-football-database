@@ -1,0 +1,41 @@
+{
+  "id": 2000546710,
+  "first_name": "Vito",
+  "last_name": "Sablić",
+  "birth_date": "2010-05-22",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 6, "hea": 11, "mar": 10, "tck": 11, "fir": 9, "tec": 9},
+      "mental": {"dec": 8, "fla": 6, "wor": 11, "bra": 12, "agg": 11},
+      "physical": {"acc": 8, "str": 11, "sta": 10, "pac": 9, "jum": 13, "agi": 8},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 129859, "p": 0 },
+    { "s": 2025, "c": 129859, "p": 0 }
+  ]
+}

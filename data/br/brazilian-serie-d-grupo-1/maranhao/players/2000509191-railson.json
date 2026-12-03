@@ -5,6 +5,13 @@
   "birth_date": "1999-12-23",
   "country_id": 1651,
   "club_id": 301171,
+  "attrs": {
+    "player": {
+      "technical": {"mar": 13, "tck": 11},
+      "mental": {"pos": 14},
+      "physical": {"acc": 13, "str": 5, "sta": 11, "pac": 11, "jum": 8, "bal": 11, "agi": 11, "nat": 11}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -23,6 +30,7 @@
   "potential_ability": 110,
   "history": [
     { "s": 2024, "c": 301172, "p": 8 },
-    { "s": 2025, "c": 301171, "p": 17 }
+    { "s": 2025, "c": 301171, "p": 17 },
+    { "s": 2026, "c": 301171, "p": 6 }
   ]
 }

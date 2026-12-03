@@ -1,0 +1,40 @@
+{
+  "id": 2000294988,
+  "first_name": "Matiss",
+  "last_name": "Sellaf",
+  "birth_date": "2005-07-21",
+  "country_id": 769,
+  "club_id": 43018336,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 5, "pre": 10, "pro": 7, "spo": 8, "tem": 10, "con": 7},
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "fin": 8, "hea": 11, "lon": 11, "mar": 7, "pas": 9, "pen": 7, "tck": 8, "fir": 8, "tec": 7, "cor": 7, "lth": 12, "fre": 5},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 8, "pos": 12, "fla": 7, "tea": 10, "wor": 11, "ldr": 6, "bra": 13, "agg": 12, "det": 8, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 12, "jum": 12, "bal": 11, "agi": 8, "nat": 11},
+      "hidden": {"dir": 9, "cns": 9, "imp": 10, "inj": 6, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 2000188795, "p": 0 },
+    { "s": 2023, "c": 43127073, "p": 29 },
+    { "s": 2024, "c": 1169, "p": 25, "g": 2 },
+    { "s": 2025, "c": 1169, "p": 21 }
+  ]
+}

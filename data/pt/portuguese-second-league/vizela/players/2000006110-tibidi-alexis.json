@@ -1,0 +1,61 @@
+{
+  "id": 2000006110,
+  "first_name": "Alexis",
+  "last_name": "Tibidi",
+  "birth_date": "2003-11-03",
+  "country_id": 769,
+  "club_id": 2403,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 12, "pre": 12, "pro": 10, "spo": 14, "tem": 14, "con": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 10, "hea": 6, "lon": 10, "mar": 7, "pas": 10, "pen": 9, "tck": 5, "fir": 11, "tec": 12, "cor": 10, "lth": 6, "fre": 9},
+      "mental": {"otb": 12, "vis": 10, "ant": 8, "dec": 9, "pos": 7, "fla": 14, "tea": 11, "wor": 12, "ldr": 5, "bra": 12, "agg": 8, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 15, "jum": 14, "bal": 12, "agi": 11, "nat": 5},
+      "hidden": {"dir": 7, "cns": 12, "imp": 10, "inj": 15, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 103,
+  "potential_ability": 126,
+  "contract": {
+    "salary": 82628,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 886, "p": 0 },
+    { "s": 2020, "c": 886, "p": 0 },
+    { "s": 2021, "c": 960, "p": 13 },
+    { "s": 2021, "c": 121206, "p": 3 },
+    { "s": 2022, "c": 960, "p": 0 },
+    { "s": 2022, "c": 1971, "p": 3 },
+    { "s": 2022, "c": 137973, "p": 16, "g": 5 },
+    { "s": 2023, "c": 679, "p": 0 },
+    { "s": 2023, "c": 1025, "p": 0 },
+    { "s": 2023, "c": 1971, "p": 0 },
+    { "s": 2024, "c": 154, "p": 4 },
+    { "s": 2024, "c": 2000179934, "p": 8, "g": 1 }
+  ]
+}

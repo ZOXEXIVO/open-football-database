@@ -1,0 +1,34 @@
+{
+  "id": 2000586990,
+  "first_name": "Christopher",
+  "last_name": "Abanga",
+  "birth_date": "2008-05-10",
+  "country_id": 21,
+  "club_id": 1380,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 9, "fir": 7, "tec": 9},
+      "mental": {"ant": 8, "pos": 9, "bra": 12, "agg": 13},
+      "physical": {"acc": 7, "str": 10, "sta": 12, "pac": 11, "jum": 16, "bal": 8, "agi": 7},
+      "hidden": {"dir": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 24752,
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

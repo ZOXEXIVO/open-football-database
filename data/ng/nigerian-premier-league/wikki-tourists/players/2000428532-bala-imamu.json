@@ -10,7 +10,7 @@
       "technical": {"cro": 6, "dri": 9, "fin": 9, "hea": 7, "lon": 8, "mar": 5, "pas": 8, "pen": 7, "tck": 4, "fir": 8, "tec": 9, "cor": 5, "lth": 6, "fre": 6},
       "mental": {"otb": 13, "vis": 11, "ant": 12, "dec": 9, "pos": 5, "fla": 8, "tea": 12, "wor": 12, "ldr": 8, "bra": 10, "agg": 9, "cmp": 11, "cnt": 12},
       "physical": {"acc": 13, "str": 9, "sta": 11, "pac": 12, "jum": 9, "bal": 9, "agi": 11, "nat": 11},
-      "hidden": {"cns": 8, "imp": 8, "ver": 4}
+      "hidden": {"cns": 11, "imp": 8, "ver": 4}
     }
   },
   "positions": [
@@ -31,5 +31,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 5340763, "p": 24, "g": 5 }
+  ]
 }

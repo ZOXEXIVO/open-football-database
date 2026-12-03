@@ -1,0 +1,35 @@
+{
+  "id": 2000549669,
+  "first_name": "Pablo",
+  "last_name": "Valerón",
+  "birth_date": "2009-10-06",
+  "country_id": 796,
+  "club_id": 1489,
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1680, "p": 0 },
+    { "s": 2025, "c": 1489, "p": 0 },
+    { "s": 2025, "c": 1680, "p": 0 }
+  ]
+}

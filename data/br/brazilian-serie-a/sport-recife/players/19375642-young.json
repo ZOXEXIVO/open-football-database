@@ -5,6 +5,14 @@
   "birth_date": "2002-03-07",
   "country_id": 1651,
   "club_id": 337,
+  "attrs": {
+    "person": {"amb": 12},
+    "player": {
+      "mental": {"pos": 12, "wor": 9, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 6, "pac": 5, "jum": 11, "agi": 8},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 11, "com": 10, "kic": 10, "thr": 11, "one": 9, "ref": 9, "pun": 12}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -25,6 +33,7 @@
   "history": [
     { "s": 2021, "c": 337, "p": 0 },
     { "s": 2022, "c": 337, "p": 0 },
+    { "s": 2025, "c": 337, "p": 3 },
     { "s": 2025, "c": 338, "p": 3 }
   ],
   "ids": {

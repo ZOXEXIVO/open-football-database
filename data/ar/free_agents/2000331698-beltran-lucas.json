@@ -4,6 +4,11 @@
   "last_name": "Beltrán",
   "birth_date": "2002-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 14}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -15,5 +20,9 @@
     "right": 100
   },
   "current_ability": 90,
-  "potential_ability": 116
+  "potential_ability": 116,
+  "history": [
+    { "s": 2024, "c": 102464, "p": 0 },
+    { "s": 2025, "c": 102464, "p": 0 }
+  ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": 2000569815,
+  "first_name": "Max",
+  "last_name": "Sandee",
+  "birth_date": "2010-06-10",
+  "country_id": 784,
+  "club_id": 1010,
+  "attrs": {
+    "person": {"pro": 14},
+    "player": {
+      "technical": {"fin": 11, "hea": 14},
+      "mental": {"ant": 11, "bra": 12, "det": 14},
+      "physical": {"str": 11, "jum": 16, "bal": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

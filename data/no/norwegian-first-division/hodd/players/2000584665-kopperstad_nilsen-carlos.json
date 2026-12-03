@@ -1,0 +1,40 @@
+{
+  "id": 2000584665,
+  "first_name": "Carlos",
+  "last_name": "Kopperstad Nilsen",
+  "birth_date": "2009-06-10",
+  "country_id": 786,
+  "club_id": 1328,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 13, "pre": 11, "pro": 14, "spo": 13, "tem": 14, "con": 4},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 9, "hea": 7, "lon": 7, "mar": 6, "pas": 7, "pen": 9, "tck": 4, "fir": 9, "tec": 9, "cor": 7, "lth": 6, "fre": 9},
+      "mental": {"otb": 10, "vis": 6, "ant": 8, "dec": 7, "pos": 5, "fla": 12, "tea": 9, "wor": 11, "ldr": 7, "bra": 8, "agg": 13, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 14, "str": 4, "sta": 11, "pac": 14, "jum": 5, "bal": 5, "agi": 9, "nat": 11},
+      "hidden": {"dir": 7, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 761977, "p": 8 }
+  ]
+}

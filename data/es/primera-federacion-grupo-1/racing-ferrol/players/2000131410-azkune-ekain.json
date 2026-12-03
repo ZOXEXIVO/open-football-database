@@ -5,6 +5,14 @@
   "birth_date": "2001-01-26",
   "country_id": 796,
   "club_id": 1727,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 11, "hea": 11, "lon": 9, "mar": 7, "pas": 9, "tck": 6, "fir": 10, "tec": 8, "cor": 6, "lth": 7},
+      "mental": {"otb": 13, "vis": 10, "ant": 11, "dec": 9, "pos": 5, "tea": 11, "wor": 13, "ldr": 9, "bra": 10, "agg": 9, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 13, "jum": 11, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"cns": 10, "imp": 9, "ver": 4}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -39,6 +47,7 @@
     { "s": 2022, "c": 1503260, "p": 11, "g": 3 },
     { "s": 2023, "c": 1743, "p": 29, "g": 12 },
     { "s": 2024, "c": 1665, "p": 31, "g": 3 },
-    { "s": 2025, "c": 159, "p": 3 }
+    { "s": 2025, "c": 159, "p": 3 },
+    { "s": 2025, "c": 1727, "p": 10 }
   ]
 }

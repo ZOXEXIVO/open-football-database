@@ -5,6 +5,13 @@
   "birth_date": "1997-02-15",
   "country_id": 791,
   "club_id": 2000453108,
+  "attrs": {
+    "player": {
+      "technical": {"fre": 9},
+      "mental": {"pos": 4, "wor": 6},
+      "physical": {"str": 9, "jum": 10}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -23,6 +30,7 @@
   "potential_ability": 70,
   "history": [
     { "s": 2024, "c": 2000023737, "p": 11, "g": 1 },
-    { "s": 2024, "c": 2000255430, "p": 30, "g": 4 }
+    { "s": 2024, "c": 2000255430, "p": 30, "g": 4 },
+    { "s": 2025, "c": 2000453108, "p": 14, "g": 8 }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "id": 2000584093,
+  "first_name": "Jafar",
+  "last_name": "Adam",
+  "birth_date": "2008-08-19",
+  "country_id": 38,
+  "club_id": 2000378388,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 11, "pre": 10, "pro": 10, "spo": 11, "tem": 11, "con": 3},
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 11, "hea": 9, "lon": 7, "mar": 2, "pas": 7, "pen": 9, "tck": 3, "fir": 10, "tec": 10, "cor": 4, "lth": 4, "fre": 5},
+      "mental": {"otb": 10, "vis": 7, "ant": 10, "dec": 9, "pos": 3, "fla": 9, "tea": 9, "wor": 10, "ldr": 5, "bra": 9, "agg": 9, "det": 12, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 9, "pac": 11, "jum": 9, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"dir": 4, "cns": 10, "imp": 9, "inj": 6, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 988,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

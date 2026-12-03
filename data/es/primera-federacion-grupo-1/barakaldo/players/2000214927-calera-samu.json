@@ -1,0 +1,51 @@
+{
+  "id": 2000214927,
+  "first_name": "Samu",
+  "last_name": "Calera",
+  "birth_date": "2004-07-18",
+  "country_id": 796,
+  "club_id": 1667,
+  "attrs": {
+    "person": {"ada": 10, "amb": 13, "loy": 12, "pre": 10, "pro": 14, "spo": 13, "tem": 15, "con": 5},
+    "player": {
+      "technical": {"cro": 11, "dri": 6, "fin": 5, "hea": 8, "lon": 9, "mar": 11, "pas": 10, "pen": 8, "tck": 10, "fir": 10, "tec": 11, "cor": 11, "lth": 11, "fre": 9},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 10, "pos": 11, "fla": 9, "tea": 13, "wor": 10, "ldr": 11, "bra": 10, "agg": 10, "det": 11, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 11, "str": 10, "sta": 12, "pac": 13, "jum": 8, "bal": 10, "agi": 12, "nat": 12},
+      "hidden": {"dir": 9, "cns": 11, "imp": 11, "inj": 6, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 91,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 67248708, "p": 0 },
+    { "s": 2021, "c": 67248708, "p": 0 },
+    { "s": 2022, "c": 1728, "p": 0 },
+    { "s": 2022, "c": 4212151, "p": 1 },
+    { "s": 2023, "c": 4212151, "p": 12 },
+    { "s": 2024, "c": 4212151, "p": 22, "g": 1 },
+    { "s": 2025, "c": 4212151, "p": 29, "g": 2 }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2000383881,
+  "first_name": "Maxim",
+  "last_name": "Stepin",
+  "birth_date": "2004-01-28",
+  "country_id": 791,
+  "club_id": 2000109063,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 4, "fin": 6, "hea": 8, "pas": 6, "tck": 7},
+      "mental": {"wor": 11, "bra": 11, "agg": 11, "cmp": 6},
+      "physical": {"acc": 11, "str": 12, "pac": 13, "jum": 13, "bal": 7},
+      "hidden": {"ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2024, "c": 2000109063, "p": 22, "g": 4 },
+    { "s": 2025, "c": 130497, "p": 17 },
+    { "s": 2026, "c": 2000173532, "p": 8 }
+  ]
+}

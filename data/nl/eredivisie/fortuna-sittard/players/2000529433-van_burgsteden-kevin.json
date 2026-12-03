@@ -5,6 +5,13 @@
   "birth_date": "2007-10-30",
   "country_id": 784,
   "club_id": 1014,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12, "tck": 12},
+      "mental": {"vis": 10, "ant": 11, "pos": 11, "wor": 13, "ldr": 11, "det": 15},
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -23,6 +30,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 37049093, "p": 0 }
+    { "s": 2024, "c": 37049093, "p": 0 },
+    { "s": 2025, "c": 1014, "p": 0 }
   ]
 }

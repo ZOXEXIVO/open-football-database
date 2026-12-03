@@ -1,0 +1,37 @@
+{
+  "id": 2000545155,
+  "first_name": "Samuel",
+  "last_name": "Okechukwu",
+  "birth_date": "2006-07-22",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 6, "lon": 9, "mar": 3, "pas": 9, "pen": 7, "tck": 4, "fir": 9, "tec": 10, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 10, "pos": 4, "fla": 11, "tea": 9, "wor": 11, "ldr": 4, "bra": 10, "agg": 9, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 13, "jum": 6, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 11, "inj": 6, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 2964,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5340749, "p": 10, "g": 1 }
+  ]
+}

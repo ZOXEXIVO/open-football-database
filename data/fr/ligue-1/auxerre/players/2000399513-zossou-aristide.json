@@ -7,9 +7,10 @@
   "club_id": 824,
   "attrs": {
     "player": {
-      "technical": {"cro": 12, "dri": 14, "fin": 11, "pas": 10, "fir": 9, "tec": 14},
-      "mental": {"otb": 11, "vis": 12, "ant": 10, "dec": 9, "pos": 8, "tea": 7, "wor": 11, "bra": 12, "cmp": 11},
-      "physical": {"acc": 13, "str": 9, "sta": 10, "pac": 15, "jum": 9, "agi": 12}
+      "technical": {"cro": 12, "dri": 14, "fin": 11, "hea": 8, "mar": 5, "pas": 10, "fir": 9, "tec": 14, "lth": 6},
+      "mental": {"otb": 11, "vis": 12, "ant": 11, "dec": 9, "pos": 8, "tea": 11, "wor": 12, "ldr": 7, "bra": 12, "cmp": 12},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 14, "jum": 9, "agi": 12, "nat": 14},
+      "hidden": {"cns": 11, "inj": 7}
     }
   },
   "positions": [
@@ -51,6 +52,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 824, "p": 3 },
-    { "s": 2024, "c": 48038856, "p": 17, "g": 7 }
+    { "s": 2024, "c": 48038856, "p": 17, "g": 7 },
+    { "s": 2025, "c": 2072, "p": 31, "g": 4 }
   ]
 }

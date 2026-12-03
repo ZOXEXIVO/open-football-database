@@ -1,0 +1,35 @@
+{
+  "id": 2000540803,
+  "first_name": "Fred",
+  "last_name": "",
+  "birth_date": "2008-09-08",
+  "country_id": 1651,
+  "club_id": 337,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "pas": 11, "tec": 10},
+      "physical": {"acc": 11, "str": 10, "pac": 11, "agi": 12, "nat": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-01-09",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

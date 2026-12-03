@@ -1,0 +1,39 @@
+{
+  "id": 2000583740,
+  "first_name": "Gabriel",
+  "last_name": "Minutillo",
+  "birth_date": "2010-01-13",
+  "country_id": 771,
+  "club_id": 901,
+  "attrs": {
+    "person": {"amb": 14, "loy": 16, "pro": 12, "spo": 8, "tem": 8, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 13, "fin": 8, "hea": 7, "lon": 11, "mar": 5, "pas": 12, "pen": 11, "tck": 5, "fir": 13, "tec": 14, "cor": 11, "lth": 5, "fre": 11},
+      "mental": {"otb": 10, "vis": 11, "ant": 9, "dec": 8, "pos": 5, "fla": 14, "tea": 10, "wor": 9, "ldr": 6, "bra": 8, "agg": 13, "det": 12, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 6, "sta": 11, "pac": 10, "jum": 8, "bal": 10, "agi": 14, "nat": 12},
+      "hidden": {"dir": 12, "cns": 10, "inj": 6, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 256984,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

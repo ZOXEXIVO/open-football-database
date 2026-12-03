@@ -7,9 +7,9 @@
   "club_id": 485671,
   "attrs": {
     "player": {
-      "technical": {"cro": 7, "dri": 13, "fin": 8, "hea": 8, "lon": 8, "mar": 4, "pas": 12, "pen": 8, "tck": 8, "fir": 9, "tec": 13, "cor": 7, "lth": 6, "fre": 6},
-      "mental": {"otb": 12, "vis": 10, "ant": 10, "dec": 10, "pos": 8, "fla": 15, "tea": 12, "wor": 6, "ldr": 14, "bra": 6, "agg": 6, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 12, "jum": 8, "bal": 6, "agi": 12, "nat": 14},
+      "technical": {"cro": 10, "dri": 13, "fin": 10, "hea": 8, "lon": 8, "mar": 4, "pas": 12, "pen": 8, "tck": 4, "fir": 12, "tec": 13, "cor": 7, "lth": 6, "fre": 6},
+      "mental": {"otb": 12, "vis": 8, "ant": 12, "dec": 12, "pos": 4, "fla": 15, "tea": 8, "wor": 6, "ldr": 14, "bra": 6, "agg": 6, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 6, "sta": 8, "pac": 11, "jum": 8, "bal": 6, "agi": 12, "nat": 14},
       "hidden": {"dir": 6, "cns": 13, "imp": 11, "inj": 12, "ver": 13}
     }
   },
@@ -35,6 +35,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 0},
   "history": [
     { "s": 2006, "c": 485671, "p": 1 },
     { "s": 2007, "c": 485671, "p": 12, "g": 2 },

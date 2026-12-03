@@ -1,0 +1,38 @@
+{
+  "id": 2000369357,
+  "first_name": "Dijon",
+  "last_name": "Shala",
+  "birth_date": "2008-06-11",
+  "country_id": 755,
+  "club_id": 5602973,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 9, "fin": 12, "hea": 9, "lon": 9, "mar": 2, "pas": 7, "pen": 8, "tck": 3, "fir": 11, "tec": 11, "cor": 3, "lth": 3, "fre": 5},
+      "mental": {"otb": 12, "vis": 8, "ant": 11, "dec": 9, "pos": 3, "fla": 9, "tea": 10, "wor": 12, "ldr": 6, "bra": 10, "agg": 9, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 12, "jum": 11, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"dir": 5, "cns": 7, "imp": 11, "inj": 4, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 9568,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

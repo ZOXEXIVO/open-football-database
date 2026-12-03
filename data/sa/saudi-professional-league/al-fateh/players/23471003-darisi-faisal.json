@@ -6,10 +6,12 @@
   "country_id": 133,
   "club_id": 7920359,
   "attrs": {
+    "person": {"ada": 4, "amb": 11, "loy": 9, "pro": 10},
     "player": {
-      "technical": {"pas": 8, "tck": 9},
-      "mental": {"ant": 9, "pos": 10, "tea": 11, "cnt": 9},
-      "physical": {"pac": 11, "jum": 11}
+      "technical": {"cro": 5, "dri": 7, "fin": 4, "hea": 12, "lon": 6, "mar": 11, "pas": 8, "pen": 5, "tck": 13, "fir": 10, "tec": 9, "cor": 3, "fre": 4},
+      "mental": {"otb": 5, "vis": 7, "ant": 10, "dec": 9, "pos": 11, "fla": 5, "tea": 12, "wor": 12, "ldr": 8, "bra": 14, "agg": 15, "det": 10, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 11, "pac": 12, "jum": 12, "bal": 11, "agi": 11, "nat": 10},
+      "hidden": {"dir": 12, "inj": 6, "ver": 6}
     }
   },
   "positions": [
@@ -30,6 +32,9 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2014, "c": 102850, "p": 0 },
+    { "s": 2015, "c": 102850, "p": 0 },
+    { "s": 2016, "c": 102850, "p": 0 },
     { "s": 2017, "c": 102850, "p": 0 },
     { "s": 2018, "c": 102850, "p": 1 },
     { "s": 2019, "c": 135424, "p": 3 },

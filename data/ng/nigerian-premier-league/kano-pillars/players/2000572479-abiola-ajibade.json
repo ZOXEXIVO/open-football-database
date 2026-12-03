@@ -1,0 +1,41 @@
+{
+  "id": 2000572479,
+  "first_name": "Ajibade",
+  "last_name": "Abiola",
+  "birth_date": "1998-05-10",
+  "country_id": 38,
+  "club_id": 5410014,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 5, "hea": 10, "lon": 7, "mar": 11, "pas": 9, "pen": 6, "tck": 11, "fir": 10, "tec": 10, "cor": 4, "lth": 5, "fre": 5},
+      "mental": {"otb": 7, "vis": 8, "ant": 13, "dec": 11, "pos": 13, "fla": 6, "tea": 11, "wor": 12, "ldr": 11, "bra": 13, "agg": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 10, "jum": 12, "bal": 12, "agi": 10, "nat": 11},
+      "hidden": {"dir": 8, "cns": 11, "imp": 10, "inj": 6, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 88,
+  "contract": {
+    "salary": 1976,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 5340752, "p": 14 },
+    { "s": 2022, "c": 5340752, "p": 18, "g": 1 },
+    { "s": 2023, "c": 5340752, "p": 36 },
+    { "s": 2024, "c": 120286, "p": 32 },
+    { "s": 2025, "c": 16027118, "p": 15 }
+  ]
+}

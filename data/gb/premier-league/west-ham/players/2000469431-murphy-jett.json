@@ -1,0 +1,44 @@
+{
+  "id": 2000469431,
+  "first_name": "Jett",
+  "last_name": "Murphy",
+  "birth_date": "2008-04-13",
+  "country_id": 765,
+  "club_id": 735,
+  "attrs": {
+    "person": {"amb": 12, "loy": 11, "pre": 8, "pro": 13, "con": 4},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 10, "hea": 7, "lon": 6, "mar": 7, "pas": 10, "pen": 11, "tck": 6, "fir": 9, "tec": 10, "cor": 6, "lth": 5, "fre": 6},
+      "mental": {"otb": 10, "vis": 10, "ant": 11, "dec": 11, "pos": 11, "fla": 12, "tea": 12, "wor": 11, "ldr": 6, "bra": 9, "agg": 6, "det": 13, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 9, "sta": 9, "pac": 10, "jum": 9, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"dir": 6, "cns": 8, "imp": 9, "inj": 4, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 156000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 629, "p": 2, "g": 1 },
+    { "s": 2025, "c": 629, "p": 26, "g": 6 },
+    { "s": 2025, "c": 4001704, "p": 8, "g": 4 }
+  ]
+}

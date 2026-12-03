@@ -1,0 +1,40 @@
+{
+  "id": 2000583162,
+  "first_name": "Jakov",
+  "last_name": "Prskalo",
+  "birth_date": "2010-05-10",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "person": {"amb": 13},
+    "player": {
+      "technical": {"cro": 10},
+      "physical": {"str": 9, "pac": 11, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-01-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 129859, "p": 0 },
+    { "s": 2025, "c": 129859, "p": 0 }
+  ]
+}

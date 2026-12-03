@@ -1,0 +1,34 @@
+{
+  "id": 2000020950,
+  "first_name": "Vitor",
+  "last_name": "Becker",
+  "birth_date": "2001-04-11",
+  "country_id": 1651,
+  "club_id": 301264,
+  "attrs": {
+    "person": {"amb": 8, "pre": 7},
+    "player": {
+      "mental": {"det": 8},
+      "physical": {"jum": 13},
+      "hidden": {"dir": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 103,
+  "history": [
+    { "s": 2022, "c": 301304, "p": 1 },
+    { "s": 2023, "c": 301304, "p": 0 },
+    { "s": 2024, "c": 301304, "p": 0 },
+    { "s": 2025, "c": 301264, "p": 13, "g": 1 }
+  ]
+}

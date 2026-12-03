@@ -1,0 +1,36 @@
+{
+  "id": 2000553372,
+  "first_name": "Sergey",
+  "last_name": "Novikov",
+  "birth_date": "2006-08-09",
+  "country_id": 791,
+  "club_id": 2000095019,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 7, "hea": 6, "lon": 6, "pas": 7, "fir": 9, "tec": 9},
+      "mental": {"otb": 8, "vis": 7, "ant": 7, "dec": 8, "pos": 7, "fla": 9, "tea": 8, "wor": 7, "bra": 8, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 11, "str": 10, "sta": 7, "pac": 10, "jum": 10, "bal": 11, "agi": 11},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 58060761, "p": 17, "g": 6 },
+    { "s": 2025, "c": 58060761, "p": 23, "g": 11 }
+  ]
+}

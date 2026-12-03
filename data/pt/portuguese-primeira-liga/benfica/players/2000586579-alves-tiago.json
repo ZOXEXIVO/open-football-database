@@ -1,0 +1,40 @@
+{
+  "id": 2000586579,
+  "first_name": "Tiago",
+  "last_name": "Alves",
+  "birth_date": "2010-01-16",
+  "country_id": 788,
+  "club_id": 1487,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 9, "hea": 6, "lon": 8, "mar": 6, "pas": 10, "pen": 8, "tck": 6, "fir": 10, "tec": 10, "cor": 9, "lth": 6, "fre": 9},
+      "mental": {"otb": 10, "vis": 11, "ant": 10, "dec": 10, "pos": 6, "fla": 14, "tea": 8, "wor": 9, "ldr": 6, "bra": 10, "agg": 9, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 9, "sta": 9, "pac": 11, "jum": 5, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"dir": 8, "cns": 14, "imp": 10, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1487, "p": 0 }
+  ]
+}

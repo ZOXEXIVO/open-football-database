@@ -7,7 +7,7 @@
   "club_id": 665,
   "attrs": {
     "player": {
-      "technical": {"dri": 7, "fin": 4, "hea": 8, "lon": 5, "mar": 9, "pas": 9, "tck": 8, "fir": 9},
+      "technical": {"dri": 7, "fin": 4, "hea": 9, "lon": 5, "mar": 10, "pas": 10, "tck": 9, "fir": 9},
       "mental": {"ant": 9, "dec": 9, "pos": 10, "tea": 11, "wor": 12, "ldr": 11, "bra": 9},
       "physical": {"acc": 9, "str": 10, "sta": 10, "pac": 9, "agi": 7}
     }
@@ -38,5 +38,9 @@
     "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 578, "p": 4 },
+    { "s": 2025, "c": 665, "p": 0 }
+  ]
 }

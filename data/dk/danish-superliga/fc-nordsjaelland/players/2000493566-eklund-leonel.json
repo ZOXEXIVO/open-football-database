@@ -8,8 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 12, "lon": 11, "mar": 5, "pas": 9, "pen": 11, "tck": 4, "fir": 11, "tec": 11, "cor": 9, "lth": 4, "fre": 9},
-      "mental": {"otb": 9, "vis": 8, "ant": 7, "dec": 4, "pos": 4, "tea": 12, "wor": 12, "ldr": 4, "bra": 9, "cmp": 7, "cnt": 9},
-      "physical": {"acc": 12, "str": 8, "sta": 7, "pac": 12, "jum": 14, "bal": 10, "agi": 11, "nat": 14}
+      "mental": {"otb": 9, "vis": 8, "ant": 7, "dec": 7, "pos": 4, "tea": 12, "wor": 12, "ldr": 4, "bra": 9, "cmp": 7, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 7, "pac": 13, "jum": 14, "bal": 10, "agi": 10, "nat": 14}
     }
   },
   "positions": [
@@ -32,5 +32,8 @@
   "contract": {    "expiration": "2027-12-31",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 932443, "p": 0 }
+  ]
 }

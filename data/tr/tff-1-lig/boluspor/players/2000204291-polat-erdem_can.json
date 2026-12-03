@@ -1,0 +1,54 @@
+{
+  "id": 2000204291,
+  "first_name": "Erdem Can",
+  "last_name": "Polat",
+  "birth_date": "2002-07-08",
+  "country_id": 799,
+  "club_id": 130354,
+  "attrs": {
+    "person": {"amb": 13, "loy": 10, "pre": 9, "pro": 11, "spo": 9, "tem": 6, "con": 10},
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 9, "hea": 8, "lon": 8, "mar": 3, "pas": 8, "pen": 6, "tck": 4, "fir": 8, "tec": 9, "cor": 4, "lth": 4, "fre": 3},
+      "mental": {"otb": 9, "vis": 6, "ant": 8, "dec": 7, "pos": 4, "fla": 11, "tea": 11, "wor": 12, "ldr": 5, "bra": 11, "agg": 12, "det": 15, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 13, "str": 9, "sta": 12, "pac": 11, "jum": 8, "bal": 12, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 8, "inj": 4, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 130354, "p": 0 },
+    { "s": 2022, "c": 70061827, "p": 6 },
+    { "s": 2023, "c": 450544, "p": 25, "g": 5 },
+    { "s": 2024, "c": 70054576, "p": 14, "g": 2 },
+    { "s": 2024, "c": 70136100, "p": 7 },
+    { "s": 2025, "c": 70054576, "p": 20, "g": 2 }
+  ]
+}

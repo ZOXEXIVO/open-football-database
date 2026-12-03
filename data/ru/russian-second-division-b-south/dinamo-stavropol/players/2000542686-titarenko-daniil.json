@@ -1,0 +1,33 @@
+{
+  "id": 2000542686,
+  "first_name": "Daniil",
+  "last_name": "Titarenko",
+  "birth_date": "2010-03-06",
+  "country_id": 791,
+  "club_id": 1521,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "fir": 6},
+      "physical": {"str": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 25,
+  "potential_ability": -4,
+  "history": [
+    { "s": 2025, "c": 1521, "p": 0 }
+  ]
+}

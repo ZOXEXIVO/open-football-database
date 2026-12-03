@@ -1,0 +1,51 @@
+{
+  "id": 2000481884,
+  "first_name": "Artem",
+  "last_name": "Ilika",
+  "birth_date": "2007-03-01",
+  "country_id": 800,
+  "club_id": 71046355,
+  "attrs": {
+    "person": {"amb": 12}
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 70,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 2000556519, "p": 0 },
+    { "s": 2021, "c": 2000556519, "p": 0 },
+    { "s": 2023, "c": 2000028043, "p": 0 },
+    { "s": 2024, "c": 71039660, "p": 6, "g": 3 },
+    { "s": 2025, "c": 2000468690, "p": 21 }
+  ]
+}

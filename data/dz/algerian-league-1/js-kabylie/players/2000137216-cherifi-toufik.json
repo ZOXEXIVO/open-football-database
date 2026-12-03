@@ -1,0 +1,41 @@
+{
+  "id": 2000137216,
+  "first_name": "Toufik",
+  "last_name": "Cherifi",
+  "birth_date": "2001-10-19",
+  "country_id": 5,
+  "club_id": 5340072,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12, "pre": 10, "pro": 10, "spo": 13, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 6, "hea": 11, "lon": 6, "mar": 12, "pas": 12, "pen": 7, "tck": 13, "fir": 12, "tec": 11, "cor": 5, "lth": 7, "fre": 4},
+      "mental": {"otb": 8, "vis": 12, "ant": 12, "dec": 11, "pos": 13, "fla": 7, "tea": 12, "wor": 12, "ldr": 9, "bra": 10, "agg": 11, "det": 15, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 13, "jum": 14, "bal": 12, "agi": 12, "nat": 11},
+      "hidden": {"dir": 10, "cns": 14, "imp": 13, "inj": 14, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 120,
+  "history": [
+    { "s": 2020, "c": 5340072, "p": 2 },
+    { "s": 2021, "c": 401149, "p": 6 },
+    { "s": 2022, "c": 401149, "p": 22 },
+    { "s": 2023, "c": 401149, "p": 14 },
+    { "s": 2024, "c": 401149, "p": 0 },
+    { "s": 2025, "c": 401149, "p": 16 }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": 2000213607,
+  "first_name": "Diego",
+  "last_name": "Iglesias",
+  "birth_date": "2001-05-25",
+  "country_id": 796,
+  "club_id": 4203033,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 13, "dri": 13, "fin": 9, "hea": 7, "lon": 7, "mar": 5, "pas": 12, "pen": 12, "tck": 8, "fir": 12, "tec": 12, "cor": 12, "lth": 6, "fre": 12},
+      "mental": {"otb": 12, "vis": 12, "ant": 9, "dec": 8, "pos": 11, "fla": 13, "tea": 12, "wor": 12, "ldr": 10, "bra": 10, "agg": 10, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 13, "jum": 8, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 9, "cns": 9, "imp": 12, "inj": 11, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 89,
+  "potential_ability": 103,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 4203003, "p": 0 },
+    { "s": 2017, "c": 67090087, "p": 0 },
+    { "s": 2018, "c": 1739, "p": 0 },
+    { "s": 2019, "c": 1739, "p": 0 },
+    { "s": 2020, "c": 7443191, "p": 12 },
+    { "s": 2021, "c": 67152828, "p": 4 },
+    { "s": 2021, "c": 67243518, "p": 28 },
+    { "s": 2022, "c": 67152828, "p": 2 },
+    { "s": 2022, "c": 67259056, "p": 18, "g": 1 },
+    { "s": 2023, "c": 67259056, "p": 22, "g": 5 },
+    { "s": 2024, "c": 67148466, "p": 25, "g": 3 },
+    { "s": 2025, "c": 67259097, "p": 29, "g": 5 }
+  ]
+}

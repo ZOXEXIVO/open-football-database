@@ -5,6 +5,15 @@
   "birth_date": "2000-09-24",
   "country_id": 116,
   "club_id": 510218,
+  "attrs": {
+    "person": {"ada": 14},
+    "player": {
+      "technical": {"dri": 12, "tec": 11},
+      "mental": {"tea": 14, "wor": 12},
+      "physical": {"acc": 11, "str": 6, "sta": 10, "pac": 11, "bal": 11, "agi": 14},
+      "hidden": {"ver": 15}
+    }
+  },
   "positions": [
     {
       "code": "DM",

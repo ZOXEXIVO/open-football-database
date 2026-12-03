@@ -6,9 +6,11 @@
   "country_id": 757,
   "club_id": 258,
   "attrs": {
+    "person": {"ada": 12, "loy": 11, "con": 8},
     "player": {
-      "technical": {"tck": 11},
-      "mental": {"tea": 11}
+      "technical": {"hea": 14, "tck": 11, "tec": 11},
+      "mental": {"tea": 11, "det": 12},
+      "physical": {"str": 11, "jum": 18}
     }
   },
   "positions": [
@@ -29,9 +31,16 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2015, "c": 289, "p": 0 },
+    { "s": 2016, "c": 289, "p": 0 },
+    { "s": 2017, "c": 289, "p": 0 },
+    { "s": 2018, "c": 289, "p": 0 },
+    { "s": 2019, "c": 289, "p": 0 },
+    { "s": 2020, "c": 262, "p": 0 },
     { "s": 2021, "c": 262, "p": 0 },
     { "s": 2022, "c": 186, "p": 0 },
-    { "s": 2023, "c": 258, "p": 0 }
+    { "s": 2023, "c": 258, "p": 0 },
+    { "s": 2025, "c": 2000173149, "p": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1321444"

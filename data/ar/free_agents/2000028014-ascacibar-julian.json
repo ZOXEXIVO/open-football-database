@@ -4,6 +4,14 @@
   "last_name": "Ascacíbar",
   "birth_date": "2001-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 7, "hea": 7, "mar": 10, "pas": 12, "tck": 9, "fir": 12, "tec": 11, "fre": 11},
+      "mental": {"otb": 10, "vis": 10, "ant": 10, "dec": 9, "pos": 10, "wor": 13, "agg": 13},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 9, "jum": 5, "bal": 10, "agi": 10, "nat": 12},
+      "hidden": {"cns": 7}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -21,7 +29,10 @@
   "current_ability": 98,
   "potential_ability": 106,
   "history": [
-    { "s": 2025, "c": 14004603, "p": 14 }
+    { "s": 2023, "c": 85, "p": 0 },
+    { "s": 2023, "c": 3101453, "p": 4 },
+    { "s": 2024, "c": 3101453, "p": 3 },
+    { "s": 2025, "c": 14004603, "p": 15 }
   ],
   "ids": {
     "transfermarkt.com": "1073552"

@@ -1,0 +1,36 @@
+{
+  "id": 2000544886,
+  "first_name": "Karol",
+  "last_name": "Krajewski",
+  "birth_date": "2009-11-04",
+  "country_id": 787,
+  "club_id": 612,
+  "attrs": {
+    "person": {"ada": 10, "amb": 9, "loy": 12, "pre": 12, "pro": 12, "spo": 11, "tem": 11, "con": 3},
+    "player": {
+      "technical": {"hea": 6, "pas": 9, "pen": 3, "fir": 9, "tec": 10, "cor": 1, "lth": 10, "fre": 7},
+      "mental": {"otb": 7, "vis": 7, "ant": 7, "dec": 6, "pos": 7, "fla": 5, "tea": 10, "wor": 10, "ldr": 2, "bra": 9, "agg": 10, "det": 11, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 10, "str": 10, "sta": 10, "pac": 9, "jum": 16, "bal": 10, "agi": 10, "nat": 13},
+      "goalkeeping": {"han": 7, "aer": 13, "cmd": 7, "com": 7, "kic": 10, "thr": 10, "one": 9, "ref": 9, "ecc": 6, "rus": 8, "pun": 10},
+      "hidden": {"dir": 7, "cns": 7, "inj": 2, "ver": 1}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 49,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

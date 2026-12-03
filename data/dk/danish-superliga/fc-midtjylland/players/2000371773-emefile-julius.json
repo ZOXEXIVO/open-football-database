@@ -7,8 +7,10 @@
   "club_id": 526,
   "attrs": {
     "player": {
-      "mental": {"agg": 13},
-      "physical": {"agi": 12}
+      "technical": {"cro": 9, "dri": 13, "fin": 12, "hea": 9, "lon": 8, "mar": 6, "pas": 10, "pen": 10, "tck": 6, "fir": 10, "tec": 10, "cor": 7, "lth": 6, "fre": 5},
+      "mental": {"otb": 12, "vis": 9, "ant": 10, "dec": 10, "pos": 6, "fla": 11, "tea": 11, "wor": 12, "ldr": 6, "bra": 10, "agg": 14, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 11, "str": 8, "sta": 10, "pac": 13, "jum": 12, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "inj": 8, "ver": 12}
     }
   },
   "positions": [
@@ -35,7 +37,7 @@
   "history": [
     { "s": 2023, "c": 505, "p": 0 },
     { "s": 2024, "c": 526, "p": 0 },
-    { "s": 2025, "c": 526, "p": 1 }
+    { "s": 2025, "c": 526, "p": 4, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1261825"

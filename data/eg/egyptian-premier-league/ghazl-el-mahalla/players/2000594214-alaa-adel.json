@@ -1,0 +1,36 @@
+{
+  "id": 2000594214,
+  "first_name": "Adel",
+  "last_name": "Alaa",
+  "birth_date": "2009-09-09",
+  "country_id": 16,
+  "club_id": 5370007,
+  "attrs": {
+    "person": {"amb": 13, "spo": 9, "con": 14},
+    "player": {
+      "technical": {"tck": 9},
+      "mental": {"pos": 11},
+      "physical": {"str": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-07-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5370007, "p": 0 }
+  ]
+}

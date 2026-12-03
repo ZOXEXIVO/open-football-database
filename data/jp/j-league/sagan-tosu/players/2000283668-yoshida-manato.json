@@ -1,0 +1,48 @@
+{
+  "id": 2000283668,
+  "first_name": "Manato",
+  "last_name": "Yoshida",
+  "birth_date": "2001-11-16",
+  "country_id": 116,
+  "club_id": 107309,
+  "attrs": {
+    "person": {"amb": 12, "pro": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 9, "fin": 8, "hea": 8, "lon": 5, "mar": 10, "pas": 11, "pen": 5, "tck": 12, "fir": 11, "tec": 11, "cor": 5, "lth": 8, "fre": 3},
+      "mental": {"otb": 8, "vis": 11, "ant": 12, "dec": 10, "pos": 12, "fla": 8, "tea": 12, "wor": 13, "ldr": 8, "bra": 9, "agg": 9, "det": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 11, "jum": 8, "bal": 11, "agi": 14, "nat": 13},
+      "hidden": {"dir": 8, "cns": 14, "imp": 8, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 114,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 1198, "p": 1 },
+    { "s": 2024, "c": 1198, "p": 1 },
+    { "s": 2024, "c": 107303, "p": 16, "g": 1 },
+    { "s": 2025, "c": 107303, "p": 31, "g": 1 }
+  ]
+}

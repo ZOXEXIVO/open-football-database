@@ -1,0 +1,33 @@
+{
+  "id": 2000593560,
+  "first_name": "Floris",
+  "last_name": "Traoré",
+  "birth_date": "2008-09-19",
+  "country_id": 757,
+  "club_id": 248,
+  "attrs": {
+    "person": {"ada": 11, "loy": 12, "con": 7},
+    "player": {
+      "technical": {"tec": 10},
+      "physical": {"jum": 14},
+      "goalkeeping": {"aer": 12, "ref": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 76,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 248, "p": 0 },
+    { "s": 2025, "c": 248, "p": 0 }
+  ]
+}

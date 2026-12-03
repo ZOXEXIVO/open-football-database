@@ -1,0 +1,35 @@
+{
+  "id": 2000547300,
+  "first_name": "Ulrik",
+  "last_name": "Gustafson",
+  "birth_date": "2010-05-15",
+  "country_id": 786,
+  "club_id": 1397,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 7, "mar": 2, "tck": 3, "fir": 7, "lth": 2},
+      "mental": {"vis": 4, "ant": 4, "dec": 10, "tea": 7, "bra": 5, "agg": 5, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 11, "str": 4, "sta": 7, "pac": 11, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 75
+  },
+  "current_ability": 45,
+  "potential_ability": -45,
+  "history": [
+    { "s": 2024, "c": 766408, "p": 0 },
+    { "s": 2025, "c": 1397, "p": 0 }
+  ]
+}

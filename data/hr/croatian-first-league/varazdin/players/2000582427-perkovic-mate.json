@@ -1,0 +1,39 @@
+{
+  "id": 2000582427,
+  "first_name": "Mate",
+  "last_name": "Perković",
+  "birth_date": "2008-06-25",
+  "country_id": 761,
+  "club_id": 447,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "tec": 9},
+      "physical": {"pac": 12, "jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 129856, "p": 0 },
+    { "s": 2025, "c": 447, "p": 0 },
+    { "s": 2025, "c": 129856, "p": 0 }
+  ]
+}

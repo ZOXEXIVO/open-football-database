@@ -8,9 +8,10 @@
   "attrs": {
     "person": {"loy": 4},
     "player": {
-      "technical": {"pen": 14, "tec": 13, "cor": 13, "fre": 14},
-      "mental": {"dec": 6, "fla": 14, "cnt": 6},
-      "physical": {"jum": 7, "agi": 13}
+      "technical": {"dri": 11, "mar": 8, "pas": 10, "pen": 14, "tck": 6, "fir": 13, "tec": 13, "cor": 13, "fre": 14},
+      "mental": {"otb": 9, "vis": 9, "dec": 6, "pos": 9, "fla": 13, "wor": 9, "cnt": 6},
+      "physical": {"acc": 13, "str": 7, "pac": 9, "jum": 7, "agi": 13},
+      "hidden": {"ver": 14}
     }
   },
   "positions": [

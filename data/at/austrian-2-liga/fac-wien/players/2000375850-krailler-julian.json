@@ -1,0 +1,39 @@
+{
+  "id": 2000375850,
+  "first_name": "Julian",
+  "last_name": "Krailler",
+  "birth_date": "2008-05-03",
+  "country_id": 755,
+  "club_id": 137947,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 12, "pre": 11, "pro": 12, "spo": 11, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"pas": 8, "fir": 6, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 10, "dec": 10, "pos": 10, "fla": 2, "tea": 10, "wor": 10, "ldr": 7, "bra": 11, "agg": 8, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 9, "str": 10, "sta": 10, "pac": 9, "jum": 11, "bal": 9, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 10, "com": 9, "kic": 9, "thr": 10, "one": 10, "ref": 12, "ecc": 2, "rus": 10, "pun": 5},
+      "hidden": {"dir": 5, "cns": 10, "imp": 9, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 13364,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 16114457, "p": 0 }
+  ]
+}

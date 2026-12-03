@@ -6,11 +6,12 @@
   "country_id": 1651,
   "club_id": 679,
   "attrs": {
+    "person": {"amb": 13, "loy": 13, "pre": 12, "pro": 12, "spo": 8, "tem": 9, "con": 6},
     "player": {
-      "technical": {"cro": 11, "dri": 15, "fin": 11, "hea": 9, "lon": 10, "mar": 10, "pas": 12, "pen": 12, "tck": 9, "fir": 13, "tec": 15, "cor": 11, "lth": 5},
-      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 10, "pos": 9, "fla": 12, "tea": 12, "wor": 12, "ldr": 10, "bra": 10, "agg": 12, "cmp": 12, "cnt": 11},
-      "physical": {"acc": 13, "str": 8, "sta": 12, "pac": 12, "jum": 7, "bal": 12, "agi": 15, "nat": 13},
-      "hidden": {"dir": 11, "cns": 12, "imp": 12, "ver": 13}
+      "technical": {"cro": 11, "dri": 15, "fin": 11, "hea": 9, "lon": 13, "mar": 10, "pas": 12, "pen": 12, "tck": 10, "fir": 13, "tec": 16, "cor": 11, "lth": 5, "fre": 9},
+      "mental": {"otb": 13, "vis": 10, "ant": 12, "dec": 11, "pos": 8, "fla": 15, "tea": 13, "wor": 15, "ldr": 10, "bra": 10, "agg": 12, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 16, "str": 8, "sta": 13, "pac": 13, "jum": 8, "bal": 12, "agi": 15, "nat": 13},
+      "hidden": {"dir": 11, "cns": 12, "imp": 12, "inj": 7, "ver": 15}
     }
   },
   "positions": [
@@ -47,7 +48,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 329, "p": 28, "g": 2 }
+    { "s": 2025, "c": 329, "p": 28, "g": 2 },
+    { "s": 2026, "c": 329, "p": 21, "g": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1082631"

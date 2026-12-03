@@ -1,0 +1,37 @@
+{
+  "id": 2000581231,
+  "first_name": "Dennis",
+  "last_name": "Nelich",
+  "birth_date": "2008-03-03",
+  "country_id": 390,
+  "club_id": 72000160,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 1, "dri": 9, "fin": 10, "hea": 8, "pas": 8, "tck": 7, "fir": 9, "tec": 9},
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 9, "pos": 8, "tea": 9, "wor": 11, "bra": 10, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 8, "sta": 9, "pac": 13, "jum": 9, "bal": 8, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 65312,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 72044430, "p": 15, "g": 2 },
+    { "s": 2026, "c": 72044430, "p": 23, "g": 7 }
+  ]
+}

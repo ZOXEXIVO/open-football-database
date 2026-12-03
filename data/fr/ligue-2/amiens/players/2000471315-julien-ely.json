@@ -1,0 +1,43 @@
+{
+  "id": 2000471315,
+  "first_name": "Ely",
+  "last_name": "Julien",
+  "birth_date": "2002-09-15",
+  "country_id": 769,
+  "club_id": 831,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13},
+    "player": {
+      "technical": {"dri": 12, "fin": 12},
+      "physical": {"acc": 13, "pac": 13},
+      "hidden": {"cns": 12, "inj": 7, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 96,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 50051200, "p": 0 },
+    { "s": 2021, "c": 50051200, "p": 0 },
+    { "s": 2024, "c": 2055, "p": 24, "g": 4 },
+    { "s": 2025, "c": 34003166, "p": 22, "g": 5 }
+  ]
+}

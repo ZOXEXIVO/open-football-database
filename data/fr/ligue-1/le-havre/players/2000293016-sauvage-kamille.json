@@ -1,0 +1,38 @@
+{
+  "id": 2000293016,
+  "first_name": "Kamille",
+  "last_name": "Sauvage",
+  "birth_date": "2002-01-11",
+  "country_id": 769,
+  "club_id": 856,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 18},
+      "goalkeeping": {"aer": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": 75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 856, "p": 0 },
+    { "s": 2022, "c": 856, "p": 0 },
+    { "s": 2023, "c": 834, "p": 0 },
+    { "s": 2024, "c": 834, "p": 0 },
+    { "s": 2025, "c": 1958, "p": 0 }
+  ]
+}

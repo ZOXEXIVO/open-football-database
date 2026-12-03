@@ -1,0 +1,56 @@
+{
+  "id": 62200088,
+  "first_name": "Balša",
+  "last_name": "Sekulić",
+  "birth_date": "1998-06-10",
+  "country_id": 62002127,
+  "club_id": 116140,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 11, "pro": 13, "spo": 11, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 12, "hea": 8, "lon": 13, "mar": 5, "pas": 13, "pen": 10, "tck": 6, "fir": 13, "tec": 12, "cor": 10, "lth": 5, "fre": 12},
+      "mental": {"otb": 10, "vis": 13, "ant": 14, "dec": 13, "pos": 10, "fla": 8, "tea": 12, "wor": 11, "ldr": 6, "bra": 12, "agg": 10, "det": 12, "cmp": 13, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 12, "jum": 9, "bal": 13, "agi": 13},
+      "hidden": {"dir": 9, "cns": 12, "imp": 10, "inj": 9, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 111,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 5, "goals": 1, "u21_apps": 10, "u21_goals": 1},
+  "history": [
+    { "s": 2015, "c": 1102443, "p": 0 },
+    { "s": 2016, "c": 1102443, "p": 5 },
+    { "s": 2016, "c": 5755142, "p": 8 },
+    { "s": 2017, "c": 1102443, "p": 17, "g": 3 },
+    { "s": 2018, "c": 136476, "p": 13, "g": 2 },
+    { "s": 2018, "c": 1102443, "p": 10 },
+    { "s": 2019, "c": 62198543, "p": 31, "g": 5 },
+    { "s": 2020, "c": 62198543, "p": 24, "g": 2 },
+    { "s": 2021, "c": 136477, "p": 33, "g": 13 },
+    { "s": 2022, "c": 1102443, "p": 16, "g": 6 },
+    { "s": 2022, "c": 66006663, "p": 18, "g": 2 },
+    { "s": 2023, "c": 1102443, "p": 31, "g": 6 },
+    { "s": 2024, "c": 485459, "p": 8, "g": 1 },
+    { "s": 2024, "c": 5744823, "p": 16, "g": 7 },
+    { "s": 2025, "c": 5744823, "p": 32, "g": 15 }
+  ]
+}

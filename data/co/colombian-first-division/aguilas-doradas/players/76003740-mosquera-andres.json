@@ -10,7 +10,7 @@
     "player": {
       "technical": {"cro": 11, "dri": 10, "fin": 6, "hea": 13, "lon": 7, "mar": 12, "pas": 13, "pen": 11, "tck": 12, "fir": 12, "tec": 12, "cor": 7, "lth": 11, "fre": 8},
       "mental": {"otb": 10, "vis": 8, "ant": 13, "dec": 14, "pos": 13, "fla": 10, "tea": 13, "wor": 13, "ldr": 11, "bra": 13, "agg": 14, "det": 10, "cmp": 13, "cnt": 12},
-      "physical": {"acc": 10, "str": 13, "sta": 12, "pac": 11, "jum": 12, "bal": 13, "agi": 11, "nat": 13},
+      "physical": {"acc": 9, "str": 13, "sta": 12, "pac": 11, "jum": 11, "bal": 13, "agi": 11, "nat": 13},
       "hidden": {"dir": 10, "cns": 12, "imp": 12, "inj": 12, "ver": 12}
     }
   },
@@ -31,6 +31,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 19, "u21_goals": 2},
   "history": [
     { "s": 2007, "c": 425, "p": 0 },
     { "s": 2008, "c": 425, "p": 3 },
@@ -51,7 +52,8 @@
     { "s": 2022, "c": 102355, "p": 40, "g": 2 },
     { "s": 2023, "c": 102355, "p": 16 },
     { "s": 2024, "c": 417, "p": 27, "g": 1 },
-    { "s": 2025, "c": 417, "p": 23 }
+    { "s": 2025, "c": 417, "p": 23 },
+    { "s": 2026, "c": 417, "p": 15 }
   ],
   "ids": {
     "transfermarkt.com": "74421"

@@ -5,6 +5,14 @@
   "birth_date": "2002-05-27",
   "country_id": 1651,
   "club_id": 301302,
+  "attrs": {
+    "person": {"pre": 10, "pro": 11},
+    "player": {
+      "technical": {"cor": 10, "fre": 11},
+      "mental": {"fla": 12, "det": 13},
+      "physical": {"str": 8, "sta": 12, "pac": 12, "jum": 8, "agi": 10}
+    }
+  },
   "positions": [
     {
       "code": "DL",

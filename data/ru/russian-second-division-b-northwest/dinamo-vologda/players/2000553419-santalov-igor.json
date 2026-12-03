@@ -1,0 +1,30 @@
+{
+  "id": 2000553419,
+  "first_name": "Igor",
+  "last_name": "Santalov",
+  "birth_date": "2010-04-30",
+  "country_id": 791,
+  "club_id": 130517,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 6, "lon": 8, "fre": 10},
+      "physical": {"acc": 9, "str": 1, "sta": 2, "pac": 6, "jum": 6, "bal": 12, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 20,
+  "potential_ability": -45
+}

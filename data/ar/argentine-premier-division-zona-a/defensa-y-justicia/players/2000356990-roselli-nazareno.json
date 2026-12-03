@@ -5,6 +5,14 @@
   "birth_date": "2006-08-09",
   "country_id": 1649,
   "club_id": 108526,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "hea": 12, "mar": 11, "pas": 12, "tck": 13, "fir": 11, "tec": 10},
+      "mental": {"vis": 12, "ant": 11, "pos": 12},
+      "physical": {"acc": 12, "str": 12, "sta": 10, "pac": 11, "jum": 15, "bal": 11, "agi": 11},
+      "hidden": {"ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -26,7 +34,7 @@
   },
   "history": [
     { "s": 2024, "c": 102476, "p": 5 },
-    { "s": 2025, "c": 102476, "p": 26, "g": 1 }
+    { "s": 2025, "c": 102476, "p": 25, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1263453"

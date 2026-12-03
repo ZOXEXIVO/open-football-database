@@ -1,0 +1,48 @@
+{
+  "id": 2000226416,
+  "first_name": "Huang",
+  "last_name": "Yonghai",
+  "birth_date": "2005-06-06",
+  "country_id": 110,
+  "club_id": 23292170,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 7, "pre": 12, "pro": 11, "tem": 11},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "hea": 9, "mar": 11, "pas": 8, "pen": 8, "fir": 6, "tec": 8, "cor": 5, "fre": 7},
+      "mental": {"otb": 7, "vis": 8, "ant": 9, "dec": 6, "pos": 8, "fla": 7, "tea": 11, "wor": 11, "ldr": 6, "bra": 11, "agg": 12, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 11, "sta": 6, "pac": 10, "jum": 16, "bal": 11, "agi": 10},
+      "hidden": {"dir": 11, "cns": 10, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -4,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 23295502, "p": 0 },
+    { "s": 2019, "c": 23295502, "p": 0 },
+    { "s": 2020, "c": 23295502, "p": 0 },
+    { "s": 2021, "c": 2000077909, "p": 0 },
+    { "s": 2022, "c": 2000077909, "p": 2 },
+    { "s": 2023, "c": 23292170, "p": 0 },
+    { "s": 2024, "c": 131162, "p": 0 },
+    { "s": 2025, "c": 2000208927, "p": 28, "g": 4 }
+  ]
+}

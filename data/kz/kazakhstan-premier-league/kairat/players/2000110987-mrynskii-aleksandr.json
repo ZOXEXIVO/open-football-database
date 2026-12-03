@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 12, "pro": 16, "spo": 12, "con": 3},
     "player": {
-      "technical": {"cro": 12, "dri": 9, "fin": 7, "hea": 9, "lon": 5, "mar": 11, "pas": 10, "pen": 8, "tck": 13, "fir": 12, "tec": 11, "cor": 11, "lth": 12, "fre": 8},
-      "mental": {"otb": 10, "vis": 11, "ant": 12, "dec": 12, "pos": 10, "fla": 7, "tea": 12, "wor": 16, "ldr": 11, "bra": 13, "agg": 14, "det": 14, "cmp": 13, "cnt": 12},
-      "physical": {"acc": 11, "str": 10, "sta": 14, "pac": 11, "jum": 10, "bal": 12, "agi": 11},
+      "technical": {"cro": 13, "dri": 11, "fin": 7, "hea": 10, "lon": 5, "mar": 11, "pas": 10, "pen": 8, "tck": 13, "fir": 12, "tec": 11, "cor": 12, "lth": 12, "fre": 8},
+      "mental": {"otb": 11, "vis": 11, "ant": 12, "dec": 12, "pos": 10, "fla": 7, "tea": 13, "wor": 16, "ldr": 11, "bra": 13, "agg": 14, "det": 14, "cmp": 13, "cnt": 13},
+      "physical": {"acc": 12, "str": 11, "sta": 15, "pac": 12, "jum": 12, "bal": 12, "agi": 11},
       "hidden": {"cns": 13, "imp": 14}
     }
   },
@@ -35,6 +35,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2021, "c": 59143726, "p": 10, "g": 1 },
     { "s": 2022, "c": 59143726, "p": 20, "g": 1 },

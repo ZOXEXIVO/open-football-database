@@ -1,0 +1,43 @@
+{
+  "id": 2000276764,
+  "first_name": "Raphael",
+  "last_name": "Kosakiewic",
+  "birth_date": "2007-11-13",
+  "country_id": 755,
+  "club_id": 16123919,
+  "attrs": {
+    "person": {"ada": 10, "amb": 16, "loy": 11, "pre": 10, "pro": 11, "spo": 11, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 6, "dri": 9, "fin": 12, "hea": 12, "lon": 8, "mar": 2, "pas": 8, "pen": 9, "tck": 3, "fir": 10, "tec": 11, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 7, "ant": 11, "dec": 9, "pos": 3, "fla": 8, "tea": 9, "wor": 10, "ldr": 5, "bra": 11, "agg": 11, "det": 14, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 13, "jum": 13, "bal": 11, "agi": 10, "nat": 12},
+      "hidden": {"dir": 6, "cns": 9, "imp": 10, "inj": 8, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 16001229, "p": 9 },
+    { "s": 2022, "c": 16023221, "p": 11, "g": 8 },
+    { "s": 2022, "c": 16074803, "p": 0 },
+    { "s": 2023, "c": 16001229, "p": 18 },
+    { "s": 2024, "c": 16001229, "p": 17, "g": 2 },
+    { "s": 2025, "c": 16001229, "p": 31, "g": 12 }
+  ]
+}

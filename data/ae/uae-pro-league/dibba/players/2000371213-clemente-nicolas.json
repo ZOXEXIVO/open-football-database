@@ -1,0 +1,38 @@
+{
+  "id": 2000371213,
+  "first_name": "Nicolás",
+  "last_name": "Clemente",
+  "birth_date": "2003-06-26",
+  "country_id": 1649,
+  "club_id": 7880052,
+  "attrs": {
+    "person": {"amb": 11, "pro": 11, "tem": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "hea": 8, "mar": 6, "pas": 11, "tck": 7, "fir": 12, "tec": 12, "lth": 4},
+      "mental": {"otb": 10, "vis": 10, "ant": 9, "dec": 8, "pos": 6, "fla": 11, "tea": 10, "wor": 12, "ldr": 4, "bra": 11, "agg": 12, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 10, "jum": 5, "bal": 14, "agi": 14, "nat": 10},
+      "hidden": {"imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2023, "c": 23243246, "p": 1 },
+    { "s": 2024, "c": 23243246, "p": 11, "g": 1 },
+    { "s": 2025, "c": 135455, "p": 3 }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 67293838,
+  "first_name": "Alhassan",
+  "last_name": "Koroma",
+  "birth_date": "2000-06-09",
+  "country_id": 43,
+  "club_id": 7004292,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "pre": 10, "pro": 11},
+    "player": {
+      "technical": {"cro": 11, "dri": 14, "fin": 9, "hea": 7, "lon": 10, "mar": 5, "pas": 11, "pen": 8, "tck": 5, "fir": 11, "tec": 14, "cor": 11, "lth": 5, "fre": 10},
+      "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 8, "pos": 5, "fla": 13, "tea": 8, "wor": 11, "ldr": 6, "bra": 8, "agg": 10, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 15, "str": 8, "sta": 12, "pac": 10, "jum": 6, "bal": 15, "agi": 16, "nat": 11},
+      "hidden": {"dir": 7, "cns": 10, "imp": 11, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 100,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 29, "goals": 3, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2019, "c": 4212111, "p": 18, "g": 3 },
+    { "s": 2020, "c": 4212111, "p": 24, "g": 4 },
+    { "s": 2021, "c": 4212111, "p": 27, "g": 2 },
+    { "s": 2022, "c": 4212111, "p": 34, "g": 5 },
+    { "s": 2023, "c": 1032766, "p": 14, "g": 7 },
+    { "s": 2023, "c": 4212111, "p": 0 },
+    { "s": 2024, "c": 1032766, "p": 22, "g": 5 },
+    { "s": 2025, "c": 1032766, "p": 6 },
+    { "s": 2025, "c": 7004292, "p": 16, "g": 1 }
+  ]
+}

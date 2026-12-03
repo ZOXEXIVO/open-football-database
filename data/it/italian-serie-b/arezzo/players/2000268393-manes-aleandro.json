@@ -1,0 +1,49 @@
+{
+  "id": 2000268393,
+  "first_name": "Aleandro",
+  "last_name": "Manes",
+  "birth_date": "2006-05-15",
+  "country_id": 776,
+  "club_id": 2185,
+  "attrs": {
+    "person": {"ada": 9, "amb": 12, "loy": 9, "pre": 7, "pro": 9, "spo": 7, "tem": 7, "con": 7},
+    "player": {
+      "technical": {"cro": 10, "dri": 8, "fin": 7, "hea": 7, "lon": 10, "mar": 6, "pas": 12, "pen": 7, "tck": 7, "fir": 11, "tec": 7, "cor": 10, "lth": 4, "fre": 8},
+      "mental": {"otb": 10, "vis": 9, "ant": 12, "dec": 11, "pos": 7, "fla": 7, "tea": 12, "wor": 9, "ldr": 7, "bra": 11, "agg": 11, "det": 10, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 7, "sta": 10, "pac": 10, "jum": 7, "bal": 12, "agi": 11, "nat": 11},
+      "hidden": {"dir": 5, "cns": 12, "imp": 10, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 6100024, "p": 0 },
+    { "s": 2022, "c": 6100024, "p": 0 },
+    { "s": 2023, "c": 6100024, "p": 20, "g": 2 },
+    { "s": 2024, "c": 6100024, "p": 30, "g": 7 },
+    { "s": 2025, "c": 6100024, "p": 22, "g": 1 }
+  ]
+}

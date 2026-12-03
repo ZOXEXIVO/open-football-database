@@ -1,0 +1,32 @@
+{
+  "id": 2000563930,
+  "first_name": "Noah",
+  "last_name": "Parkinson",
+  "birth_date": "2010-01-04",
+  "country_id": 765,
+  "club_id": 641,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 9, "bra": 11, "cnt": 10},
+      "goalkeeping": {"cmd": 11, "com": 10, "ref": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 54,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

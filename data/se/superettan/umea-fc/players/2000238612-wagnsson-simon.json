@@ -1,0 +1,55 @@
+{
+  "id": 2000238612,
+  "first_name": "Simon",
+  "last_name": "Wagnsson",
+  "birth_date": "2003-01-15",
+  "country_id": 797,
+  "club_id": 1833,
+  "attrs": {
+    "person": {"amb": 9, "loy": 14, "pre": 12, "pro": 12, "spo": 14, "tem": 14, "con": 2},
+    "player": {
+      "technical": {"cro": 8, "dri": 7, "fin": 5, "hea": 11, "lon": 8, "mar": 11, "pas": 9, "pen": 6, "tck": 11, "fir": 7, "tec": 8, "cor": 6, "lth": 7, "fre": 7},
+      "mental": {"otb": 9, "vis": 8, "ant": 8, "dec": 8, "pos": 10, "fla": 4, "tea": 11, "wor": 11, "ldr": 5, "bra": 11, "agg": 7, "det": 11, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 13, "pac": 12, "jum": 10, "bal": 11, "agi": 9, "nat": 13},
+      "hidden": {"dir": 5, "cns": 12, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 105,
+  "contract": {
+    "salary": 7956,
+    "expiration": "2026-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 8113017, "p": 0 },
+    { "s": 2018, "c": 8113017, "p": 0 },
+    { "s": 2019, "c": 8113017, "p": 0 },
+    { "s": 2020, "c": 8113017, "p": 10 },
+    { "s": 2021, "c": 8113017, "p": 19, "g": 3 },
+    { "s": 2022, "c": 8113017, "p": 16 },
+    { "s": 2023, "c": 8113017, "p": 17, "g": 1 },
+    { "s": 2024, "c": 8113017, "p": 17 },
+    { "s": 2025, "c": 8113017, "p": 19, "g": 2 },
+    { "s": 2026, "c": 8113017, "p": 16, "g": 2 }
+  ]
+}

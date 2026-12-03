@@ -1,0 +1,39 @@
+{
+  "id": 2000561190,
+  "first_name": "Ademidire",
+  "last_name": "Akarakiri",
+  "birth_date": "2010-01-24",
+  "country_id": 765,
+  "club_id": 691,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 10, "pro": 12, "spo": 11, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 4, "dri": 6, "fin": 3, "hea": 11, "lon": 4, "mar": 9, "pas": 8, "pen": 4, "tck": 11, "fir": 5, "tec": 6, "cor": 3, "lth": 6, "fre": 4},
+      "mental": {"otb": 4, "vis": 6, "ant": 7, "dec": 7, "pos": 8, "fla": 4, "tea": 6, "wor": 6, "ldr": 13, "bra": 9, "agg": 10, "det": 11, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 13, "str": 12, "sta": 10, "pac": 13, "jum": 11, "bal": 8, "agi": 8, "nat": 10},
+      "hidden": {"ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -5,6 +5,14 @@
   "birth_date": "2007-03-26",
   "country_id": 782,
   "club_id": 634,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8},
+      "mental": {"vis": 11, "ant": 11, "dec": 10, "pos": 9, "bra": 10, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 8, "str": 10, "pac": 8, "jum": 14, "agi": 9},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 6, "com": 6, "kic": 8, "thr": 8, "one": 7, "ref": 12, "ecc": 4, "rus": 6, "pun": 3}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -19,8 +27,10 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 3, "u21_goals": 0},
   "history": [
     { "s": 2023, "c": 47017457, "p": 1 },
-    { "s": 2024, "c": 47017457, "p": 0 }
+    { "s": 2024, "c": 47017457, "p": 0 },
+    { "s": 2025, "c": 5100015, "p": 0 }
   ]
 }

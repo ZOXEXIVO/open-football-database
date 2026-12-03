@@ -7,7 +7,8 @@
   "club_id": 116384,
   "attrs": {
     "player": {
-      "physical": {"jum": 10}
+      "technical": {"dri": 12},
+      "physical": {"acc": 12, "str": 10, "sta": 11, "pac": 11, "jum": 10, "bal": 11, "agi": 12}
     }
   },
   "positions": [
@@ -29,7 +30,7 @@
   },
   "history": [
     { "s": 2024, "c": 116384, "p": 5 },
-    { "s": 2025, "c": 116384, "p": 2 }
+    { "s": 2025, "c": 116384, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1100516"

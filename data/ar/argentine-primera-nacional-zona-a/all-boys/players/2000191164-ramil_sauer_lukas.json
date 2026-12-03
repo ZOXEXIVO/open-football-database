@@ -7,10 +7,10 @@
   "club_id": 102490,
   "attrs": {
     "player": {
-      "technical": {"pas": 10},
-      "mental": {"ant": 13},
+      "technical": {"pas": 9},
+      "mental": {"ant": 12},
       "physical": {"jum": 13, "agi": 11},
-      "goalkeeping": {"han": 12, "aer": 11, "kic": 12, "ecc": 11}
+      "goalkeeping": {"han": 12, "aer": 10, "cmd": 8, "kic": 12, "ref": 13, "ecc": 11}
     }
   },
   "positions": [
@@ -33,7 +33,9 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 102490, "p": 15 }
+    { "s": 2025, "c": 102490, "p": 15 },
+    { "s": 2026, "c": 102490, "p": 0 },
+    { "s": 2026, "c": 14002964, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1290951"

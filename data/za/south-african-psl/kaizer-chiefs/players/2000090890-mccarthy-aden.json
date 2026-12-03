@@ -6,9 +6,12 @@
   "country_id": 45,
   "club_id": 1643,
   "attrs": {
+    "person": {"amb": 15, "pro": 11, "con": 4},
     "player": {
-      "technical": {"hea": 11},
-      "physical": {"jum": 12}
+      "technical": {"cro": 6, "dri": 8, "fin": 5, "hea": 11, "lon": 3, "mar": 13, "pas": 11, "pen": 3, "tck": 13, "fir": 10, "tec": 8, "cor": 5, "lth": 9, "fre": 3},
+      "mental": {"otb": 5, "vis": 5, "ant": 11, "dec": 11, "pos": 14, "fla": 10, "tea": 8, "wor": 12, "ldr": 9, "bra": 10, "agg": 12, "det": 12, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 13, "str": 12, "sta": 14, "pac": 13, "jum": 13, "bal": 6, "agi": 11, "nat": 14},
+      "hidden": {"dir": 10, "cns": 9, "imp": 12, "inj": 6, "ver": 5}
     }
   },
   "positions": [
@@ -30,6 +33,7 @@
   },
   "international": {"apps": 1, "goals": 0, "u21_apps": 5, "u21_goals": 0},
   "history": [
+    { "s": 2020, "c": 1643, "p": 0 },
     { "s": 2021, "c": 1643, "p": 0 },
     { "s": 2022, "c": 1643, "p": 0 },
     { "s": 2023, "c": 1643, "p": 0 },

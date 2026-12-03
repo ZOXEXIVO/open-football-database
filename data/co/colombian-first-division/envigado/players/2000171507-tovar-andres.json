@@ -7,9 +7,9 @@
   "club_id": 120936,
   "attrs": {
     "player": {
-      "mental": {"det": 11},
-      "physical": {"jum": 12},
-      "goalkeeping": {"aer": 10}
+      "mental": {"ant": 11, "dec": 11, "pos": 11, "det": 11},
+      "physical": {"acc": 11, "str": 12, "sta": 12, "pac": 11, "jum": 15, "bal": 11, "agi": 11},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 11, "kic": 11, "thr": 12, "one": 11, "ref": 12, "ecc": 7, "rus": 11}
     }
   },
   "positions": [

@@ -6,9 +6,10 @@
   "country_id": 765,
   "club_id": 651,
   "attrs": {
+    "person": {"tem": 15},
     "player": {
-      "technical": {"tck": 10},
-      "mental": {"bra": 9, "agg": 9}
+      "technical": {"mar": 9, "tck": 10},
+      "mental": {"dec": 11, "bra": 9, "agg": 13, "cnt": 12}
     }
   },
   "positions": [
@@ -32,5 +33,8 @@
     "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 651, "p": 0 }
+  ]
 }

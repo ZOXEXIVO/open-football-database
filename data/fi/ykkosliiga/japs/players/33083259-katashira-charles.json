@@ -1,0 +1,62 @@
+{
+  "id": 33083259,
+  "first_name": "Charles",
+  "last_name": "Katashira",
+  "birth_date": "2001-03-06",
+  "country_id": 39,
+  "club_id": 514129,
+  "attrs": {
+    "person": {"amb": 14, "loy": 7, "pro": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 8, "hea": 8, "lon": 7, "pas": 8, "pen": 8, "tck": 5, "fir": 9, "tec": 10, "fre": 5},
+      "mental": {"otb": 12, "vis": 9, "ant": 9, "dec": 10, "pos": 7, "fla": 12, "tea": 8, "wor": 8, "bra": 11, "agg": 9, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 11, "jum": 9, "bal": 8, "agi": 9},
+      "hidden": {"cns": 8, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 78,
+  "contract": {
+    "expiration": "2026-11-15",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 129187, "p": 17 },
+    { "s": 2020, "c": 129187, "p": 14, "g": 19 },
+    { "s": 2021, "c": 510218, "p": 13, "g": 1 },
+    { "s": 2022, "c": 517298, "p": 17, "g": 3 },
+    { "s": 2022, "c": 33060303, "p": 4, "g": 2 },
+    { "s": 2023, "c": 517298, "p": 19, "g": 8 },
+    { "s": 2023, "c": 2000280487, "p": 1, "g": 1 },
+    { "s": 2024, "c": 517298, "p": 22, "g": 6 },
+    { "s": 2025, "c": 517298, "p": 25, "g": 8 },
+    { "s": 2025, "c": 2000280487, "p": 2, "g": 2 }
+  ]
+}

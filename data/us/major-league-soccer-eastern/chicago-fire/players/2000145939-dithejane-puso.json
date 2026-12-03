@@ -6,12 +6,12 @@
   "country_id": 45,
   "club_id": 108893,
   "attrs": {
-    "person": {"amb": 15, "loy": 9, "pro": 10, "spo": 10, "tem": 11, "con": 9},
+    "person": {"ada": 9, "amb": 15, "loy": 9, "pro": 10, "spo": 10, "tem": 11, "con": 9},
     "player": {
-      "technical": {"cro": 10, "dri": 14, "fin": 10, "hea": 8, "lon": 12, "mar": 9, "pas": 13, "tck": 8, "fir": 13, "fre": 10},
-      "mental": {"det": 14},
-      "physical": {"acc": 16, "str": 8, "sta": 13, "pac": 14, "jum": 7, "bal": 9, "agi": 13, "nat": 14},
-      "hidden": {"ver": 15}
+      "technical": {"cro": 10, "dri": 14, "fin": 12, "hea": 6, "lon": 9, "mar": 9, "pas": 12, "tck": 6, "fir": 13, "tec": 13, "fre": 7},
+      "mental": {"otb": 9, "ant": 9, "dec": 9, "pos": 9, "fla": 12, "tea": 9, "ldr": 6, "bra": 13, "agg": 8, "det": 14, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 16, "str": 7, "sta": 13, "pac": 14, "jum": 10, "bal": 9, "agi": 13, "nat": 14},
+      "hidden": {"dir": 7, "cns": 9, "imp": 14, "ver": 15}
     }
   },
   "positions": [
@@ -48,6 +48,7 @@
     "expiration": "2030-06-30",
     "started": "2025-07-01"
   },
+  "international": {"apps": 6, "goals": 0, "u21_apps": 10, "u21_goals": 0},
   "history": [
     { "s": 2022, "c": 1643, "p": 0 },
     { "s": 2023, "c": 1643, "p": 0 },

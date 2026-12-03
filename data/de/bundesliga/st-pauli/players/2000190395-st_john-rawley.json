@@ -1,0 +1,57 @@
+{
+  "id": 2000190395,
+  "first_name": "Rawley",
+  "last_name": "St. John",
+  "birth_date": "2005-05-23",
+  "country_id": 1435,
+  "club_id": 946,
+  "attrs": {
+    "person": {"ada": 8, "amb": 11, "loy": 8, "pro": 12, "spo": 10, "tem": 10, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 7, "hea": 10, "lon": 11, "mar": 10, "pas": 11, "pen": 8, "tck": 11, "fir": 11, "tec": 11, "cor": 8, "lth": 8, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 10, "dec": 9, "pos": 10, "fla": 12, "tea": 14, "wor": 13, "ldr": 5, "bra": 12, "agg": 13, "det": 13, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 12, "jum": 10, "bal": 11, "agi": 12, "nat": 10},
+      "hidden": {"dir": 13, "cns": 11, "imp": 10, "inj": 12, "ver": 20}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 125,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 15072277, "p": 0 },
+    { "s": 2023, "c": 960, "p": 0 },
+    { "s": 2023, "c": 15072277, "p": 0 },
+    { "s": 2024, "c": 902, "p": 22, "g": 3 },
+    { "s": 2025, "c": 3604375, "p": 14, "g": 2 }
+  ]
+}

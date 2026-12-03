@@ -1,0 +1,45 @@
+{
+  "id": 2000086293,
+  "first_name": "Gabriel",
+  "last_name": "Masson",
+  "birth_date": "2002-07-01",
+  "country_id": 1651,
+  "club_id": 301264,
+  "attrs": {
+    "person": {"pro": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 7, "lon": 10, "mar": 6, "pas": 10, "pen": 10, "tck": 6, "fir": 11, "tec": 11, "cor": 10, "lth": 5, "fre": 10},
+      "mental": {"otb": 10, "vis": 11, "ant": 9, "dec": 11, "pos": 5, "fla": 11, "tea": 10, "ldr": 5, "bra": 10, "agg": 7, "det": 11, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 5, "sta": 11, "pac": 12, "jum": 5, "bal": 11, "agi": 15, "nat": 12},
+      "hidden": {"dir": 7, "cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 107,
+  "history": [
+    { "s": 2025, "c": 19220160, "p": 9, "g": 1 },
+    { "s": 2026, "c": 301264, "p": 6 }
+  ]
+}

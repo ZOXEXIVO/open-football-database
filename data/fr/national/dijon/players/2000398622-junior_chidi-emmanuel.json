@@ -6,9 +6,11 @@
   "country_id": 38,
   "club_id": 839,
   "attrs": {
+    "person": {"ada": 13},
     "player": {
-      "mental": {"dec": 13, "ldr": 14},
-      "physical": {"jum": 16}
+      "technical": {"cro": 3, "dri": 4, "fin": 4, "hea": 10, "lon": 2, "mar": 9, "pas": 6, "tck": 8, "fir": 8, "tec": 7},
+      "mental": {"ant": 10, "dec": 13, "pos": 9, "ldr": 14, "bra": 9, "cmp": 8},
+      "physical": {"acc": 10, "str": 12, "sta": 9, "pac": 10, "jum": 16, "bal": 12, "agi": 10, "nat": 11}
     }
   },
   "positions": [
@@ -30,6 +32,8 @@
   },
   "history": [
     { "s": 2024, "c": 839, "p": 0 },
-    { "s": 2024, "c": 48038862, "p": 1 }
+    { "s": 2024, "c": 48038862, "p": 1 },
+    { "s": 2025, "c": 839, "p": 0 },
+    { "s": 2025, "c": 48038862, "p": 5 }
   ]
 }

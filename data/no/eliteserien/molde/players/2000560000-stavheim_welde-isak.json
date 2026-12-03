@@ -1,0 +1,30 @@
+{
+  "id": 2000560000,
+  "first_name": "Isak",
+  "last_name": "Stavheim Welde",
+  "birth_date": "2009-09-03",
+  "country_id": 786,
+  "club_id": 1353,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 12, "pre": 10, "pro": 11, "spo": 13, "tem": 12, "con": 7},
+    "player": {
+      "technical": {"hea": 6, "pas": 10, "fir": 10, "tec": 9},
+      "mental": {"vis": 8, "ant": 9, "dec": 7, "pos": 9, "fla": 12, "tea": 11, "wor": 8, "ldr": 9, "bra": 6, "agg": 11, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 9, "sta": 9, "pac": 7, "jum": 11, "bal": 10, "agi": 11, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 7, "cmd": 7, "com": 10, "kic": 11, "thr": 9, "one": 11, "ref": 12, "ecc": 12, "rus": 15, "pun": 15},
+      "hidden": {"dir": 7, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -5
+}

@@ -7,9 +7,9 @@
   "club_id": 865,
   "attrs": {
     "player": {
-      "technical": {"pas": 13},
+      "technical": {"mar": 11, "pas": 13, "tck": 11},
       "mental": {"ant": 13},
-      "physical": {"jum": 14},
+      "physical": {"str": 9, "jum": 14, "bal": 9},
       "hidden": {"cns": 11, "ver": 15}
     }
   },
@@ -40,6 +40,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 7, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 868, "p": 2 },
-    { "s": 2025, "c": 865, "p": 2 }
+    { "s": 2025, "c": 865, "p": 2 },
+    { "s": 2025, "c": 868, "p": 0 }
   ]
 }

@@ -6,10 +6,10 @@
   "country_id": 784,
   "club_id": 991,
   "attrs": {
-    "person": {"ada": 16, "amb": 13, "loy": 15, "pre": 13, "pro": 15, "spo": 13, "tem": 14, "con": 4},
+    "person": {"ada": 5, "amb": 6, "loy": 13, "pre": 8, "pro": 15, "spo": 13, "tem": 14, "con": 4},
     "player": {
       "technical": {"hea": 2, "fir": 4},
-      "mental": {"vis": 9, "ant": 12, "dec": 10, "pos": 11, "fla": 6, "tea": 13, "wor": 12, "ldr": 9, "bra": 11, "agg": 9, "det": 16, "cmp": 9, "cnt": 11},
+      "mental": {"vis": 9, "ant": 12, "dec": 10, "pos": 11, "fla": 6, "tea": 13, "wor": 12, "ldr": 9, "bra": 11, "agg": 9, "det": 5, "cmp": 9, "cnt": 11},
       "physical": {"acc": 6, "str": 13, "pac": 6, "jum": 17, "bal": 11, "agi": 11},
       "goalkeeping": {"han": 12, "aer": 17, "cmd": 11, "com": 12, "kic": 10, "thr": 12, "one": 12, "ref": 13, "ecc": 11, "rus": 11, "pun": 12}
     }
@@ -33,7 +33,8 @@
   },
   "history": [
     { "s": 2023, "c": 37060576, "p": 0 },
-    { "s": 2024, "c": 37060576, "p": 0 }
+    { "s": 2024, "c": 37060576, "p": 0 },
+    { "s": 2025, "c": 37060576, "p": 7 }
   ],
   "ids": {
     "transfermarkt.com": "940640"

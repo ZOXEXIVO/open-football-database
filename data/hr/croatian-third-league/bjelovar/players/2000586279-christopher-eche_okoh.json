@@ -1,0 +1,32 @@
+{
+  "id": 2000586279,
+  "first_name": "Eche Okoh",
+  "last_name": "Christopher",
+  "birth_date": "2004-12-26",
+  "country_id": 38,
+  "club_id": 126415,
+  "attrs": {
+    "person": {"ada": 9},
+    "player": {
+      "technical": {"fin": 10, "tec": 9},
+      "mental": {"ant": 10},
+      "physical": {"str": 8, "pac": 12, "jum": 10, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": 87,
+  "history": [
+    { "s": 2024, "c": 126423, "p": 0 },
+    { "s": 2025, "c": 126415, "p": 1 }
+  ]
+}

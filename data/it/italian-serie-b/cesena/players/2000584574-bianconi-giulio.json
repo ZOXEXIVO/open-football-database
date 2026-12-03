@@ -1,0 +1,29 @@
+{
+  "id": 2000584574,
+  "first_name": "Giulio",
+  "last_name": "Bianconi",
+  "birth_date": "2009-05-20",
+  "country_id": 776,
+  "club_id": 1120,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 8, "pas": 7, "fir": 8, "tec": 7},
+      "mental": {"otb": 8, "vis": 8, "ant": 8, "dec": 9, "pos": 9, "fla": 7, "tea": 8, "wor": 8, "ldr": 8, "bra": 10, "agg": 6, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 10, "str": 8, "sta": 8, "pac": 10, "jum": 12, "bal": 11, "agi": 11, "nat": 8},
+      "goalkeeping": {"han": 10, "aer": 9, "cmd": 10, "com": 11, "kic": 9, "thr": 10, "one": 9, "ref": 9, "ecc": 5, "rus": 8, "pun": 7},
+      "hidden": {"dir": 5, "cns": 8, "imp": 10, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55
+}

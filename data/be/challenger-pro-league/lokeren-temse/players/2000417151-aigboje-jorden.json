@@ -1,0 +1,53 @@
+{
+  "id": 2000417151,
+  "first_name": "Jorden",
+  "last_name": "Aigboje",
+  "birth_date": "2003-04-28",
+  "country_id": 771,
+  "club_id": 536364,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 11, "hea": 7, "lon": 8, "mar": 6, "pas": 8, "pen": 8, "tck": 4, "fir": 8, "tec": 9, "cor": 8, "lth": 5, "fre": 8},
+      "mental": {"otb": 11, "vis": 9, "dec": 8, "fla": 9, "tea": 12},
+      "physical": {"acc": 13, "str": 10, "pac": 13, "bal": 10, "agi": 12},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 879917, "p": 0 },
+    { "s": 2020, "c": 879917, "p": 0 },
+    { "s": 2021, "c": 121197, "p": 0 },
+    { "s": 2022, "c": 91156943, "p": 15, "g": 4 },
+    { "s": 2022, "c": 2000106330, "p": 13, "g": 1 },
+    { "s": 2023, "c": 35140218, "p": 29, "g": 7 },
+    { "s": 2024, "c": 877165, "p": 29, "g": 9 },
+    { "s": 2025, "c": 958, "p": 24, "g": 9 },
+    { "s": 2025, "c": 876843, "p": 3 },
+    { "s": 2026, "c": 958, "p": 0 }
+  ]
+}

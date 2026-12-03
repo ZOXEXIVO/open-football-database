@@ -1,0 +1,37 @@
+{
+  "id": 2000573098,
+  "first_name": "Ahmed",
+  "last_name": "Ljajić",
+  "birth_date": "2008-10-22",
+  "country_id": 802,
+  "club_id": 6400020,
+  "attrs": {
+    "person": {"amb": 11},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 9, "hea": 10, "lon": 11, "pas": 12, "fir": 11, "tec": 11, "lth": 9},
+      "mental": {"dec": 10, "pos": 11, "tea": 11, "wor": 9, "bra": 12, "det": 11, "cnt": 11},
+      "physical": {"acc": 9, "str": 12, "sta": 11, "jum": 10, "bal": 11, "agi": 11, "nat": 10},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 6400020, "p": 0 },
+    { "s": 2025, "c": 6400020, "p": 0 }
+  ]
+}

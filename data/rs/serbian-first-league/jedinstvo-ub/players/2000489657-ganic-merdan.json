@@ -1,0 +1,36 @@
+{
+  "id": 2000489657,
+  "first_name": "Merdan",
+  "last_name": "Ganić",
+  "birth_date": "2004-03-26",
+  "country_id": 802,
+  "club_id": 5743000,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 16},
+      "goalkeeping": {"han": 10, "one": 12, "ref": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 80,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2021, "c": 6400020, "p": 0 },
+    { "s": 2021, "c": 62123106, "p": 1 },
+    { "s": 2022, "c": 62123106, "p": 2 },
+    { "s": 2023, "c": 1949, "p": 0 },
+    { "s": 2023, "c": 62123106, "p": 14 },
+    { "s": 2024, "c": 1949, "p": 1 },
+    { "s": 2025, "c": 1949, "p": 0 },
+    { "s": 2025, "c": 62126561, "p": 13 }
+  ]
+}

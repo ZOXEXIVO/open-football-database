@@ -1,0 +1,42 @@
+{
+  "id": 2000234901,
+  "first_name": "Nikita",
+  "last_name": "Beketov",
+  "birth_date": "2005-05-14",
+  "country_id": 791,
+  "club_id": 58137496,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 5, "fin": 5, "hea": 9, "lon": 5, "mar": 7, "pas": 9, "tck": 8, "fir": 8, "tec": 7, "cor": 5, "lth": 10, "fre": 5},
+      "mental": {"otb": 5, "vis": 7, "ant": 6, "dec": 6, "pos": 8, "tea": 12, "wor": 12, "bra": 12, "cmp": 6, "cnt": 6},
+      "physical": {"acc": 8, "str": 15, "sta": 12, "pac": 11, "jum": 16, "bal": 12, "agi": 6},
+      "hidden": {"imp": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": -45,
+  "history": [
+    { "s": 2021, "c": 2000032541, "p": 17, "g": 1 },
+    { "s": 2022, "c": 2000191500, "p": 15 },
+    { "s": 2022, "c": 2000205951, "p": 6 },
+    { "s": 2023, "c": 2000191500, "p": 7 },
+    { "s": 2023, "c": 2000205951, "p": 4 },
+    { "s": 2024, "c": 477429, "p": 5 },
+    { "s": 2024, "c": 2000191500, "p": 0 },
+    { "s": 2025, "c": 58126843, "p": 1 }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": 2000532046,
+  "first_name": "Jiang",
+  "last_name": "Lixun",
+  "birth_date": "2006-08-18",
+  "country_id": 110,
+  "club_id": 23487243,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 10, "hea": 8, "lon": 8, "mar": 10, "pas": 8, "pen": 10, "tck": 8, "fir": 7, "tec": 10, "cor": 7, "lth": 8, "fre": 7},
+      "mental": {"otb": 8, "vis": 9, "ant": 8, "dec": 6, "pos": 7, "fla": 11, "tea": 10, "wor": 12, "ldr": 7, "bra": 12, "agg": 11, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 13, "jum": 11, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 10, "cns": 10, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -45,
+  "history": [
+    { "s": 2021, "c": 23487243, "p": 0 },
+    { "s": 2022, "c": 23487243, "p": 0 },
+    { "s": 2023, "c": 23487243, "p": 0 },
+    { "s": 2024, "c": 23487243, "p": 0 },
+    { "s": 2025, "c": 23385913, "p": 29, "g": 4 }
+  ]
+}

@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 6, "loy": 7, "pre": 8},
     "player": {
-      "technical": {"cro": 13, "dri": 14, "fin": 9, "hea": 8, "lon": 11, "mar": 8, "pas": 12, "tck": 7, "fir": 16, "tec": 15},
-      "mental": {"otb": 9, "vis": 12, "ant": 7, "dec": 4, "pos": 10, "fla": 14, "tea": 7, "wor": 10, "ldr": 8, "bra": 9, "det": 6, "cmp": 8, "cnt": 5},
-      "physical": {"acc": 13, "str": 11, "pac": 12, "jum": 6, "bal": 8, "agi": 13, "nat": 10},
+      "technical": {"cro": 13, "dri": 13, "fin": 8, "hea": 8, "lon": 11, "mar": 8, "pas": 12, "tck": 7, "fir": 16, "tec": 15},
+      "mental": {"otb": 9, "vis": 10, "ant": 7, "dec": 4, "pos": 10, "fla": 14, "tea": 7, "wor": 10, "ldr": 8, "bra": 9, "det": 6, "cmp": 8, "cnt": 5},
+      "physical": {"acc": 14, "str": 11, "sta": 9, "pac": 9, "jum": 6, "bal": 8, "agi": 13, "nat": 10},
       "hidden": {"dir": 7, "cns": 6, "imp": 7, "inj": 12, "ver": 14}
     }
   },
@@ -39,6 +39,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 1},
   "history": [
     { "s": 2016, "c": 1919, "p": 0 },
     { "s": 2017, "c": 1919, "p": 0 },

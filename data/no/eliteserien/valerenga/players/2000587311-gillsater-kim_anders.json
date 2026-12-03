@@ -1,0 +1,41 @@
+{
+  "id": 2000587311,
+  "first_name": "Kim Anders",
+  "last_name": "Gillsäter",
+  "birth_date": "2008-02-01",
+  "country_id": 786,
+  "club_id": 1426,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 10, "hea": 3, "lon": 8, "mar": 4, "pas": 10, "pen": 8, "tck": 4, "fir": 10, "tec": 11, "cor": 10, "lth": 2, "fre": 10},
+      "mental": {"otb": 11, "vis": 8, "ant": 9, "dec": 10, "pos": 7, "fla": 13, "tea": 8, "wor": 10, "ldr": 6, "bra": 9, "agg": 8, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 13, "str": 9, "sta": 11, "pac": 11, "jum": 7, "bal": 10, "agi": 11},
+      "hidden": {"ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 53094333, "p": 17, "g": 4 },
+    { "s": 2026, "c": 1426, "p": 0 }
+  ]
+}

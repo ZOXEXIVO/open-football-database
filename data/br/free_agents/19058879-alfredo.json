@@ -5,12 +5,12 @@
   "birth_date": "1992-01-01",
   "country_id": 1651,
   "attrs": {
-    "person": {"ada": 8, "amb": 8, "loy": 14, "pre": 10, "pro": 14, "spo": 8, "tem": 8},
+    "person": {"ada": 9, "amb": 8, "loy": 14, "pre": 10, "pro": 14, "spo": 8, "tem": 8, "con": 5},
     "player": {
-      "technical": {"cro": 11, "dri": 12, "fin": 12, "hea": 12, "lon": 9, "mar": 6, "pas": 11, "pen": 13, "tck": 6, "fir": 11, "tec": 11, "cor": 9, "lth": 6, "fre": 11},
-      "mental": {"otb": 11, "vis": 11, "ant": 9, "dec": 8, "pos": 7, "fla": 12, "tea": 12, "wor": 11, "ldr": 10, "bra": 9, "agg": 9, "det": 10, "cmp": 10, "cnt": 8},
-      "physical": {"acc": 12, "str": 9, "sta": 12, "pac": 12, "jum": 8, "bal": 12, "agi": 11, "nat": 12},
-      "hidden": {"dir": 8, "cns": 9, "imp": 7, "inj": 8}
+      "technical": {"cro": 10, "dri": 10, "fin": 13, "hea": 13, "lon": 9, "mar": 4, "pas": 9, "pen": 12, "tck": 6, "fir": 9, "tec": 10, "cor": 4, "lth": 4, "fre": 8},
+      "mental": {"otb": 14, "vis": 9, "ant": 13, "dec": 9, "pos": 7, "fla": 9, "tea": 10, "wor": 8, "ldr": 11, "bra": 8, "agg": 9, "det": 10, "cmp": 12, "cnt": 7},
+      "physical": {"acc": 10, "str": 9, "sta": 11, "pac": 11, "jum": 8, "bal": 11, "agi": 11, "nat": 13},
+      "hidden": {"dir": 7, "cns": 12, "imp": 7, "inj": 7, "ver": 5}
     }
   },
   "positions": [
@@ -24,5 +24,20 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": 106
+  "potential_ability": 106,
+  "history": [
+    { "s": 2008, "c": 337, "p": 0 },
+    { "s": 2010, "c": 337, "p": 0 },
+    { "s": 2011, "c": 337, "p": 0 },
+    { "s": 2012, "c": 337, "p": 0 },
+    { "s": 2013, "c": 301338, "p": 7 },
+    { "s": 2014, "c": 107203, "p": 13 },
+    { "s": 2015, "c": 2438, "p": 1 },
+    { "s": 2016, "c": 8832317, "p": 24, "g": 7 },
+    { "s": 2017, "c": 8832317, "p": 17, "g": 2 },
+    { "s": 2018, "c": 341, "p": 16 },
+    { "s": 2019, "c": 1477, "p": 6 },
+    { "s": 2024, "c": 43106562, "p": 30, "g": 24 },
+    { "s": 2025, "c": 43106562, "p": 26, "g": 15 }
+  ]
 }

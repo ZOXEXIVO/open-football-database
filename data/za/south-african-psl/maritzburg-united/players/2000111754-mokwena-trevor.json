@@ -5,6 +5,14 @@
   "birth_date": "2000-12-07",
   "country_id": 45,
   "club_id": 5682979,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 14, "dri": 12, "fin": 9, "hea": 3, "lon": 8, "mar": 6, "pas": 9, "pen": 9, "tck": 5, "fir": 11, "tec": 12, "cor": 9, "lth": 8, "fre": 6},
+      "mental": {"otb": 10, "vis": 13, "ant": 3, "dec": 6, "pos": 5, "fla": 11, "tea": 7, "wor": 8, "ldr": 6, "bra": 8, "agg": 6, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 17, "str": 7, "sta": 9, "pac": 15, "jum": 6, "bal": 11, "agi": 8, "nat": 13},
+      "hidden": {"dir": 3, "cns": 11, "imp": 8, "inj": 8, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -26,7 +34,8 @@
     { "s": 2021, "c": 5688086, "p": 4 },
     { "s": 2022, "c": 65034031, "p": 16, "g": 2 },
     { "s": 2023, "c": 2000127078, "p": 28, "g": 12 },
-    { "s": 2024, "c": 2000127078, "p": 29, "g": 12 }
+    { "s": 2024, "c": 2000127078, "p": 29, "g": 12 },
+    { "s": 2025, "c": 5682979, "p": 27, "g": 2 }
   ],
   "ids": {
     "transfermarkt.com": "968670"

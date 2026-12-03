@@ -1,0 +1,38 @@
+{
+  "id": 2000524616,
+  "first_name": "David",
+  "last_name": "Aizawa",
+  "birth_date": "2003-08-02",
+  "country_id": 116,
+  "club_id": 106844,
+  "attrs": {
+    "player": {
+      "mental": {"det": 9},
+      "physical": {"str": 11, "jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 775364, "p": 3 },
+    { "s": 2023, "c": 775364, "p": 6 },
+    { "s": 2024, "c": 775364, "p": 2 },
+    { "s": 2025, "c": 775364, "p": 7, "g": 4 },
+    { "s": 2026, "c": 106844, "p": 0 }
+  ]
+}

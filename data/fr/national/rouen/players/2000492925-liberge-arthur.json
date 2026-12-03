@@ -5,6 +5,14 @@
   "birth_date": "2008-11-04",
   "country_id": 769,
   "club_id": 874,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"dri": 10, "tec": 11, "fre": 10},
+      "mental": {"vis": 11, "bra": 11, "agg": 11, "det": 12},
+      "physical": {"acc": 11, "str": 7, "sta": 9, "pac": 11, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -29,5 +37,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 874, "p": 0 }
+  ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": 2000353679,
+  "first_name": "Bogdan",
+  "last_name": "Gusev",
+  "birth_date": "2007-01-20",
+  "country_id": 758,
+  "club_id": 2000431962,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 12, "fin": 12, "hea": 12, "lon": 12, "mar": 8, "pas": 12, "pen": 8, "tck": 6, "fir": 12, "tec": 14, "cor": 4, "lth": 8, "fre": 8},
+      "mental": {"otb": 13, "vis": 13, "ant": 8, "dec": 10, "pos": 4, "fla": 8, "tea": 4, "wor": 8, "ldr": 8, "bra": 8, "agg": 8, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 11, "str": 6, "sta": 6, "pac": 11, "jum": 12, "bal": 6, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 8, "imp": 8, "inj": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 3848,
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000353672, "p": 18 },
+    { "s": 2025, "c": 2000353672, "p": 31, "g": 12 },
+    { "s": 2026, "c": 485682, "p": 11 }
+  ]
+}

@@ -6,13 +6,13 @@
   "country_id": 41,
   "club_id": 53021327,
   "attrs": {
-    "person": {"ada": 16, "amb": 16, "loy": 10, "pre": 13, "pro": 11, "spo": 8, "tem": 7, "con": 12},
+    "person": {"ada": 14, "amb": 16, "loy": 10, "pre": 13, "pro": 10, "spo": 7, "tem": 6, "con": 15},
     "player": {
       "technical": {"hea": 11, "pas": 10, "pen": 12, "fir": 10, "tec": 8},
-      "mental": {"vis": 8, "ant": 9, "dec": 7, "pos": 10, "fla": 17, "tea": 11, "wor": 15, "ldr": 8, "bra": 15, "agg": 12, "det": 14, "cmp": 11, "cnt": 6},
+      "mental": {"vis": 8, "ant": 9, "dec": 7, "pos": 10, "fla": 17, "tea": 11, "wor": 15, "ldr": 8, "bra": 15, "agg": 12, "det": 15, "cmp": 11, "cnt": 6},
       "physical": {"acc": 12, "str": 13, "sta": 11, "pac": 11, "jum": 16, "bal": 15, "agi": 15, "nat": 15},
-      "goalkeeping": {"han": 11, "aer": 15, "cmd": 11, "com": 7, "kic": 17, "thr": 17, "one": 13, "ref": 15, "ecc": 17, "rus": 16, "pun": 10},
-      "hidden": {"dir": 13, "cns": 14, "imp": 14}
+      "goalkeeping": {"han": 11, "aer": 15, "cmd": 11, "com": 7, "kic": 17, "thr": 17, "one": 13, "ref": 15, "ecc": 18, "rus": 16, "pun": 10},
+      "hidden": {"dir": 13, "cns": 13, "imp": 14}
     }
   },
   "positions": [
@@ -37,6 +37,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 6, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 53088605, "p": 11 },
-    { "s": 2025, "c": 53021327, "p": 29 }
+    { "s": 2025, "c": 53021327, "p": 29 },
+    { "s": 2026, "c": 53021327, "p": 10 }
   ]
 }

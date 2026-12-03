@@ -1,0 +1,50 @@
+{
+  "id": 2000045612,
+  "first_name": "Bartłomiej",
+  "last_name": "Korbecki",
+  "birth_date": "2002-02-23",
+  "country_id": 787,
+  "club_id": 129565,
+  "attrs": {
+    "person": {"amb": 13, "loy": 11, "pro": 11, "spo": 10, "tem": 13},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 11, "hea": 7, "lon": 10, "mar": 5, "pas": 11, "pen": 12, "tck": 5, "fir": 12, "tec": 11, "cor": 11, "lth": 3, "fre": 8},
+      "mental": {"otb": 10, "vis": 12, "ant": 11, "dec": 11, "pos": 9, "fla": 12, "tea": 11, "wor": 11, "bra": 9, "agg": 9, "det": 13, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 10, "pac": 11, "jum": 7, "bal": 12, "agi": 11, "nat": 11},
+      "hidden": {"dir": 5, "imp": 11, "inj": 7, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2020, "c": 96069357, "p": 32, "g": 11 },
+    { "s": 2021, "c": 710635, "p": 18, "g": 2 },
+    { "s": 2021, "c": 96069357, "p": 15, "g": 4 },
+    { "s": 2022, "c": 96069357, "p": 28, "g": 8 },
+    { "s": 2023, "c": 96083151, "p": 31, "g": 20 },
+    { "s": 2024, "c": 96083151, "p": 32, "g": 18 },
+    { "s": 2025, "c": 96083151, "p": 26, "g": 7 }
+  ]
+}

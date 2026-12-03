@@ -1,0 +1,41 @@
+{
+  "id": 2000560075,
+  "first_name": "Niklas",
+  "last_name": "Krone",
+  "birth_date": "2008-04-21",
+  "country_id": 773,
+  "club_id": 130821,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 9, "hea": 8, "fir": 11},
+      "mental": {"dec": 8},
+      "physical": {"acc": 11, "str": 7, "sta": 8, "pac": 10, "jum": 9, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000392754, "p": 2, "g": 3 },
+    { "s": 2025, "c": 130821, "p": 0 },
+    { "s": 2025, "c": 38013517, "p": 29, "g": 4 }
+  ]
+}

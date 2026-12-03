@@ -5,6 +5,14 @@
   "birth_date": "2000-03-09",
   "country_id": 1651,
   "club_id": 301200,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 13, "hea": 9, "lon": 9, "mar": 6, "pas": 9, "pen": 11, "tck": 6, "fir": 10, "tec": 11, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 10, "pos": 8, "fla": 12, "tea": 9, "wor": 10, "ldr": 8, "bra": 9, "agg": 10, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 13, "str": 13, "sta": 13, "pac": 12, "jum": 9, "bal": 8, "agi": 11, "nat": 9},
+      "hidden": {"dir": 8, "cns": 8, "imp": 10, "inj": 8, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -22,6 +30,7 @@
     { "s": 2022, "c": 2463, "p": 12, "g": 7 },
     { "s": 2022, "c": 55056925, "p": 9, "g": 2 },
     { "s": 2023, "c": 19342677, "p": 2 },
-    { "s": 2025, "c": 301200, "p": 2 }
+    { "s": 2025, "c": 301200, "p": 2 },
+    { "s": 2026, "c": 313273, "p": 9, "g": 3 }
   ]
 }

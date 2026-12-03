@@ -1,0 +1,44 @@
+{
+  "id": 2000551903,
+  "first_name": "Šime",
+  "last_name": "Starčević",
+  "birth_date": "2009-01-16",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 10},
+      "physical": {"str": 12, "jum": 12},
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2000138269,
+  "first_name": "Soulaimane",
+  "last_name": "Berradi",
+  "birth_date": "2004-11-20",
+  "country_id": 757,
+  "club_id": 536240,
+  "attrs": {
+    "player": {
+      "physical": {"pac": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": 103,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 288, "p": 0 },
+    { "s": 2022, "c": 2000203979, "p": 33, "g": 4 },
+    { "s": 2023, "c": 2000203979, "p": 33, "g": 6 },
+    { "s": 2024, "c": 288, "p": 0 },
+    { "s": 2024, "c": 2000203979, "p": 31, "g": 3 },
+    { "s": 2025, "c": 2000203979, "p": 32, "g": 2 }
+  ]
+}

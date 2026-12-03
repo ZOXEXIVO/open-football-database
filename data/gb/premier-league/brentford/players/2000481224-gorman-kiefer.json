@@ -1,0 +1,38 @@
+{
+  "id": 2000481224,
+  "first_name": "Kiefer",
+  "last_name": "Gorman",
+  "birth_date": "2009-04-23",
+  "country_id": 797,
+  "club_id": 617,
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 73,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 732, "p": 0 },
+    { "s": 2026, "c": 732, "p": 0 }
+  ]
+}

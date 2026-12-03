@@ -1,0 +1,47 @@
+{
+  "id": 41053581,
+  "first_name": "Saldi",
+  "last_name": "",
+  "birth_date": "1995-03-09",
+  "country_id": 113,
+  "club_id": 5622862,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 9, "fir": 9, "tec": 8},
+      "mental": {"dec": 10},
+      "physical": {"acc": 11, "sta": 11, "pac": 13, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": 82,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 41051597, "p": 15 },
+    { "s": 2018, "c": 135494, "p": 14, "g": 1 },
+    { "s": 2019, "c": 135494, "p": 2 },
+    { "s": 2020, "c": 135494, "p": 0 },
+    { "s": 2021, "c": 135494, "p": 13, "g": 1 },
+    { "s": 2022, "c": 2000185211, "p": 7, "g": 2 },
+    { "s": 2023, "c": 2000185211, "p": 12, "g": 6 },
+    { "s": 2024, "c": 135500, "p": 15, "g": 1 },
+    { "s": 2025, "c": 2000185211, "p": 25, "g": 5 }
+  ]
+}

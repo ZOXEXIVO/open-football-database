@@ -1,0 +1,43 @@
+{
+  "id": 2000539613,
+  "first_name": "Lucas",
+  "last_name": "Mbuyi-Kalombo",
+  "birth_date": "2010-03-12",
+  "country_id": 757,
+  "club_id": 256,
+  "attrs": {
+    "person": {"ada": 11, "loy": 12, "pro": 11, "spo": 10},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 7, "hea": 12, "lon": 7, "mar": 10, "pas": 11, "tck": 11, "fir": 11, "tec": 11, "cor": 6, "lth": 8, "fre": 8},
+      "mental": {"otb": 9, "vis": 7, "dec": 10, "pos": 10, "fla": 8, "tea": 12, "wor": 8, "ldr": 9, "bra": 11, "agg": 11, "det": 12, "cnt": 10},
+      "physical": {"str": 11, "sta": 10, "pac": 11, "jum": 13, "bal": 9, "nat": 12},
+      "hidden": {"cns": 9, "imp": 10, "inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 8150910, "p": 0 },
+    { "s": 2020, "c": 8150910, "p": 0 },
+    { "s": 2021, "c": 8150910, "p": 0 },
+    { "s": 2022, "c": 8150910, "p": 0 },
+    { "s": 2023, "c": 168, "p": 0 },
+    { "s": 2024, "c": 256, "p": 0 },
+    { "s": 2025, "c": 256, "p": 0 }
+  ]
+}

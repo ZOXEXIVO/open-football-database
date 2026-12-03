@@ -4,6 +4,14 @@
   "last_name": "Fontana",
   "birth_date": "1999-01-01",
   "country_id": 390,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 8, "hea": 9, "lon": 13, "mar": 7, "pas": 11, "pen": 10, "tck": 7, "fir": 12, "tec": 12, "cor": 11, "lth": 7, "fre": 12},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 9, "pos": 7, "fla": 11, "tea": 10, "wor": 9, "ldr": 8, "bra": 10, "agg": 6, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 13, "jum": 8, "bal": 11, "agi": 13, "nat": 12},
+      "hidden": {"dir": 11, "cns": 9, "imp": 10, "inj": 7, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -24,5 +32,20 @@
   },
   "current_ability": 92,
   "potential_ability": 102,
-  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0}
+  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
+  "history": [
+    { "s": 2016, "c": 20041348, "p": 8 },
+    { "s": 2017, "c": 20041348, "p": 11 },
+    { "s": 2018, "c": 72019000, "p": 5, "g": 1 },
+    { "s": 2019, "c": 20041348, "p": 14 },
+    { "s": 2019, "c": 72019000, "p": 8 },
+    { "s": 2020, "c": 72019000, "p": 17, "g": 6 },
+    { "s": 2021, "c": 1105, "p": 1 },
+    { "s": 2021, "c": 72019000, "p": 12 },
+    { "s": 2022, "c": 1012, "p": 10 },
+    { "s": 2022, "c": 1105, "p": 1 },
+    { "s": 2023, "c": 1012, "p": 4 },
+    { "s": 2024, "c": 1012, "p": 0 },
+    { "s": 2025, "c": 20032628, "p": 16, "g": 2 }
+  ]
 }

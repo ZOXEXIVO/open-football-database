@@ -5,6 +5,13 @@
   "birth_date": "2007-03-31",
   "country_id": 776,
   "club_id": 1125,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 7, "fin": 11, "hea": 13, "lon": 13, "mar": 6, "pas": 6, "pen": 12, "tck": 8, "fir": 8, "tec": 7, "cor": 3, "lth": 7, "fre": 6},
+      "mental": {"otb": 8, "vis": 5, "ant": 5, "dec": 7, "pos": 9, "fla": 5, "tea": 7, "wor": 12, "bra": 11, "agg": 13, "det": 10, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 10, "str": 12, "sta": 9, "pac": 11, "jum": 13, "bal": 12, "agi": 8, "nat": 10}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -37,7 +44,8 @@
   "history": [
     { "s": 2022, "c": 1125, "p": 0 },
     { "s": 2023, "c": 1125, "p": 0 },
-    { "s": 2024, "c": 43058693, "p": 0 }
+    { "s": 2024, "c": 43058693, "p": 0 },
+    { "s": 2025, "c": 2000478007, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1168436"

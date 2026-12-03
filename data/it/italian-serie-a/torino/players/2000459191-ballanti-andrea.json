@@ -5,6 +5,13 @@
   "birth_date": "2008-03-26",
   "country_id": 776,
   "club_id": 1174,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 12},
+      "mental": {"dec": 13, "ldr": 12, "cnt": 12},
+      "hidden": {"cns": 13}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -23,6 +30,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1174, "p": 0 }
+    { "s": 2024, "c": 1174, "p": 0 },
+    { "s": 2025, "c": 1174, "p": 0 }
   ]
 }

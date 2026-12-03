@@ -1,0 +1,39 @@
+{
+  "id": 2000572963,
+  "first_name": "Mason",
+  "last_name": "Stephens",
+  "birth_date": "2010-01-09",
+  "country_id": 765,
+  "club_id": 618,
+  "attrs": {
+    "player": {
+      "physical": {"str": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 60,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 31200,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

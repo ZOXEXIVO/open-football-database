@@ -7,9 +7,9 @@
   "club_id": 844,
   "attrs": {
     "player": {
-      "technical": {"cro": 9, "dri": 12, "fin": 16, "hea": 6, "lon": 10, "mar": 6, "pas": 9, "pen": 9, "tck": 6, "fir": 11, "tec": 16, "cor": 2, "lth": 6, "fre": 3},
-      "mental": {"otb": 10, "vis": 7, "ant": 10, "dec": 11, "pos": 5, "fla": 16, "tea": 6, "wor": 7, "ldr": 7, "bra": 7, "agg": 13, "cmp": 9, "cnt": 10},
-      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 11, "jum": 8, "bal": 12, "agi": 16, "nat": 10},
+      "technical": {"cro": 9, "dri": 12, "fin": 13, "hea": 7, "lon": 10, "mar": 6, "pas": 9, "pen": 11, "tck": 6, "fir": 12, "tec": 15, "cor": 4, "lth": 6, "fre": 4},
+      "mental": {"otb": 12, "vis": 8, "ant": 10, "dec": 11, "pos": 5, "fla": 16, "tea": 8, "wor": 8, "ldr": 7, "bra": 8, "agg": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 11, "jum": 9, "bal": 12, "agi": 15, "nat": 10},
       "hidden": {"dir": 5, "cns": 11, "imp": 16, "inj": 3, "ver": 11}
     }
   },
@@ -41,5 +41,8 @@
   "loan": {
     "to_club_id": 216,
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 216, "p": 29, "g": 7 }
+  ]
 }

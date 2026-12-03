@@ -7,8 +7,10 @@
   "club_id": 3101435,
   "attrs": {
     "player": {
-      "technical": {"hea": 11, "fir": 11},
-      "physical": {"acc": 12, "jum": 13, "agi": 11}
+      "technical": {"cro": 12, "hea": 11, "pas": 11, "fir": 11, "cor": 11, "fre": 11},
+      "mental": {"otb": 12},
+      "physical": {"acc": 12, "jum": 13, "agi": 9},
+      "hidden": {"ver": 11}
     }
   },
   "positions": [

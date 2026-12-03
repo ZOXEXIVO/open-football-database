@@ -1,0 +1,39 @@
+{
+  "id": 2000486046,
+  "first_name": "Noach",
+  "last_name": "Shenkman",
+  "birth_date": "2006-10-02",
+  "country_id": 784,
+  "club_id": 1043,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 13},
+      "physical": {"jum": 15, "bal": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 33488,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 988, "p": 27, "g": 7 }
+  ]
+}

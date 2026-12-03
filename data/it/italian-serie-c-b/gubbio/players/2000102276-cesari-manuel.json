@@ -1,0 +1,46 @@
+{
+  "id": 2000102276,
+  "first_name": "Manuel",
+  "last_name": "Cesari",
+  "birth_date": "2005-01-23",
+  "country_id": 776,
+  "club_id": 108985,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 9, "hea": 6, "lon": 12, "mar": 3, "pas": 12, "pen": 7, "tck": 5, "fir": 9, "tec": 11, "cor": 8, "lth": 5, "fre": 8},
+      "mental": {"otb": 8, "vis": 12, "ant": 14, "dec": 12, "pos": 4, "fla": 12, "tea": 9, "wor": 9, "ldr": 7, "bra": 6, "agg": 11, "det": 9, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 11, "jum": 7, "bal": 9, "agi": 13, "nat": 12},
+      "hidden": {"dir": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 1111, "p": 0 },
+    { "s": 2022, "c": 1111, "p": 0 },
+    { "s": 2023, "c": 1111, "p": 0 },
+    { "s": 2023, "c": 1126, "p": 0 },
+    { "s": 2024, "c": 1126, "p": 0 },
+    { "s": 2024, "c": 43095992, "p": 8 },
+    { "s": 2025, "c": 1161, "p": 31, "g": 1 }
+  ]
+}

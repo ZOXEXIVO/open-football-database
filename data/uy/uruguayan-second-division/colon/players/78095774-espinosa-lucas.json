@@ -9,8 +9,9 @@
     "person": {"amb": 5},
     "player": {
       "technical": {"cro": 10, "dri": 11, "fin": 11, "fir": 12, "tec": 12},
-      "mental": {"otb": 10, "dec": 8, "fla": 13, "cmp": 6, "cnt": 8},
-      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 13, "jum": 7, "bal": 10, "agi": 13}
+      "mental": {"otb": 10, "vis": 9, "dec": 8, "pos": 8, "fla": 13, "tea": 9, "wor": 10, "cmp": 6, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 13, "jum": 7, "bal": 10, "agi": 13},
+      "hidden": {"cns": 7, "ver": 13}
     }
   },
   "positions": [

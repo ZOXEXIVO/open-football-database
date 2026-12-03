@@ -5,6 +5,11 @@
   "birth_date": "2007-05-12",
   "country_id": 11,
   "club_id": 859,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 14}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -12,5 +17,8 @@
     }
   ],
   "current_ability": 70,
-  "potential_ability": -55
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 859, "p": 0 }
+  ]
 }

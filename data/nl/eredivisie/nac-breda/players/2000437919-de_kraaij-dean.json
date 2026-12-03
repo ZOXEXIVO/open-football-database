@@ -5,6 +5,14 @@
   "birth_date": "2008-07-29",
   "country_id": 784,
   "club_id": 1024,
+  "attrs": {
+    "person": {"pro": 13},
+    "player": {
+      "technical": {"dri": 12, "fir": 11, "tec": 12},
+      "mental": {"otb": 11, "wor": 13, "det": 14, "cnt": 11},
+      "physical": {"acc": 15, "str": 10, "sta": 9, "pac": 15, "bal": 10}
+    }
+  },
   "positions": [
     {
       "code": "MR",

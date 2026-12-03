@@ -1,0 +1,41 @@
+{
+  "id": 2000007465,
+  "first_name": "Wilinton",
+  "last_name": "Aponza",
+  "birth_date": "2000-03-29",
+  "country_id": 1653,
+  "club_id": 19342677,
+  "attrs": {
+    "person": {"ada": 13, "amb": 6},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 11, "hea": 12, "lon": 11, "mar": 6, "pas": 9, "pen": 9, "tck": 9, "fir": 9, "tec": 9, "cor": 5, "lth": 14, "fre": 6},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 10, "pos": 9, "fla": 6, "tea": 12, "wor": 12, "ldr": 6, "bra": 10, "agg": 13, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 15, "sta": 13, "pac": 13, "jum": 15, "bal": 11, "agi": 10, "nat": 13},
+      "hidden": {"dir": 5, "cns": 10, "imp": 5, "inj": 3, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2019, "c": 83202727, "p": 3 },
+    { "s": 2020, "c": 83202727, "p": 16, "g": 4 },
+    { "s": 2021, "c": 2438, "p": 21, "g": 1 },
+    { "s": 2022, "c": 2395, "p": 24, "g": 8 },
+    { "s": 2022, "c": 2438, "p": 1 },
+    { "s": 2023, "c": 136423, "p": 12, "g": 1 },
+    { "s": 2023, "c": 478105, "p": 6, "g": 1 },
+    { "s": 2024, "c": 129704, "p": 17, "g": 3 },
+    { "s": 2024, "c": 130498, "p": 6 },
+    { "s": 2025, "c": 1094, "p": 34, "g": 8 }
+  ]
+}

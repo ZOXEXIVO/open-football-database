@@ -5,6 +5,12 @@
   "birth_date": "2006-02-22",
   "country_id": 784,
   "club_id": 1007,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12},
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -30,6 +36,8 @@
     "transfermarkt.com": "848755"
   },
   "history": [
-    { "s": 2024, "c": 1007, "p": 2 }
+    { "s": 2024, "c": 1007, "p": 2 },
+    { "s": 2025, "c": 1007, "p": 0 },
+    { "s": 2026, "c": 1007, "p": 0 }
   ]
 }

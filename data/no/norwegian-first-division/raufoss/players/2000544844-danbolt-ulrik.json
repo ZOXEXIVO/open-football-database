@@ -1,0 +1,38 @@
+{
+  "id": 2000544844,
+  "first_name": "Ulrik",
+  "last_name": "Danbolt",
+  "birth_date": "2010-04-01",
+  "country_id": 786,
+  "club_id": 1374,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 12, "pre": 12, "pro": 13, "spo": 13, "tem": 13, "con": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 8, "hea": 6, "lon": 9, "mar": 10, "pas": 10, "pen": 10, "tck": 11, "fir": 9, "tec": 11, "cor": 10, "lth": 7, "fre": 10},
+      "mental": {"otb": 10, "vis": 11, "ant": 11, "dec": 9, "pos": 10, "fla": 12, "tea": 13, "wor": 14, "ldr": 10, "bra": 13, "agg": 7, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 9, "str": 8, "sta": 12, "pac": 9, "jum": 7, "bal": 11, "agi": 10, "nat": 11},
+      "hidden": {"dir": 10, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 8216,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 53088559, "p": 9 }
+  ]
+}

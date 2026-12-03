@@ -5,6 +5,11 @@
   "birth_date": "2005-01-04",
   "country_id": 1651,
   "club_id": 19342677,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 10, "str": 11, "pac": 12, "jum": 13, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -19,6 +24,7 @@
   "potential_ability": 115,
   "history": [
     { "s": 2024, "c": 19342677, "p": 1 },
+    { "s": 2025, "c": 2416, "p": 16 },
     { "s": 2025, "c": 19342677, "p": 5 }
   ]
 }

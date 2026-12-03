@@ -1,0 +1,36 @@
+{
+  "id": 2000569646,
+  "first_name": "Rayen",
+  "last_name": "Zoufri",
+  "birth_date": "2010-03-14",
+  "country_id": 784,
+  "club_id": 1010,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 14, "pas": 12, "tec": 15},
+      "mental": {"vis": 12, "fla": 15},
+      "physical": {"acc": 15, "pac": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

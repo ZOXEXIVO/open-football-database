@@ -1,0 +1,43 @@
+{
+  "id": 2000255499,
+  "first_name": "Viggo",
+  "last_name": "Elfström",
+  "birth_date": "2007-03-05",
+  "country_id": 797,
+  "club_id": 1802,
+  "attrs": {
+    "person": {"amb": 11, "loy": 11, "pre": 13, "pro": 13, "spo": 14, "tem": 14, "con": 2},
+    "player": {
+      "technical": {"cro": 9, "dri": 6, "fin": 7, "hea": 12, "lon": 8, "mar": 12, "pas": 12, "pen": 6, "tck": 9, "fir": 11, "tec": 10, "cor": 5, "lth": 5, "fre": 7},
+      "mental": {"otb": 8, "vis": 9, "ant": 11, "dec": 11, "pos": 12, "fla": 5, "tea": 10, "wor": 10, "ldr": 10, "bra": 12, "agg": 8, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 12, "sta": 12, "pac": 13, "jum": 13, "bal": 13, "agi": 9, "nat": 13},
+      "hidden": {"dir": 5, "cns": 13, "inj": 5, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 95,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 47944,
+    "expiration": "2030-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 93034575, "p": 0 },
+    { "s": 2022, "c": 3800256, "p": 0 },
+    { "s": 2022, "c": 93034575, "p": 11, "g": 1 },
+    { "s": 2024, "c": 2157, "p": 0 },
+    { "s": 2025, "c": 2157, "p": 0 },
+    { "s": 2026, "c": 6410420, "p": 14, "g": 1 }
+  ]
+}

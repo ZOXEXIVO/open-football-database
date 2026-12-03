@@ -4,6 +4,15 @@
   "last_name": "Caschili",
   "birth_date": "2003-01-01",
   "country_id": 784,
+  "attrs": {
+    "person": {"spo": 3, "tem": 3, "con": 18},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 8, "hea": 6, "lon": 11, "mar": 11, "pas": 13, "pen": 7, "tck": 10, "fir": 9, "tec": 12, "cor": 10, "lth": 8, "fre": 8},
+      "mental": {"otb": 11, "vis": 11, "ant": 12, "dec": 11, "pos": 11, "fla": 12, "tea": 12, "wor": 13, "ldr": 6, "bra": 8, "det": 9, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 11, "jum": 6, "bal": 11, "agi": 12, "nat": 9},
+      "hidden": {"inj": 14, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -28,6 +37,12 @@
   },
   "current_ability": 94,
   "potential_ability": 110,
+  "history": [
+    { "s": 2021, "c": 1012, "p": 1 },
+    { "s": 2022, "c": 1012, "p": 13, "g": 1 },
+    { "s": 2023, "c": 994, "p": 15, "g": 1 },
+    { "s": 2024, "c": 994, "p": 2 }
+  ],
   "ids": {
     "transfermarkt.com": "648541"
   }

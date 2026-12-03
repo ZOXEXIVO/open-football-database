@@ -5,6 +5,13 @@
   "birth_date": "2007-08-25",
   "country_id": 769,
   "club_id": 874,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 7},
+      "physical": {"str": 8, "agi": 10},
+      "goalkeeping": {"ref": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -17,5 +24,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 874, "p": 0 }
+  ]
 }

@@ -5,6 +5,14 @@
   "birth_date": "2005-05-12",
   "country_id": 790,
   "club_id": 57000777,
+  "attrs": {
+    "player": {
+      "mental": {"otb": 5, "vis": 8, "ant": 7, "dec": 7, "pos": 6, "fla": 6, "tea": 6, "wor": 7, "ldr": 5, "bra": 7, "agg": 6, "cmp": 6, "cnt": 8},
+      "physical": {"acc": 7, "str": 8, "sta": 7, "pac": 6, "jum": 6, "bal": 7, "agi": 7, "nat": 7},
+      "goalkeeping": {"han": 8, "aer": 9, "cmd": 10, "com": 8, "kic": 8, "thr": 7, "one": 9, "ref": 9, "ecc": 7, "rus": 7, "pun": 8},
+      "hidden": {"dir": 4, "cns": 7, "imp": 6, "inj": 4}
+    }
+  },
   "positions": [
     {
       "code": "GK",

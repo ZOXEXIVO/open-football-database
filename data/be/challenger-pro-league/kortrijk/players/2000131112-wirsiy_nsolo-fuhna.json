@@ -6,10 +6,11 @@
   "country_id": 757,
   "club_id": 231,
   "attrs": {
+    "person": {"ada": 10, "amb": 12},
     "player": {
       "technical": {"cro": 7, "dri": 8, "hea": 13, "mar": 11, "pas": 9, "tck": 11, "fir": 10},
-      "mental": {"ant": 9, "dec": 11, "cnt": 10},
-      "physical": {"acc": 11, "str": 11, "pac": 11, "agi": 12}
+      "mental": {"ant": 9, "dec": 11, "det": 6, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "pac": 11, "agi": 12}
     }
   },
   "positions": [

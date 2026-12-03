@@ -7,7 +7,7 @@
   "club_id": 872,
   "attrs": {
     "player": {
-      "physical": {"jum": 16}
+      "physical": {"jum": 13}
     }
   },
   "positions": [
@@ -27,6 +27,10 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "history": [
+    { "s": 2025, "c": 872, "p": 0 },
+    { "s": 2025, "c": 49034756, "p": 10 }
+  ],
   "ids": {
     "transfermarkt.com": "1338830"
   }

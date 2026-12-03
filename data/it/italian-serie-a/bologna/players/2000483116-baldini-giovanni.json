@@ -5,6 +5,15 @@
   "birth_date": "2009-06-30",
   "country_id": 776,
   "club_id": 1111,
+  "attrs": {
+    "person": {"amb": 13},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 9, "hea": 5, "lon": 13, "mar": 5, "pas": 10, "pen": 9, "tck": 7, "fir": 9, "tec": 10, "cor": 6, "lth": 5, "fre": 10},
+      "mental": {"otb": 7, "vis": 11, "ant": 5, "dec": 7, "pos": 7, "fla": 11, "tea": 8, "wor": 8, "ldr": 10, "bra": 6, "agg": 6, "det": 12, "cmp": 7, "cnt": 6},
+      "physical": {"acc": 12, "str": 6, "sta": 10, "pac": 12, "jum": 5, "bal": 8, "agi": 10, "nat": 11},
+      "hidden": {"dir": 6, "cns": 8, "imp": 7, "inj": 6, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -27,6 +36,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1111, "p": 0 }
+    { "s": 2024, "c": 1111, "p": 0 },
+    { "s": 2025, "c": 1111, "p": 0 }
   ]
 }

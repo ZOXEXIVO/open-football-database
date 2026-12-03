@@ -1,0 +1,38 @@
+{
+  "id": 2000581014,
+  "first_name": "Jack",
+  "last_name": "Eliesersson",
+  "birth_date": "2009-07-17",
+  "country_id": 797,
+  "club_id": 1809,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 10, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 7, "dri": 6, "fin": 6, "hea": 7, "lon": 7, "mar": 8, "pas": 10, "pen": 12, "tck": 7, "fir": 10, "tec": 10, "cor": 5, "lth": 6, "fre": 6},
+      "mental": {"otb": 7, "vis": 8, "ant": 8, "dec": 7, "pos": 9, "fla": 5, "tea": 8, "wor": 8, "ldr": 7, "bra": 8, "agg": 7, "det": 11, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 12, "str": 7, "sta": 12, "pac": 11, "bal": 9, "agi": 11, "nat": 13},
+      "hidden": {"dir": 5, "cns": 10, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2023, "c": 1809, "p": 0 },
+    { "s": 2024, "c": 1809, "p": 0 },
+    { "s": 2025, "c": 1809, "p": 0 }
+  ]
+}

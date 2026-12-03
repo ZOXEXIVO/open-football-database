@@ -1,0 +1,31 @@
+{
+  "id": 2000553570,
+  "first_name": "Nazar",
+  "last_name": "Rybalchenko",
+  "birth_date": "2007-07-20",
+  "country_id": 791,
+  "club_id": 1522,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 7, "fir": 6, "tec": 6},
+      "mental": {"vis": 7, "ant": 6, "dec": 6, "pos": 7, "tea": 7, "wor": 6, "bra": 7, "cmp": 6, "cnt": 6},
+      "physical": {"acc": 7, "str": 17, "pac": 8, "jum": 18, "bal": 10, "agi": 7},
+      "goalkeeping": {"han": 8, "aer": 15, "cmd": 6, "com": 6, "kic": 7, "thr": 6, "one": 7, "ref": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 40,
+  "potential_ability": -4,
+  "history": [
+    { "s": 2026, "c": 2000095730, "p": 0 }
+  ]
+}

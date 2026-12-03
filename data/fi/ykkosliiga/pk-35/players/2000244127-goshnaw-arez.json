@@ -5,6 +5,15 @@
   "birth_date": "2005-02-10",
   "country_id": 115,
   "club_id": 510218,
+  "attrs": {
+    "person": {"ada": 7, "amb": 12, "loy": 5, "pro": 7, "spo": 7, "con": 5},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 7, "pas": 9, "pen": 9, "fir": 8, "tec": 9},
+      "mental": {"det": 9},
+      "physical": {"acc": 11, "str": 7, "sta": 9, "pac": 11, "jum": 7, "bal": 8, "agi": 10},
+      "hidden": {"cns": 6, "ver": 11}
+    }
+  },
   "positions": [
     {
       "code": "ML",

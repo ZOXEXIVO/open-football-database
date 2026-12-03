@@ -1,0 +1,47 @@
+{
+  "id": 2000085518,
+  "first_name": "Viktor",
+  "last_name": "Dobrev",
+  "birth_date": "2005-04-28",
+  "country_id": 760,
+  "club_id": 7500915,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 8, "hea": 8, "lon": 10, "mar": 6, "pas": 10, "tck": 7, "tec": 11},
+      "mental": {"otb": 11, "vis": 11, "ant": 9, "dec": 8, "pos": 8, "tea": 11, "wor": 13, "ldr": 8, "bra": 8, "agg": 7, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 12, "jum": 10, "bal": 10, "agi": 11},
+      "hidden": {"dir": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 86,
+  "potential_ability": 99,
+  "history": [
+    { "s": 2021, "c": 2201, "p": 0 },
+    { "s": 2022, "c": 2201, "p": 0 },
+    { "s": 2024, "c": 353, "p": 35, "g": 6 },
+    { "s": 2025, "c": 353, "p": 6 },
+    { "s": 2025, "c": 354, "p": 11 }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2000570599,
+  "first_name": "Tian",
+  "last_name": "Sinanović",
+  "birth_date": "2009-06-28",
+  "country_id": 795,
+  "club_id": 1639,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 11, "mar": 9, "pas": 10, "tck": 7, "fir": 8, "tec": 11},
+      "mental": {"vis": 9, "ant": 8, "dec": 10, "pos": 10, "bra": 10},
+      "physical": {"acc": 13, "str": 9, "pac": 14, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1639, "p": 0 }
+  ]
+}

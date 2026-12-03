@@ -5,6 +5,14 @@
   "birth_date": "2007-06-18",
   "country_id": 776,
   "club_id": 1114,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 8, "hea": 8, "lon": 8, "mar": 9, "pas": 9, "pen": 11, "tck": 9, "fir": 10, "tec": 9, "cor": 9, "lth": 10, "fre": 10},
+      "mental": {"otb": 10, "vis": 9, "ant": 10, "dec": 10, "pos": 10, "fla": 7, "tea": 12, "wor": 13, "ldr": 7, "bra": 11, "agg": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 9, "sta": 10, "pac": 11, "jum": 13, "bal": 12, "agi": 11, "nat": 13},
+      "hidden": {"dir": 11, "cns": 8, "inj": 5, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -25,7 +33,8 @@
   "history": [
     { "s": 2022, "c": 1114, "p": 0 },
     { "s": 2023, "c": 1114, "p": 0 },
-    { "s": 2024, "c": 1114, "p": 0 }
+    { "s": 2024, "c": 1114, "p": 0 },
+    { "s": 2025, "c": 1114, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1088892"

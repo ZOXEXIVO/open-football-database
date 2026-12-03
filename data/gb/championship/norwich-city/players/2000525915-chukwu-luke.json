@@ -1,0 +1,44 @@
+{
+  "id": 2000525915,
+  "first_name": "Luke",
+  "last_name": "Chukwu",
+  "birth_date": "2008-01-03",
+  "country_id": 789,
+  "club_id": 691,
+  "attrs": {
+    "person": {"ada": 16, "amb": 14, "loy": 12, "pre": 11, "pro": 14, "spo": 8, "tem": 9, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 6, "hea": 6, "lon": 7, "mar": 4, "pas": 8, "pen": 7, "tck": 4, "fir": 9, "tec": 8, "cor": 8, "lth": 5, "fre": 7},
+      "mental": {"otb": 6, "vis": 7, "ant": 5, "dec": 5, "pos": 6, "fla": 13, "tea": 7, "wor": 9, "ldr": 5, "bra": 5, "agg": 7, "det": 13, "cmp": 9, "cnt": 5},
+      "physical": {"acc": 15, "str": 11, "sta": 10, "pac": 15, "jum": 10, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"dir": 4, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 46800,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 588, "p": 0 },
+    { "s": 2024, "c": 599, "p": 0 },
+    { "s": 2025, "c": 599, "p": 0 }
+  ]
+}

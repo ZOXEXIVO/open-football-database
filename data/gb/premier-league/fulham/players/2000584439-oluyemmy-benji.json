@@ -1,0 +1,36 @@
+{
+  "id": 2000584439,
+  "first_name": "Benji",
+  "last_name": "Oluyemmy",
+  "birth_date": "2009-10-16",
+  "country_id": 765,
+  "club_id": 654,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11},
+      "physical": {"sta": 12, "pac": 11, "nat": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-07-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

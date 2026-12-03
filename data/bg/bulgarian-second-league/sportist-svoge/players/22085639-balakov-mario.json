@@ -5,6 +5,12 @@
   "birth_date": "2002-07-09",
   "country_id": 760,
   "club_id": 7500915,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 5, "lon": 6},
+      "physical": {"str": 11, "sta": 10, "jum": 14}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -12,5 +18,8 @@
     }
   ],
   "current_ability": 54,
-  "potential_ability": 90
+  "potential_ability": 90,
+  "history": [
+    { "s": 2025, "c": 7500915, "p": 20 }
+  ]
 }

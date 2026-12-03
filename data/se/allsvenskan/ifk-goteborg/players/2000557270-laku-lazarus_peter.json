@@ -1,0 +1,46 @@
+{
+  "id": 2000557270,
+  "first_name": "Lazarus Peter",
+  "last_name": "Laku",
+  "birth_date": "2008-05-29",
+  "country_id": 13113220,
+  "club_id": 1803,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 12},
+      "mental": {"fla": 12, "ldr": 3, "bra": 13},
+      "hidden": {"cns": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 80,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 35984,
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0}
+}

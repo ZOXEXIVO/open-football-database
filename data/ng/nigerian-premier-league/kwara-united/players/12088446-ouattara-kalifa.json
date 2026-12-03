@@ -1,0 +1,35 @@
+{
+  "id": 12088446,
+  "first_name": "Kalifa",
+  "last_name": "Ouattara",
+  "birth_date": "2003-02-28",
+  "country_id": 31,
+  "club_id": 5410008,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 6, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 10, "dec": 9, "pos": 10, "fla": 2, "tea": 10, "wor": 7, "ldr": 8, "bra": 11, "agg": 7, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 9, "str": 11, "sta": 9, "pac": 10, "jum": 12, "bal": 11, "agi": 9, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 10, "kic": 10, "thr": 10, "one": 12, "ref": 12, "ecc": 4, "rus": 10, "pun": 7},
+      "hidden": {"dir": 4, "cns": 11, "imp": 9, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 97,
+  "contract": {
+    "salary": 1300,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

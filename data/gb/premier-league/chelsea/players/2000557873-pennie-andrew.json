@@ -1,0 +1,33 @@
+{
+  "id": 2000557873,
+  "first_name": "Andrew",
+  "last_name": "Pennie",
+  "birth_date": "2009-11-03",
+  "country_id": 765,
+  "club_id": 630,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 15, "pas": 7, "fir": 11},
+      "mental": {"otb": 8, "ant": 8, "dec": 9, "cmp": 9},
+      "physical": {"acc": 18, "str": 8, "pac": 16, "bal": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

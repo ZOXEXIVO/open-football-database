@@ -1,0 +1,42 @@
+{
+  "id": 2000583578,
+  "first_name": "Sotiris",
+  "last_name": "Kaiafas",
+  "birth_date": "2005-06-08",
+  "country_id": 762,
+  "club_id": 1602234,
+  "attrs": {
+    "person": {"amb": 12, "loy": 11, "pre": 12, "pro": 12, "spo": 13, "tem": 13, "con": 5},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 10, "hea": 11, "lon": 7, "mar": 5, "pas": 8, "pen": 10, "tck": 6, "fir": 9, "tec": 7, "cor": 5, "lth": 8, "fre": 4},
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 8, "pos": 5, "fla": 5, "tea": 9, "wor": 8, "ldr": 5, "bra": 7, "agg": 7, "det": 10, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 11, "pac": 11, "jum": 15, "bal": 12, "agi": 8, "nat": 8},
+      "hidden": {"dir": 5, "cns": 9, "imp": 6, "inj": 7, "ver": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 138183, "p": 4 },
+    { "s": 2022, "c": 138183, "p": 8 },
+    { "s": 2023, "c": 138183, "p": 9 },
+    { "s": 2024, "c": 138183, "p": 0 },
+    { "s": 2024, "c": 26035636, "p": 22, "g": 7 },
+    { "s": 2025, "c": 138181, "p": 28, "g": 5 }
+  ]
+}

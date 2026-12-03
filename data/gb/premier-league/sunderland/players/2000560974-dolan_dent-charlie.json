@@ -1,0 +1,41 @@
+{
+  "id": 2000560974,
+  "first_name": "Charlie",
+  "last_name": "Dolan-Dent",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 722,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 6, "hea": 5, "mar": 7, "pas": 6, "tck": 8, "fir": 7, "tec": 7},
+      "mental": {"pos": 8, "wor": 15},
+      "physical": {"str": 7, "sta": 13, "pac": 9, "agi": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 58,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

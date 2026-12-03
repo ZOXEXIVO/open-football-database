@@ -6,12 +6,12 @@
   "country_id": 786,
   "club_id": 1422,
   "attrs": {
-    "person": {"ada": 15, "amb": 14, "loy": 17, "pre": 13, "pro": 14, "spo": 12, "tem": 11, "con": 6},
+    "person": {"ada": 15, "amb": 14, "loy": 14, "pre": 13, "pro": 14, "spo": 12, "tem": 11, "con": 7},
     "player": {
-      "technical": {"cro": 11, "dri": 12, "fin": 8, "hea": 9, "lon": 8, "mar": 8, "pas": 13, "pen": 14, "tck": 9, "fir": 12, "tec": 13, "cor": 5, "lth": 6, "fre": 8},
-      "mental": {"otb": 14, "vis": 12, "ant": 12, "dec": 13, "pos": 12, "fla": 12, "tea": 15, "wor": 15, "ldr": 14, "bra": 13, "agg": 14, "det": 14, "cmp": 12, "cnt": 12},
-      "physical": {"acc": 13, "str": 13, "sta": 16, "pac": 12, "jum": 14, "bal": 12, "agi": 13, "nat": 12},
-      "hidden": {"cns": 15, "inj": 8, "ver": 13}
+      "technical": {"cro": 11, "dri": 12, "fin": 8, "hea": 10, "lon": 10, "mar": 8, "pas": 13, "pen": 14, "tck": 8, "fir": 12, "tec": 13, "cor": 8, "lth": 7, "fre": 9},
+      "mental": {"otb": 14, "vis": 14, "ant": 13, "dec": 14, "pos": 12, "fla": 12, "tea": 15, "wor": 16, "ldr": 15, "bra": 13, "agg": 14, "det": 15, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 14, "sta": 16, "pac": 13, "jum": 14, "bal": 12, "agi": 13, "nat": 12},
+      "hidden": {"dir": 8, "cns": 15, "imp": 15, "inj": 8, "ver": 13}
     }
   },
   "positions": [
@@ -39,6 +39,7 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 14, "u21_goals": 2},
   "history": [
+    { "s": 2012, "c": 53051713, "p": 11, "g": 2 },
     { "s": 2013, "c": 1289, "p": 2 },
     { "s": 2014, "c": 1289, "p": 22 },
     { "s": 2015, "c": 618, "p": 0 },
@@ -54,7 +55,8 @@
     { "s": 2022, "c": 1426, "p": 24, "g": 4 },
     { "s": 2023, "c": 1426, "p": 28, "g": 3 },
     { "s": 2024, "c": 1426, "p": 26, "g": 7 },
-    { "s": 2025, "c": 1426, "p": 23, "g": 4 }
+    { "s": 2025, "c": 1426, "p": 23, "g": 4 },
+    { "s": 2026, "c": 1426, "p": 16, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "268620"

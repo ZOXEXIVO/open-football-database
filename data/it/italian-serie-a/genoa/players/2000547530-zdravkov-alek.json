@@ -1,0 +1,34 @@
+{
+  "id": 2000547530,
+  "first_name": "Alek",
+  "last_name": "Zdravkov",
+  "birth_date": "2010-04-29",
+  "country_id": 760,
+  "club_id": 1132,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12, "fir": 10, "tec": 10},
+      "goalkeeping": {"kic": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2026, "c": 2000180819, "p": 2 }
+  ]
+}

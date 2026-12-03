@@ -1,0 +1,58 @@
+{
+  "id": 14075232,
+  "first_name": "Emiliano",
+  "last_name": "Franco Pola",
+  "birth_date": "1994-10-21",
+  "country_id": 1649,
+  "club_id": 102482,
+  "attrs": {
+    "person": {"ada": 17, "amb": 13, "pre": 12, "pro": 13, "spo": 10, "tem": 9},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 10, "hea": 11, "lon": 12, "mar": 10, "pas": 14, "pen": 12, "tck": 6, "fir": 13, "tec": 13, "cor": 9, "lth": 6, "fre": 9},
+      "mental": {"otb": 12, "vis": 14, "ant": 12, "dec": 13, "pos": 10, "fla": 12, "tea": 12, "wor": 11, "ldr": 9, "bra": 10, "agg": 9, "det": 14, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 13, "jum": 12, "bal": 12, "agi": 12, "nat": 12},
+      "hidden": {"dir": 6, "cns": 11, "imp": 11, "inj": 7, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 107,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 91, "p": 0 },
+    { "s": 2016, "c": 91, "p": 2 },
+    { "s": 2017, "c": 102483, "p": 15 },
+    { "s": 2018, "c": 14031203, "p": 18 },
+    { "s": 2019, "c": 108576, "p": 2 },
+    { "s": 2019, "c": 55001078, "p": 4 },
+    { "s": 2020, "c": 67276611, "p": 15, "g": 3 },
+    { "s": 2021, "c": 107679, "p": 6 },
+    { "s": 2021, "c": 51052402, "p": 12, "g": 1 },
+    { "s": 2022, "c": 51052402, "p": 17 },
+    { "s": 2023, "c": 14037231, "p": 8 },
+    { "s": 2024, "c": 3101514, "p": 31, "g": 2 },
+    { "s": 2025, "c": 102482, "p": 32, "g": 4 },
+    { "s": 2026, "c": 5290560, "p": 13, "g": 1 }
+  ]
+}

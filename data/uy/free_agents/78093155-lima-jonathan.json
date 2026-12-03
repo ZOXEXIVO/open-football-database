@@ -9,8 +9,8 @@
     "player": {
       "technical": {"pas": 7},
       "mental": {"dec": 11, "bra": 11},
-      "physical": {"str": 11, "jum": 10, "agi": 13},
-      "goalkeeping": {"han": 7, "aer": 10, "cmd": 5, "one": 12, "ref": 13, "pun": 17}
+      "physical": {"str": 11, "jum": 10, "agi": 12},
+      "goalkeeping": {"han": 9, "aer": 10, "cmd": 5, "com": 9, "kic": 10, "one": 12, "ref": 13, "pun": 17}
     }
   },
   "positions": [
@@ -24,5 +24,19 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": 104
+  "potential_ability": 104,
+  "history": [
+    { "s": 2015, "c": 1922, "p": 0 },
+    { "s": 2016, "c": 1922, "p": 0 },
+    { "s": 2017, "c": 1922, "p": 0 },
+    { "s": 2018, "c": 1922, "p": 0 },
+    { "s": 2019, "c": 1916, "p": 1 },
+    { "s": 2019, "c": 1922, "p": 0 },
+    { "s": 2020, "c": 1922, "p": 0 },
+    { "s": 2021, "c": 1922, "p": 0 },
+    { "s": 2022, "c": 1922, "p": 0 },
+    { "s": 2023, "c": 1922, "p": 1 },
+    { "s": 2024, "c": 78014931, "p": 12 },
+    { "s": 2025, "c": 5512782, "p": 9 }
+  ]
 }

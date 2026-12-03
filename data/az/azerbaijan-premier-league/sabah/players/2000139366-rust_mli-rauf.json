@@ -1,0 +1,40 @@
+{
+  "id": 2000139366,
+  "first_name": "Rauf",
+  "last_name": "Rüstəmli",
+  "birth_date": "2003-11-01",
+  "country_id": 756,
+  "club_id": 59130752,
+  "attrs": {
+    "person": {"amb": 10, "pro": 10},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 8, "mar": 7, "pas": 12, "tck": 8, "fir": 12, "tec": 11, "cor": 8, "lth": 4, "fre": 8},
+      "mental": {"otb": 9, "vis": 12, "ant": 8, "dec": 8, "pos": 7, "fla": 11, "tea": 11, "wor": 11, "ldr": 6, "bra": 9, "agg": 10, "det": 11, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 10, "jum": 7, "bal": 11, "agi": 13, "nat": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2021, "c": 59001469, "p": 0 },
+    { "s": 2021, "c": 2000124016, "p": 19 },
+    { "s": 2022, "c": 59001469, "p": 1 },
+    { "s": 2022, "c": 2000124016, "p": 22 }
+  ]
+}

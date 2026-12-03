@@ -1,0 +1,30 @@
+{
+  "id": 2000583468,
+  "first_name": "Stipe",
+  "last_name": "Niče",
+  "birth_date": "2010-02-14",
+  "country_id": 761,
+  "club_id": 106749,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10},
+      "physical": {"str": 11, "pac": 9, "jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 106749, "p": 0 },
+    { "s": 2025, "c": 106749, "p": 0 }
+  ]
+}

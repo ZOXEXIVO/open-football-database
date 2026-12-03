@@ -6,10 +6,13 @@
   "country_id": 1651,
   "club_id": 321,
   "attrs": {
+    "person": {"amb": 10, "loy": 9, "pre": 8, "pro": 13, "spo": 11, "tem": 11},
     "player": {
-      "technical": {"pas": 11, "fir": 11},
-      "goalkeeping": {"han": 13, "aer": 13, "cmd": 12, "com": 13, "kic": 13, "thr": 13, "one": 13, "ref": 12},
-      "hidden": {"cns": 10}
+      "technical": {"pas": 12, "pen": 5, "fir": 12, "tec": 10, "fre": 4},
+      "mental": {"vis": 12, "ant": 10, "pos": 12, "bra": 12, "agg": 10, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 8, "str": 14, "sta": 15, "pac": 9, "jum": 17, "bal": 12, "agi": 13, "nat": 10},
+      "goalkeeping": {"han": 12, "aer": 14, "cmd": 11, "com": 10, "kic": 14, "thr": 14, "one": 13, "ref": 11, "ecc": 7, "rus": 10, "pun": 9},
+      "hidden": {"cns": 10, "imp": 11, "inj": 11}
     }
   },
   "positions": [

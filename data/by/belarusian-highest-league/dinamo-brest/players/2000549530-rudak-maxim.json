@@ -1,0 +1,35 @@
+{
+  "id": 2000549530,
+  "first_name": "Maxim",
+  "last_name": "Rudak",
+  "birth_date": "2009-01-24",
+  "country_id": 758,
+  "club_id": 1300113,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 1924,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

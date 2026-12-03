@@ -1,0 +1,45 @@
+{
+  "id": 2000541467,
+  "first_name": "Eirik",
+  "last_name": "Granaas",
+  "birth_date": "2010-03-24",
+  "country_id": 786,
+  "club_id": 55000308,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "pre": 10, "pro": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 7, "hea": 7, "lon": 9, "mar": 7, "pas": 13, "tck": 8, "fir": 13, "tec": 13, "lth": 7},
+      "mental": {"otb": 9, "vis": 13, "ant": 13, "dec": 12, "pos": 10, "fla": 12, "tea": 11, "wor": 11, "ldr": 10, "bra": 9, "agg": 9, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 11, "str": 9, "sta": 11, "pac": 11, "jum": 8, "bal": 12, "agi": 13},
+      "hidden": {"cns": 12, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 93,
+  "potential_ability": -85,
+  "contract": {
+    "salary": 334984,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1351, "p": 0 },
+    { "s": 2025, "c": 1312, "p": 5 },
+    { "s": 2025, "c": 766284, "p": 23, "g": 6 },
+    { "s": 2026, "c": 1312, "p": 8, "g": 1 }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 2000405092,
+  "first_name": "Ibrahim Bah",
+  "last_name": "Mendes",
+  "birth_date": "2005-11-22",
+  "country_id": 798,
+  "club_id": 1856,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 13, "fin": 9, "hea": 7, "lon": 7, "mar": 5, "pas": 10, "pen": 8, "tck": 6, "fir": 12, "tec": 12, "cor": 8, "lth": 5, "fre": 6},
+      "mental": {"otb": 12, "vis": 14, "ant": 11, "dec": 9, "pos": 6, "fla": 14, "tea": 12, "wor": 12, "ldr": 6, "bra": 8, "agg": 12, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 12, "jum": 10, "bal": 11, "agi": 13, "nat": 13},
+      "hidden": {"inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 101,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 5723700, "p": 30, "g": 14 },
+    { "s": 2025, "c": 137912, "p": 17 },
+    { "s": 2025, "c": 5723700, "p": 14, "g": 4 }
+  ]
+}

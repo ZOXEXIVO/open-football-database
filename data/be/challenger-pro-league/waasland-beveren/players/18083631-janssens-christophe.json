@@ -9,8 +9,8 @@
     "person": {"amb": 12, "pre": 11, "pro": 12},
     "player": {
       "technical": {"cro": 13, "dri": 9, "fin": 8, "hea": 12, "lon": 9, "mar": 12, "pas": 13, "tck": 13, "fir": 11, "tec": 11, "cor": 11, "lth": 12, "fre": 10},
-      "mental": {"otb": 8, "vis": 7, "ant": 9, "dec": 12, "pos": 9, "tea": 12, "wor": 12, "ldr": 7, "bra": 10, "det": 14, "cmp": 10, "cnt": 10},
-      "physical": {"acc": 13, "str": 10, "sta": 10, "pac": 14, "jum": 10, "bal": 8, "agi": 11, "nat": 12},
+      "mental": {"otb": 9, "vis": 7, "ant": 9, "dec": 12, "pos": 10, "tea": 12, "wor": 12, "ldr": 10, "bra": 10, "det": 14, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 11, "sta": 10, "pac": 14, "jum": 12, "bal": 11, "agi": 11, "nat": 12},
       "hidden": {"cns": 12}
     }
   },
@@ -46,6 +46,11 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2008, "c": 171, "p": 0 },
+    { "s": 2009, "c": 171, "p": 0 },
+    { "s": 2010, "c": 171, "p": 0 },
+    { "s": 2011, "c": 171, "p": 0 },
+    { "s": 2012, "c": 171, "p": 0 },
     { "s": 2013, "c": 171, "p": 0 },
     { "s": 2014, "c": 186, "p": 0 },
     { "s": 2015, "c": 258, "p": 0 },

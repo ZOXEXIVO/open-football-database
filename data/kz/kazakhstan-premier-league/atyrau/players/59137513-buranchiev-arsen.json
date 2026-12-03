@@ -1,0 +1,52 @@
+{
+  "id": 59137513,
+  "first_name": "Arsen",
+  "last_name": "Buranchiev",
+  "birth_date": "2001-09-12",
+  "country_id": 119,
+  "club_id": 494161,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 9, "fin": 6, "hea": 9, "lon": 8, "mar": 9, "pas": 12, "pen": 7, "tck": 11, "fir": 10, "tec": 10, "cor": 6, "lth": 8, "fre": 10},
+      "mental": {"otb": 8, "vis": 10, "ant": 12, "dec": 10, "pos": 10, "fla": 7, "tea": 13, "wor": 14, "ldr": 9, "bra": 14, "agg": 15, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 10, "sta": 13, "pac": 12, "jum": 11, "bal": 10, "agi": 11},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 90,
+  "potential_ability": 95,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 8, "u21_goals": 0},
+  "history": [
+    { "s": 2018, "c": 59130212, "p": 5 },
+    { "s": 2019, "c": 59143726, "p": 0 },
+    { "s": 2020, "c": 484442, "p": 2 },
+    { "s": 2020, "c": 59143726, "p": 8 },
+    { "s": 2021, "c": 484442, "p": 5, "g": 1 },
+    { "s": 2021, "c": 59143726, "p": 11, "g": 2 },
+    { "s": 2022, "c": 484442, "p": 20 },
+    { "s": 2023, "c": 484442, "p": 6 },
+    { "s": 2024, "c": 484442, "p": 8 },
+    { "s": 2024, "c": 59143726, "p": 2 },
+    { "s": 2025, "c": 59017484, "p": 19 },
+    { "s": 2026, "c": 2000310652, "p": 10 }
+  ]
+}

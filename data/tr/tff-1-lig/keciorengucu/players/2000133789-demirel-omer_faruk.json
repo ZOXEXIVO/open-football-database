@@ -1,0 +1,45 @@
+{
+  "id": 2000133789,
+  "first_name": "Ömer Faruk",
+  "last_name": "Demirel",
+  "birth_date": "2003-01-26",
+  "country_id": 799,
+  "club_id": 454840,
+  "attrs": {
+    "person": {"amb": 11, "loy": 8, "pre": 9, "pro": 12, "spo": 9, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 10, "hea": 10, "lon": 8, "mar": 7, "pas": 10, "pen": 8, "tck": 7, "fir": 10, "tec": 10, "cor": 3, "lth": 6, "fre": 8},
+      "mental": {"otb": 10, "vis": 9, "ant": 9, "dec": 8, "pos": 7, "fla": 9, "tea": 12, "wor": 12, "ldr": 5, "bra": 9, "agg": 11, "det": 13, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 8, "str": 11, "sta": 11, "pac": 11, "jum": 14, "bal": 8, "agi": 7, "nat": 11},
+      "hidden": {"dir": 8, "cns": 8, "imp": 8, "inj": 8, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 70054533, "p": 12, "g": 1 },
+    { "s": 2022, "c": 70054533, "p": 9, "g": 1 },
+    { "s": 2023, "c": 70054533, "p": 12 },
+    { "s": 2024, "c": 70108729, "p": 26, "g": 3 },
+    { "s": 2025, "c": 70108729, "p": 29, "g": 15 }
+  ]
+}

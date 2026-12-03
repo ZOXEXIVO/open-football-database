@@ -1,0 +1,43 @@
+{
+  "id": 2000055335,
+  "first_name": "Noah",
+  "last_name": "Stassin",
+  "birth_date": "2004-07-05",
+  "country_id": 757,
+  "club_id": 536240,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"cro": 7, "dri": 7, "fin": 5, "hea": 10, "lon": 4, "mar": 11, "pas": 9, "pen": 6, "tck": 13, "fir": 10, "tec": 9, "cor": 3, "lth": 7, "fre": 4},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 9, "pos": 10, "tea": 13, "wor": 13, "ldr": 10, "bra": 10, "agg": 12, "det": 13, "cmp": 15, "cnt": 11},
+      "physical": {"acc": 10, "str": 12, "sta": 9, "pac": 10, "jum": 11, "bal": 11, "agi": 8, "nat": 11},
+      "hidden": {"dir": 7, "imp": 11, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 186, "p": 0 },
+    { "s": 2021, "c": 1036, "p": 0 },
+    { "s": 2022, "c": 1036, "p": 0 },
+    { "s": 2022, "c": 1126, "p": 0 },
+    { "s": 2023, "c": 1126, "p": 0 },
+    { "s": 2024, "c": 2000274502, "p": 8 },
+    { "s": 2025, "c": 2000203979, "p": 30 }
+  ]
+}

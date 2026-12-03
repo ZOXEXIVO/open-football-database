@@ -1,0 +1,47 @@
+{
+  "id": 2000241431,
+  "first_name": "Federico",
+  "last_name": "Cassa",
+  "birth_date": "2006-02-01",
+  "country_id": 776,
+  "club_id": 1111,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "loy": 10, "pre": 10, "pro": 10, "spo": 10, "tem": 10, "con": 10},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 10, "hea": 9, "lon": 11, "mar": 7, "pas": 13, "pen": 9, "tck": 7, "fir": 12, "tec": 12, "cor": 12, "lth": 7, "fre": 10},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 12, "pos": 12, "fla": 10, "tea": 13, "wor": 11, "ldr": 10, "bra": 12, "agg": 10, "det": 10, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 12, "str": 12, "sta": 12, "pac": 12, "jum": 12, "bal": 12, "agi": 12, "nat": 13},
+      "hidden": {"dir": 10, "cns": 10, "imp": 10, "inj": 10, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 98,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
+  "history": [
+    { "s": 2022, "c": 1106, "p": 0 },
+    { "s": 2023, "c": 1106, "p": 0 },
+    { "s": 2023, "c": 2000277208, "p": 1 },
+    { "s": 2024, "c": 1106, "p": 2 },
+    { "s": 2024, "c": 2000277208, "p": 27, "g": 2 },
+    { "s": 2025, "c": 2000277208, "p": 21, "g": 1 }
+  ]
+}

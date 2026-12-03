@@ -7,6 +7,9 @@
   "club_id": 58066512,
   "attrs": {
     "player": {
+      "technical": {"cro": 6, "dri": 9, "hea": 7, "mar": 8, "pas": 8, "tck": 8, "fir": 9, "tec": 9, "lth": 9},
+      "mental": {"otb": 8, "vis": 8, "ant": 10, "dec": 8, "pos": 9, "tea": 10, "wor": 10, "bra": 8, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 11, "jum": 9, "bal": 11, "agi": 12},
       "hidden": {"cns": 11}
     }
   },
@@ -33,6 +36,7 @@
   },
   "history": [
     { "s": 2024, "c": 2000109063, "p": 20 },
+    { "s": 2025, "c": 58066512, "p": 3 },
     { "s": 2025, "c": 2000109063, "p": 20, "g": 2 }
   ],
   "ids": {

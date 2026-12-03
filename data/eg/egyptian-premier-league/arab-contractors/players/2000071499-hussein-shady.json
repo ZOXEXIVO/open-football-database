@@ -1,0 +1,38 @@
+{
+  "id": 2000071499,
+  "first_name": "Shady",
+  "last_name": "Hussein",
+  "birth_date": "1993-05-01",
+  "country_id": 16,
+  "club_id": 5370001,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 13, "tec": 14},
+      "physical": {"acc": 11, "sta": 10, "pac": 13, "jum": 12, "bal": 12, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 130,
+  "history": [
+    { "s": 2020, "c": 13183943, "p": 30, "g": 6 },
+    { "s": 2021, "c": 13183943, "p": 32, "g": 10 },
+    { "s": 2022, "c": 106756, "p": 14, "g": 1 },
+    { "s": 2023, "c": 2000067559, "p": 29, "g": 9 },
+    { "s": 2024, "c": 2000067559, "p": 23, "g": 8 },
+    { "s": 2025, "c": 2000067559, "p": 23, "g": 4 }
+  ]
+}

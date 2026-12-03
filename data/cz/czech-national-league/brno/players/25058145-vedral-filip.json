@@ -10,7 +10,7 @@
     "player": {
       "technical": {"cro": 10, "dri": 6, "fin": 5, "hea": 14, "lon": 6, "mar": 13, "pas": 11, "pen": 6, "tck": 12, "fir": 7, "tec": 7, "cor": 3, "lth": 3, "fre": 5},
       "mental": {"otb": 12, "vis": 9, "ant": 12, "dec": 10, "pos": 11, "fla": 4, "tea": 14, "wor": 13, "ldr": 15, "bra": 10, "agg": 14, "cmp": 8, "cnt": 12},
-      "physical": {"acc": 12, "str": 16, "sta": 15, "pac": 11, "jum": 16, "bal": 12, "agi": 12, "nat": 14},
+      "physical": {"acc": 8, "str": 16, "sta": 15, "pac": 11, "jum": 16, "bal": 11, "agi": 12, "nat": 14},
       "hidden": {"dir": 7, "cns": 14, "imp": 14, "inj": 5, "ver": 12}
     }
   },
@@ -49,7 +49,8 @@
     { "s": 2022, "c": 136153, "p": 29, "g": 2 },
     { "s": 2023, "c": 136153, "p": 29, "g": 5 },
     { "s": 2024, "c": 5645563, "p": 30, "g": 1 },
-    { "s": 2025, "c": 465, "p": 25 }
+    { "s": 2025, "c": 465, "p": 25 },
+    { "s": 2025, "c": 136179, "p": 1 }
   ],
   "ids": {
     "transfermarkt.com": "549042"

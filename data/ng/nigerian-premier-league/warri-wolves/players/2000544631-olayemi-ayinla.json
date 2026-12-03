@@ -1,0 +1,41 @@
+{
+  "id": 2000544631,
+  "first_name": "Ayinla",
+  "last_name": "Olayemi",
+  "birth_date": "2008-08-23",
+  "country_id": 38,
+  "club_id": 5340759,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "fin": 4, "hea": 5, "lon": 5, "mar": 8, "pas": 7, "pen": 5, "tck": 9, "fir": 8, "tec": 9, "cor": 5, "lth": 6, "fre": 4},
+      "mental": {"otb": 10, "vis": 7, "ant": 9, "dec": 8, "pos": 7, "fla": 10, "tea": 9, "wor": 13, "ldr": 4, "bra": 10, "agg": 9, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 13, "jum": 5, "bal": 10, "agi": 12, "nat": 13},
+      "hidden": {"dir": 4, "cns": 8, "imp": 8, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 988,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5340759, "p": 11 }
+  ]
+}

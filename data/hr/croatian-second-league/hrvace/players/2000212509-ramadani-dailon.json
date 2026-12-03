@@ -5,6 +5,14 @@
   "birth_date": "2005-09-05",
   "country_id": 771,
   "club_id": 663045,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 9, "fin": 10, "hea": 11, "mar": 6, "pas": 9, "tck": 5, "fir": 13, "tec": 10, "cor": 5, "lth": 6, "fre": 7},
+      "mental": {"otb": 10, "vis": 9, "ant": 8, "dec": 8, "fla": 9, "tea": 12, "wor": 10, "ldr": 5, "bra": 12, "agg": 10, "cmp": 8},
+      "physical": {"acc": 10, "str": 13, "sta": 11, "pac": 11, "jum": 15, "bal": 9, "agi": 11},
+      "hidden": {"ver": 7}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -18,6 +26,10 @@
   "current_ability": 69,
   "potential_ability": -45,
   "history": [
-    { "s": 2024, "c": 98005836, "p": 24, "g": 3 }
+    { "s": 2022, "c": 1855, "p": 0 },
+    { "s": 2023, "c": 2000137377, "p": 0 },
+    { "s": 2024, "c": 98005836, "p": 24, "g": 3 },
+    { "s": 2025, "c": 663045, "p": 17, "g": 2 },
+    { "s": 2026, "c": 129858, "p": 0 }
   ]
 }

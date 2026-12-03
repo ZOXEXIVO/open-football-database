@@ -6,10 +6,12 @@
   "country_id": 775,
   "club_id": 7861687,
   "attrs": {
+    "person": {"spo": 11},
     "player": {
-      "mental": {"ant": 10, "dec": 10, "pos": 10, "tea": 11, "ldr": 9, "bra": 11, "cmp": 11, "cnt": 8},
-      "goalkeeping": {"han": 11, "aer": 10, "cmd": 11, "com": 12, "kic": 9, "thr": 7, "one": 10, "ref": 11, "ecc": 8, "rus": 10, "pun": 9},
-      "hidden": {"cns": 10, "imp": 8}
+      "technical": {"pas": 10, "fir": 10, "tec": 10},
+      "mental": {"vis": 11, "ant": 17, "dec": 9, "pos": 13, "fla": 15, "tea": 15, "wor": 15, "ldr": 9, "bra": 11, "agg": 12, "det": 15, "cmp": 9, "cnt": 12},
+      "goalkeeping": {"han": 10, "aer": 11, "cmd": 12, "com": 12, "kic": 10, "thr": 13, "one": 13, "ref": 13, "ecc": 8, "rus": 11, "pun": 11},
+      "hidden": {"dir": 9, "cns": 10, "imp": 8}
     }
   },
   "positions": [
@@ -47,6 +49,7 @@
     { "s": 2021, "c": 1300665, "p": 7 },
     { "s": 2022, "c": 42073787, "p": 28 },
     { "s": 2023, "c": 7861687, "p": 1 },
-    { "s": 2024, "c": 7861687, "p": 4 }
+    { "s": 2024, "c": 7861687, "p": 4 },
+    { "s": 2025, "c": 7861687, "p": 2 }
   ]
 }

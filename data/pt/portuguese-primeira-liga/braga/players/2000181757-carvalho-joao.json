@@ -9,9 +9,9 @@
     "person": {"pre": 13},
     "player": {
       "technical": {"pas": 10, "fir": 10, "tec": 10},
-      "mental": {"vis": 8, "ant": 9, "dec": 12, "pos": 11, "tea": 12, "wor": 13, "ldr": 9, "bra": 8, "agg": 8, "det": 12, "cmp": 12, "cnt": 12},
-      "physical": {"acc": 10, "str": 10, "sta": 12, "pac": 12, "jum": 15, "bal": 8, "agi": 13, "nat": 13},
-      "goalkeeping": {"han": 9, "aer": 14, "cmd": 8, "com": 12, "kic": 12, "thr": 10, "one": 13, "ref": 15, "rus": 5, "pun": 14},
+      "mental": {"vis": 8, "ant": 13, "dec": 12, "pos": 13, "tea": 12, "wor": 13, "ldr": 9, "bra": 9, "agg": 10, "det": 12, "cmp": 12, "cnt": 13},
+      "physical": {"acc": 10, "str": 11, "sta": 12, "pac": 12, "jum": 15, "bal": 8, "agi": 13, "nat": 13},
+      "goalkeeping": {"han": 10, "aer": 14, "cmd": 8, "com": 12, "kic": 12, "thr": 10, "one": 13, "ref": 15, "ecc": 4, "rus": 5, "pun": 14},
       "hidden": {"imp": 12}
     }
   },
@@ -41,7 +41,9 @@
     { "s": 2021, "c": 1488, "p": 0 },
     { "s": 2022, "c": 1488, "p": 0 },
     { "s": 2023, "c": 1488, "p": 0 },
-    { "s": 2024, "c": 55000307, "p": 25 }
+    { "s": 2024, "c": 55000307, "p": 25 },
+    { "s": 2025, "c": 1488, "p": 1 },
+    { "s": 2025, "c": 55000307, "p": 28 }
   ],
   "ids": {
     "transfermarkt.com": "929868"

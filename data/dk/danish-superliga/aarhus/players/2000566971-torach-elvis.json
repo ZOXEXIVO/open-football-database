@@ -1,0 +1,42 @@
+{
+  "id": 2000566971,
+  "first_name": "Elvis",
+  "last_name": "Torach",
+  "birth_date": "2008-08-24",
+  "country_id": 52,
+  "club_id": 482,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "pas": 12, "tck": 9, "tec": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 14, "pac": 13, "jum": 12, "bal": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 2000367904, "p": 0 },
+    { "s": 2025, "c": 2000367904, "p": 0 }
+  ]
+}

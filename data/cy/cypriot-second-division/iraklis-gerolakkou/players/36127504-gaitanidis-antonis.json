@@ -1,0 +1,66 @@
+{
+  "id": 36127504,
+  "first_name": "Antonis",
+  "last_name": "Gaitanidis",
+  "birth_date": "2000-03-18",
+  "country_id": 772,
+  "club_id": 1602234,
+  "attrs": {
+    "person": {"amb": 10, "loy": 6, "pre": 11, "pro": 12, "spo": 12, "tem": 11, "con": 5},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 7, "lon": 12, "mar": 3, "pas": 8, "pen": 12, "tck": 4, "fir": 9, "tec": 12, "cor": 9, "lth": 4, "fre": 11},
+      "mental": {"otb": 10, "vis": 7, "ant": 9, "dec": 11, "pos": 4, "fla": 10, "tea": 9, "wor": 11, "ldr": 7, "bra": 10, "agg": 9, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 14, "str": 7, "sta": 10, "pac": 12, "jum": 6, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"dir": 4, "cns": 9, "imp": 8, "inj": 9, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
+  "history": [
+    { "s": 2013, "c": 2000003593, "p": 0 },
+    { "s": 2014, "c": 982, "p": 0 },
+    { "s": 2015, "c": 982, "p": 0 },
+    { "s": 2016, "c": 982, "p": 0 },
+    { "s": 2017, "c": 982, "p": 0 },
+    { "s": 2018, "c": 982, "p": 0 },
+    { "s": 2019, "c": 968, "p": 1 },
+    { "s": 2019, "c": 982, "p": 0 },
+    { "s": 2020, "c": 979, "p": 1 },
+    { "s": 2020, "c": 982, "p": 0 },
+    { "s": 2021, "c": 2000110737, "p": 15 },
+    { "s": 2022, "c": 1624, "p": 13, "g": 1 },
+    { "s": 2023, "c": 1300565, "p": 14, "g": 2 },
+    { "s": 2023, "c": 4300744, "p": 25, "g": 4 },
+    { "s": 2024, "c": 36018144, "p": 14 },
+    { "s": 2024, "c": 36118766, "p": 10 },
+    { "s": 2025, "c": 677547, "p": 21, "g": 6 }
+  ]
+}

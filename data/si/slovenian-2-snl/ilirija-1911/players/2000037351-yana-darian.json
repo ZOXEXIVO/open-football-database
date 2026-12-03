@@ -1,0 +1,39 @@
+{
+  "id": 2000037351,
+  "first_name": "Darian",
+  "last_name": "Yana",
+  "birth_date": "2003-10-04",
+  "country_id": 798,
+  "club_id": 5777059,
+  "attrs": {
+    "person": {"amb": 16, "loy": 10, "pre": 8, "pro": 9, "spo": 7, "tem": 7, "con": 14},
+    "player": {
+      "mental": {"det": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 5723700, "p": 3, "g": 1 },
+    { "s": 2021, "c": 5723700, "p": 25, "g": 9 },
+    { "s": 2022, "c": 5723700, "p": 28, "g": 19 },
+    { "s": 2023, "c": 137905, "p": 12, "g": 8 },
+    { "s": 2024, "c": 137905, "p": 13, "g": 2 },
+    { "s": 2024, "c": 137912, "p": 16, "g": 3 }
+  ]
+}

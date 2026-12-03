@@ -1,0 +1,34 @@
+{
+  "id": 2000584158,
+  "first_name": "Leo",
+  "last_name": "Wahlgren",
+  "birth_date": "2010-08-31",
+  "country_id": 797,
+  "club_id": 1780,
+  "attrs": {
+    "person": {"amb": 12, "con": 2},
+    "player": {
+      "mental": {"det": 12},
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 50,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 1780, "p": 0 }
+  ]
+}

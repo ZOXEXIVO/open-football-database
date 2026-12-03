@@ -1,0 +1,32 @@
+{
+  "id": 2000575147,
+  "first_name": "Nikola",
+  "last_name": "Damjanović",
+  "birth_date": "2009-04-14",
+  "country_id": 802,
+  "club_id": 1955,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 10, "hea": 7, "lon": 9, "mar": 6, "pas": 10, "tck": 6, "fir": 9, "tec": 11},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 11, "pos": 7, "fla": 11, "tea": 9, "wor": 10, "ldr": 8, "bra": 9, "agg": 9, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 10, "str": 9, "sta": 10, "pac": 12, "jum": 11, "bal": 9, "agi": 11, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 9, "inj": 6, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 62123106, "p": 0 },
+    { "s": 2025, "c": 136465, "p": 8, "g": 2 }
+  ]
+}

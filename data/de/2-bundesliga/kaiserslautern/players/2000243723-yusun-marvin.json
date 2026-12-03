@@ -1,0 +1,51 @@
+{
+  "id": 2000243723,
+  "first_name": "Marvin",
+  "last_name": "Yüsün",
+  "birth_date": "2007-04-05",
+  "country_id": 799,
+  "club_id": 945,
+  "attrs": {
+    "person": {"amb": 11, "loy": 10, "pro": 12, "spo": 12, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 8, "hea": 8, "lon": 12, "mar": 3, "pas": 9, "pen": 11, "tck": 4, "fir": 10, "tec": 11, "cor": 8, "lth": 6, "fre": 8},
+      "mental": {"otb": 11, "vis": 8, "ant": 11, "dec": 8, "pos": 4, "fla": 12, "tea": 8, "wor": 8, "ldr": 3, "bra": 8, "agg": 10, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 14, "jum": 10, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"dir": 5, "cns": 10, "imp": 8, "inj": 6, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 68484,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 121200, "p": 0 },
+    { "s": 2023, "c": 945, "p": 0 }
+  ]
+}

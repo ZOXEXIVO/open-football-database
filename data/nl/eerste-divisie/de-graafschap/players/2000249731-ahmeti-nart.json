@@ -7,7 +7,8 @@
   "club_id": 1000,
   "attrs": {
     "player": {
-      "technical": {"fin": 11, "lon": 11},
+      "technical": {"fin": 11, "hea": 11, "lon": 11, "tec": 12},
+      "physical": {"jum": 12},
       "hidden": {"ver": 13}
     }
   },

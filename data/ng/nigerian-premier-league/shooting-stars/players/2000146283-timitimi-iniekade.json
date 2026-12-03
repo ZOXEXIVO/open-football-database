@@ -6,11 +6,7 @@
   "country_id": 38,
   "club_id": 120286,
   "attrs": {
-    "person": {"amb": 14, "pre": 14, "pro": 14, "spo": 12},
-    "player": {
-      "mental": {"otb": 9, "vis": 8, "ant": 8, "dec": 7, "pos": 8, "tea": 9, "wor": 8, "bra": 7, "det": 14, "cmp": 8},
-      "hidden": {"cns": 17}
-    }
+    "person": {"amb": 14, "pre": 14, "pro": 14, "spo": 12}
   },
   "positions": [
     {
@@ -31,6 +27,7 @@
   },
   "history": [
     { "s": 2022, "c": 8632634, "p": 0 },
-    { "s": 2023, "c": 8632634, "p": 5 }
+    { "s": 2023, "c": 8632634, "p": 5 },
+    { "s": 2025, "c": 120286, "p": 0 }
   ]
 }

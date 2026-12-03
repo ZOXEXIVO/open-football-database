@@ -1,0 +1,34 @@
+{
+  "id": 2000563970,
+  "first_name": "Emiliano",
+  "last_name": "Barrionuevo",
+  "birth_date": "2009-01-01",
+  "country_id": 1649,
+  "club_id": 82,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 11, "hea": 6, "mar": 5, "pas": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 8, "pac": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": -75
+}

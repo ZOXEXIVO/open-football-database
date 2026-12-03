@@ -1,0 +1,42 @@
+{
+  "id": 2000578118,
+  "first_name": "Vincent",
+  "last_name": "Kabashi",
+  "birth_date": "2008-03-31",
+  "country_id": 797,
+  "club_id": 1796,
+  "attrs": {
+    "person": {"amb": 10, "loy": 12, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 9, "hea": 7, "lon": 9, "mar": 6, "pas": 9, "pen": 14, "tck": 6, "fir": 11, "tec": 10, "cor": 6, "lth": 5, "fre": 7},
+      "mental": {"otb": 10, "vis": 8, "ant": 8, "dec": 7, "pos": 7, "fla": 8, "tea": 7, "wor": 7, "ldr": 5, "bra": 8, "agg": 7, "det": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 11, "pac": 10, "bal": 8, "agi": 9, "nat": 12},
+      "hidden": {"dir": 5, "cns": 9, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2023, "c": 1796, "p": 0 },
+    { "s": 2024, "c": 1796, "p": 0 },
+    { "s": 2025, "c": 1796, "p": 0 }
+  ]
+}

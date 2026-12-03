@@ -1,0 +1,54 @@
+{
+  "id": 2000183769,
+  "first_name": "Álvaro",
+  "last_name": "Roncal",
+  "birth_date": "2000-12-25",
+  "country_id": 796,
+  "club_id": 1632,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "hea": 5, "lon": 9, "mar": 10, "pas": 10, "pen": 11, "fir": 9, "tec": 11, "cor": 11, "lth": 11, "fre": 10},
+      "mental": {"otb": 11, "vis": 12, "ant": 11, "dec": 12, "pos": 12, "fla": 9, "tea": 13, "wor": 13, "ldr": 7, "bra": 10, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 7, "sta": 12, "pac": 12, "jum": 7, "bal": 7},
+      "hidden": {"cns": 11, "imp": 12, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 99,
+  "potential_ability": 102,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 4212590, "p": 1 },
+    { "s": 2021, "c": 1753, "p": 1 },
+    { "s": 2021, "c": 67041063, "p": 29 },
+    { "s": 2022, "c": 67041063, "p": 20, "g": 2 },
+    { "s": 2023, "c": 67196246, "p": 10, "g": 1 },
+    { "s": 2024, "c": 145423, "p": 31, "g": 1 },
+    { "s": 2025, "c": 5779732, "p": 29, "g": 3 }
+  ]
+}

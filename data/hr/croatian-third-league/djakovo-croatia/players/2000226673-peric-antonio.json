@@ -5,6 +5,11 @@
   "birth_date": "2005-06-24",
   "country_id": 761,
   "club_id": 24038155,
+  "attrs": {
+    "player": {
+      "physical": {"str": 12, "jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -19,6 +24,7 @@
   "potential_ability": 81,
   "history": [
     { "s": 2024, "c": 656090, "p": 4 },
-    { "s": 2024, "c": 24038155, "p": 7 }
+    { "s": 2024, "c": 24038155, "p": 7 },
+    { "s": 2025, "c": 24038155, "p": 26 }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "id": 58159069,
+  "first_name": "Ruslan",
+  "last_name": "Daurov",
+  "birth_date": "2002-09-11",
+  "country_id": 791,
+  "club_id": 1530,
+  "attrs": {
+    "person": {"pre": 10, "tem": 8, "con": 15},
+    "player": {
+      "technical": {"cro": 5, "dri": 6, "fin": 4, "hea": 8, "lon": 5, "mar": 8, "pas": 12, "tck": 11, "fir": 10, "tec": 8, "lth": 5},
+      "mental": {"otb": 8, "vis": 10, "ant": 7, "dec": 11, "pos": 10, "fla": 5, "tea": 12, "wor": 11, "ldr": 10, "bra": 12, "agg": 14, "det": 11, "cmp": 6, "cnt": 8},
+      "physical": {"acc": 11, "str": 11, "sta": 11, "pac": 10, "jum": 11, "bal": 10, "agi": 10, "nat": 14},
+      "hidden": {"cns": 12, "imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2019, "c": 1518, "p": 0 },
+    { "s": 2019, "c": 58128142, "p": 2 },
+    { "s": 2020, "c": 1518, "p": 0 },
+    { "s": 2021, "c": 1518, "p": 0 },
+    { "s": 2022, "c": 1530, "p": 4 },
+    { "s": 2022, "c": 8066912, "p": 7 },
+    { "s": 2023, "c": 1530, "p": 13, "g": 1 },
+    { "s": 2023, "c": 8066912, "p": 5, "g": 1 },
+    { "s": 2024, "c": 1530, "p": 17 },
+    { "s": 2025, "c": 130511, "p": 16 }
+  ]
+}

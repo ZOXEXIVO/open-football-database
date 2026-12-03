@@ -1,0 +1,37 @@
+{
+  "id": 2000248753,
+  "first_name": "Patrick",
+  "last_name": "Andreaş",
+  "birth_date": "2005-02-24",
+  "country_id": 790,
+  "club_id": 57053599,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 66,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 7546743, "p": 8 },
+    { "s": 2023, "c": 57057268, "p": 21 },
+    { "s": 2024, "c": 57057268, "p": 6 },
+    { "s": 2024, "c": 57142845, "p": 8, "g": 3 },
+    { "s": 2025, "c": 57107762, "p": 27, "g": 2 }
+  ]
+}

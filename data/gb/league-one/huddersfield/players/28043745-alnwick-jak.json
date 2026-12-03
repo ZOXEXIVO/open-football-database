@@ -9,9 +9,9 @@
     "person": {"ada": 11, "amb": 8, "loy": 14, "pre": 11, "pro": 14, "spo": 14, "tem": 14, "con": 5},
     "player": {
       "technical": {"hea": 6, "pas": 8, "fir": 6, "tec": 6},
-      "mental": {"vis": 8, "ant": 11, "dec": 12, "pos": 11, "fla": 5, "tea": 12, "wor": 11, "ldr": 13, "bra": 12, "agg": 7, "det": 12, "cmp": 11, "cnt": 11},
-      "physical": {"acc": 8, "str": 12, "sta": 13, "pac": 8, "jum": 14, "bal": 12, "agi": 14, "nat": 13},
-      "goalkeeping": {"han": 13, "aer": 12, "cmd": 12, "com": 13, "kic": 14, "thr": 11, "one": 12, "ref": 13, "ecc": 8, "rus": 11, "pun": 14},
+      "mental": {"vis": 8, "ant": 10, "dec": 11, "pos": 10, "fla": 5, "tea": 12, "wor": 11, "ldr": 13, "bra": 12, "agg": 7, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 8, "str": 12, "sta": 11, "pac": 8, "jum": 14, "bal": 12, "agi": 14, "nat": 13},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 10, "com": 13, "kic": 12, "thr": 11, "one": 12, "ref": 13, "ecc": 8, "rus": 11, "pun": 14},
       "hidden": {"dir": 5, "cns": 14, "imp": 13, "inj": 8}
     }
   },
@@ -58,6 +58,7 @@
     { "s": 2022, "c": 625, "p": 4 },
     { "s": 2023, "c": 625, "p": 24 },
     { "s": 2024, "c": 625, "p": 29 },
+    { "s": 2025, "c": 625, "p": 0 },
     { "s": 2025, "c": 664, "p": 5 }
   ]
 }

@@ -7,10 +7,10 @@
   "club_id": 1519,
   "attrs": {
     "player": {
-      "technical": {"pen": 13},
-      "mental": {"vis": 10, "ant": 8, "dec": 10, "pos": 11, "bra": 12, "cmp": 11, "cnt": 11},
+      "technical": {"pas": 8, "pen": 13},
+      "mental": {"vis": 10, "ant": 9, "dec": 10, "pos": 11, "bra": 11, "cmp": 11, "cnt": 11},
       "physical": {"str": 10, "jum": 13, "bal": 12, "agi": 12},
-      "goalkeeping": {"han": 9, "aer": 11, "cmd": 8, "com": 8, "kic": 11, "thr": 9, "one": 12, "ref": 15, "ecc": 8, "rus": 4, "pun": 8},
+      "goalkeeping": {"han": 9, "aer": 11, "cmd": 7, "com": 8, "kic": 10, "thr": 11, "one": 11, "ref": 15, "ecc": 8, "rus": 4, "pun": 8},
       "hidden": {"cns": 12, "imp": 14}
     }
   },
@@ -43,7 +43,8 @@
     { "s": 2023, "c": 130509, "p": 0 },
     { "s": 2023, "c": 8064339, "p": 3 },
     { "s": 2024, "c": 130550, "p": 25 },
-    { "s": 2025, "c": 1519, "p": 34 }
+    { "s": 2025, "c": 1519, "p": 34 },
+    { "s": 2026, "c": 1519, "p": 5 }
   ],
   "ids": {
     "transfermarkt.com": "655461"

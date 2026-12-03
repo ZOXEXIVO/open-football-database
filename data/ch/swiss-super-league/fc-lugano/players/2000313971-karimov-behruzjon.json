@@ -1,0 +1,44 @@
+{
+  "id": 2000313971,
+  "first_name": "Behruzjon",
+  "last_name": "Karimov",
+  "birth_date": "2007-08-07",
+  "country_id": 144,
+  "club_id": 1850,
+  "attrs": {
+    "person": {"pro": 14, "spo": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 7, "hea": 7, "lon": 14, "mar": 10, "pas": 11, "pen": 6, "tck": 12, "fir": 11, "tec": 11, "cor": 7, "lth": 9, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 12, "pos": 11, "fla": 12, "tea": 13, "wor": 14, "ldr": 11, "bra": 13, "agg": 12, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 13, "str": 9, "sta": 14, "pac": 12, "jum": 10, "bal": 12, "agi": 11, "nat": 14},
+      "hidden": {"cns": 11, "imp": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 108,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 4, "goals": 0, "u21_apps": 5, "u21_goals": 0},
+  "history": [
+    { "s": 2023, "c": 2000265333, "p": 10 },
+    { "s": 2025, "c": 484436, "p": 14, "g": 3 },
+    { "s": 2026, "c": 484436, "p": 7 }
+  ]
+}

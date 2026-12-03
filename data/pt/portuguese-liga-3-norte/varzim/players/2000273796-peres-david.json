@@ -1,0 +1,44 @@
+{
+  "id": 2000273796,
+  "first_name": "David",
+  "last_name": "Peres",
+  "birth_date": "2004-07-28",
+  "country_id": 1651,
+  "club_id": 2394,
+  "attrs": {
+    "person": {"pro": 15, "tem": 14},
+    "player": {
+      "mental": {"det": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 55
+  },
+  "current_ability": 80,
+  "potential_ability": 99,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 338, "p": 0 },
+    { "s": 2022, "c": 338, "p": 0 },
+    { "s": 2022, "c": 2000262996, "p": 2, "g": 1 },
+    { "s": 2023, "c": 2000293292, "p": 0 },
+    { "s": 2024, "c": 2428, "p": 5 },
+    { "s": 2024, "c": 2000293292, "p": 1 },
+    { "s": 2025, "c": 2427, "p": 26, "g": 1 }
+  ]
+}

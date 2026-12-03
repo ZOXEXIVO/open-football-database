@@ -1,0 +1,44 @@
+{
+  "id": 2000405111,
+  "first_name": "Ayibaemi",
+  "last_name": "Prince Ofire",
+  "birth_date": "2005-09-14",
+  "country_id": 38,
+  "club_id": 694452,
+  "attrs": {
+    "player": {
+      "technical": {"fir": 7},
+      "mental": {"dec": 7, "agg": 12, "cmp": 7},
+      "physical": {"str": 11, "sta": 11, "pac": 12, "jum": 11, "nat": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 149275, "p": 28, "g": 8 },
+    { "s": 2025, "c": 13227776, "p": 9 }
+  ]
+}

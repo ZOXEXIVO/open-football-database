@@ -10,7 +10,8 @@
     "player": {
       "mental": {"dec": 12, "pos": 10, "bra": 14, "det": 14, "cmp": 13, "cnt": 13},
       "physical": {"acc": 12, "str": 10, "agi": 14},
-      "goalkeeping": {"han": 10, "aer": 12, "cmd": 12, "com": 12, "kic": 11, "thr": 12, "one": 15, "ref": 14, "ecc": 10, "rus": 12, "pun": 11}
+      "goalkeeping": {"han": 12, "aer": 11, "cmd": 13, "com": 13, "kic": 11, "thr": 12, "one": 15, "ref": 15, "ecc": 9, "rus": 12, "pun": 11},
+      "hidden": {"cns": 15}
     }
   },
   "positions": [

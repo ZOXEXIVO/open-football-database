@@ -1,0 +1,32 @@
+{
+  "id": 2000565720,
+  "first_name": "Kostas",
+  "last_name": "Basdekis",
+  "birth_date": "2008-08-07",
+  "country_id": 772,
+  "club_id": 978,
+  "attrs": {
+    "player": {
+      "mental": {"wor": 12},
+      "physical": {"str": 8, "sta": 11, "pac": 12, "jum": 9, "nat": 12},
+      "hidden": {"ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "current_ability": 55,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2023, "c": 978, "p": 0 },
+    { "s": 2024, "c": 978, "p": 0 },
+    { "s": 2025, "c": 978, "p": 0 }
+  ]
+}

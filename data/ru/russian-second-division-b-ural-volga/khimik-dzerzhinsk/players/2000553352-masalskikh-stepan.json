@@ -1,0 +1,30 @@
+{
+  "id": 2000553352,
+  "first_name": "Stepan",
+  "last_name": "Masalskikh",
+  "birth_date": "2007-08-26",
+  "country_id": 791,
+  "club_id": 130541,
+  "attrs": {
+    "player": {
+      "mental": {"vis": 5, "pos": 7, "cmp": 6, "cnt": 9},
+      "physical": {"acc": 6, "str": 18, "pac": 9, "jum": 16, "bal": 12, "agi": 7},
+      "goalkeeping": {"han": 7, "aer": 12, "cmd": 6, "kic": 8, "thr": 9, "one": 8, "ref": 9, "pun": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 2000087775, "p": 20 }
+  ]
+}

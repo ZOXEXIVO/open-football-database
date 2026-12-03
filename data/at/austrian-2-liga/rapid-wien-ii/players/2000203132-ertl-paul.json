@@ -1,0 +1,38 @@
+{
+  "id": 2000203132,
+  "first_name": "Paul",
+  "last_name": "Ertl",
+  "birth_date": "2007-01-09",
+  "country_id": 755,
+  "club_id": 5605434,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 5, "fin": 5, "hea": 12, "lon": 6, "mar": 10, "pas": 9, "pen": 5, "tck": 11, "fir": 9, "tec": 9, "cor": 4, "lth": 6, "fre": 5},
+      "mental": {"otb": 3, "vis": 7, "ant": 10, "dec": 9, "pos": 11, "fla": 4, "tea": 10, "wor": 10, "ldr": 9, "bra": 12, "agg": 10, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 13, "sta": 10, "pac": 11, "jum": 14, "bal": 12, "agi": 9, "nat": 13},
+      "hidden": {"dir": 5, "cns": 10, "imp": 11, "inj": 4, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 17836,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 16009426, "p": 0 },
+    { "s": 2025, "c": 5605434, "p": 2 }
+  ]
+}

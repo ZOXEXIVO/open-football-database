@@ -1,0 +1,42 @@
+{
+  "id": 2000053689,
+  "first_name": "Adi",
+  "last_name": "Alić",
+  "birth_date": "2002-03-05",
+  "country_id": 759,
+  "club_id": 1059,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 11, "hea": 8, "lon": 10, "mar": 6, "pas": 9, "tck": 6, "fir": 12, "tec": 11},
+      "mental": {"otb": 13, "vis": 8, "ant": 10, "dec": 10, "pos": 8, "fla": 9, "tea": 12, "wor": 12, "bra": 13, "agg": 11, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 9, "str": 12, "sta": 12, "pac": 12, "jum": 13, "bal": 10, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 93,
+  "potential_ability": 112,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1300147, "p": 1 },
+    { "s": 2020, "c": 1300147, "p": 19, "g": 1 },
+    { "s": 2021, "c": 1300147, "p": 21, "g": 1 },
+    { "s": 2022, "c": 1300147, "p": 14, "g": 1 },
+    { "s": 2022, "c": 5756200, "p": 17, "g": 7 },
+    { "s": 2023, "c": 2000188262, "p": 21, "g": 7 },
+    { "s": 2024, "c": 1237, "p": 32, "g": 12 },
+    { "s": 2025, "c": 1237, "p": 30, "g": 8 }
+  ]
+}

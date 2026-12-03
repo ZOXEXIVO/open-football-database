@@ -1,0 +1,45 @@
+{
+  "id": 2000109407,
+  "first_name": "Yiğit",
+  "last_name": "Karademir",
+  "birth_date": "2004-04-10",
+  "country_id": 799,
+  "club_id": 905,
+  "attrs": {
+    "person": {"ada": 7, "amb": 14, "loy": 10, "pre": 12, "pro": 14, "spo": 8, "tem": 8, "con": 6},
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 5, "hea": 12, "lon": 6, "mar": 13, "pas": 10, "pen": 11, "tck": 13, "fir": 9, "tec": 9, "cor": 3, "lth": 8, "fre": 4},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 10, "pos": 12, "fla": 7, "tea": 12, "wor": 15, "ldr": 12, "bra": 15, "agg": 15, "det": 14, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 13, "str": 15, "sta": 12, "pac": 14, "jum": 13, "bal": 15, "agi": 10, "nat": 12},
+      "hidden": {"dir": 12, "cns": 12, "imp": 12, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 132,
+  "contract": {
+    "salary": 299780,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 937, "p": 0 },
+    { "s": 2023, "c": 919, "p": 32 },
+    { "s": 2024, "c": 937, "p": 25 },
+    { "s": 2025, "c": 937, "p": 17 }
+  ]
+}

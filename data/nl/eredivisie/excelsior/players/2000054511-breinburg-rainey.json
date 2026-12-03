@@ -5,6 +5,14 @@
   "birth_date": "2005-01-01",
   "country_id": 784,
   "club_id": 1004,
+  "attrs": {
+    "person": {"amb": 7, "loy": 12, "pro": 11, "spo": 14},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 4, "hea": 6, "mar": 11, "pas": 11, "tck": 13, "fir": 11, "tec": 12, "cor": 8, "fre": 6},
+      "mental": {"otb": 9, "ant": 8, "dec": 8, "pos": 11, "fla": 9, "tea": 12, "wor": 11, "ldr": 6, "bra": 8, "det": 7, "cmp": 9, "cnt": 7},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 13, "jum": 6, "bal": 8, "agi": 12, "nat": 14}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -21,10 +29,12 @@
   },
   "current_ability": 96,
   "potential_ability": -65,
+  "international": {"apps": 2, "goals": 1, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2023, "c": 107240, "p": 3 },
     { "s": 2024, "c": 107240, "p": 10, "g": 1 },
     { "s": 2025, "c": 316, "p": 4 },
+    { "s": 2025, "c": 1004, "p": 0 },
     { "s": 2025, "c": 107240, "p": 17, "g": 2 }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": 2000544797,
+  "first_name": "Kristian",
+  "last_name": "Bøgild",
+  "birth_date": "2010-01-28",
+  "country_id": 764,
+  "club_id": 551,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "pen": 9},
+      "mental": {"cmp": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 551, "p": 0 }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 2000366549,
+  "first_name": "Condinho",
+  "last_name": "Ntemo",
+  "birth_date": "2008-03-18",
+  "country_id": 757,
+  "club_id": 231,
+  "attrs": {
+    "person": {"ada": 17},
+    "player": {
+      "technical": {"cro": 5, "dri": 10, "fin": 8, "hea": 8, "lon": 4, "mar": 2, "pas": 7, "pen": 8, "tck": 7, "fir": 12, "tec": 11, "cor": 3, "lth": 5, "fre": 6},
+      "mental": {"otb": 9, "vis": 8, "ant": 9, "dec": 7, "pos": 4, "fla": 9, "tea": 6, "wor": 7, "ldr": 5, "bra": 6, "agg": 7, "det": 7, "cmp": 7, "cnt": 5},
+      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 14, "jum": 13, "bal": 12, "agi": 11, "nat": 10},
+      "hidden": {"inj": 6, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 232, "p": 0 },
+    { "s": 2024, "c": 232, "p": 0 },
+    { "s": 2024, "c": 1179, "p": 0 },
+    { "s": 2025, "c": 1179, "p": 0 },
+    { "s": 2025, "c": 43599658, "p": 0 }
+  ]
+}

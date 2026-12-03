@@ -1,0 +1,50 @@
+{
+  "id": 2000570649,
+  "first_name": "Valentin",
+  "last_name": "Horváth",
+  "birth_date": "2009-04-08",
+  "country_id": 773,
+  "club_id": 1054,
+  "attrs": {
+    "player": {
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1054, "p": 0 },
+    { "s": 2025, "c": 38007419, "p": 2 }
+  ]
+}

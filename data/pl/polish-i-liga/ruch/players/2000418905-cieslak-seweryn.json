@@ -1,0 +1,32 @@
+{
+  "id": 2000418905,
+  "first_name": "Seweryn",
+  "last_name": "Cieślak",
+  "birth_date": "2008-04-21",
+  "country_id": 787,
+  "club_id": 1462,
+  "attrs": {
+    "person": {"spo": 14, "tem": 15, "con": 5},
+    "player": {
+      "technical": {"pen": 12, "tec": 10},
+      "mental": {"wor": 12, "det": 14},
+      "physical": {"jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 62,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 96030339, "p": 26, "g": 3 }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 2000586767,
+  "first_name": "Håkon",
+  "last_name": "Hellesøy",
+  "birth_date": "2009-09-01",
+  "country_id": 786,
+  "club_id": 1378,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 7, "tec": 7},
+      "mental": {"dec": 8, "pos": 10, "cmp": 8},
+      "physical": {"acc": 9, "str": 13, "pac": 11, "jum": 13, "agi": 11},
+      "goalkeeping": {"han": 10, "aer": 11, "cmd": 11, "kic": 10, "thr": 10, "one": 9, "ref": 11, "pun": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 53072646, "p": 0 }
+  ]
+}

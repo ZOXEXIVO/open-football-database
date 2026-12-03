@@ -1,0 +1,33 @@
+{
+  "id": 2000590535,
+  "first_name": "Joel",
+  "last_name": "Gecer",
+  "birth_date": "2009-12-13",
+  "country_id": 797,
+  "club_id": 1787,
+  "attrs": {
+    "person": {"amb": 10, "loy": 9, "pre": 10, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"fin": 9, "lon": 10, "fir": 10, "tec": 10},
+      "mental": {"otb": 10, "det": 11},
+      "physical": {"acc": 12},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 93154509, "p": 0 },
+    { "s": 2025, "c": 93154509, "p": 3 }
+  ]
+}

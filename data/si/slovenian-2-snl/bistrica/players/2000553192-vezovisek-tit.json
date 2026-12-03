@@ -1,0 +1,37 @@
+{
+  "id": 2000553192,
+  "first_name": "Tit",
+  "last_name": "Vezovišek",
+  "birth_date": "2007-07-12",
+  "country_id": 795,
+  "club_id": 7581081,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11},
+      "mental": {"cmp": 12},
+      "physical": {"acc": 11, "pac": 11},
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2023, "c": 1637, "p": 0 },
+    { "s": 2024, "c": 7580285, "p": 25, "g": 7 },
+    { "s": 2025, "c": 7580285, "p": 24, "g": 19 }
+  ]
+}

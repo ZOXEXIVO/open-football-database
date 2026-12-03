@@ -1,0 +1,35 @@
+{
+  "id": 2000558971,
+  "first_name": "Aimen",
+  "last_name": "Chegra",
+  "birth_date": "2006-01-11",
+  "country_id": 5,
+  "club_id": 8628594,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "mar": 4, "tck": 4, "lth": 5},
+      "mental": {"pos": 4, "fla": 11, "ldr": 8},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 12, "jum": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 8628594, "p": 7 }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2000310165,
+  "first_name": "Mattia",
+  "last_name": "Rizzo",
+  "birth_date": "2006-10-07",
+  "country_id": 798,
+  "club_id": 2205,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 4, "hea": 11, "lon": 6, "mar": 12, "pas": 11, "tck": 13, "fir": 11, "tec": 11, "cor": 8, "lth": 11, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 10, "pos": 10, "fla": 8, "tea": 12, "wor": 13, "ldr": 10, "bra": 11, "agg": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 12, "jum": 10, "bal": 9, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 13, "imp": 11, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 98000664, "p": 1 },
+    { "s": 2024, "c": 98000664, "p": 4 },
+    { "s": 2025, "c": 2205, "p": 34, "g": 1 },
+    { "s": 2026, "c": 98000664, "p": 4 }
+  ]
+}

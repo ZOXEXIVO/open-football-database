@@ -1,0 +1,45 @@
+{
+  "id": 2000042558,
+  "first_name": "Luís",
+  "last_name": "Felipe",
+  "birth_date": "1997-11-26",
+  "country_id": 1651,
+  "club_id": 301155,
+  "attrs": {
+    "person": {"ada": 9},
+    "player": {
+      "technical": {"dri": 12, "tec": 11},
+      "mental": {"fla": 12},
+      "physical": {"str": 9, "bal": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2015, "c": 326, "p": 0 },
+    { "s": 2016, "c": 326, "p": 0 },
+    { "s": 2017, "c": 326, "p": 0 },
+    { "s": 2018, "c": 301247, "p": 0 },
+    { "s": 2019, "c": 301276, "p": 0 },
+    { "s": 2020, "c": 36077974, "p": 11 },
+    { "s": 2023, "c": 301352, "p": 2 }
+  ]
+}

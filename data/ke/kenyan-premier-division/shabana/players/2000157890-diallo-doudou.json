@@ -1,0 +1,44 @@
+{
+  "id": 2000157890,
+  "first_name": "Doudou",
+  "last_name": "Diallo",
+  "birth_date": "2002-12-26",
+  "country_id": 41,
+  "club_id": 5340908,
+  "attrs": {
+    "person": {"pro": 13},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 13, "hea": 9, "lon": 10, "mar": 2, "pas": 9, "pen": 10, "tck": 3, "fir": 13, "tec": 12, "cor": 11, "lth": 9, "fre": 8},
+      "mental": {"otb": 13, "vis": 9, "ant": 11, "dec": 13, "pos": 8, "fla": 14, "tea": 11, "wor": 11, "ldr": 10, "bra": 5, "agg": 10, "det": 11, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 12, "jum": 10, "bal": 10, "agi": 12, "nat": 10},
+      "hidden": {"dir": 9, "cns": 12, "imp": 10, "inj": 5, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": 110,
+  "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 1},
+  "history": [
+    { "s": 2021, "c": 13107466, "p": 2, "g": 1 },
+    { "s": 2022, "c": 8627520, "p": 19, "g": 4 },
+    { "s": 2024, "c": 8627520, "p": 21, "g": 11 },
+    { "s": 2025, "c": 13100986, "p": 1 }
+  ]
+}

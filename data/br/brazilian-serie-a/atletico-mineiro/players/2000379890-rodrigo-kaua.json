@@ -8,7 +8,7 @@
   "attrs": {
     "player": {
       "technical": {"fin": 11, "pen": 10},
-      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 11, "bal": 10, "agi": 12, "nat": 12}
+      "physical": {"acc": 11, "str": 9, "sta": 10, "pac": 12, "jum": 12, "bal": 10, "agi": 12, "nat": 12}
     }
   },
   "positions": [
@@ -31,5 +31,9 @@
   "loan": {
     "to_club_id": 473,
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 473, "p": 0 },
+    { "s": 2025, "c": 136185, "p": 6 }
+  ]
 }

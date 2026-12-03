@@ -1,0 +1,39 @@
+{
+  "id": 2000559647,
+  "first_name": "Mayson",
+  "last_name": "Grothe",
+  "birth_date": "2009-01-21",
+  "country_id": 771,
+  "club_id": 2247,
+  "attrs": {
+    "person": {"amb": 13, "pro": 12, "spo": 12, "tem": 14, "con": 3},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 7, "hea": 6, "lon": 8, "mar": 8, "pas": 10, "pen": 8, "tck": 10, "fir": 11, "tec": 12, "cor": 12, "lth": 12, "fre": 11},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 8, "pos": 9, "fla": 12, "tea": 11, "wor": 13, "ldr": 4, "bra": 11, "agg": 11, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 9, "sta": 13, "pac": 13, "jum": 10, "bal": 10, "agi": 12},
+      "hidden": {"dir": 5, "cns": 11, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 90,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 85644,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"pre": 9},
     "player": {
-      "technical": {"cro": 9, "dri": 11, "fin": 12, "hea": 11, "lon": 10, "pas": 11, "fir": 12, "tec": 12, "cor": 10, "fre": 10},
-      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 8, "pos": 10, "fla": 11, "tea": 11, "bra": 9, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 12, "str": 11, "sta": 10, "pac": 11, "jum": 7, "bal": 10, "agi": 12, "nat": 12},
-      "hidden": {"inj": 11, "ver": 10}
+      "technical": {"cro": 9, "dri": 11, "fin": 12, "hea": 11, "lon": 10, "mar": 4, "pas": 11, "pen": 11, "tck": 5, "fir": 12, "tec": 12, "cor": 10, "lth": 4, "fre": 10},
+      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 8, "pos": 10, "fla": 11, "tea": 11, "wor": 10, "ldr": 6, "bra": 9, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 10, "pac": 11, "jum": 7, "bal": 13, "agi": 12, "nat": 12},
+      "hidden": {"cns": 10, "inj": 11, "ver": 10}
     }
   },
   "positions": [
@@ -36,6 +36,12 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 314, "p": 0 }
+    { "s": 2021, "c": 339, "p": 0 },
+    { "s": 2022, "c": 314, "p": 0 },
+    { "s": 2022, "c": 339, "p": 0 },
+    { "s": 2023, "c": 314, "p": 0 },
+    { "s": 2024, "c": 314, "p": 0 },
+    { "s": 2025, "c": 314, "p": 0 },
+    { "s": 2026, "c": 314, "p": 0 }
   ]
 }

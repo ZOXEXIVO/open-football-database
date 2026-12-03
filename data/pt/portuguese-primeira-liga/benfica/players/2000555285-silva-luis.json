@@ -1,0 +1,42 @@
+{
+  "id": 2000555285,
+  "first_name": "Luís",
+  "last_name": "Silva",
+  "birth_date": "2010-02-24",
+  "country_id": 788,
+  "club_id": 1487,
+  "attrs": {
+    "person": {"ada": 14, "amb": 18, "loy": 14, "pre": 14, "pro": 16, "spo": 16, "tem": 17, "con": 10},
+    "player": {
+      "technical": {"cro": 5, "dri": 7, "fin": 6, "hea": 10, "lon": 6, "mar": 9, "pas": 9, "pen": 7, "tck": 10, "fir": 9, "tec": 10, "cor": 6, "lth": 8, "fre": 5},
+      "mental": {"otb": 9, "vis": 10, "ant": 11, "dec": 10, "pos": 10, "fla": 10, "tea": 12, "wor": 13, "ldr": 9, "bra": 13, "agg": 13, "det": 16, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 11, "jum": 13, "bal": 10, "agi": 10, "nat": 15},
+      "hidden": {"dir": 8, "cns": 12, "imp": 12, "inj": 6, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 2387, "p": 0 }
+  ]
+}

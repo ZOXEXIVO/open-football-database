@@ -1,0 +1,55 @@
+{
+  "id": 29218380,
+  "first_name": "Kyron",
+  "last_name": "Gordon",
+  "birth_date": "2002-05-24",
+  "country_id": 765,
+  "club_id": 720,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 7, "hea": 12, "lon": 5, "mar": 11, "pas": 11, "pen": 4, "tck": 12, "fir": 10, "tec": 10, "cor": 6, "lth": 6, "fre": 4},
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 10, "pos": 12, "fla": 9, "tea": 12, "wor": 13, "ldr": 11, "bra": 10, "agg": 15, "det": 11, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 14, "pac": 13, "jum": 12, "bal": 11, "agi": 13, "nat": 11},
+      "hidden": {"dir": 12, "cns": 11, "imp": 9, "inj": 8, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 98,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 156000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 708, "p": 0 },
+    { "s": 2019, "c": 708, "p": 0 },
+    { "s": 2020, "c": 708, "p": 0 },
+    { "s": 2021, "c": 615, "p": 3 },
+    { "s": 2021, "c": 708, "p": 5 },
+    { "s": 2022, "c": 708, "p": 1 },
+    { "s": 2022, "c": 109212, "p": 3 },
+    { "s": 2023, "c": 703, "p": 19 },
+    { "s": 2023, "c": 8601358, "p": 7 },
+    { "s": 2024, "c": 703, "p": 38, "g": 2 },
+    { "s": 2025, "c": 703, "p": 45, "g": 6 }
+  ]
+}

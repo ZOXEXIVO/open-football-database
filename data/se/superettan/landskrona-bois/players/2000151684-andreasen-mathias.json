@@ -1,0 +1,43 @@
+{
+  "id": 2000151684,
+  "first_name": "Mathias",
+  "last_name": "Andreasen",
+  "birth_date": "2003-07-16",
+  "country_id": 764,
+  "club_id": 1811,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 13, "hea": 12, "lon": 9, "mar": 6, "pas": 9, "pen": 9, "tck": 7, "fir": 11, "tec": 11, "cor": 6, "lth": 6, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 11, "dec": 9, "pos": 8, "fla": 12, "tea": 12, "wor": 12, "ldr": 7, "bra": 12, "agg": 11, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 12, "sta": 12, "pac": 13, "jum": 15, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 9, "cns": 10, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 31980,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 524, "p": 0 },
+    { "s": 2021, "c": 524, "p": 0 },
+    { "s": 2022, "c": 524, "p": 10, "g": 1 },
+    { "s": 2023, "c": 524, "p": 15 },
+    { "s": 2024, "c": 524, "p": 14 },
+    { "s": 2025, "c": 524, "p": 0 },
+    { "s": 2025, "c": 542, "p": 25, "g": 9 }
+  ]
+}

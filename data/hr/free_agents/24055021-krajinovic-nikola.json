@@ -4,6 +4,13 @@
   "last_name": "Krajinović",
   "birth_date": "1999-01-01",
   "country_id": 761,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 13, "mar": 6, "pas": 12, "tck": 7, "fir": 11, "tec": 12, "lth": 5},
+      "mental": {"otb": 9, "vis": 11, "dec": 6, "pos": 6, "fla": 12, "tea": 12, "wor": 11, "ldr": 6, "bra": 9, "agg": 9, "cmp": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 8, "pac": 10, "jum": 7, "bal": 12, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -19,5 +26,18 @@
     "right": 100
   },
   "current_ability": 94,
-  "potential_ability": 100
+  "potential_ability": 100,
+  "history": [
+    { "s": 2016, "c": 129859, "p": 1 },
+    { "s": 2017, "c": 129859, "p": 15, "g": 1 },
+    { "s": 2018, "c": 129859, "p": 4 },
+    { "s": 2018, "c": 658353, "p": 6 },
+    { "s": 2019, "c": 440, "p": 2 },
+    { "s": 2019, "c": 1300241, "p": 3 },
+    { "s": 2020, "c": 1632, "p": 21, "g": 2 },
+    { "s": 2021, "c": 1632, "p": 21 },
+    { "s": 2022, "c": 1632, "p": 33 },
+    { "s": 2023, "c": 1632, "p": 6 },
+    { "s": 2024, "c": 1632, "p": 0 }
+  ]
 }

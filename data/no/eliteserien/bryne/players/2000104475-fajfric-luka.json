@@ -1,0 +1,57 @@
+{
+  "id": 2000104475,
+  "first_name": "Luka",
+  "last_name": "Fajfrić",
+  "birth_date": "1999-08-01",
+  "country_id": 786,
+  "club_id": 1295,
+  "attrs": {
+    "person": {"ada": 6, "amb": 11, "loy": 11, "pre": 8, "pro": 12, "spo": 8, "tem": 14, "con": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 11, "hea": 12, "lon": 9, "mar": 9, "pas": 8, "pen": 8, "tck": 12, "fir": 8, "tec": 7, "cor": 6, "lth": 10, "fre": 7},
+      "mental": {"otb": 12, "vis": 8, "ant": 9, "dec": 8, "pos": 10, "fla": 9, "tea": 13, "wor": 13, "ldr": 9, "bra": 12, "agg": 15, "det": 10, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 10, "str": 15, "sta": 13, "pac": 12, "jum": 16, "bal": 13, "agi": 8, "nat": 12},
+      "hidden": {"dir": 14, "cns": 10, "imp": 12, "inj": 6, "ver": 18}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 85,
+  "contract": {
+    "salary": 28912,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 766897, "p": 10, "g": 1 },
+    { "s": 2017, "c": 53000223, "p": 7, "g": 1 },
+    { "s": 2018, "c": 754972, "p": 2 },
+    { "s": 2019, "c": 53000223, "p": 24, "g": 1 },
+    { "s": 2020, "c": 53000223, "p": 0 },
+    { "s": 2021, "c": 2000081028, "p": 12, "g": 4 },
+    { "s": 2022, "c": 801051, "p": 26, "g": 7 },
+    { "s": 2023, "c": 801051, "p": 20, "g": 9 },
+    { "s": 2024, "c": 1318, "p": 24, "g": 6 },
+    { "s": 2025, "c": 1318, "p": 16, "g": 5 },
+    { "s": 2025, "c": 1403, "p": 8, "g": 2 },
+    { "s": 2026, "c": 1403, "p": 17, "g": 6 }
+  ]
+}

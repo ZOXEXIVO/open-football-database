@@ -1,0 +1,34 @@
+{
+  "id": 2000521828,
+  "first_name": "Lauro",
+  "last_name": "Max",
+  "birth_date": "2005-09-07",
+  "country_id": 1651,
+  "club_id": 19019881,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "fin": 10, "lon": 11, "pas": 9, "pen": 9, "tec": 10, "fre": 11},
+      "mental": {"vis": 10},
+      "physical": {"acc": 7, "pac": 8, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 103,
+  "history": [
+    { "s": 2025, "c": 19019881, "p": 4 }
+  ]
+}

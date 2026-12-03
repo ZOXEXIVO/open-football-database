@@ -1,0 +1,38 @@
+{
+  "id": 2000159218,
+  "first_name": "Israel",
+  "last_name": "Fellipe",
+  "birth_date": "2000-12-23",
+  "country_id": 1651,
+  "club_id": 301264,
+  "attrs": {
+    "player": {
+      "technical": {"tck": 12},
+      "physical": {"str": 13, "jum": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2020, "c": 104775, "p": 2 },
+    { "s": 2021, "c": 104775, "p": 11 },
+    { "s": 2024, "c": 19010075, "p": 0 },
+    { "s": 2025, "c": 301113, "p": 0 },
+    { "s": 2025, "c": 301264, "p": 1 },
+    { "s": 2026, "c": 19140720, "p": 6 }
+  ]
+}

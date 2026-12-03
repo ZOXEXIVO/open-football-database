@@ -1,0 +1,40 @@
+{
+  "id": 2000254769,
+  "first_name": "Christ",
+  "last_name": "Souanga",
+  "birth_date": "2006-10-23",
+  "country_id": 757,
+  "club_id": 280,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"hea": 12, "mar": 11, "pas": 7, "tck": 11, "fre": 6},
+      "mental": {"vis": 7, "dec": 11, "pos": 11, "tea": 12, "cmp": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 11, "pac": 11, "jum": 12, "bal": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 280, "p": 0 },
+    { "s": 2023, "c": 280, "p": 0 },
+    { "s": 2024, "c": 2000181444, "p": 17 },
+    { "s": 2025, "c": 280, "p": 1, "g": 1 },
+    { "s": 2025, "c": 2000181444, "p": 5 }
+  ]
+}

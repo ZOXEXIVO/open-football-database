@@ -4,6 +4,13 @@
   "last_name": "Ten López",
   "birth_date": "1990-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 14, "fin": 7, "hea": 8, "lon": 11, "pas": 11, "fir": 12, "tec": 13, "cor": 9},
+      "mental": {"fla": 16, "wor": 12},
+      "physical": {"agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -16,6 +23,15 @@
   },
   "current_ability": 90,
   "potential_ability": 92,
+  "history": [
+    { "s": 2010, "c": 108538, "p": 3 },
+    { "s": 2011, "c": 108538, "p": 5 },
+    { "s": 2012, "c": 14064706, "p": 17, "g": 1 },
+    { "s": 2014, "c": 14031219, "p": 12 },
+    { "s": 2015, "c": 965378, "p": 20, "g": 2 },
+    { "s": 2016, "c": 108545, "p": 6 },
+    { "s": 2017, "c": 14209372, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "1558345"
   }

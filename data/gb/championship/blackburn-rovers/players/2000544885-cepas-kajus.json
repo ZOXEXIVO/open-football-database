@@ -1,0 +1,47 @@
+{
+  "id": 2000544885,
+  "first_name": "Kajus",
+  "last_name": "Čepas",
+  "birth_date": "2009-09-09",
+  "country_id": 779,
+  "club_id": 612,
+  "attrs": {
+    "person": {"ada": 14, "amb": 13, "loy": 11, "pre": 12, "pro": 11, "spo": 10, "tem": 10, "con": 7},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 8, "mar": 4, "pas": 9, "pen": 8, "tck": 5, "fir": 10, "tec": 11, "cor": 7, "lth": 2, "fre": 7},
+      "mental": {"otb": 7, "vis": 10, "ant": 7, "dec": 6, "pos": 7, "fla": 13, "tea": 10, "wor": 10, "ldr": 3, "bra": 9, "agg": 10, "det": 12, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 11, "str": 7, "sta": 10, "pac": 11, "jum": 7, "bal": 10, "agi": 11, "nat": 13},
+      "hidden": {"dir": 8, "cns": 8, "inj": 5, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 612, "p": 0 },
+    { "s": 2025, "c": 5101462, "p": 4 }
+  ]
+}

@@ -5,6 +5,15 @@
   "birth_date": "2006-12-02",
   "country_id": 38,
   "club_id": 13145304,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 11, "pre": 10, "pro": 10, "spo": 11, "tem": 11, "con": 4},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 8, "hea": 6, "lon": 7, "mar": 3, "pas": 8, "pen": 6, "tck": 3, "fir": 9, "tec": 9, "cor": 7, "lth": 3, "fre": 6},
+      "mental": {"otb": 10, "vis": 10, "ant": 9, "dec": 8, "pos": 4, "fla": 12, "tea": 9, "wor": 9, "ldr": 5, "bra": 8, "agg": 7, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 9, "pac": 12, "jum": 10, "bal": 10, "agi": 9, "nat": 11},
+      "hidden": {"dir": 4, "cns": 9, "imp": 9, "inj": 7, "ver": 11}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -25,5 +34,8 @@
   "contract": {    "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 13145304, "p": 0 }
+  ]
 }

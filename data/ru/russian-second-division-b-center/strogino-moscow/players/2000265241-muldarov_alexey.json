@@ -7,10 +7,10 @@
   "club_id": 8071691,
   "attrs": {
     "player": {
-      "technical": {"mar": 9},
-      "mental": {"otb": 5, "ant": 8, "dec": 8, "pos": 8, "tea": 8, "ldr": 10, "bra": 12, "cnt": 9},
-      "physical": {"acc": 10, "str": 11, "pac": 10, "jum": 10},
-      "hidden": {"cns": 7}
+      "technical": {"hea": 7, "mar": 9, "pas": 7, "tck": 6, "fir": 7},
+      "mental": {"otb": 5, "vis": 6, "ant": 7, "dec": 8, "pos": 9, "tea": 8, "ldr": 11, "bra": 12, "cnt": 9},
+      "physical": {"acc": 10, "str": 10, "pac": 11, "jum": 10},
+      "hidden": {"cns": 12}
     }
   },
   "positions": [
@@ -34,6 +34,7 @@
   "history": [
     { "s": 2022, "c": 1521, "p": 3 },
     { "s": 2023, "c": 8071691, "p": 0 },
-    { "s": 2025, "c": 8071691, "p": 21, "g": 1 }
+    { "s": 2025, "c": 8071691, "p": 21, "g": 1 },
+    { "s": 2026, "c": 2000453108, "p": 11 }
   ]
 }

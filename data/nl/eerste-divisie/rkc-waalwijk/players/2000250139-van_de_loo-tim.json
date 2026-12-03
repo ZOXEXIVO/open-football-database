@@ -5,6 +5,14 @@
   "birth_date": "2003-02-22",
   "country_id": 784,
   "club_id": 1032,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12, "pas": 12, "tck": 12},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "pos": 12, "fla": 5, "tea": 14, "wor": 12, "bra": 12, "agg": 13, "cmp": 11},
+      "physical": {"acc": 12, "sta": 11, "pac": 12, "jum": 13, "bal": 13, "agi": 10},
+      "hidden": {"inj": 5}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -33,6 +41,7 @@
   },
   "history": [
     { "s": 2023, "c": 1043, "p": 35, "g": 1 },
-    { "s": 2024, "c": 1032, "p": 27, "g": 2 }
+    { "s": 2024, "c": 1032, "p": 27, "g": 2 },
+    { "s": 2025, "c": 1032, "p": 0 }
   ]
 }

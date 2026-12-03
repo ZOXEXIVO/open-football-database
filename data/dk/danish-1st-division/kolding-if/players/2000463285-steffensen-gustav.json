@@ -5,6 +5,11 @@
   "birth_date": "2008-10-16",
   "country_id": 764,
   "club_id": 2121,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 13}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -22,6 +27,7 @@
   "current_ability": 44,
   "potential_ability": -45,
   "history": [
-    { "s": 2024, "c": 2121, "p": 0 }
+    { "s": 2024, "c": 2121, "p": 0 },
+    { "s": 2025, "c": 2121, "p": 0 }
   ]
 }

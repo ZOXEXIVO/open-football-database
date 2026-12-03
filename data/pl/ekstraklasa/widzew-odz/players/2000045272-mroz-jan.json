@@ -1,0 +1,51 @@
+{
+  "id": 2000045272,
+  "first_name": "Jan",
+  "last_name": "Mróz",
+  "birth_date": "2003-08-03",
+  "country_id": 787,
+  "club_id": 1468,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 8, "fin": 7, "hea": 8, "lon": 8, "mar": 9, "pas": 10, "pen": 6, "tck": 9, "fir": 10, "tec": 10, "lth": 6, "fre": 7},
+      "mental": {"otb": 9, "vis": 10, "ant": 10, "dec": 9, "pos": 9, "tea": 9, "wor": 10, "ldr": 7, "bra": 7, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 11, "pac": 11, "jum": 8, "bal": 10, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 96086886, "p": 3 },
+    { "s": 2022, "c": 96086886, "p": 22 },
+    { "s": 2023, "c": 96085912, "p": 33, "g": 2 },
+    { "s": 2024, "c": 54001645, "p": 30, "g": 17 },
+    { "s": 2025, "c": 96101199, "p": 28, "g": 5 }
+  ]
+}

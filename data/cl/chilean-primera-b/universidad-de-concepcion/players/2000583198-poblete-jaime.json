@@ -1,0 +1,32 @@
+{
+  "id": 2000583198,
+  "first_name": "Jaime",
+  "last_name": "Poblete",
+  "birth_date": "2008-06-18",
+  "country_id": 1652,
+  "club_id": 130789,
+  "attrs": {
+    "person": {"amb": 12, "loy": 11, "pre": 10, "pro": 11, "spo": 11, "tem": 10},
+    "player": {
+      "technical": {"cro": 3, "dri": 5, "fin": 5, "hea": 11, "lon": 6, "mar": 10, "pas": 9, "tck": 11, "fir": 9, "tec": 7},
+      "mental": {"vis": 4, "ant": 11, "dec": 10, "pos": 10, "fla": 4, "tea": 9, "wor": 11, "ldr": 7, "bra": 12, "agg": 10, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 10, "pac": 10, "jum": 11, "bal": 11, "agi": 9, "nat": 11},
+      "hidden": {"dir": 4, "cns": 7, "imp": 7, "inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 130789, "p": 0 }
+  ]
+}

@@ -7,7 +7,10 @@
   "club_id": 994,
   "attrs": {
     "player": {
-      "technical": {"lon": 13, "pas": 12, "tec": 13, "fre": 14}
+      "technical": {"hea": 11, "lon": 13, "pas": 12, "tec": 13, "fre": 14},
+      "mental": {"dec": 11, "tea": 12, "wor": 12, "cnt": 12},
+      "physical": {"jum": 11},
+      "hidden": {"cns": 11}
     }
   },
   "positions": [
@@ -34,5 +37,8 @@
   "contract": {    "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 994, "p": 7 }
+  ]
 }

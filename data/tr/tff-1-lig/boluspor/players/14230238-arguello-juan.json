@@ -1,0 +1,54 @@
+{
+  "id": 14230238,
+  "first_name": "Juan",
+  "last_name": "Argüello",
+  "birth_date": "2000-04-19",
+  "country_id": 1649,
+  "club_id": 130354,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 10, "fin": 8, "hea": 8, "mar": 12, "pas": 11, "tck": 11, "fir": 11, "tec": 10, "cor": 11, "lth": 11},
+      "mental": {"otb": 10, "vis": 9, "ant": 12, "dec": 12, "pos": 12, "tea": 12, "wor": 13, "bra": 11, "cnt": 12},
+      "physical": {"acc": 13, "str": 10, "sta": 12, "pac": 13, "jum": 9, "bal": 10, "agi": 12},
+      "hidden": {"dir": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 107,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 102485, "p": 0 },
+    { "s": 2018, "c": 102485, "p": 1 },
+    { "s": 2019, "c": 102485, "p": 0 },
+    { "s": 2020, "c": 102485, "p": 0 },
+    { "s": 2021, "c": 102485, "p": 5 },
+    { "s": 2022, "c": 102485, "p": 1 },
+    { "s": 2023, "c": 3102137, "p": 19 },
+    { "s": 2024, "c": 102485, "p": 0 },
+    { "s": 2024, "c": 3102137, "p": 25 },
+    { "s": 2025, "c": 952734, "p": 32 },
+    { "s": 2026, "c": 86076284, "p": 5 }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2000568895,
+  "first_name": "Tommaso",
+  "last_name": "Fiacchini",
+  "birth_date": "2008-09-25",
+  "country_id": 776,
+  "club_id": 2185,
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 45,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 2185, "p": 0 },
+    { "s": 2023, "c": 1126, "p": 0 },
+    { "s": 2024, "c": 2185, "p": 0 },
+    { "s": 2025, "c": 2185, "p": 0 }
+  ]
+}

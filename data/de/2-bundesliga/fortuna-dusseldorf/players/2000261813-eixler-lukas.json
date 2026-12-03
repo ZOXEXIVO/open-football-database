@@ -1,0 +1,46 @@
+{
+  "id": 2000261813,
+  "first_name": "Lukas",
+  "last_name": "Eixler",
+  "birth_date": "2003-11-03",
+  "country_id": 771,
+  "club_id": 921,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 13, "hea": 13, "lon": 10, "mar": 3, "pas": 9, "pen": 11, "tck": 5, "fir": 10, "tec": 11, "cor": 6, "lth": 5, "fre": 7},
+      "mental": {"otb": 13, "vis": 9, "ant": 10, "dec": 7, "pos": 4, "fla": 10, "tea": 11, "wor": 11, "ldr": 8, "bra": 11, "agg": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 14, "sta": 11, "pac": 13, "jum": 13, "bal": 11, "agi": 8, "nat": 12},
+      "hidden": {"dir": 7, "cns": 9, "imp": 11, "inj": 5, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 101,
+  "potential_ability": 114,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 919, "p": 0 },
+    { "s": 2022, "c": 919, "p": 8, "g": 1 },
+    { "s": 2022, "c": 2000186069, "p": 26, "g": 10 },
+    { "s": 2023, "c": 919, "p": 25, "g": 1 },
+    { "s": 2023, "c": 2000186069, "p": 3 },
+    { "s": 2024, "c": 965, "p": 32, "g": 5 },
+    { "s": 2025, "c": 965, "p": 30, "g": 10 }
+  ]
+}

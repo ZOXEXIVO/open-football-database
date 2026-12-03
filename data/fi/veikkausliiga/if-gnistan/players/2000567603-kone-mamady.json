@@ -1,0 +1,33 @@
+{
+  "id": 2000567603,
+  "first_name": "Mamady",
+  "last_name": "Koné",
+  "birth_date": "2008-01-01",
+  "country_id": 22,
+  "club_id": 129168,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12},
+    "player": {
+      "technical": {"dri": 7, "pas": 7, "fir": 7},
+      "mental": {"det": 12},
+      "physical": {"acc": 12, "str": 7, "sta": 8, "pac": 12, "jum": 16, "bal": 9, "agi": 10, "nat": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

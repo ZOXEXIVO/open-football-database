@@ -6,9 +6,10 @@
   "country_id": 1649,
   "club_id": 130849,
   "attrs": {
+    "person": {"loy": 6},
     "player": {
-      "technical": {"dri": 12, "pen": 13, "fir": 13, "tec": 13},
-      "physical": {"acc": 13, "str": 12, "jum": 9, "agi": 12}
+      "technical": {"cro": 8, "dri": 11, "fin": 9, "hea": 7, "lon": 9, "mar": 8, "pen": 13, "tck": 9, "fir": 12, "tec": 12},
+      "physical": {"acc": 12, "str": 12, "pac": 12, "jum": 8, "bal": 14, "agi": 12}
     }
   },
   "positions": [
@@ -33,6 +34,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 130849, "p": 2 }
+    { "s": 2025, "c": 130849, "p": 2 },
+    { "s": 2026, "c": 130849, "p": 0 }
   ]
 }

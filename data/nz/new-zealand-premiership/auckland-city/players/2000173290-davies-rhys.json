@@ -1,0 +1,49 @@
+{
+  "id": 2000173290,
+  "first_name": "Rhys",
+  "last_name": "Davies",
+  "birth_date": "2004-03-08",
+  "country_id": 1438,
+  "club_id": 1301557,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 8, "hea": 10, "fir": 9, "tec": 10},
+      "mental": {"vis": 11},
+      "physical": {"acc": 9, "str": 9, "jum": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 56,
+  "potential_ability": -45,
+  "history": [
+    { "s": 2019, "c": 432309, "p": 0 },
+    { "s": 2020, "c": 130035, "p": 0 },
+    { "s": 2021, "c": 1301557, "p": 0 },
+    { "s": 2022, "c": 981817, "p": 12 },
+    { "s": 2022, "c": 88000396, "p": 10, "g": 1 },
+    { "s": 2023, "c": 981817, "p": 21, "g": 3 },
+    { "s": 2024, "c": 981817, "p": 15 },
+    { "s": 2025, "c": 981817, "p": 17, "g": 3 }
+  ]
+}

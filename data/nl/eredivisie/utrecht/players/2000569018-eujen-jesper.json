@@ -1,0 +1,45 @@
+{
+  "id": 2000569018,
+  "first_name": "Jesper",
+  "last_name": "Eujen",
+  "birth_date": "2009-05-14",
+  "country_id": 784,
+  "club_id": 1010,
+  "attrs": {
+    "person": {"pro": 15},
+    "player": {
+      "technical": {"fin": 11, "hea": 11},
+      "mental": {"otb": 11, "ant": 12, "tea": 13, "ldr": 11, "det": 15, "cmp": 12},
+      "physical": {"jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

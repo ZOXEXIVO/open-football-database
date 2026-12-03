@@ -1,0 +1,50 @@
+{
+  "id": 2000167230,
+  "first_name": "Frankline",
+  "last_name": "Tangiri",
+  "birth_date": "2001-12-11",
+  "country_id": 11,
+  "club_id": 485305,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 10, "pre": 9, "pro": 11, "spo": 1, "tem": 11, "con": 5},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 7, "hea": 6, "lon": 7, "mar": 4, "pas": 10, "pen": 9, "tck": 4, "fir": 10, "tec": 12, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 7, "pos": 4, "fla": 12, "tea": 10, "wor": 10, "ldr": 8, "bra": 7, "agg": 8, "det": 10, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 14, "str": 7, "sta": 8, "pac": 13, "jum": 9, "bal": 8, "agi": 12, "nat": 12},
+      "hidden": {"dir": 6, "cns": 8, "imp": 8, "inj": 6, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 85,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 96089671, "p": 5 },
+    { "s": 2022, "c": 37073713, "p": 15, "g": 8 },
+    { "s": 2022, "c": 96089671, "p": 0 },
+    { "s": 2023, "c": 7563786, "p": 16 },
+    { "s": 2024, "c": 37073713, "p": 15, "g": 6 },
+    { "s": 2025, "c": 485305, "p": 30, "g": 6 }
+  ]
+}

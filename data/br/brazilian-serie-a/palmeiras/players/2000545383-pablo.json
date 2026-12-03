@@ -1,0 +1,41 @@
+{
+  "id": 2000545383,
+  "first_name": "Pablo",
+  "last_name": "",
+  "birth_date": "2007-03-14",
+  "country_id": 1651,
+  "club_id": 329,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 13, "fin": 10, "hea": 8, "lon": 9, "mar": 8, "pas": 12, "pen": 9, "tck": 7, "fir": 13, "tec": 12, "cor": 12, "lth": 7, "fre": 9},
+      "mental": {"otb": 13, "vis": 11, "ant": 11, "dec": 10, "pos": 9, "fla": 12, "tea": 10, "wor": 10, "ldr": 8, "bra": 10, "agg": 9, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 13, "jum": 10, "agi": 13, "nat": 12},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 97,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-09-09",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

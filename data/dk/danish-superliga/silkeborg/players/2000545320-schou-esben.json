@@ -1,0 +1,29 @@
+{
+  "id": 2000545320,
+  "first_name": "Esben",
+  "last_name": "Schou",
+  "birth_date": "2009-11-14",
+  "country_id": 764,
+  "club_id": 551,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 10},
+      "goalkeeping": {"aer": 11, "one": 12, "ref": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 45,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 551, "p": 0 }
+  ]
+}

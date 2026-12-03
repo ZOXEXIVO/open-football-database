@@ -6,10 +6,11 @@
   "country_id": 791,
   "club_id": 58145944,
   "attrs": {
+    "person": {"amb": 3, "pro": 5},
     "player": {
       "mental": {"otb": 11},
       "physical": {"acc": 12},
-      "hidden": {"cns": 16}
+      "hidden": {"cns": 14}
     }
   },
   "positions": [
@@ -30,7 +31,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 58029064, "p": 0 }
+    { "s": 2024, "c": 58029064, "p": 0 },
+    { "s": 2025, "c": 58145944, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "954055"

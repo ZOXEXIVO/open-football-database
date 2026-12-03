@@ -1,0 +1,63 @@
+{
+  "id": 45104575,
+  "first_name": "Motohiko",
+  "last_name": "Nakajima",
+  "birth_date": "1999-04-18",
+  "country_id": 116,
+  "club_id": 107283,
+  "attrs": {
+    "person": {"amb": 9},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 13, "hea": 11, "lon": 12, "mar": 8, "pas": 11, "pen": 10, "tck": 10, "fir": 14, "tec": 14, "cor": 13, "lth": 4, "fre": 11},
+      "mental": {"otb": 13, "vis": 12, "ant": 13, "dec": 12, "pos": 8, "fla": 11, "tea": 12, "wor": 13, "ldr": 10, "bra": 12, "agg": 10, "det": 13, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 14, "str": 8, "sta": 14, "pac": 12, "jum": 8, "bal": 14, "agi": 14, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 10, "inj": 8, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 125,
+  "potential_ability": 132,
+  "contract": {
+    "salary": 134732,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 1185, "p": 0 },
+    { "s": 2016, "c": 45095168, "p": 3 },
+    { "s": 2017, "c": 45095168, "p": 10, "g": 3 },
+    { "s": 2018, "c": 45095168, "p": 31, "g": 7 },
+    { "s": 2019, "c": 1185, "p": 0 },
+    { "s": 2019, "c": 45095168, "p": 34, "g": 9 },
+    { "s": 2020, "c": 1185, "p": 0 },
+    { "s": 2020, "c": 107280, "p": 35, "g": 5 },
+    { "s": 2021, "c": 1185, "p": 12, "g": 2 },
+    { "s": 2022, "c": 1185, "p": 0 },
+    { "s": 2022, "c": 107283, "p": 33, "g": 4 },
+    { "s": 2023, "c": 107283, "p": 32, "g": 6 },
+    { "s": 2024, "c": 107283, "p": 38, "g": 13 },
+    { "s": 2025, "c": 1185, "p": 36, "g": 5 }
+  ]
+}

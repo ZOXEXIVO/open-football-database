@@ -1,0 +1,33 @@
+{
+  "id": 2000579902,
+  "first_name": "Lesecond",
+  "last_name": "Yeutembip",
+  "birth_date": "2010-01-01",
+  "country_id": 765,
+  "club_id": 688,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 12},
+      "mental": {"pos": 11, "cmp": 13},
+      "physical": {"acc": 11, "str": 14, "pac": 14, "jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "current_ability": 75,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

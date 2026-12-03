@@ -1,0 +1,50 @@
+{
+  "id": 29188714,
+  "first_name": "Emile",
+  "last_name": "Acquah",
+  "birth_date": "2000-07-13",
+  "country_id": 765,
+  "club_id": 693,
+  "attrs": {
+    "person": {"amb": 9, "pre": 9, "pro": 13, "spo": 15, "tem": 15, "con": 3},
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 11, "hea": 10, "lon": 6, "mar": 8, "pas": 9, "pen": 11, "tck": 5, "fir": 9, "tec": 9, "cor": 5, "lth": 5, "fre": 8},
+      "mental": {"otb": 12, "vis": 8, "ant": 13, "dec": 10, "pos": 4, "fla": 7, "tea": 12, "wor": 10, "ldr": 5, "bra": 9, "agg": 6, "det": 10, "cmp": 13, "cnt": 10},
+      "physical": {"acc": 9, "str": 13, "sta": 12, "pac": 10, "jum": 12, "bal": 8, "agi": 9, "nat": 12},
+      "hidden": {"dir": 7, "cns": 9, "imp": 6, "inj": 6, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 104000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 714, "p": 0 },
+    { "s": 2017, "c": 714, "p": 0 },
+    { "s": 2018, "c": 714, "p": 3 },
+    { "s": 2018, "c": 5100223, "p": 30, "g": 9 },
+    { "s": 2019, "c": 714, "p": 7, "g": 1 },
+    { "s": 2019, "c": 5100192, "p": 1 },
+    { "s": 2020, "c": 714, "p": 31, "g": 2 },
+    { "s": 2021, "c": 5100192, "p": 30, "g": 2 },
+    { "s": 2022, "c": 5100192, "p": 45, "g": 13 },
+    { "s": 2023, "c": 607, "p": 44, "g": 8 },
+    { "s": 2024, "c": 607, "p": 39, "g": 6 },
+    { "s": 2025, "c": 1555, "p": 13 },
+    { "s": 2025, "c": 5100047, "p": 20 }
+  ]
+}

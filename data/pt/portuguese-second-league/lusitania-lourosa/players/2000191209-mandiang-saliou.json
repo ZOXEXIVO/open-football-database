@@ -1,0 +1,50 @@
+{
+  "id": 2000191209,
+  "first_name": "Saliou",
+  "last_name": "Mandiang",
+  "birth_date": "2003-04-13",
+  "country_id": 41,
+  "club_id": 2404,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 7, "fin": 10, "hea": 12, "lon": 10, "mar": 8, "pas": 13, "tck": 11, "fir": 8, "tec": 8},
+      "mental": {"otb": 12, "vis": 8, "ant": 7, "dec": 11, "pos": 2, "fla": 4, "tea": 11, "wor": 11, "bra": 12, "agg": 11, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 15, "jum": 12, "bal": 8, "agi": 13, "nat": 14},
+      "hidden": {"cns": 11, "imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 99,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 71448,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1772, "p": 0 },
+    { "s": 2021, "c": 1772, "p": 0 },
+    { "s": 2022, "c": 4212261, "p": 15 },
+    { "s": 2023, "c": 4212261, "p": 30, "g": 6 },
+    { "s": 2024, "c": 4212261, "p": 32, "g": 6 },
+    { "s": 2025, "c": 1667, "p": 36, "g": 3 }
+  ]
+}

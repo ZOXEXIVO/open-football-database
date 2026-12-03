@@ -7,7 +7,9 @@
   "club_id": 130527,
   "attrs": {
     "player": {
-      "physical": {"str": 13}
+      "technical": {"cro": 9, "fin": 6, "hea": 7, "lon": 4, "lth": 5},
+      "mental": {"vis": 6, "dec": 8, "fla": 6, "tea": 10},
+      "physical": {"acc": 8, "str": 13, "pac": 11, "jum": 13, "agi": 8}
     }
   },
   "positions": [
@@ -33,7 +35,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 130527, "p": 10 }
+    { "s": 2025, "c": 130527, "p": 10 },
+    { "s": 2026, "c": 130527, "p": 14 }
   ],
   "ids": {
     "transfermarkt.com": "1430812"

@@ -1,0 +1,50 @@
+{
+  "id": 43163263,
+  "first_name": "Pablo",
+  "last_name": "Sanchez",
+  "birth_date": "1995-10-20",
+  "country_id": 796,
+  "club_id": 1243,
+  "attrs": {
+    "person": {"ada": 6, "amb": 11, "loy": 15, "pre": 9, "pro": 11, "spo": 11, "tem": 7, "con": 8},
+    "player": {
+      "technical": {"hea": 4, "pas": 8, "fir": 8, "tec": 5},
+      "mental": {"otb": 5, "vis": 8, "ant": 7, "dec": 9, "pos": 11, "fla": 4, "tea": 9, "wor": 9, "ldr": 5, "bra": 11, "agg": 3, "det": 11, "cmp": 6, "cnt": 9},
+      "physical": {"acc": 10, "str": 9, "sta": 13, "pac": 9, "jum": 10, "bal": 8, "agi": 11, "nat": 9},
+      "goalkeeping": {"han": 10, "aer": 9, "cmd": 8, "com": 9, "kic": 11, "thr": 9, "one": 11, "ref": 11, "ecc": 5, "rus": 5, "pun": 6},
+      "hidden": {"dir": 4, "cns": 5, "imp": 7, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": 75,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2011, "c": 7983711, "p": 0 },
+    { "s": 2013, "c": 7983711, "p": 33 },
+    { "s": 2014, "c": 7983711, "p": 8 },
+    { "s": 2015, "c": 7983711, "p": 12 },
+    { "s": 2016, "c": 7983711, "p": 8 },
+    { "s": 2017, "c": 7983711, "p": 18 },
+    { "s": 2018, "c": 7983711, "p": 2 },
+    { "s": 2019, "c": 701091, "p": 22 },
+    { "s": 2020, "c": 1242, "p": 2 },
+    { "s": 2021, "c": 1242, "p": 2 },
+    { "s": 2022, "c": 1242, "p": 4 },
+    { "s": 2024, "c": 1243, "p": 14 },
+    { "s": 2025, "c": 138209, "p": 2 }
+  ]
+}

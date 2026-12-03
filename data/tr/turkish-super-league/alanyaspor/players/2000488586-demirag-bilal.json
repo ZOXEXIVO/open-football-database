@@ -1,0 +1,40 @@
+{
+  "id": 2000488586,
+  "first_name": "Bilal",
+  "last_name": "Demirağ",
+  "birth_date": "2009-04-27",
+  "country_id": 799,
+  "club_id": 458718,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 4, "hea": 10, "lon": 5, "mar": 10, "pas": 9, "tck": 11, "fir": 9, "tec": 8, "cor": 5, "lth": 7, "fre": 4},
+      "mental": {"otb": 7, "vis": 8, "ant": 10, "dec": 7, "pos": 10, "fla": 7, "tea": 11, "wor": 12, "ldr": 5, "bra": 14, "agg": 12, "cmp": 9, "cnt": 13},
+      "physical": {"acc": 11, "str": 9, "sta": 9, "pac": 10, "jum": 10, "bal": 12, "agi": 12},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 8478376, "p": 12 }
+  ]
+}

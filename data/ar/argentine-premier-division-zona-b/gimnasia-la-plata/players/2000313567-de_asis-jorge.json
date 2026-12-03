@@ -6,9 +6,12 @@
   "country_id": 1649,
   "club_id": 87,
   "attrs": {
+    "person": {"ada": 15, "amb": 14, "loy": 11, "pre": 12, "pro": 13, "spo": 9, "tem": 12, "con": 8},
     "player": {
-      "technical": {"fin": 12, "fir": 12, "tec": 12},
-      "physical": {"acc": 11, "pac": 11, "bal": 13}
+      "technical": {"cro": 10, "dri": 11, "fin": 12, "hea": 11, "lon": 9, "mar": 6, "pas": 10, "pen": 9, "tck": 6, "fir": 12, "tec": 10, "cor": 4, "lth": 4, "fre": 4},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 10, "pos": 7, "fla": 10, "tea": 11, "wor": 13, "ldr": 9, "bra": 12, "agg": 14, "det": 15, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 14, "sta": 11, "pac": 13, "jum": 15, "bal": 13, "agi": 10, "nat": 14},
+      "hidden": {"dir": 12, "cns": 13, "inj": 7, "ver": 14}
     }
   },
   "positions": [
@@ -31,7 +34,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 87, "p": 3 }
+    { "s": 2025, "c": 87, "p": 3 },
+    { "s": 2026, "c": 87, "p": 2 }
   ],
   "ids": {
     "transfermarkt.com": "1305372"

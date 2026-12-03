@@ -1,0 +1,52 @@
+{
+  "id": 2000446850,
+  "first_name": "Ezequiel",
+  "last_name": "Silva",
+  "birth_date": "2005-03-28",
+  "country_id": 1657,
+  "club_id": 5512789,
+  "attrs": {
+    "player": {
+      "technical": {"fir": 10, "tec": 10},
+      "mental": {"fla": 10},
+      "physical": {"str": 7, "pac": 13, "jum": 12},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 1926, "p": 0 },
+    { "s": 2022, "c": 1926, "p": 0 },
+    { "s": 2023, "c": 1926, "p": 0 },
+    { "s": 2024, "c": 5512793, "p": 0 },
+    { "s": 2025, "c": 5512789, "p": 1 }
+  ]
+}

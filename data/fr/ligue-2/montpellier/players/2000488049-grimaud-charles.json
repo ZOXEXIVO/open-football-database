@@ -5,6 +5,11 @@
   "birth_date": "2009-01-04",
   "country_id": 769,
   "club_id": 859,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 20}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -12,5 +17,9 @@
     }
   ],
   "current_ability": 70,
-  "potential_ability": -65
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 859, "p": 0 },
+    { "s": 2025, "c": 48038843, "p": 1 }
+  ]
 }

@@ -10,7 +10,7 @@
     "player": {
       "mental": {"pos": 10, "ldr": 10},
       "physical": {"str": 11, "jum": 12, "bal": 9},
-      "goalkeeping": {"han": 12, "aer": 11, "cmd": 11, "com": 9, "kic": 10, "thr": 9, "one": 11, "ref": 11, "ecc": 11, "rus": 11, "pun": 8}
+      "goalkeeping": {"han": 12, "aer": 11, "cmd": 11, "com": 10, "kic": 10, "thr": 9, "one": 11, "ref": 12, "ecc": 11, "rus": 11, "pun": 8}
     }
   },
   "positions": [
@@ -32,6 +32,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2015, "c": 20032876, "p": 1 },
     { "s": 2016, "c": 20032876, "p": 26 },

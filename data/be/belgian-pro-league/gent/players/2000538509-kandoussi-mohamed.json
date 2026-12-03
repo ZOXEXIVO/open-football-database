@@ -1,0 +1,32 @@
+{
+  "id": 2000538509,
+  "first_name": "Mohamed",
+  "last_name": "Kandoussi",
+  "birth_date": "2010-03-19",
+  "country_id": 757,
+  "club_id": 168,
+  "attrs": {
+    "person": {"loy": 11},
+    "player": {
+      "technical": {"tec": 12},
+      "physical": {"str": 11, "sta": 11, "jum": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

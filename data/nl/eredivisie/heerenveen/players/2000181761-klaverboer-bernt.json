@@ -6,9 +6,11 @@
   "country_id": 784,
   "club_id": 1036,
   "attrs": {
+    "person": {"loy": 14, "pre": 14, "pro": 15, "spo": 13},
     "player": {
       "technical": {"hea": 2, "fir": 5},
-      "physical": {"jum": 13, "agi": 12},
+      "mental": {"pos": 13, "ldr": 10, "agg": 7, "det": 15, "cmp": 12},
+      "physical": {"sta": 12, "jum": 15, "agi": 12},
       "goalkeeping": {"han": 11, "aer": 14, "kic": 14, "one": 12, "ref": 13, "ecc": 12}
     }
   },

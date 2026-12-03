@@ -1,0 +1,49 @@
+{
+  "id": 45106013,
+  "first_name": "Issei",
+  "last_name": "Takahashi",
+  "birth_date": "1998-04-20",
+  "country_id": 116,
+  "club_id": 106844,
+  "attrs": {
+    "person": {"amb": 13, "pro": 13, "con": 6},
+    "player": {
+      "technical": {"cro": 13, "dri": 11, "fin": 8, "hea": 8, "lon": 9, "mar": 10, "pas": 12, "pen": 8, "tck": 10, "fir": 12, "tec": 12, "cor": 9, "lth": 12, "fre": 8},
+      "mental": {"otb": 10, "vis": 11, "ant": 11, "dec": 11, "pos": 11, "fla": 12, "tea": 13, "wor": 16, "ldr": 10, "bra": 12, "agg": 12, "det": 15, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 13, "str": 10, "sta": 14, "pac": 13, "jum": 10, "bal": 12, "agi": 13, "nat": 15},
+      "hidden": {"dir": 8, "cns": 12, "imp": 10, "inj": 8, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 119,
+  "contract": {
+    "salary": 139360,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 1187, "p": 23, "g": 2 },
+    { "s": 2018, "c": 775166, "p": 10 },
+    { "s": 2019, "c": 107301, "p": 0 },
+    { "s": 2020, "c": 1187, "p": 21, "g": 3 },
+    { "s": 2021, "c": 1187, "p": 34, "g": 3 },
+    { "s": 2022, "c": 1187, "p": 8, "g": 1 },
+    { "s": 2024, "c": 1187, "p": 37, "g": 1 },
+    { "s": 2025, "c": 1187, "p": 37, "g": 2 }
+  ]
+}

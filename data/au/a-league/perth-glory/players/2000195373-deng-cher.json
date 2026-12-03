@@ -1,0 +1,39 @@
+{
+  "id": 2000195373,
+  "first_name": "Cher",
+  "last_name": "Deng",
+  "birth_date": "2005-06-30",
+  "country_id": 1435,
+  "club_id": 123001,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "hea": 11, "tck": 9, "fir": 7, "tec": 7},
+      "mental": {"otb": 8, "ant": 10, "dec": 9, "pos": 9, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 13, "str": 12, "pac": 12, "jum": 13, "bal": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "current_ability": 87,
+  "potential_ability": 123,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 15071774, "p": 1 },
+    { "s": 2023, "c": 15071774, "p": 21, "g": 1 },
+    { "s": 2024, "c": 7800516, "p": 10 },
+    { "s": 2024, "c": 15043625, "p": 24, "g": 1 },
+    { "s": 2026, "c": 15006665, "p": 21, "g": 1 }
+  ]
+}

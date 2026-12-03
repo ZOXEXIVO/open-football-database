@@ -1,0 +1,50 @@
+{
+  "id": 96148490,
+  "first_name": "Marcin",
+  "last_name": "Kozina",
+  "birth_date": "2001-04-29",
+  "country_id": 787,
+  "club_id": 54003060,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 9, "lon": 9, "mar": 7, "pas": 11, "pen": 8, "tck": 7, "fir": 9, "tec": 11, "cor": 6, "lth": 7, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 9, "dec": 10, "pos": 9, "fla": 11, "tea": 12, "wor": 8, "ldr": 7, "bra": 8, "agg": 10, "cmp": 9, "cnt": 12},
+      "physical": {"acc": 13, "str": 11, "sta": 9, "pac": 13, "jum": 10, "bal": 11, "agi": 11, "nat": 8},
+      "hidden": {"dir": 11, "cns": 11, "inj": 3, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 95,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 96079808, "p": 2 },
+    { "s": 2018, "c": 96079808, "p": 29, "g": 7 },
+    { "s": 2019, "c": 96079808, "p": 16 },
+    { "s": 2020, "c": 96161394, "p": 35, "g": 3 },
+    { "s": 2021, "c": 54003060, "p": 31 },
+    { "s": 2021, "c": 2000008357, "p": 3, "g": 3 },
+    { "s": 2022, "c": 54003060, "p": 22, "g": 2 },
+    { "s": 2023, "c": 96012108, "p": 31, "g": 1 },
+    { "s": 2024, "c": 96012108, "p": 25, "g": 4 },
+    { "s": 2024, "c": 2000239572, "p": 3, "g": 3 },
+    { "s": 2025, "c": 96012108, "p": 27, "g": 8 }
+  ]
+}

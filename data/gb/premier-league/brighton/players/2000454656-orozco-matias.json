@@ -7,8 +7,8 @@
   "club_id": 618,
   "attrs": {
     "player": {
-      "technical": {"cro": 11, "pas": 13, "fir": 12},
-      "physical": {"jum": 8}
+      "technical": {"cro": 11, "dri": 14, "pas": 13, "fir": 12},
+      "physical": {"acc": 14, "str": 10, "pac": 14, "jum": 9, "agi": 12}
     }
   },
   "positions": [
@@ -35,7 +35,9 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 3, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 421, "p": 0 },
-    { "s": 2025, "c": 421, "p": 11 }
+    { "s": 2025, "c": 421, "p": 11 },
+    { "s": 2026, "c": 421, "p": 14, "g": 1 },
+    { "s": 2026, "c": 618, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1420635"

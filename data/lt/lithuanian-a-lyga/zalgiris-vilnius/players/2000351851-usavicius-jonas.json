@@ -1,0 +1,38 @@
+{
+  "id": 2000351851,
+  "first_name": "Jonas",
+  "last_name": "Usavičius",
+  "birth_date": "2006-01-23",
+  "country_id": 779,
+  "club_id": 1218,
+  "attrs": {
+    "person": {"ada": 10, "amb": 15, "loy": 10, "pre": 11, "pro": 12, "spo": 11, "tem": 10, "con": 5},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 10, "hea": 9, "lon": 8, "mar": 3, "pas": 8, "pen": 9, "tck": 3, "fir": 8, "tec": 10, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 8, "vis": 8, "ant": 8, "dec": 7, "pos": 3, "fla": 10, "tea": 10, "wor": 11, "ldr": 8, "bra": 10, "agg": 9, "det": 10, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 11, "str": 9, "sta": 8, "pac": 13, "jum": 12, "bal": 11, "agi": 10, "nat": 12},
+      "hidden": {"dir": 6, "cns": 8, "imp": 8, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 65,
+  "potential_ability": -45,
+  "international": {"apps": 0, "goals": 0, "u21_apps": 3, "u21_goals": 1},
+  "history": [
+    { "s": 2021, "c": 47094384, "p": 12 },
+    { "s": 2022, "c": 47094384, "p": 9, "g": 1 },
+    { "s": 2023, "c": 47094384, "p": 22, "g": 5 },
+    { "s": 2024, "c": 47094382, "p": 21, "g": 10 },
+    { "s": 2025, "c": 47094382, "p": 28, "g": 1 },
+    { "s": 2026, "c": 47094382, "p": 0 }
+  ]
+}

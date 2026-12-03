@@ -9,9 +9,9 @@
     "player": {
       "technical": {"pas": 8, "fir": 7},
       "mental": {"vis": 8, "ant": 8, "dec": 7, "pos": 7, "bra": 9, "cmp": 8, "cnt": 9},
-      "physical": {"acc": 8, "str": 9, "pac": 8, "jum": 13, "bal": 10, "agi": 9},
+      "physical": {"acc": 8, "str": 11, "pac": 8, "jum": 14, "bal": 10, "agi": 9},
       "goalkeeping": {"han": 9, "aer": 11, "cmd": 9, "com": 9, "kic": 11, "thr": 11, "one": 9, "ref": 8, "ecc": 3, "rus": 8},
-      "hidden": {"cns": 12}
+      "hidden": {"cns": 13}
     }
   },
   "positions": [
@@ -35,6 +35,7 @@
   "history": [
     { "s": 2024, "c": 2000175579, "p": 7 },
     { "s": 2025, "c": 58151454, "p": 4 },
-    { "s": 2025, "c": 2000175579, "p": 4 }
+    { "s": 2025, "c": 2000175579, "p": 4 },
+    { "s": 2026, "c": 2000099796, "p": 5 }
   ]
 }

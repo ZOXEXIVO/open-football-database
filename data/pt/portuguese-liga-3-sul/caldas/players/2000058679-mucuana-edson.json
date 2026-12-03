@@ -1,0 +1,61 @@
+{
+  "id": 2000058679,
+  "first_name": "Edson",
+  "last_name": "Mucuana",
+  "birth_date": "2003-12-12",
+  "country_id": 35,
+  "club_id": 2420,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 12, "pre": 12, "pro": 14, "spo": 13, "tem": 5, "con": 4},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 9, "hea": 6, "lon": 10, "mar": 7, "pas": 10, "pen": 6, "tck": 9, "fir": 11, "tec": 12, "cor": 6, "lth": 5, "fre": 5},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 9, "pos": 6, "fla": 12, "tea": 7, "wor": 11, "ldr": 5, "bra": 6, "agg": 5, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 13, "jum": 5, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 7, "imp": 10, "inj": 4, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 3, "u21_goals": 0},
+  "history": [
+    { "s": 2019, "c": 1474, "p": 0 },
+    { "s": 2019, "c": 2422, "p": 0 },
+    { "s": 2020, "c": 2480, "p": 0 },
+    { "s": 2020, "c": 2484, "p": 0 },
+    { "s": 2021, "c": 2480, "p": 0 },
+    { "s": 2022, "c": 2480, "p": 3 },
+    { "s": 2023, "c": 2463, "p": 10, "g": 1 },
+    { "s": 2023, "c": 2000263090, "p": 0 },
+    { "s": 2024, "c": 2466, "p": 19, "g": 3 },
+    { "s": 2024, "c": 2000263090, "p": 0 },
+    { "s": 2025, "c": 2444, "p": 12, "g": 2 },
+    { "s": 2025, "c": 2000263090, "p": 1 }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 95073318,
+  "first_name": "David",
+  "last_name": "Nzanza",
+  "birth_date": "2003-09-28",
+  "country_id": 6,
+  "club_id": 1690,
+  "attrs": {
+    "person": {"ada": 13, "amb": 15, "loy": 5, "pre": 12, "pro": 10, "spo": 9, "tem": 10, "con": 12},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 13, "hea": 11, "lon": 7, "mar": 6, "pas": 8, "pen": 11, "tck": 8, "fir": 9, "tec": 9, "cor": 6, "lth": 8, "fre": 5},
+      "mental": {"otb": 14, "vis": 9, "ant": 15, "dec": 7, "pos": 6, "fla": 13, "tea": 10, "wor": 14, "ldr": 8, "bra": 15, "agg": 16, "det": 14, "cmp": 8, "cnt": 14},
+      "physical": {"acc": 14, "str": 12, "sta": 12, "pac": 14, "jum": 10, "bal": 13, "agi": 12, "nat": 15},
+      "hidden": {"dir": 12, "cns": 12, "imp": 13, "inj": 4, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 116,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 5380038, "p": 6, "g": 1 },
+    { "s": 2019, "c": 5380038, "p": 1 },
+    { "s": 2020, "c": 5380038, "p": 3 },
+    { "s": 2021, "c": 55000307, "p": 7, "g": 1 },
+    { "s": 2022, "c": 1488, "p": 0 },
+    { "s": 2023, "c": 136289, "p": 17, "g": 2 },
+    { "s": 2024, "c": 136178, "p": 4 },
+    { "s": 2025, "c": 1482, "p": 32, "g": 14 }
+  ]
+}

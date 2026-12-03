@@ -1,0 +1,34 @@
+{
+  "id": 2000583295,
+  "first_name": "Sam",
+  "last_name": "Male",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 675,
+  "attrs": {
+    "person": {"amb": 10, "loy": 10, "pre": 10, "pro": 12, "spo": 8, "tem": 8, "con": 5},
+    "player": {
+      "technical": {"dri": 8, "fin": 11, "hea": 9, "fir": 7},
+      "mental": {"otb": 8, "pos": 3, "tea": 11, "wor": 14, "bra": 13, "agg": 14, "det": 12, "cmp": 8},
+      "physical": {"acc": 10, "str": 9, "sta": 13, "pac": 12, "jum": 9, "bal": 10, "agi": 10, "nat": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 52,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 19409591,
+  "first_name": "Albert",
+  "last_name": "",
+  "birth_date": "1996-09-02",
+  "country_id": 1651,
+  "club_id": 19363420,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 8, "hea": 12, "lon": 11, "mar": 10, "tck": 10},
+      "mental": {"ant": 11, "dec": 11, "pos": 10, "tea": 11, "wor": 10, "bra": 11, "agg": 10},
+      "physical": {"acc": 11, "str": 11, "pac": 11, "jum": 12, "bal": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2020, "c": 19040477, "p": 15, "g": 1 },
+    { "s": 2024, "c": 311107, "p": 16, "g": 1 },
+    { "s": 2025, "c": 104979, "p": 18 },
+    { "s": 2026, "c": 19363420, "p": 6 }
+  ]
+}

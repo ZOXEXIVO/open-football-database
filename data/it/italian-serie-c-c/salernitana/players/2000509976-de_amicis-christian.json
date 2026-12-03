@@ -5,6 +5,14 @@
   "birth_date": "2008-04-05",
   "country_id": 776,
   "club_id": 1166,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 6, "hea": 8, "lon": 7, "mar": 9, "pas": 9, "pen": 3, "tck": 8, "fir": 8, "tec": 8, "cor": 3, "lth": 5, "fre": 3},
+      "mental": {"otb": 11, "vis": 6, "ant": 6, "dec": 7, "pos": 12, "fla": 4, "tea": 11, "wor": 7, "ldr": 5, "bra": 8, "agg": 8, "det": 8, "cmp": 5, "cnt": 12},
+      "physical": {"acc": 11, "str": 9, "sta": 12, "pac": 12, "jum": 8, "bal": 11, "agi": 10, "nat": 14},
+      "hidden": {"cns": 12, "inj": 5, "ver": 12}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -22,6 +30,10 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "history": [
+    { "s": 2024, "c": 1166, "p": 0 },
+    { "s": 2025, "c": 1166, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "1213053"
   }

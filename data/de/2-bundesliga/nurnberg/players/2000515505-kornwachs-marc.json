@@ -1,0 +1,43 @@
+{
+  "id": 2000515505,
+  "first_name": "Marc",
+  "last_name": "Kornwachs",
+  "birth_date": "2009-02-21",
+  "country_id": 771,
+  "club_id": 899,
+  "attrs": {
+    "person": {"amb": 12, "loy": 15, "pro": 12, "spo": 14, "tem": 16, "con": 3},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 6, "hea": 4, "lon": 8, "mar": 8, "pas": 14, "pen": 8, "tck": 9, "fir": 14, "tec": 15, "cor": 10, "lth": 4, "fre": 10},
+      "mental": {"otb": 8, "vis": 13, "ant": 9, "dec": 10, "pos": 8, "fla": 12, "tea": 11, "wor": 12, "ldr": 8, "bra": 10, "agg": 7, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 6, "sta": 14, "pac": 10, "jum": 6, "bal": 10, "agi": 13},
+      "hidden": {"dir": 3, "imp": 10, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 68484,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

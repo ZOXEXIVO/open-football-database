@@ -7,6 +7,9 @@
   "club_id": 875,
   "attrs": {
     "player": {
+      "technical": {"cor": 13, "fre": 12},
+      "mental": {"fla": 12},
+      "physical": {"acc": 14, "pac": 12, "agi": 14},
       "hidden": {"ver": 12}
     }
   },
@@ -30,5 +33,8 @@
   "contract": {    "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 875, "p": 0 }
+  ]
 }

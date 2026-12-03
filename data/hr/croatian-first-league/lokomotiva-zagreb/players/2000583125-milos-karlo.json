@@ -1,0 +1,39 @@
+{
+  "id": 2000583125,
+  "first_name": "Karlo",
+  "last_name": "Miloš",
+  "birth_date": "2009-10-26",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 9, "tec": 10},
+      "mental": {"fla": 11},
+      "physical": {"acc": 10, "str": 8, "pac": 10, "jum": 9, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 24024682, "p": 0 },
+    { "s": 2025, "c": 430, "p": 0 }
+  ]
+}

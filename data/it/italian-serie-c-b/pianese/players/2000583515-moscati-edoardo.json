@@ -1,0 +1,39 @@
+{
+  "id": 2000583515,
+  "first_name": "Edoardo",
+  "last_name": "Moscati",
+  "birth_date": "2009-10-29",
+  "country_id": 776,
+  "club_id": 43076616,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 11},
+      "mental": {"vis": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 42,
+  "potential_ability": -4,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 43157239, "p": 0 },
+    { "s": 2025, "c": 43076616, "p": 0 }
+  ]
+}

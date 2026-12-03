@@ -1,0 +1,49 @@
+{
+  "id": 84156653,
+  "first_name": "Matteo",
+  "last_name": "Regillo",
+  "birth_date": "2002-04-24",
+  "country_id": 798,
+  "club_id": 137912,
+  "attrs": {
+    "person": {"ada": 10, "amb": 13, "loy": 7, "pre": 12, "pro": 14, "spo": 12, "tem": 13, "con": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "hea": 5, "mar": 9, "pas": 10, "tck": 8, "fir": 9, "tec": 9},
+      "mental": {"otb": 8, "vis": 9, "ant": 10, "dec": 8, "pos": 9, "fla": 9, "tea": 8, "wor": 8, "ldr": 6, "bra": 10, "agg": 8, "det": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 11, "str": 9, "sta": 10, "pac": 10, "jum": 6, "bal": 10, "agi": 10, "nat": 9},
+      "hidden": {"dir": 5, "cns": 9, "inj": 7, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 90,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 108,
+  "history": [
+    { "s": 2019, "c": 1858, "p": 1 },
+    { "s": 2019, "c": 98008376, "p": 1 },
+    { "s": 2020, "c": 98008376, "p": 10, "g": 12 },
+    { "s": 2021, "c": 106371, "p": 18 },
+    { "s": 2022, "c": 98000411, "p": 12 },
+    { "s": 2022, "c": 98008376, "p": 0 },
+    { "s": 2023, "c": 137906, "p": 27, "g": 15 },
+    { "s": 2024, "c": 5723700, "p": 0 },
+    { "s": 2024, "c": 98010104, "p": 15, "g": 5 },
+    { "s": 2025, "c": 98010104, "p": 33, "g": 25 }
+  ]
+}

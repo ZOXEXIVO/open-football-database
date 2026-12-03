@@ -4,6 +4,14 @@
   "last_name": "Bareiro",
   "birth_date": "1993-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 8, "hea": 10, "lon": 8, "mar": 9, "pas": 7, "pen": 10, "tck": 8, "fir": 7, "tec": 10, "cor": 9, "lth": 8, "fre": 6},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 9, "pos": 8, "fla": 8, "tea": 9, "wor": 11, "ldr": 6, "bra": 6, "agg": 6, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 11, "jum": 8, "bal": 10, "agi": 10, "nat": 6},
+      "hidden": {"dir": 4, "cns": 8, "imp": 5, "inj": 6, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -20,6 +28,17 @@
   },
   "current_ability": 90,
   "potential_ability": 98,
+  "history": [
+    { "s": 2014, "c": 14031210, "p": 1 },
+    { "s": 2015, "c": 14031210, "p": 14, "g": 1 },
+    { "s": 2016, "c": 14031210, "p": 39, "g": 6 },
+    { "s": 2017, "c": 14022190, "p": 21, "g": 1 },
+    { "s": 2018, "c": 955211, "p": 0 },
+    { "s": 2018, "c": 14006367, "p": 11, "g": 3 },
+    { "s": 2019, "c": 14022187, "p": 9 },
+    { "s": 2019, "c": 14158130, "p": 1 },
+    { "s": 2025, "c": 2000547318, "p": 7, "g": 1 }
+  ],
   "ids": {
     "transfermarkt.com": "635272"
   }

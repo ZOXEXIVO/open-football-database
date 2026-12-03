@@ -5,6 +5,15 @@
   "birth_date": "2008-11-17",
   "country_id": 379,
   "club_id": 1259,
+  "attrs": {
+    "person": {"loy": 12},
+    "player": {
+      "mental": {"agg": 5},
+      "physical": {"str": 13, "jum": 10},
+      "goalkeeping": {"aer": 10},
+      "hidden": {"dir": 4, "ver": 3}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -22,7 +31,8 @@
     "started": "2025-07-01"
   },
   "history": [
-    { "s": 2024, "c": 1259, "p": 0 }
+    { "s": 2024, "c": 1259, "p": 0 },
+    { "s": 2025, "c": 1259, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1155726"

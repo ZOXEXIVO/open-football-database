@@ -1,0 +1,31 @@
+{
+  "id": 2000539840,
+  "first_name": "Danila",
+  "last_name": "Radkevich",
+  "birth_date": "2007-02-09",
+  "country_id": 758,
+  "club_id": 303,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 70,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 4628,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 7481171, "p": 0 },
+    { "s": 2025, "c": 7481171, "p": 10 }
+  ]
+}

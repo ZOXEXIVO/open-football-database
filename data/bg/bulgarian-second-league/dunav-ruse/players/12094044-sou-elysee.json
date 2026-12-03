@@ -5,6 +5,14 @@
   "birth_date": "1999-10-21",
   "country_id": 9,
   "club_id": 22040114,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 9, "fin": 6, "hea": 10, "lon": 7, "pas": 9, "fir": 10, "tec": 9},
+      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 9, "pos": 10, "tea": 13, "wor": 14, "bra": 13, "agg": 13, "det": 13, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 13, "sta": 13, "pac": 13, "jum": 12, "bal": 11, "agi": 12, "nat": 14},
+      "hidden": {"cns": 11, "inj": 8}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -37,6 +45,7 @@
   },
   "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
-    { "s": 2024, "c": 22040114, "p": 28 }
+    { "s": 2024, "c": 22040114, "p": 28 },
+    { "s": 2025, "c": 22040114, "p": 25, "g": 1 }
   ]
 }

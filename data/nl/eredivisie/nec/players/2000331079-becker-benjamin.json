@@ -1,0 +1,30 @@
+{
+  "id": 2000331079,
+  "first_name": "Benjamin",
+  "last_name": "Becker",
+  "birth_date": "2007-01-20",
+  "country_id": 1435,
+  "club_id": 1025,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 12},
+      "goalkeeping": {"aer": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 75,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 908, "p": 0 }
+  ]
+}

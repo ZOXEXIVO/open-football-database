@@ -1,0 +1,39 @@
+{
+  "id": 2000222088,
+  "first_name": "Asadbek",
+  "last_name": "Karimov",
+  "birth_date": "2003-05-10",
+  "country_id": 144,
+  "club_id": 485459,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 13, "fin": 10, "hea": 5, "mar": 4, "pas": 9, "tck": 3, "fir": 10, "tec": 10, "cor": 8},
+      "mental": {"otb": 12, "vis": 9, "ant": 12, "dec": 8, "pos": 4, "fla": 14, "tea": 13, "wor": 8, "ldr": 6, "bra": 8, "agg": 14, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 14, "str": 6, "sta": 10, "pac": 14, "jum": 6, "bal": 8, "agi": 13},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 90,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2022, "c": 59016347, "p": 0 },
+    { "s": 2023, "c": 484436, "p": 21, "g": 3 },
+    { "s": 2024, "c": 484436, "p": 21, "g": 1 },
+    { "s": 2025, "c": 484436, "p": 17, "g": 1 },
+    { "s": 2026, "c": 484436, "p": 5 }
+  ]
+}

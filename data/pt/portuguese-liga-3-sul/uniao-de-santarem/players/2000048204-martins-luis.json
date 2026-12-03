@@ -1,0 +1,46 @@
+{
+  "id": 2000048204,
+  "first_name": "Luís",
+  "last_name": "Martins",
+  "birth_date": "2004-04-26",
+  "country_id": 788,
+  "club_id": 2471,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 6, "hea": 8, "mar": 8, "pas": 8, "tck": 10, "fir": 10, "tec": 8, "lth": 9},
+      "physical": {"acc": 12, "str": 10, "sta": 13, "pac": 12, "jum": 8, "bal": 12, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 108,
+  "contract": {
+    "salary": 17836,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 1478, "p": 0 },
+    { "s": 2019, "c": 55009766, "p": 0 },
+    { "s": 2020, "c": 1478, "p": 0 },
+    { "s": 2021, "c": 1488, "p": 0 },
+    { "s": 2022, "c": 1481, "p": 0 },
+    { "s": 2023, "c": 1481, "p": 0 },
+    { "s": 2024, "c": 1481, "p": 0 },
+    { "s": 2025, "c": 7446373, "p": 23 }
+  ]
+}

@@ -5,6 +5,15 @@
   "birth_date": "2008-03-02",
   "country_id": 776,
   "club_id": 1135,
+  "attrs": {
+    "person": {"pre": 9},
+    "player": {
+      "technical": {"cro": 11, "dri": 8, "hea": 9, "lon": 9, "mar": 9, "pas": 10, "tck": 11, "fir": 10},
+      "mental": {"otb": 11, "vis": 9, "ant": 10, "dec": 9, "pos": 10, "fla": 9, "tea": 10, "wor": 12, "ldr": 8, "bra": 10, "agg": 10, "det": 11, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 12, "pac": 12, "jum": 9, "agi": 11, "nat": 11},
+      "hidden": {"cns": 8}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -27,6 +36,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1135, "p": 0 }
+    { "s": 2024, "c": 1135, "p": 0 },
+    { "s": 2025, "c": 1135, "p": 0 }
   ]
 }

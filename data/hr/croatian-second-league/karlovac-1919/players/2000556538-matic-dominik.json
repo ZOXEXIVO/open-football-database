@@ -1,0 +1,31 @@
+{
+  "id": 2000556538,
+  "first_name": "Dominik",
+  "last_name": "Matić",
+  "birth_date": "2009-02-28",
+  "country_id": 761,
+  "club_id": 129858,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 10},
+      "mental": {"ant": 10},
+      "physical": {"str": 7, "jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 24043124, "p": 11, "g": 6 },
+    { "s": 2025, "c": 24043124, "p": 26, "g": 4 }
+  ]
+}

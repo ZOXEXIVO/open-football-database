@@ -1,0 +1,47 @@
+{
+  "id": 2000134128,
+  "first_name": "Ibon",
+  "last_name": "Badiola",
+  "birth_date": "2004-10-01",
+  "country_id": 796,
+  "club_id": 102029,
+  "attrs": {
+    "person": {"ada": 14, "amb": 16, "loy": 12, "pre": 13, "pro": 14, "spo": 15, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 10, "hea": 9, "lon": 10, "mar": 10, "pas": 11, "pen": 11, "tck": 10, "fir": 12, "tec": 12, "cor": 8, "lth": 7, "fre": 10},
+      "mental": {"otb": 11, "vis": 11, "ant": 12, "dec": 10, "pos": 5, "fla": 13, "tea": 13, "wor": 14, "ldr": 10, "bra": 14, "agg": 10, "det": 14, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 12, "jum": 10, "bal": 12, "agi": 11, "nat": 12},
+      "hidden": {"dir": 3, "cns": 12, "imp": 13, "inj": 8, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 113,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1664, "p": 0 },
+    { "s": 2020, "c": 1664, "p": 0 },
+    { "s": 2021, "c": 1664, "p": 0 },
+    { "s": 2022, "c": 102014, "p": 24, "g": 1 },
+    { "s": 2023, "c": 109009, "p": 34, "g": 2 },
+    { "s": 2024, "c": 102029, "p": 33, "g": 3 },
+    { "s": 2025, "c": 4212268, "p": 33, "g": 1 }
+  ]
+}

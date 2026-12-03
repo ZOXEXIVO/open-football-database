@@ -1,0 +1,41 @@
+{
+  "id": 2000140089,
+  "first_name": "Donavan",
+  "last_name": "Bagou",
+  "birth_date": "2004-01-13",
+  "country_id": 764,
+  "club_id": 524,
+  "attrs": {
+    "person": {"ada": 8, "amb": 15, "loy": 8, "pre": 11, "pro": 10, "spo": 10, "tem": 11, "con": 14},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 12, "hea": 7, "lon": 9, "mar": 4, "pas": 10, "pen": 11, "tck": 5, "fir": 11, "tec": 12, "cor": 4, "lth": 5, "fre": 7},
+      "mental": {"otb": 11, "vis": 10, "ant": 12, "dec": 10, "pos": 3, "fla": 10, "tea": 8, "wor": 11, "ldr": 7, "bra": 8, "agg": 11, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 13, "str": 13, "sta": 12, "pac": 13, "jum": 13, "bal": 11, "agi": 13, "nat": 12},
+      "hidden": {"dir": 11, "cns": 14, "inj": 7, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 120,
+  "history": [
+    { "s": 2018, "c": 493, "p": 0 },
+    { "s": 2019, "c": 526, "p": 0 },
+    { "s": 2020, "c": 526, "p": 0 },
+    { "s": 2021, "c": 526, "p": 0 },
+    { "s": 2022, "c": 483, "p": 0 },
+    { "s": 2022, "c": 1703351, "p": 5, "g": 3 },
+    { "s": 2023, "c": 27155310, "p": 31, "g": 13 },
+    { "s": 2024, "c": 512, "p": 15, "g": 9 },
+    { "s": 2024, "c": 520, "p": 4 },
+    { "s": 2025, "c": 512, "p": 30, "g": 19 }
+  ]
+}

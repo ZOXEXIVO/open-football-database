@@ -1,0 +1,54 @@
+{
+  "id": 2000121537,
+  "first_name": "Mohamed Wael",
+  "last_name": "Derbali",
+  "birth_date": "2003-06-18",
+  "country_id": 51,
+  "club_id": 2157,
+  "attrs": {
+    "person": {"ada": 13, "amb": 15, "pre": 10, "pro": 14, "spo": 13, "tem": 13, "con": 7},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 8, "hea": 10, "lon": 10, "mar": 8, "pas": 11, "pen": 7, "tck": 12, "fir": 12, "tec": 12, "cor": 9, "lth": 7, "fre": 7},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 12, "pos": 9, "fla": 8, "tea": 12, "wor": 13, "ldr": 10, "bra": 9, "agg": 13, "det": 10, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 13, "sta": 12, "pac": 13, "jum": 14, "bal": 13, "agi": 12, "nat": 13},
+      "hidden": {"dir": 10, "cns": 11, "imp": 12, "inj": 8, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 104,
+  "potential_ability": 130,
+  "contract": {
+    "salary": 59956,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 13, "u21_goals": 0},
+  "history": [
+    { "s": 2018, "c": 886, "p": 0 },
+    { "s": 2019, "c": 886, "p": 0 },
+    { "s": 2020, "c": 106858, "p": 0 },
+    { "s": 2021, "c": 5390018, "p": 12 },
+    { "s": 2022, "c": 5390018, "p": 20 },
+    { "s": 2023, "c": 106858, "p": 16, "g": 2 },
+    { "s": 2024, "c": 106858, "p": 11 },
+    { "s": 2025, "c": 106858, "p": 2 }
+  ]
+}

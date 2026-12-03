@@ -1,0 +1,37 @@
+{
+  "id": 2000567000,
+  "first_name": "Bruno",
+  "last_name": "Cabral",
+  "birth_date": "2010-08-16",
+  "country_id": 1649,
+  "club_id": 94,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "hea": 11, "pen": 12, "tck": 7, "fir": 10},
+      "physical": {"str": 11, "jum": 10, "bal": 12},
+      "hidden": {"ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": -85,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 94, "p": 0 },
+    { "s": 2024, "c": 94, "p": 0 },
+    { "s": 2025, "c": 94, "p": 0 }
+  ]
+}

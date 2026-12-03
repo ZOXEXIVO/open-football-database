@@ -5,6 +5,12 @@
   "birth_date": "2006-06-12",
   "country_id": 798,
   "club_id": 1015,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12},
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -27,6 +33,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 98000668, "p": 1 }
+    { "s": 2024, "c": 98000668, "p": 1 },
+    { "s": 2025, "c": 1015, "p": 0 }
   ]
 }

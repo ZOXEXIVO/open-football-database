@@ -5,6 +5,15 @@
   "birth_date": "2008-05-15",
   "country_id": 795,
   "club_id": 5777059,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "pro": 12, "spo": 11, "tem": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "lon": 10, "mar": 8, "pas": 9, "pen": 13, "fir": 12, "tec": 11, "cor": 11},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 10, "fla": 11, "tea": 12, "wor": 10, "bra": 10, "agg": 10, "det": 12, "cmp": 10},
+      "physical": {"acc": 14, "str": 8, "sta": 10, "pac": 12, "bal": 10, "agi": 10, "nat": 11},
+      "hidden": {"cns": 12, "imp": 12}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -30,6 +39,6 @@
     { "s": 2023, "c": 5777059, "p": 0 },
     { "s": 2024, "c": 1629, "p": 2 },
     { "s": 2024, "c": 5777059, "p": 0 },
-    { "s": 2025, "c": 5777059, "p": 13, "g": 3 }
+    { "s": 2025, "c": 5777059, "p": 27, "g": 4 }
   ]
 }

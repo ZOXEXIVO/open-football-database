@@ -1,0 +1,44 @@
+{
+  "id": 19172197,
+  "first_name": "Matheus",
+  "last_name": "Inácio",
+  "birth_date": "1992-04-24",
+  "country_id": 1651,
+  "club_id": 19273578,
+  "attrs": {
+    "person": {"pre": 11, "pro": 12},
+    "player": {
+      "technical": {"hea": 7, "pas": 8, "fir": 8, "tec": 8},
+      "mental": {"ant": 10, "dec": 10, "pos": 11, "bra": 13, "det": 12, "cnt": 10},
+      "physical": {"acc": 9, "str": 14, "sta": 10, "pac": 9, "jum": 16, "bal": 6, "agi": 13},
+      "goalkeeping": {"han": 13, "aer": 13, "cmd": 11, "com": 11, "one": 12, "ref": 12, "rus": 12},
+      "hidden": {"cns": 12, "imp": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 110,
+  "history": [
+    { "s": 2012, "c": 2106554, "p": 5 },
+    { "s": 2014, "c": 317, "p": 17 },
+    { "s": 2014, "c": 2106554, "p": 3 },
+    { "s": 2016, "c": 332, "p": 2 },
+    { "s": 2017, "c": 104750, "p": 1 },
+    { "s": 2018, "c": 104750, "p": 2 },
+    { "s": 2019, "c": 104750, "p": 0 },
+    { "s": 2020, "c": 104775, "p": 4 },
+    { "s": 2022, "c": 107230, "p": 5 },
+    { "s": 2022, "c": 19220160, "p": 18 },
+    { "s": 2025, "c": 19112334, "p": 7 },
+    { "s": 2026, "c": 19273578, "p": 6 }
+  ]
+}

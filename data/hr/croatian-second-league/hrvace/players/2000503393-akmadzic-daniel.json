@@ -5,6 +5,11 @@
   "birth_date": "2003-09-11",
   "country_id": 771,
   "club_id": 663045,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 11}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -20,5 +25,8 @@
     "right": 100
   },
   "current_ability": 69,
-  "potential_ability": 84
+  "potential_ability": 84,
+  "history": [
+    { "s": 2025, "c": 663045, "p": 18 }
+  ]
 }

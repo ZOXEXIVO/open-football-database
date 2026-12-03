@@ -1,0 +1,38 @@
+{
+  "id": 2000060354,
+  "first_name": "Lucas",
+  "last_name": "Martins",
+  "birth_date": "2002-05-27",
+  "country_id": 1651,
+  "club_id": 301298,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "lon": 10},
+      "physical": {"acc": 11, "pac": 11, "jum": 7},
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 74,
+  "potential_ability": 88,
+  "history": [
+    { "s": 2026, "c": 301298, "p": 6 }
+  ]
+}

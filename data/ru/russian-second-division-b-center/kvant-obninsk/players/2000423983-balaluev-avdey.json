@@ -1,0 +1,31 @@
+{
+  "id": 2000423983,
+  "first_name": "Avdey",
+  "last_name": "Balaluev",
+  "birth_date": "2007-12-03",
+  "country_id": 791,
+  "club_id": 8050413,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 3, "fin": 6, "lon": 4, "tec": 5},
+      "physical": {"acc": 10, "str": 8, "pac": 10, "jum": 9, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 33,
+  "potential_ability": -45,
+  "history": [
+    { "s": 2024, "c": 58153602, "p": 4 },
+    { "s": 2025, "c": 58153605, "p": 5, "g": 6 },
+    { "s": 2025, "c": 2000123772, "p": 1 }
+  ]
+}

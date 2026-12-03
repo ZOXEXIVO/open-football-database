@@ -1,0 +1,33 @@
+{
+  "id": 2000580410,
+  "first_name": "İbrahim Efe",
+  "last_name": "Sucuoğlu",
+  "birth_date": "2008-08-17",
+  "country_id": 799,
+  "club_id": 130342,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 7, "fin": 8, "hea": 5, "lon": 7, "mar": 5, "pas": 8, "tck": 5, "fir": 9, "tec": 8, "cor": 6, "fre": 8},
+      "mental": {"otb": 10, "dec": 11, "pos": 9, "agg": 11},
+      "physical": {"acc": 9, "str": 8, "sta": 9, "pac": 7, "jum": 7, "bal": 9, "agi": 8, "nat": 7},
+      "hidden": {"ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 50,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -7,7 +7,11 @@
   "club_id": 58011250,
   "attrs": {
     "player": {
-      "hidden": {"cns": 12}
+      "technical": {"fir": 8},
+      "mental": {"dec": 11, "pos": 10, "tea": 10, "cmp": 13},
+      "physical": {"acc": 8, "str": 16, "pac": 10, "bal": 13, "agi": 8},
+      "goalkeeping": {"han": 6, "aer": 13, "com": 9, "thr": 9, "ref": 10},
+      "hidden": {"cns": 13}
     }
   },
   "positions": [

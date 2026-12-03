@@ -4,6 +4,13 @@
   "last_name": "André",
   "birth_date": "2002-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 10, "mar": 5, "pas": 10, "tck": 5, "fir": 10, "tec": 10, "lth": 4},
+      "mental": {"otb": 11, "ant": 10, "dec": 9, "pos": 9, "fla": 10, "tea": 10, "ldr": 8, "bra": 11},
+      "physical": {"acc": 13, "pac": 12, "bal": 9, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "AMR",

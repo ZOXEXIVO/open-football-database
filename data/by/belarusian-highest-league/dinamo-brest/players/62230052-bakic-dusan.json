@@ -1,0 +1,56 @@
+{
+  "id": 62230052,
+  "first_name": "Dušan",
+  "last_name": "Bakić",
+  "birth_date": "1999-02-23",
+  "country_id": 62002127,
+  "club_id": 1300113,
+  "attrs": {
+    "person": {"ada": 14, "amb": 11, "pro": 14},
+    "player": {
+      "technical": {"cro": 7, "dri": 13, "fin": 10, "hea": 11, "lon": 10, "mar": 6, "pas": 12, "pen": 12, "tck": 7, "fir": 11, "tec": 13, "cor": 8, "lth": 6, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 9, "pos": 7, "fla": 13, "tea": 11, "wor": 11, "ldr": 10, "bra": 10, "agg": 6, "det": 13, "cmp": 13, "cnt": 11},
+      "physical": {"acc": 10, "str": 7, "sta": 8, "pac": 12, "jum": 14, "bal": 13, "agi": 10, "nat": 10},
+      "hidden": {"dir": 8, "cns": 15, "imp": 12, "inj": 8, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 93,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 48204,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 9, "goals": 0, "u21_apps": 4, "u21_goals": 0},
+  "history": [
+    { "s": 2016, "c": 1102443, "p": 0 },
+    { "s": 2017, "c": 1102443, "p": 14, "g": 1 },
+    { "s": 2018, "c": 1102443, "p": 16, "g": 1 },
+    { "s": 2019, "c": 1102443, "p": 5 },
+    { "s": 2020, "c": 485662, "p": 24, "g": 8 },
+    { "s": 2021, "c": 303, "p": 0 },
+    { "s": 2021, "c": 31000548, "p": 13, "g": 3 },
+    { "s": 2022, "c": 303, "p": 26, "g": 8 },
+    { "s": 2023, "c": 303, "p": 30, "g": 14 },
+    { "s": 2023, "c": 460, "p": 11 },
+    { "s": 2024, "c": 460, "p": 0 },
+    { "s": 2024, "c": 26030981, "p": 7, "g": 1 },
+    { "s": 2025, "c": 303, "p": 12, "g": 1 },
+    { "s": 2025, "c": 130498, "p": 9 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2000285907,
+  "first_name": "Henry",
+  "last_name": "Curtis",
+  "birth_date": "2006-05-25",
+  "country_id": 765,
+  "club_id": 151027,
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 23400,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 667, "p": 0 },
+    { "s": 2023, "c": 667, "p": 0 },
+    { "s": 2024, "c": 667, "p": 0 },
+    { "s": 2024, "c": 4002016, "p": 6 },
+    { "s": 2025, "c": 670, "p": 9 },
+    { "s": 2025, "c": 5103771, "p": 2 }
+  ]
+}

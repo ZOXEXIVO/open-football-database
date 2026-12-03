@@ -5,6 +5,15 @@
   "birth_date": "2003-04-29",
   "country_id": 1651,
   "club_id": 301212,
+  "attrs": {
+    "person": {"con": 15},
+    "player": {
+      "technical": {"cro": 11, "dri": 6, "mar": 11, "tck": 11, "fir": 8},
+      "mental": {"ant": 6, "dec": 9, "pos": 11, "bra": 11, "agg": 14, "cnt": 7},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 12, "bal": 12, "agi": 11},
+      "hidden": {"cns": 8, "ver": 14}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -31,6 +40,7 @@
   "potential_ability": 103,
   "history": [
     { "s": 2021, "c": 328, "p": 1 },
-    { "s": 2024, "c": 328, "p": 3 }
+    { "s": 2024, "c": 328, "p": 3 },
+    { "s": 2026, "c": 301212, "p": 1 }
   ]
 }

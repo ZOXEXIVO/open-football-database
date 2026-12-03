@@ -1,0 +1,37 @@
+{
+  "id": 2000519722,
+  "first_name": "Peter",
+  "last_name": "Ita",
+  "birth_date": "2006-05-08",
+  "country_id": 38,
+  "club_id": 5340759,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 10, "hea": 10, "lon": 6, "mar": 2, "pas": 7, "pen": 7, "tck": 3, "fir": 8, "tec": 11, "cor": 4, "lth": 3, "fre": 4},
+      "mental": {"otb": 10, "vis": 6, "ant": 10, "dec": 9, "pos": 3, "fla": 9, "tea": 8, "wor": 10, "ldr": 5, "bra": 10, "agg": 9, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 11, "sta": 10, "pac": 12, "jum": 10, "bal": 12, "agi": 12, "nat": 11},
+      "hidden": {"dir": 4, "cns": 9, "imp": 10, "inj": 5, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 70,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 988,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5340759, "p": 12, "g": 2 }
+  ]
+}

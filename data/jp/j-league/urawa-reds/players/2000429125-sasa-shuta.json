@@ -1,0 +1,46 @@
+{
+  "id": 2000429125,
+  "first_name": "Shuta",
+  "last_name": "Sasa",
+  "birth_date": "2006-08-31",
+  "country_id": 116,
+  "club_id": 1195,
+  "attrs": {
+    "person": {"amb": 12, "pro": 12},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 9, "hea": 9, "lon": 10, "mar": 11, "pas": 11, "pen": 9, "tck": 10, "fir": 11, "tec": 11, "cor": 7, "lth": 10, "fre": 9},
+      "mental": {"otb": 11, "vis": 11, "ant": 11, "dec": 10, "pos": 12, "fla": 10, "tea": 13, "wor": 14, "ldr": 10, "bra": 16, "agg": 13, "det": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 10, "sta": 12, "pac": 13, "jum": 11, "bal": 12, "agi": 10, "nat": 13},
+      "hidden": {"ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 78728,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 788904, "p": 28 }
+  ]
+}

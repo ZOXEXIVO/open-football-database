@@ -1,0 +1,43 @@
+{
+  "id": 2000562718,
+  "first_name": "Stefan",
+  "last_name": "Jovanović",
+  "birth_date": "2007-01-23",
+  "country_id": 802,
+  "club_id": 62031842,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "mar": 9, "tck": 10, "cor": 11},
+      "mental": {"ant": 12, "pos": 12, "tea": 12, "wor": 13},
+      "physical": {"acc": 11, "str": 10, "sta": 11, "pac": 12},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 5743586, "p": 0 },
+    { "s": 2024, "c": 5743586, "p": 20, "g": 1 },
+    { "s": 2025, "c": 62031842, "p": 5 },
+    { "s": 2026, "c": 62031842, "p": 2 }
+  ]
+}

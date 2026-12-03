@@ -1,0 +1,50 @@
+{
+  "id": 2000143764,
+  "first_name": "Ahmed",
+  "last_name": "Jimoh",
+  "birth_date": "1992-10-10",
+  "country_id": 38,
+  "club_id": 5340750,
+  "attrs": {
+    "person": {"amb": 15, "pre": 15, "pro": 15, "spo": 14},
+    "player": {
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 9, "pos": 4, "tea": 10, "wor": 9, "ldr": 11, "bra": 10, "det": 12, "cmp": 10},
+      "physical": {"str": 12, "sta": 12, "jum": 13, "nat": 12},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": 92,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 5340752, "p": 33, "g": 2 },
+    { "s": 2022, "c": 5410008, "p": 4 },
+    { "s": 2023, "c": 5340752, "p": 19, "g": 4 }
+  ]
+}

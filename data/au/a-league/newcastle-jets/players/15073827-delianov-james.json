@@ -9,9 +9,9 @@
     "player": {
       "technical": {"pas": 8, "fir": 7, "tec": 8},
       "mental": {"vis": 8, "ant": 12, "dec": 10, "pos": 13, "wor": 10, "bra": 11, "cmp": 11, "cnt": 12},
-      "physical": {"acc": 10, "str": 11, "pac": 10, "jum": 14, "bal": 11, "agi": 13},
-      "goalkeeping": {"han": 10, "aer": 13, "cmd": 8, "com": 9, "kic": 9, "thr": 9, "one": 14, "ref": 13, "ecc": 6, "rus": 10, "pun": 11},
-      "hidden": {"cns": 9}
+      "physical": {"acc": 10, "str": 12, "pac": 10, "jum": 14, "bal": 11, "agi": 13},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 10, "com": 10, "kic": 10, "thr": 9, "one": 14, "ref": 13, "ecc": 6, "rus": 10, "pun": 11},
+      "hidden": {"cns": 13}
     }
   },
   "positions": [
@@ -31,6 +31,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 0},
   "history": [
     { "s": 2013, "c": 15000434, "p": 0 },
     { "s": 2014, "c": 15055151, "p": 0 },
@@ -46,7 +47,8 @@
     { "s": 2022, "c": 8457492, "p": 0 },
     { "s": 2023, "c": 8457492, "p": 16 },
     { "s": 2024, "c": 8457492, "p": 14 },
-    { "s": 2025, "c": 688, "p": 26 }
+    { "s": 2025, "c": 688, "p": 26 },
+    { "s": 2025, "c": 426430, "p": 28 }
   ],
   "ids": {
     "transfermarkt.com": "399981"

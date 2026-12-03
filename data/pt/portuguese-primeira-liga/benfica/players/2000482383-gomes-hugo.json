@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"ada": 12, "amb": 16, "loy": 14, "pre": 12, "pro": 16, "spo": 15, "tem": 17, "con": 10},
     "player": {
-      "technical": {"cro": 6, "dri": 9, "fin": 6, "hea": 6, "lon": 8, "mar": 7, "pas": 10, "pen": 6, "tck": 8, "fir": 10, "tec": 11, "cor": 5, "lth": 7, "fre": 5},
+      "technical": {"cro": 7, "dri": 10, "fin": 7, "hea": 7, "lon": 9, "mar": 8, "pas": 11, "pen": 6, "tck": 9, "fir": 11, "tec": 12, "cor": 5, "lth": 7, "fre": 5},
       "mental": {"otb": 9, "vis": 12, "ant": 10, "dec": 9, "pos": 10, "fla": 14, "tea": 11, "wor": 11, "ldr": 6, "bra": 11, "agg": 9, "det": 15, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 12, "str": 10, "sta": 10, "pac": 12, "jum": 8, "bal": 10, "agi": 11, "nat": 16},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 12, "jum": 8, "bal": 12, "agi": 11, "nat": 16},
       "hidden": {"dir": 6, "cns": 10, "imp": 10, "inj": 6, "ver": 10}
     }
   },
@@ -34,6 +34,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1487, "p": 0 }
+    { "s": 2024, "c": 1487, "p": 0 },
+    { "s": 2025, "c": 1487, "p": 0 }
   ]
 }

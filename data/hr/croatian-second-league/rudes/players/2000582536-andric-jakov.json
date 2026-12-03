@@ -1,0 +1,40 @@
+{
+  "id": 2000582536,
+  "first_name": "Jakov",
+  "last_name": "Andrić",
+  "birth_date": "2010-04-28",
+  "country_id": 761,
+  "club_id": 658353,
+  "attrs": {
+    "person": {"pro": 11, "spo": 10},
+    "player": {
+      "technical": {"mar": 11, "pas": 10, "tck": 10, "fir": 10, "tec": 9},
+      "mental": {"ant": 11, "fla": 7, "tea": 14, "ldr": 12, "bra": 13, "agg": 9, "det": 12},
+      "physical": {"str": 11, "jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 66,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-01-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 658353, "p": 0 }
+  ]
+}

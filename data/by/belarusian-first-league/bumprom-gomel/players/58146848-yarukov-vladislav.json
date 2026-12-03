@@ -1,0 +1,44 @@
+{
+  "id": 58146848,
+  "first_name": "Vladislav",
+  "last_name": "Yarukov",
+  "birth_date": "2001-07-16",
+  "country_id": 791,
+  "club_id": 17037713,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 11, "agi": 13},
+      "goalkeeping": {"ref": 13},
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": 80,
+  "contract": {
+    "salary": 52,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 1520, "p": 0 },
+    { "s": 2018, "c": 1520, "p": 0 },
+    { "s": 2019, "c": 1520, "p": 0 },
+    { "s": 2020, "c": 479504, "p": 3 },
+    { "s": 2021, "c": 2000025263, "p": 0 },
+    { "s": 2021, "c": 2000177313, "p": 1 },
+    { "s": 2022, "c": 8084193, "p": 10 },
+    { "s": 2023, "c": 8084193, "p": 14 },
+    { "s": 2025, "c": 17037713, "p": 3 }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 2000217889,
+  "first_name": "Srđan",
+  "last_name": "Bašić",
+  "birth_date": "2005-10-19",
+  "country_id": 759,
+  "club_id": 1957,
+  "attrs": {
+    "person": {"pro": 11, "spo": 10, "tem": 10},
+    "player": {
+      "technical": {"cro": 13, "dri": 11, "fin": 11, "hea": 7, "lon": 11, "mar": 7, "pas": 11, "pen": 10, "tck": 10, "fir": 12, "tec": 11, "cor": 11, "lth": 7, "fre": 10},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 11, "pos": 7, "fla": 13, "tea": 11, "wor": 12, "ldr": 8, "bra": 11, "agg": 12, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 12, "str": 9, "sta": 12, "pac": 12, "bal": 8, "agi": 10, "nat": 11},
+      "hidden": {"dir": 10, "cns": 12, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 96,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 94502834, "p": 15 },
+    { "s": 2022, "c": 94502834, "p": 32, "g": 2 },
+    { "s": 2023, "c": 21027437, "p": 0 },
+    { "s": 2024, "c": 5787030, "p": 16, "g": 1 },
+    { "s": 2024, "c": 2000043743, "p": 16, "g": 4 },
+    { "s": 2025, "c": 5787030, "p": 28, "g": 13 }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 14226979,
+  "first_name": "Matías",
+  "last_name": "Benítez",
+  "birth_date": "2000-11-13",
+  "country_id": 1649,
+  "club_id": 102482,
+  "attrs": {
+    "person": {"amb": 7},
+    "player": {
+      "technical": {"dri": 13, "fin": 9, "hea": 6, "lon": 11, "mar": 8, "pas": 10, "tck": 5, "fir": 12, "tec": 13, "cor": 13, "fre": 13},
+      "mental": {"otb": 10, "vis": 10, "ant": 8, "dec": 9, "pos": 6, "fla": 14, "tea": 12, "wor": 9, "bra": 8, "agg": 8, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 12, "jum": 8, "bal": 12, "agi": 14},
+      "hidden": {"cns": 8, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 111,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 94, "p": 0 },
+    { "s": 2021, "c": 20046402, "p": 22, "g": 2 },
+    { "s": 2022, "c": 108546, "p": 7 },
+    { "s": 2023, "c": 130849, "p": 15 },
+    { "s": 2024, "c": 102476, "p": 15 },
+    { "s": 2024, "c": 14018428, "p": 17, "g": 1 },
+    { "s": 2025, "c": 14064711, "p": 4, "g": 2 }
+  ]
+}

@@ -8,8 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"dri": 12, "lon": 5, "mar": 11, "pas": 11, "tck": 10, "fir": 13, "tec": 13},
-      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 7, "fla": 6, "tea": 11, "wor": 6, "cmp": 5},
-      "physical": {"acc": 11, "str": 9, "sta": 7, "pac": 11, "jum": 7, "bal": 5, "agi": 12},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 7, "fla": 6, "tea": 11, "wor": 6, "agg": 8, "cmp": 5},
+      "physical": {"acc": 12, "str": 9, "sta": 11, "pac": 12, "jum": 7, "bal": 5, "agi": 13},
       "hidden": {"cns": 14, "ver": 17}
     }
   },
@@ -62,6 +62,7 @@
     { "s": 2023, "c": 58126751, "p": 23, "g": 2 },
     { "s": 2024, "c": 58066512, "p": 5 },
     { "s": 2024, "c": 2000109063, "p": 1, "g": 1 },
+    { "s": 2025, "c": 58066512, "p": 31, "g": 3 },
     { "s": 2025, "c": 2000109063, "p": 3, "g": 2 }
   ],
   "ids": {

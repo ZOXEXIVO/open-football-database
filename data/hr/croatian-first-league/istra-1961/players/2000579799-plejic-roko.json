@@ -1,0 +1,32 @@
+{
+  "id": 2000579799,
+  "first_name": "Roko",
+  "last_name": "Plejić",
+  "birth_date": "2009-06-19",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12},
+      "mental": {"cmp": 10},
+      "physical": {"str": 9, "jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 433, "p": 0 },
+    { "s": 2025, "c": 445, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 }
+  ]
+}

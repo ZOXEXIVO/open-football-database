@@ -1,0 +1,49 @@
+{
+  "id": 78089313,
+  "first_name": "Lucas",
+  "last_name": "Ribeiro",
+  "birth_date": "2000-07-10",
+  "country_id": 1657,
+  "club_id": 5512786,
+  "attrs": {
+    "person": {"ada": 13, "amb": 5},
+    "player": {
+      "technical": {"dri": 12, "mar": 7, "pas": 12, "pen": 12, "fir": 11, "tec": 12},
+      "mental": {"otb": 10, "dec": 8, "pos": 8, "fla": 13, "tea": 8, "bra": 8, "cnt": 7},
+      "physical": {"acc": 11, "str": 8, "sta": 8, "pac": 10, "jum": 7, "bal": 10, "agi": 11},
+      "hidden": {"cns": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 98,
+  "history": [
+    { "s": 2016, "c": 1917, "p": 0 },
+    { "s": 2017, "c": 1917, "p": 0 },
+    { "s": 2018, "c": 1917, "p": 0 },
+    { "s": 2018, "c": 16273047, "p": 1 },
+    { "s": 2019, "c": 16273047, "p": 2 },
+    { "s": 2020, "c": 1920, "p": 7 },
+    { "s": 2020, "c": 16273047, "p": 0 },
+    { "s": 2021, "c": 5512780, "p": 3 },
+    { "s": 2022, "c": 78014831, "p": 10 },
+    { "s": 2023, "c": 1914, "p": 2, "g": 1 }
+  ]
+}

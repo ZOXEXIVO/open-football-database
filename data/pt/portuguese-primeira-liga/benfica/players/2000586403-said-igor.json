@@ -1,0 +1,43 @@
+{
+  "id": 2000586403,
+  "first_name": "Igor",
+  "last_name": "Said",
+  "birth_date": "2009-09-16",
+  "country_id": 788,
+  "club_id": 1487,
+  "attrs": {
+    "person": {"ada": 12, "amb": 10, "loy": 12, "pre": 12, "pro": 1, "spo": 12, "tem": 12, "con": 12},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 6, "hea": 6, "lon": 7, "mar": 8, "pas": 9, "pen": 7, "tck": 7, "fir": 9, "tec": 9, "cor": 7, "lth": 8, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 9, "pos": 7, "fla": 12, "tea": 13, "wor": 12, "ldr": 6, "bra": 11, "agg": 10, "det": 11, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 9, "sta": 9, "pac": 13, "jum": 8, "bal": 12, "agi": 12, "nat": 14},
+      "hidden": {"dir": 6, "cns": 12, "imp": 8, "inj": 6, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 741496, "p": 0 },
+    { "s": 2025, "c": 741496, "p": 0 }
+  ]
+}

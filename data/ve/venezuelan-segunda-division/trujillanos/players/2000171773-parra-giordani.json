@@ -1,0 +1,47 @@
+{
+  "id": 2000171773,
+  "first_name": "Giordani",
+  "last_name": "Parra",
+  "birth_date": "2003-04-08",
+  "country_id": 1658,
+  "club_id": 5300364,
+  "attrs": {
+    "person": {"amb": 8, "pre": 9, "pro": 9, "spo": 10, "tem": 10, "con": 11},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 6, "hea": 4, "lon": 8, "mar": 5, "pas": 9, "tck": 5, "fir": 11, "tec": 12, "cor": 9, "fre": 11},
+      "mental": {"otb": 10, "vis": 12, "ant": 10, "dec": 8, "pos": 6, "fla": 16, "tea": 8, "wor": 6, "ldr": 6, "bra": 6, "agg": 8, "det": 6, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 13, "str": 5, "sta": 10, "pac": 10, "jum": 2, "bal": 13, "agi": 15},
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 101,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 5300364, "p": 0 },
+    { "s": 2019, "c": 76004125, "p": 0 },
+    { "s": 2020, "c": 76004125, "p": 0 },
+    { "s": 2021, "c": 5300226, "p": 0 },
+    { "s": 2022, "c": 5300364, "p": 14 },
+    { "s": 2024, "c": 5300364, "p": 15, "g": 2 },
+    { "s": 2025, "c": 5300364, "p": 2 }
+  ]
+}

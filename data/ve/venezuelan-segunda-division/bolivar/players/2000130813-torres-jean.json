@@ -1,0 +1,43 @@
+{
+  "id": 2000130813,
+  "first_name": "Jean",
+  "last_name": "Torres",
+  "birth_date": "2003-03-02",
+  "country_id": 1658,
+  "club_id": 2000094829,
+  "attrs": {
+    "person": {"loy": 8, "pro": 8, "con": 11},
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "lon": 10, "mar": 8, "pas": 10, "tck": 8, "fir": 10, "tec": 12, "fre": 13},
+      "mental": {"otb": 9, "vis": 12, "ant": 11, "pos": 8, "tea": 14, "wor": 12, "bra": 12, "agg": 13, "det": 9},
+      "physical": {"acc": 12, "str": 5, "pac": 11, "jum": 5, "bal": 10, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 84,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 109188, "p": 0 },
+    { "s": 2021, "c": 109188, "p": 1 },
+    { "s": 2022, "c": 109188, "p": 9 },
+    { "s": 2024, "c": 19220160, "p": 1 }
+  ]
+}

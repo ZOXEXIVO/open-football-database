@@ -5,6 +5,11 @@
   "birth_date": "2008-04-17",
   "country_id": 769,
   "club_id": 831,
+  "attrs": {
+    "player": {
+      "physical": {"pac": 13}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -14,6 +19,7 @@
   "current_ability": 60,
   "potential_ability": -55,
   "history": [
-    { "s": 2024, "c": 831, "p": 0 }
+    { "s": 2024, "c": 831, "p": 0 },
+    { "s": 2025, "c": 831, "p": 0 }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": 2000559394,
+  "first_name": "Balša",
+  "last_name": "Vukčević",
+  "birth_date": "2007-10-10",
+  "country_id": 62002127,
+  "club_id": 1638,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 11},
+      "mental": {"vis": 12},
+      "physical": {"acc": 10, "pac": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 5740813, "p": 0 },
+    { "s": 2025, "c": 5740813, "p": 10 }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 2000384001,
+  "first_name": "Dmitry",
+  "last_name": "Bitel",
+  "birth_date": "2006-05-29",
+  "country_id": 791,
+  "club_id": 477394,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "fin": 5, "lon": 4, "fre": 8},
+      "mental": {"ldr": 9, "bra": 7},
+      "physical": {"acc": 10, "str": 10, "sta": 7, "pac": 8, "bal": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 42,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000095019, "p": 10, "g": 1 },
+    { "s": 2025, "c": 58058016, "p": 4, "g": 1 },
+    { "s": 2025, "c": 2000095019, "p": 13 }
+  ]
+}

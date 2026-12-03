@@ -6,10 +6,12 @@
   "country_id": 764,
   "club_id": 502,
   "attrs": {
+    "person": {"amb": 10, "loy": 15, "con": 3},
     "player": {
-      "technical": {"dri": 11, "tec": 12},
-      "physical": {"jum": 11},
-      "hidden": {"cns": 11}
+      "technical": {"cro": 10, "dri": 11, "fin": 8, "hea": 10, "lon": 9, "mar": 4, "pas": 11, "pen": 5, "tck": 6, "fir": 11, "tec": 12, "cor": 11, "lth": 5, "fre": 4},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 9, "pos": 4, "fla": 10, "tea": 12, "wor": 10, "ldr": 3, "bra": 10, "agg": 10, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 9, "sta": 9, "pac": 13, "jum": 13, "bal": 10, "agi": 11, "nat": 11},
+      "hidden": {"dir": 7, "cns": 11, "ver": 10}
     }
   },
   "positions": [
@@ -43,7 +45,7 @@
     { "s": 2024, "c": 502, "p": 1 },
     { "s": 2024, "c": 539, "p": 22, "g": 2 },
     { "s": 2024, "c": 1702245, "p": 3, "g": 2 },
-    { "s": 2025, "c": 502, "p": 22, "g": 3 }
+    { "s": 2025, "c": 502, "p": 32, "g": 3 }
   ],
   "ids": {
     "transfermarkt.com": "663328"

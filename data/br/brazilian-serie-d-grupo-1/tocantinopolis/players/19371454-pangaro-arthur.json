@@ -5,6 +5,11 @@
   "birth_date": "2000-01-29",
   "country_id": 1651,
   "club_id": 301331,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 14}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -22,6 +27,8 @@
   "current_ability": 80,
   "potential_ability": 86,
   "history": [
-    { "s": 2022, "c": 309139, "p": 9 }
+    { "s": 2022, "c": 309139, "p": 9 },
+    { "s": 2026, "c": 104874, "p": 8 },
+    { "s": 2026, "c": 301331, "p": 6 }
   ]
 }

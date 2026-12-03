@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"pro": 12, "spo": 12},
     "player": {
-      "technical": {"cro": 10, "dri": 10, "fin": 11, "hea": 8, "mar": 11, "pas": 12, "tck": 11, "fir": 11, "tec": 12, "cor": 10},
-      "mental": {"otb": 12, "vis": 12, "ant": 13, "dec": 10, "pos": 10, "fla": 10, "tea": 12, "wor": 13, "ldr": 5, "bra": 10, "agg": 11, "det": 10, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 11, "str": 10, "sta": 12, "pac": 11, "jum": 8, "bal": 11, "agi": 12}
+      "technical": {"cro": 12, "dri": 11, "fin": 10, "hea": 8, "lon": 7, "mar": 11, "pas": 12, "pen": 10, "tck": 11, "fir": 11, "tec": 12, "cor": 12, "lth": 6, "fre": 11},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 9, "pos": 10, "fla": 10, "tea": 12, "wor": 11, "ldr": 5, "bra": 10, "agg": 11, "det": 10, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 12, "jum": 12, "bal": 11, "agi": 12}
     }
   },
   "positions": [
@@ -55,6 +55,7 @@
     { "s": 2024, "c": 484478, "p": 18, "g": 2 },
     { "s": 2025, "c": 484610, "p": 0 },
     { "s": 2025, "c": 494162, "p": 14, "g": 1 },
-    { "s": 2025, "c": 59007552, "p": 1 }
+    { "s": 2025, "c": 59007552, "p": 1 },
+    { "s": 2026, "c": 484610, "p": 4 }
   ]
 }

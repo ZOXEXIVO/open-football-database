@@ -1,0 +1,39 @@
+{
+  "id": 2000147161,
+  "first_name": "Juninho",
+  "last_name": "",
+  "birth_date": "2001-08-14",
+  "country_id": 1651,
+  "club_id": 19398655,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 7, "hea": 8, "lon": 5, "mar": 12, "pas": 10, "tck": 10, "fir": 11, "tec": 10},
+      "mental": {"vis": 10, "dec": 10, "pos": 14, "ldr": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 13, "pac": 12, "jum": 9, "bal": 11, "agi": 13, "nat": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 133,
+  "history": [
+    { "s": 2021, "c": 316, "p": 0 },
+    { "s": 2022, "c": 257, "p": 0 },
+    { "s": 2022, "c": 316, "p": 0 },
+    { "s": 2024, "c": 104979, "p": 14 },
+    { "s": 2025, "c": 104979, "p": 11 },
+    { "s": 2026, "c": 301251, "p": 9, "g": 1 }
+  ]
+}

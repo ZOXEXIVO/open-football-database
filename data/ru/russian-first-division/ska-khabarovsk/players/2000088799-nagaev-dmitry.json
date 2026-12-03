@@ -1,0 +1,32 @@
+{
+  "id": 2000088799,
+  "first_name": "Dmitry",
+  "last_name": "Nagaev",
+  "birth_date": "2003-03-19",
+  "country_id": 791,
+  "club_id": 130561,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 11},
+      "goalkeeping": {"aer": 9, "ref": 13},
+      "hidden": {"cns": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 76,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2020, "c": 58058016, "p": 1 },
+    { "s": 2021, "c": 58058016, "p": 16 },
+    { "s": 2021, "c": 2000177313, "p": 7 },
+    { "s": 2022, "c": 58145316, "p": 0 },
+    { "s": 2023, "c": 2000095019, "p": 10 },
+    { "s": 2024, "c": 2000095019, "p": 13 },
+    { "s": 2025, "c": 8058412, "p": 20 }
+  ]
+}

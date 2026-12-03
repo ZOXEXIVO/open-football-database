@@ -1,0 +1,38 @@
+{
+  "id": 2000240212,
+  "first_name": "Noah",
+  "last_name": "Radelet",
+  "birth_date": "2005-05-08",
+  "country_id": 757,
+  "club_id": 216,
+  "attrs": {
+    "player": {
+      "mental": {"pos": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 119,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 250, "p": 0 },
+    { "s": 2023, "c": 250, "p": 0 },
+    { "s": 2023, "c": 2000173154, "p": 0 },
+    { "s": 2024, "c": 250, "p": 0 },
+    { "s": 2024, "c": 2000173154, "p": 3 },
+    { "s": 2025, "c": 2000173154, "p": 0 }
+  ]
+}

@@ -6,11 +6,12 @@
   "country_id": 752,
   "club_id": 1413274,
   "attrs": {
+    "person": {"ada": 12},
     "player": {
-      "technical": {"cro": 6, "dri": 8, "fin": 7, "hea": 13, "lon": 4, "mar": 11, "pas": 8, "pen": 4, "tck": 11, "fir": 6, "tec": 7, "cor": 4, "lth": 11, "fre": 4},
-      "mental": {"otb": 10, "vis": 7, "ant": 9, "dec": 8, "pos": 11, "fla": 4, "tea": 9, "wor": 12, "ldr": 7, "bra": 13, "agg": 13, "det": 12, "cmp": 11, "cnt": 11},
-      "physical": {"acc": 10, "str": 11, "sta": 12, "pac": 11, "jum": 13, "bal": 12, "agi": 10, "nat": 12},
-      "hidden": {"ver": 12}
+      "technical": {"cro": 5, "dri": 8, "fin": 7, "hea": 12, "lon": 4, "mar": 11, "pas": 8, "pen": 4, "tck": 11, "fir": 9, "tec": 7, "cor": 3, "lth": 10, "fre": 4},
+      "mental": {"otb": 10, "vis": 7, "ant": 9, "dec": 8, "pos": 11, "fla": 4, "tea": 9, "wor": 11, "ldr": 7, "bra": 13, "agg": 13, "det": 10, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 13, "sta": 12, "pac": 11, "jum": 13, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 10, "cns": 9, "imp": 8, "inj": 5, "ver": 4}
     }
   },
   "positions": [
@@ -31,6 +32,7 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2020, "c": 2205, "p": 0 },
     { "s": 2021, "c": 1181, "p": 0 },
     { "s": 2022, "c": 1181, "p": 0 },
     { "s": 2023, "c": 1413274, "p": 0 },

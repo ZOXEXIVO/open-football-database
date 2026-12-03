@@ -1,0 +1,31 @@
+{
+  "id": 2000576128,
+  "first_name": "Gabriel",
+  "last_name": "Lukaku",
+  "birth_date": "2009-02-02",
+  "country_id": 1651,
+  "club_id": 314,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 10},
+      "mental": {"vis": 10, "cnt": 11},
+      "physical": {"acc": 10, "str": 12, "pac": 11, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65
+}

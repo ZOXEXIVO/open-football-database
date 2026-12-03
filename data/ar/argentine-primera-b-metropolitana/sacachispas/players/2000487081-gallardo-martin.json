@@ -1,0 +1,40 @@
+{
+  "id": 2000487081,
+  "first_name": "Martín",
+  "last_name": "Gallardo",
+  "birth_date": "2002-08-07",
+  "country_id": 1649,
+  "club_id": 952751,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 12, "hea": 12, "lon": 9, "mar": 6, "pas": 12, "tck": 5, "fir": 10, "tec": 9},
+      "mental": {"otb": 11, "vis": 10, "ant": 13, "dec": 11, "pos": 6, "fla": 9, "tea": 12, "wor": 11, "ldr": 8, "bra": 13, "agg": 12, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 11, "jum": 12, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 10, "imp": 9, "inj": 7, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 98,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 14256013, "p": 10, "g": 5 }
+  ]
+}

@@ -5,6 +5,14 @@
   "birth_date": "2006-04-28",
   "country_id": 38,
   "club_id": 1300309,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 13, "fir": 12, "tec": 13},
+      "mental": {"otb": 15, "dec": 9, "bra": 12, "agg": 13, "cmp": 13, "cnt": 9},
+      "physical": {"acc": 15, "str": 7, "pac": 13, "jum": 4, "bal": 8, "agi": 15},
+      "hidden": {"cns": 10}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -22,7 +30,10 @@
     "started": "2025-07-01"
   },
   "history": [
-    { "s": 2025, "c": 1300309, "p": 25, "g": 4 }
+    { "s": 2024, "c": 136201, "p": 9, "g": 1 },
+    { "s": 2024, "c": 1300309, "p": 2 },
+    { "s": 2025, "c": 136201, "p": 1 },
+    { "s": 2025, "c": 1300309, "p": 27, "g": 6 }
   ],
   "ids": {
     "transfermarkt.com": "1305311"

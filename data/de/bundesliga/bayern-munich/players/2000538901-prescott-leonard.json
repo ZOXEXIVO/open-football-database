@@ -1,0 +1,38 @@
+{
+  "id": 2000538901,
+  "first_name": "Leonard",
+  "last_name": "Prescott",
+  "birth_date": "2009-09-23",
+  "country_id": 771,
+  "club_id": 915,
+  "attrs": {
+    "person": {"amb": 13, "loy": 10, "pro": 12, "spo": 14, "tem": 16, "con": 4},
+    "player": {
+      "technical": {"hea": 6, "pas": 10, "fir": 8, "tec": 9},
+      "mental": {"otb": 5, "vis": 10, "ant": 8, "dec": 8, "pos": 11, "fla": 6, "tea": 11, "wor": 12, "ldr": 6, "bra": 12, "agg": 8, "det": 12, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 7, "str": 12, "sta": 8, "pac": 8, "jum": 17, "bal": 12, "agi": 12, "nat": 8},
+      "goalkeeping": {"han": 12, "aer": 12, "cmd": 10, "com": 9, "kic": 12, "thr": 13, "one": 13, "ref": 13, "ecc": 10, "rus": 12, "pun": 10},
+      "hidden": {"dir": 4, "imp": 11, "inj": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 915, "p": 0 }
+  ]
+}

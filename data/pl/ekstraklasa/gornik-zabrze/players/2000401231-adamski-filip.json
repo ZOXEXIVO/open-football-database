@@ -7,9 +7,9 @@
   "club_id": 1452,
   "attrs": {
     "player": {
-      "technical": {"cro": 8, "dri": 11, "fin": 8, "hea": 4, "lon": 9, "mar": 3, "pas": 9, "pen": 5, "tck": 4, "fir": 9, "tec": 11, "cor": 5, "lth": 3, "fre": 5},
-      "mental": {"otb": 10, "vis": 9, "ant": 7, "dec": 8, "pos": 6, "fla": 10, "tea": 7, "wor": 9, "ldr": 4, "bra": 9, "agg": 6, "cmp": 7, "cnt": 7},
-      "physical": {"acc": 12, "str": 5, "sta": 8, "pac": 13, "jum": 6, "bal": 11, "agi": 11},
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 9, "mar": 3, "pas": 10, "pen": 5, "tck": 4, "fir": 9, "tec": 11, "cor": 5, "lth": 3, "fre": 5},
+      "mental": {"otb": 11, "vis": 11, "ant": 8, "dec": 8, "pos": 6, "fla": 10, "tea": 7, "wor": 10, "ldr": 4, "bra": 9, "agg": 6, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 12, "str": 5, "sta": 9, "pac": 13, "jum": 6, "bal": 12, "agi": 11},
       "hidden": {"dir": 5, "ver": 10}
     }
   },
@@ -37,5 +37,9 @@
   "contract": {    "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2024, "c": 1452, "p": 0 },
+    { "s": 2025, "c": 96069357, "p": 1 }
+  ]
 }

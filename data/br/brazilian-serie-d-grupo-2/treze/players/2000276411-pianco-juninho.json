@@ -5,6 +5,12 @@
   "birth_date": "2005-05-02",
   "country_id": 1651,
   "club_id": 301212,
+  "attrs": {
+    "person": {"con": 16},
+    "player": {
+      "mental": {"agg": 15}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -28,5 +34,8 @@
     "right": 100
   },
   "current_ability": 71,
-  "potential_ability": -45
+  "potential_ability": -45,
+  "history": [
+    { "s": 2026, "c": 301212, "p": 1 }
+  ]
 }

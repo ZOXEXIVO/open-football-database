@@ -1,0 +1,43 @@
+{
+  "id": 19375217,
+  "first_name": "Rodrigo",
+  "last_name": "Carioca",
+  "birth_date": "1999-06-21",
+  "country_id": 1651,
+  "club_id": 301142,
+  "attrs": {
+    "person": {"pre": 10, "pro": 12, "tem": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 9, "lon": 10, "mar": 7, "pas": 11, "pen": 9, "tck": 7, "fir": 11, "tec": 11, "cor": 6, "lth": 5, "fre": 9},
+      "mental": {"otb": 13, "vis": 11, "ant": 11, "dec": 10, "pos": 7, "fla": 11, "tea": 10, "wor": 12, "ldr": 5, "bra": 12, "agg": 10, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 14, "str": 10, "sta": 12, "pac": 14, "jum": 9, "bal": 12, "agi": 13, "nat": 13},
+      "hidden": {"cns": 11, "imp": 11, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 116,
+  "history": [
+    { "s": 2018, "c": 330, "p": 2 },
+    { "s": 2019, "c": 330, "p": 12 },
+    { "s": 2020, "c": 340, "p": 6, "g": 2 },
+    { "s": 2021, "c": 318860, "p": 13 },
+    { "s": 2022, "c": 319160, "p": 9 },
+    { "s": 2023, "c": 301352, "p": 9, "g": 1 },
+    { "s": 2025, "c": 19200887, "p": 12 },
+    { "s": 2026, "c": 301142, "p": 9, "g": 1 }
+  ]
+}

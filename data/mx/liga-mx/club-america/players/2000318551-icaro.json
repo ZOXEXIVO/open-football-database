@@ -6,9 +6,10 @@
   "country_id": 1651,
   "club_id": 2000306764,
   "attrs": {
+    "person": {"amb": 12},
     "player": {
       "technical": {"dri": 8, "hea": 9, "mar": 10, "pas": 9, "tck": 11},
-      "mental": {"ant": 10, "agg": 9},
+      "mental": {"ant": 10, "agg": 9, "det": 11},
       "physical": {"str": 10, "jum": 8},
       "hidden": {"ver": 8}
     }
@@ -37,5 +38,8 @@
   "loan": {
     "to_club_id": 1253,
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1253, "p": 0 }
+  ]
 }

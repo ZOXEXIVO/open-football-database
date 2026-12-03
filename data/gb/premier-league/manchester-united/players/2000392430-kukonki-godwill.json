@@ -7,9 +7,9 @@
   "club_id": 680,
   "attrs": {
     "player": {
-      "technical": {"cro": 4, "dri": 8, "fin": 6, "hea": 12, "lon": 5, "mar": 11, "pas": 10, "pen": 5, "tck": 12, "fir": 11, "tec": 11, "cor": 2, "lth": 8, "fre": 4},
-      "mental": {"otb": 8, "vis": 8, "ant": 9, "dec": 8, "pos": 11, "fla": 4, "tea": 10, "wor": 11, "ldr": 5, "bra": 10, "agg": 11, "cmp": 10, "cnt": 9},
-      "physical": {"acc": 12, "str": 13, "sta": 11, "pac": 14, "jum": 15, "bal": 11, "agi": 9},
+      "technical": {"cro": 4, "dri": 9, "fin": 6, "hea": 12, "lon": 5, "mar": 11, "pas": 11, "pen": 5, "tck": 12, "fir": 11, "tec": 12, "cor": 2, "lth": 8, "fre": 4},
+      "mental": {"otb": 8, "vis": 8, "ant": 10, "dec": 8, "pos": 11, "fla": 4, "tea": 10, "wor": 11, "ldr": 5, "bra": 12, "agg": 11, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 12, "str": 13, "sta": 12, "pac": 14, "jum": 16, "bal": 11, "agi": 10},
       "hidden": {"ver": 12}
     }
   },
@@ -37,7 +37,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 680, "p": 0 }
+    { "s": 2024, "c": 680, "p": 0 },
+    { "s": 2025, "c": 680, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1184841"

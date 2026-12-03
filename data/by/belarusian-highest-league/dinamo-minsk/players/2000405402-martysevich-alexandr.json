@@ -7,7 +7,8 @@
   "club_id": 303,
   "attrs": {
     "player": {
-      "technical": {"dri": 6, "tck": 6}
+      "technical": {"dri": 6, "tck": 6},
+      "hidden": {"cns": 10}
     }
   },
   "positions": [
@@ -39,6 +40,7 @@
     "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2025, "c": 2000125448, "p": 9 }
+    { "s": 2025, "c": 2000125448, "p": 9 },
+    { "s": 2026, "c": 2000125448, "p": 9 }
   ]
 }

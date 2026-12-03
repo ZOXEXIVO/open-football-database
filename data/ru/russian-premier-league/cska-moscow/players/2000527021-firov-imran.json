@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 12},
     "player": {
-      "technical": {"dri": 11, "fin": 11, "hea": 8, "lon": 8, "pas": 7, "tec": 11},
-      "mental": {"vis": 5, "ant": 9, "dec": 7, "fla": 11, "tea": 7, "wor": 8, "det": 13},
-      "physical": {"acc": 12, "str": 8, "sta": 8, "pac": 12, "jum": 9, "bal": 9, "agi": 12}
+      "technical": {"dri": 11, "fin": 12, "hea": 8, "lon": 8, "pas": 8, "tec": 11},
+      "mental": {"vis": 5, "ant": 9, "dec": 10, "fla": 11, "tea": 7, "wor": 8, "det": 13, "cmp": 12},
+      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 12, "jum": 10, "bal": 9, "agi": 12}
     }
   },
   "positions": [
@@ -35,7 +35,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 1518, "p": 1, "g": 1 }
+    { "s": 2025, "c": 1518, "p": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1242657"

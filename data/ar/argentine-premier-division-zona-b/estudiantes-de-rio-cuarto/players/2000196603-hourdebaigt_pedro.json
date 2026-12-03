@@ -7,9 +7,9 @@
   "club_id": 3101435,
   "attrs": {
     "player": {
-      "technical": {"hea": 6, "mar": 12, "pas": 10},
-      "mental": {"vis": 10},
-      "physical": {"acc": 11, "str": 8, "jum": 9}
+      "technical": {"hea": 11, "mar": 12, "pas": 10, "tck": 11, "lth": 13},
+      "mental": {"otb": 11, "vis": 10, "pos": 12, "tea": 12},
+      "physical": {"acc": 11, "str": 8, "sta": 12, "pac": 10, "jum": 10, "bal": 11, "agi": 9}
     }
   },
   "positions": [
@@ -35,6 +35,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 3101435, "p": 0 }
+    { "s": 2025, "c": 3101435, "p": 0 },
+    { "s": 2026, "c": 14064652, "p": 13 }
   ]
 }

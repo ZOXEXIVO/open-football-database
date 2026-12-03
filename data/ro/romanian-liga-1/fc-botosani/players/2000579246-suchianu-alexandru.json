@@ -1,0 +1,38 @@
+{
+  "id": 2000579246,
+  "first_name": "Alexandru",
+  "last_name": "Şuchianu",
+  "birth_date": "2008-02-25",
+  "country_id": 790,
+  "club_id": 7540447,
+  "attrs": {
+    "person": {"ada": 4},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 6, "hea": 9, "lon": 7, "mar": 8, "pas": 9, "pen": 7, "tck": 11, "fir": 9, "tec": 10, "cor": 5, "lth": 8, "fre": 4},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 8, "pos": 7, "fla": 9, "tea": 13, "wor": 13, "ldr": 6, "bra": 12, "agg": 13, "det": 13, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 11, "str": 8, "sta": 11, "pac": 13, "jum": 12, "bal": 11, "agi": 11, "nat": 13},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

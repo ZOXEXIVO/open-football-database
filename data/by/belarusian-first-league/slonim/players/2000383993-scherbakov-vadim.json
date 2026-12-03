@@ -1,0 +1,51 @@
+{
+  "id": 2000383993,
+  "first_name": "Vadim",
+  "last_name": "Scherbakov",
+  "birth_date": "2004-10-06",
+  "country_id": 791,
+  "club_id": 17026902,
+  "attrs": {
+    "player": {
+      "mental": {"tea": 10},
+      "physical": {"str": 8, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 1924,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 8071691, "p": 18 }
+  ]
+}

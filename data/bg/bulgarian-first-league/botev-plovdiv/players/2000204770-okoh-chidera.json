@@ -1,0 +1,44 @@
+{
+  "id": 2000204770,
+  "first_name": "Chidera",
+  "last_name": "Okoh",
+  "birth_date": "2003-04-05",
+  "country_id": 38,
+  "club_id": 22033833,
+  "attrs": {
+    "person": {"ada": 15},
+    "player": {
+      "technical": {"dri": 9, "fin": 11, "hea": 13, "lon": 9, "mar": 5, "pas": 9, "pen": 13, "fir": 10, "tec": 10},
+      "mental": {"vis": 8, "dec": 8, "tea": 11, "det": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 13, "sta": 12, "pac": 15, "jum": 15, "bal": 10, "agi": 12, "nat": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 71916,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 133179, "p": 15, "g": 8 },
+    { "s": 2023, "c": 475, "p": 5 },
+    { "s": 2023, "c": 136265, "p": 14, "g": 6 },
+    { "s": 2024, "c": 694366, "p": 2, "g": 2 },
+    { "s": 2024, "c": 2000375864, "p": 24, "g": 15 },
+    { "s": 2025, "c": 694366, "p": 11 },
+    { "s": 2025, "c": 2000375864, "p": 13, "g": 2 },
+    { "s": 2026, "c": 22033833, "p": 7 }
+  ]
+}

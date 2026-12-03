@@ -6,9 +6,12 @@
   "country_id": 792,
   "club_id": 43036943,
   "attrs": {
+    "person": {"ada": 14},
     "player": {
-      "technical": {"hea": 13},
-      "physical": {"str": 13}
+      "technical": {"cro": 8, "dri": 11, "fin": 9, "hea": 12, "lon": 8, "mar": 5, "pas": 9, "pen": 12, "tck": 7, "fir": 10, "tec": 10, "cor": 5, "lth": 3, "fre": 7},
+      "mental": {"otb": 10, "vis": 10, "ant": 10, "dec": 9, "pos": 7, "fla": 12, "tea": 10, "wor": 11, "ldr": 6, "bra": 13, "agg": 13, "det": 13, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 10, "str": 10, "sta": 10, "pac": 12, "jum": 12, "bal": 12, "agi": 11, "nat": 10},
+      "hidden": {"cns": 10, "inj": 5, "ver": 11}
     }
   },
   "positions": [
@@ -30,7 +33,12 @@
   },
   "international": {"apps": 5, "goals": 0, "u21_apps": 2, "u21_goals": 0},
   "history": [
-    { "s": 2024, "c": 43036943, "p": 0 }
+    { "s": 2021, "c": 96, "p": 0 },
+    { "s": 2022, "c": 96, "p": 0 },
+    { "s": 2023, "c": 96, "p": 0 },
+    { "s": 2024, "c": 96, "p": 0 },
+    { "s": 2024, "c": 43036943, "p": 0 },
+    { "s": 2025, "c": 43036943, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1000693"

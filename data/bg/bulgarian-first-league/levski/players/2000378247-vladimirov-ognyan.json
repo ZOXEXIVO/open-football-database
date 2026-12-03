@@ -6,12 +6,13 @@
   "country_id": 760,
   "club_id": 349,
   "attrs": {
-    "person": {"pro": 14},
+    "person": {"amb": 13, "loy": 15, "pre": 15, "pro": 15, "spo": 16, "tem": 18, "con": 1},
     "player": {
-      "technical": {"pas": 10},
-      "mental": {"tea": 13},
-      "physical": {"acc": 11, "str": 11, "sta": 9, "pac": 9, "bal": 10, "agi": 13},
-      "goalkeeping": {"kic": 15, "thr": 12}
+      "technical": {"hea": 9, "pas": 11, "fir": 10, "tec": 10},
+      "mental": {"vis": 9, "ant": 10, "dec": 9, "pos": 10, "tea": 13, "wor": 10, "ldr": 9, "bra": 12, "agg": 9, "det": 13, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 10, "str": 13, "sta": 8, "pac": 12, "jum": 15, "bal": 10, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 10, "com": 9, "kic": 15, "thr": 12, "one": 11, "ref": 12, "rus": 14},
+      "hidden": {"cns": 10, "inj": 8}
     }
   },
   "positions": [
@@ -34,6 +35,8 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2023, "c": 2000180819, "p": 0 },
+    { "s": 2024, "c": 2000180819, "p": 3 },
     { "s": 2025, "c": 349, "p": 1 }
   ],
   "ids": {

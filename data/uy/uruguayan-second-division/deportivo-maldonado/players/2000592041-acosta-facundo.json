@@ -1,0 +1,36 @@
+{
+  "id": 2000592041,
+  "first_name": "Facundo",
+  "last_name": "Acosta",
+  "birth_date": "2007-08-02",
+  "country_id": 1657,
+  "club_id": 116309,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "pas": 11, "tec": 13, "cor": 11, "fre": 11},
+      "mental": {"fla": 12},
+      "physical": {"jum": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2023, "c": 116309, "p": 0 },
+    { "s": 2024, "c": 116309, "p": 0 },
+    { "s": 2025, "c": 116309, "p": 0 }
+  ]
+}

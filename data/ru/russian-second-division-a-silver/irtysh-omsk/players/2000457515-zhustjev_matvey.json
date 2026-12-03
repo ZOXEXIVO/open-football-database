@@ -5,6 +5,13 @@
   "birth_date": "2007-09-21",
   "country_id": 791,
   "club_id": 130556,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 5, "hea": 10, "mar": 7, "pas": 7, "tck": 8},
+      "mental": {"dec": 6, "pos": 9, "bra": 11, "cmp": 7},
+      "physical": {"str": 9, "pac": 11, "jum": 15, "bal": 8, "agi": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -25,7 +32,8 @@
   },
   "history": [
     { "s": 2024, "c": 130556, "p": 1 },
-    { "s": 2025, "c": 130556, "p": 17 }
+    { "s": 2025, "c": 130556, "p": 15 },
+    { "s": 2025, "c": 8084250, "p": 7 }
   ],
   "ids": {
     "transfermarkt.com": "1390216"

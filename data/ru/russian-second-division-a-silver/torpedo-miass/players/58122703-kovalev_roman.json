@@ -7,8 +7,9 @@
   "club_id": 130551,
   "attrs": {
     "player": {
+      "mental": {"cmp": 9},
       "physical": {"acc": 8, "str": 15, "sta": 8, "pac": 7, "jum": 15, "agi": 8},
-      "goalkeeping": {"aer": 13, "cmd": 8, "thr": 15, "one": 8, "ref": 10}
+      "goalkeeping": {"aer": 13, "cmd": 8, "com": 10, "thr": 15, "one": 8, "ref": 10}
     }
   },
   "positions": [

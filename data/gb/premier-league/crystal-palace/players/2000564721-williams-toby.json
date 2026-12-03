@@ -1,0 +1,32 @@
+{
+  "id": 2000564721,
+  "first_name": "Toby",
+  "last_name": "Williams",
+  "birth_date": "2009-10-07",
+  "country_id": 765,
+  "club_id": 642,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 11, "pac": 11},
+      "hidden": {"inj": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 45,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

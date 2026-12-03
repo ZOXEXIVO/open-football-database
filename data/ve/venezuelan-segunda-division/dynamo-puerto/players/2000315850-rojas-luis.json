@@ -1,0 +1,37 @@
+{
+  "id": 2000315850,
+  "first_name": "Luis",
+  "last_name": "Rojas",
+  "birth_date": "2004-05-02",
+  "country_id": 1658,
+  "club_id": 86075324,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "fin": 9, "hea": 11, "pas": 8, "pen": 12, "fir": 10, "tec": 9},
+      "mental": {"vis": 10, "ant": 10, "tea": 14, "wor": 11, "bra": 10, "agg": 8, "cmp": 11},
+      "physical": {"acc": 8, "str": 12, "sta": 12, "pac": 12, "jum": 16, "bal": 11, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 87,
+  "potential_ability": 91,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 2000003710, "p": 4 },
+    { "s": 2025, "c": 86075324, "p": 20, "g": 1 },
+    { "s": 2026, "c": 86075324, "p": 1 }
+  ]
+}

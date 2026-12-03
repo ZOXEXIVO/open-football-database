@@ -5,6 +5,11 @@
   "birth_date": "2007-07-22",
   "country_id": 769,
   "club_id": 859,
+  "attrs": {
+    "player": {
+      "physical": {"pac": 15}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -12,5 +17,9 @@
     }
   ],
   "current_ability": 85,
-  "potential_ability": -7
+  "potential_ability": -7,
+  "history": [
+    { "s": 2025, "c": 859, "p": 5 },
+    { "s": 2025, "c": 48038843, "p": 12, "g": 1 }
+  ]
 }

@@ -4,6 +4,13 @@
   "last_name": "Dilelio",
   "birth_date": "2000-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 8, "lon": 11},
+      "mental": {"fla": 13},
+      "physical": {"acc": 12, "pac": 13, "jum": 7, "bal": 7, "agi": 10}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -20,6 +27,15 @@
   },
   "current_ability": 94,
   "potential_ability": 106,
+  "history": [
+    { "s": 2018, "c": 961373, "p": 2 },
+    { "s": 2019, "c": 961373, "p": 1 },
+    { "s": 2020, "c": 961373, "p": 6 },
+    { "s": 2021, "c": 961373, "p": 12 },
+    { "s": 2021, "c": 14031197, "p": 5, "g": 1 },
+    { "s": 2022, "c": 961373, "p": 9 },
+    { "s": 2023, "c": 961373, "p": 3 }
+  ],
   "ids": {
     "transfermarkt.com": "996707"
   }

@@ -6,10 +6,10 @@
   "country_id": 1653,
   "club_id": 420,
   "attrs": {
-    "person": {"ada": 10, "amb": 12, "loy": 11, "pre": 10, "pro": 11, "spo": 12, "tem": 13, "con": 12},
+    "person": {"ada": 10, "amb": 12, "loy": 13, "pre": 14, "pro": 14, "spo": 14, "tem": 13, "con": 12},
     "player": {
       "technical": {"cro": 12, "dri": 11, "fin": 11, "hea": 9, "lon": 12, "mar": 10, "pas": 13, "pen": 13, "tck": 10, "fir": 13, "tec": 13, "cor": 11, "lth": 4, "fre": 12},
-      "mental": {"otb": 13, "vis": 14, "ant": 12, "dec": 12, "pos": 11, "fla": 12, "tea": 12, "wor": 11, "ldr": 11, "bra": 9, "agg": 7, "det": 12, "cmp": 12, "cnt": 12},
+      "mental": {"otb": 13, "vis": 14, "ant": 12, "dec": 12, "pos": 11, "fla": 12, "tea": 12, "wor": 11, "ldr": 13, "bra": 9, "agg": 7, "det": 13, "cmp": 12, "cnt": 12},
       "physical": {"acc": 12, "str": 12, "sta": 13, "pac": 12, "jum": 11, "bal": 11, "agi": 12, "nat": 12},
       "hidden": {"dir": 6, "cns": 13, "imp": 11, "inj": 10, "ver": 11}
     }
@@ -54,7 +54,8 @@
     { "s": 2022, "c": 429, "p": 0 },
     { "s": 2023, "c": 429, "p": 37, "g": 2 },
     { "s": 2024, "c": 429, "p": 48, "g": 4 },
-    { "s": 2025, "c": 429, "p": 49, "g": 4 }
+    { "s": 2025, "c": 429, "p": 49, "g": 4 },
+    { "s": 2026, "c": 429, "p": 13 }
   ],
   "ids": {
     "transfermarkt.com": "260391"

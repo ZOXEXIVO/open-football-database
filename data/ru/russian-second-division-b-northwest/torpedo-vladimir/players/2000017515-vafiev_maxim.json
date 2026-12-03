@@ -7,7 +7,10 @@
   "club_id": 477429,
   "attrs": {
     "player": {
-      "hidden": {"cns": 10}
+      "mental": {"vis": 6, "pos": 9, "bra": 8, "cmp": 8},
+      "physical": {"str": 15, "jum": 16, "bal": 13, "agi": 11},
+      "goalkeeping": {"han": 7, "aer": 12, "cmd": 8, "com": 10, "kic": 9, "ref": 12, "pun": 13},
+      "hidden": {"cns": 9}
     }
   },
   "positions": [

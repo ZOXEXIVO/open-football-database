@@ -7,9 +7,10 @@
   "club_id": 102474,
   "attrs": {
     "player": {
-      "technical": {"tec": 14},
-      "mental": {"fla": 15},
-      "physical": {"acc": 13, "str": 7, "jum": 7, "bal": 7}
+      "technical": {"cro": 8, "dri": 12, "fin": 11, "hea": 7, "lon": 9, "mar": 6, "pas": 10, "fir": 13, "tec": 13},
+      "mental": {"dec": 9, "fla": 14, "ldr": 13},
+      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 13, "jum": 5, "bal": 7, "agi": 13},
+      "hidden": {"ver": 15}
     }
   },
   "positions": [
@@ -38,6 +39,7 @@
     "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2025, "c": 102474, "p": 0 }
+    { "s": 2025, "c": 102474, "p": 0 },
+    { "s": 2026, "c": 2000416067, "p": 22, "g": 7 }
   ]
 }

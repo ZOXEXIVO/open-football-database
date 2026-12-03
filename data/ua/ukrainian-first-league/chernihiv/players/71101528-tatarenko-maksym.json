@@ -7,11 +7,11 @@
   "club_id": 71033268,
   "attrs": {
     "player": {
-      "technical": {"hea": 4, "pas": 12, "fir": 11, "tec": 11},
-      "mental": {"otb": 5, "vis": 11, "ant": 7, "dec": 9, "pos": 9, "fla": 10, "tea": 10, "wor": 7, "ldr": 11, "bra": 10, "agg": 7, "det": 12, "cmp": 14, "cnt": 8},
-      "physical": {"acc": 11, "str": 9, "sta": 8, "pac": 12, "jum": 11, "bal": 9, "agi": 13, "nat": 11},
-      "goalkeeping": {"han": 12, "aer": 12, "cmd": 12, "com": 11, "kic": 16, "thr": 11, "one": 13, "ref": 13, "ecc": 14, "rus": 6, "pun": 15},
-      "hidden": {"dir": 6, "cns": 11, "imp": 11, "inj": 6}
+      "technical": {"hea": 4, "pas": 10, "fir": 11, "tec": 11},
+      "mental": {"otb": 5, "vis": 11, "ant": 6, "dec": 7, "pos": 9, "fla": 10, "tea": 10, "wor": 7, "ldr": 12, "bra": 10, "agg": 7, "det": 12, "cmp": 12, "cnt": 7},
+      "physical": {"acc": 10, "str": 9, "sta": 8, "pac": 12, "jum": 11, "bal": 9, "agi": 13, "nat": 11},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 12, "com": 11, "kic": 16, "thr": 11, "one": 13, "ref": 13, "ecc": 14, "rus": 5, "pun": 15},
+      "hidden": {"dir": 6, "cns": 9, "imp": 8, "inj": 6}
     }
   },
   "positions": [
@@ -37,7 +37,8 @@
     { "s": 2021, "c": 71113371, "p": 4 },
     { "s": 2022, "c": 2000020514, "p": 6 },
     { "s": 2023, "c": 2000020514, "p": 25 },
-    { "s": 2024, "c": 71033268, "p": 18 }
+    { "s": 2024, "c": 71033268, "p": 18 },
+    { "s": 2025, "c": 71033268, "p": 30 }
   ],
   "ids": {
     "transfermarkt.com": "644796"

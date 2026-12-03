@@ -1,0 +1,47 @@
+{
+  "id": 2000013543,
+  "first_name": "Prince",
+  "last_name": "Aning",
+  "birth_date": "2004-04-23",
+  "country_id": 784,
+  "club_id": 1043,
+  "attrs": {
+    "person": {"amb": 12, "loy": 10, "pre": 9, "pro": 9, "spo": 9, "tem": 9, "con": 6},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 7, "hea": 6, "lon": 10, "mar": 10, "pas": 12, "tck": 11, "fir": 11, "tec": 12, "cor": 8, "lth": 7, "fre": 8},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 10, "pos": 10, "fla": 13, "tea": 11, "wor": 11, "ldr": 7, "bra": 10, "agg": 9, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 9, "sta": 12, "pac": 13, "jum": 9, "bal": 11, "agi": 12, "nat": 13},
+      "hidden": {"cns": 10, "inj": 7, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 95,
+  "potential_ability": 108,
+  "contract": {
+    "salary": 94900,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 992, "p": 0 },
+    { "s": 2021, "c": 992, "p": 0 },
+    { "s": 2022, "c": 121201, "p": 16 },
+    { "s": 2023, "c": 121201, "p": 7 },
+    { "s": 2024, "c": 121201, "p": 8 },
+    { "s": 2025, "c": 121201, "p": 3 }
+  ]
+}

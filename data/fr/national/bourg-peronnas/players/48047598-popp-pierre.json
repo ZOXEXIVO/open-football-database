@@ -1,0 +1,43 @@
+{
+  "id": 48047598,
+  "first_name": "Pierre",
+  "last_name": "Popp",
+  "birth_date": "2000-03-27",
+  "country_id": 769,
+  "club_id": 1980,
+  "attrs": {
+    "player": {
+      "physical": {"str": 12, "jum": 15, "bal": 11, "agi": 8},
+      "goalkeeping": {"aer": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": 108,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 1980, "p": 0 },
+    { "s": 2017, "c": 1980, "p": 0 },
+    { "s": 2018, "c": 1980, "p": 0 },
+    { "s": 2019, "c": 1980, "p": 0 },
+    { "s": 2020, "c": 2000014035, "p": 0 },
+    { "s": 2021, "c": 2000107275, "p": 8 },
+    { "s": 2022, "c": 913466, "p": 25 },
+    { "s": 2023, "c": 913466, "p": 9 },
+    { "s": 2024, "c": 913466, "p": 2 },
+    { "s": 2025, "c": 914550, "p": 26 }
+  ]
+}

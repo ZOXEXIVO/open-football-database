@@ -1,0 +1,32 @@
+{
+  "id": 2000454456,
+  "first_name": "Vincent",
+  "last_name": "Gomis",
+  "birth_date": "2008-02-07",
+  "country_id": 41,
+  "club_id": 844,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12},
+      "mental": {"ant": 12},
+      "goalkeeping": {"cmd": 14, "kic": 12, "ecc": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

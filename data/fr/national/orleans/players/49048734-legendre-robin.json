@@ -5,6 +5,15 @@
   "birth_date": "2002-04-03",
   "country_id": 769,
   "club_id": 2075,
+  "attrs": {
+    "person": {"ada": 8, "amb": 13, "loy": 10},
+    "player": {
+      "technical": {"fin": 12, "hea": 12, "mar": 5, "tck": 6, "tec": 13, "lth": 5},
+      "mental": {"otb": 10, "wor": 12},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 10, "jum": 14, "nat": 13},
+      "hidden": {"cns": 12, "inj": 8, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -30,6 +39,7 @@
     { "s": 2022, "c": 2061, "p": 0 },
     { "s": 2023, "c": 50034825, "p": 8 },
     { "s": 2024, "c": 85052595, "p": 21, "g": 3 },
+    { "s": 2025, "c": 2075, "p": 12, "g": 1 },
     { "s": 2025, "c": 8430419, "p": 14, "g": 6 }
   ]
 }

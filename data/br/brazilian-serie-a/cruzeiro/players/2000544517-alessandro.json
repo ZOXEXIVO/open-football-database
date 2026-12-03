@@ -1,0 +1,38 @@
+{
+  "id": 2000544517,
+  "first_name": "Alessandro",
+  "last_name": "",
+  "birth_date": "2007-08-22",
+  "country_id": 1651,
+  "club_id": 321,
+  "attrs": {
+    "person": {"amb": 11, "pro": 12, "tem": 11},
+    "player": {
+      "technical": {"cro": 3, "dri": 8, "fin": 10, "hea": 7, "lon": 10, "mar": 12, "pas": 12, "pen": 11, "tck": 13, "fir": 10, "tec": 11, "cor": 3, "lth": 4, "fre": 8},
+      "mental": {"otb": 10, "vis": 10, "ant": 11, "dec": 12, "pos": 13, "tea": 13, "wor": 13, "ldr": 11, "bra": 12, "agg": 11, "det": 11, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 10, "str": 9, "sta": 12, "pac": 10, "jum": 10, "bal": 11, "agi": 10, "nat": 11},
+      "hidden": {"cns": 11, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

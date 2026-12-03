@@ -1,0 +1,35 @@
+{
+  "id": 2000544906,
+  "first_name": "Alfie",
+  "last_name": "Leech",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 612,
+  "attrs": {
+    "person": {"amb": 11, "loy": 12, "pre": 12, "pro": 13, "spo": 11, "tem": 11, "con": 4},
+    "player": {
+      "technical": {"cro": 7, "dri": 5, "fin": 5, "hea": 10, "lon": 5, "mar": 7, "pas": 9, "pen": 6, "tck": 7, "fir": 10, "tec": 10, "cor": 1, "lth": 5, "fre": 7},
+      "mental": {"otb": 6, "vis": 7, "ant": 8, "dec": 8, "pos": 7, "fla": 6, "tea": 12, "wor": 12, "ldr": 6, "bra": 14, "agg": 14, "det": 13, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 10, "str": 10, "sta": 10, "pac": 12, "jum": 12, "bal": 11, "agi": 10, "nat": 13},
+      "hidden": {"dir": 12, "cns": 7, "inj": 4, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 54,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

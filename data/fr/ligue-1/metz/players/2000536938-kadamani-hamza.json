@@ -1,0 +1,50 @@
+{
+  "id": 2000536938,
+  "first_name": "Hamza",
+  "last_name": "Kadamani",
+  "birth_date": "2009-09-13",
+  "country_id": 780,
+  "club_id": 844,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 13, "fin": 9, "hea": 8, "lon": 10, "mar": 5, "pas": 10, "tck": 7, "fir": 11, "tec": 11, "cor": 9, "lth": 6, "fre": 8},
+      "mental": {"otb": 9, "vis": 13, "ant": 11, "dec": 12, "pos": 6, "fla": 15, "tea": 12, "wor": 11, "ldr": 8, "bra": 10, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 8, "pac": 10, "jum": 11, "bal": 11, "agi": 11},
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2025, "c": 844, "p": 0 },
+    { "s": 2025, "c": 48038867, "p": 5, "g": 1 }
+  ]
+}

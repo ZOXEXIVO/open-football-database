@@ -1,0 +1,47 @@
+{
+  "id": 2000410668,
+  "first_name": "Viorel",
+  "last_name": "Bălănică",
+  "birth_date": "2007-06-21",
+  "country_id": 790,
+  "club_id": 57152989,
+  "attrs": {
+    "person": {"ada": 3, "amb": 13},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 8, "hea": 8, "lon": 8, "mar": 6, "pas": 9, "pen": 8, "tck": 7, "fir": 11, "tec": 12, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 8, "vis": 9, "ant": 8, "dec": 7, "pos": 7, "fla": 13, "tea": 10, "wor": 11, "ldr": 4, "bra": 13, "agg": 13, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 8, "sta": 8, "pac": 13, "jum": 9, "bal": 12, "agi": 13, "nat": 14},
+      "hidden": {"ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 82,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 57153790, "p": 21, "g": 1 },
+    { "s": 2025, "c": 57057233, "p": 27, "g": 7 }
+  ]
+}

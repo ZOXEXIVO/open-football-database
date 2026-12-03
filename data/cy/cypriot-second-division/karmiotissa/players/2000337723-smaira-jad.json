@@ -1,0 +1,37 @@
+{
+  "id": 2000337723,
+  "first_name": "Jad",
+  "last_name": "Smaira",
+  "birth_date": "2003-11-09",
+  "country_id": 123,
+  "club_id": 26030981,
+  "attrs": {
+    "person": {"ada": 13},
+    "player": {
+      "physical": {"str": 12, "jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 85,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2024, "c": 2000110742, "p": 0 },
+    { "s": 2024, "c": 2000188262, "p": 7 },
+    { "s": 2025, "c": 2000188262, "p": 22 }
+  ]
+}

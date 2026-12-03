@@ -1,0 +1,56 @@
+{
+  "id": 85133742,
+  "first_name": "Virgile",
+  "last_name": "Pinson",
+  "birth_date": "1996-02-22",
+  "country_id": 769,
+  "club_id": 59025932,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10},
+    "player": {
+      "technical": {"cro": 11, "dri": 15, "fin": 10, "hea": 6, "lon": 12, "mar": 3, "pas": 12, "pen": 10, "tck": 5, "fir": 13, "tec": 14, "cor": 11, "lth": 7, "fre": 11},
+      "mental": {"otb": 12, "vis": 11, "ant": 9, "dec": 10, "pos": 5, "fla": 14, "tea": 12, "wor": 12, "ldr": 6, "bra": 9, "agg": 6, "det": 9, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 14, "str": 7, "sta": 12, "pac": 15, "jum": 9, "bal": 10, "agi": 14, "nat": 13},
+      "hidden": {"dir": 5, "cns": 11, "imp": 10, "inj": 8, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 112,
+  "potential_ability": 118,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2012, "c": 856, "p": 0 },
+    { "s": 2013, "c": 856, "p": 0 },
+    { "s": 2014, "c": 1992, "p": 0 },
+    { "s": 2015, "c": 539882, "p": 0 },
+    { "s": 2016, "c": 2026, "p": 22, "g": 2 },
+    { "s": 2017, "c": 1865, "p": 0 },
+    { "s": 2018, "c": 2047, "p": 1 },
+    { "s": 2019, "c": 2047, "p": 0 },
+    { "s": 2020, "c": 50034825, "p": 23 },
+    { "s": 2021, "c": 352, "p": 24, "g": 1 },
+    { "s": 2022, "c": 7540447, "p": 18 },
+    { "s": 2023, "c": 7540447, "p": 17, "g": 1 },
+    { "s": 2023, "c": 59127607, "p": 12, "g": 1 },
+    { "s": 2024, "c": 59127607, "p": 22, "g": 4 },
+    { "s": 2025, "c": 42027989, "p": 9 },
+    { "s": 2025, "c": 59127607, "p": 3, "g": 2 }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 29217667,
+  "first_name": "Will",
+  "last_name": "McGowan",
+  "birth_date": "2002-08-31",
+  "country_id": 765,
+  "club_id": 5100047,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 12, "pre": 12, "pro": 15, "spo": 10, "tem": 15, "con": 3},
+    "player": {
+      "technical": {"cro": 7, "dri": 12, "fin": 8, "hea": 3, "lon": 8, "mar": 3, "pas": 11, "pen": 7, "tck": 7, "fir": 11, "tec": 13, "cor": 9, "lth": 1, "fre": 10},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 10, "pos": 4, "fla": 14, "tea": 10, "wor": 13, "ldr": 3, "bra": 8, "agg": 7, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 3, "sta": 11, "pac": 11, "jum": 5, "bal": 11, "agi": 14, "nat": 15},
+      "hidden": {"dir": 3, "cns": 14, "imp": 10, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 79,
+  "potential_ability": 82,
+  "history": [
+    { "s": 2018, "c": 646, "p": 0 },
+    { "s": 2019, "c": 646, "p": 0 },
+    { "s": 2021, "c": 8325012, "p": 31, "g": 5 },
+    { "s": 2022, "c": 5100019, "p": 31, "g": 2 },
+    { "s": 2022, "c": 8325012, "p": 4 },
+    { "s": 2023, "c": 5100019, "p": 45, "g": 6 },
+    { "s": 2024, "c": 655, "p": 15 },
+    { "s": 2024, "c": 29130446, "p": 16, "g": 4 },
+    { "s": 2025, "c": 655, "p": 0 },
+    { "s": 2025, "c": 29130446, "p": 43, "g": 8 }
+  ]
+}

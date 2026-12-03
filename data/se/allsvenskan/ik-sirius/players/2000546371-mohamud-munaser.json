@@ -1,0 +1,44 @@
+{
+  "id": 2000546371,
+  "first_name": "Munaser",
+  "last_name": "Mohamud",
+  "birth_date": "2008-10-07",
+  "country_id": 797,
+  "club_id": 2164,
+  "attrs": {
+    "person": {"amb": 10, "loy": 10, "pre": 10, "pro": 10, "spo": 10, "tem": 10, "con": 5},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 5, "lon": 6, "mar": 5, "pas": 8, "pen": 7, "tck": 5, "fir": 8, "tec": 10, "cor": 5, "lth": 4, "fre": 6},
+      "mental": {"otb": 9, "vis": 7, "ant": 7, "dec": 7, "pos": 6, "fla": 10, "tea": 7, "wor": 7, "ldr": 4, "bra": 10, "agg": 10, "det": 11, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 13, "str": 4, "sta": 12, "pac": 13, "jum": 7, "bal": 6, "agi": 12, "nat": 13},
+      "hidden": {"dir": 6, "cns": 9, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 1976,
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 68002700, "p": 0 },
+    { "s": 2024, "c": 2164, "p": 0 },
+    { "s": 2025, "c": 2164, "p": 0 }
+  ]
+}

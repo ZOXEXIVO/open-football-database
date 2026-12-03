@@ -10,8 +10,8 @@
     "player": {
       "technical": {"pas": 10, "fir": 8, "tec": 12},
       "mental": {"otb": 4, "vis": 10, "ant": 7, "dec": 9, "pos": 6, "fla": 9, "tea": 10, "wor": 10, "ldr": 9, "bra": 10, "agg": 9, "det": 9, "cmp": 8, "cnt": 9},
-      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 12, "jum": 16, "bal": 11, "agi": 11, "nat": 12},
-      "goalkeeping": {"han": 11, "aer": 15, "cmd": 11, "com": 11, "kic": 9, "thr": 11, "one": 12, "ref": 13, "ecc": 11, "rus": 10, "pun": 9},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 11, "jum": 16, "bal": 11, "agi": 11, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 15, "cmd": 10, "com": 11, "kic": 9, "thr": 11, "one": 11, "ref": 13, "ecc": 11, "rus": 10, "pun": 9},
       "hidden": {"cns": 10, "imp": 10, "inj": 4}
     }
   },
@@ -50,6 +50,7 @@
     { "s": 2022, "c": 656, "p": 7 },
     { "s": 2023, "c": 656, "p": 37 },
     { "s": 2024, "c": 643, "p": 7 },
-    { "s": 2024, "c": 656, "p": 9 }
+    { "s": 2024, "c": 656, "p": 9 },
+    { "s": 2025, "c": 656, "p": 16 }
   ]
 }

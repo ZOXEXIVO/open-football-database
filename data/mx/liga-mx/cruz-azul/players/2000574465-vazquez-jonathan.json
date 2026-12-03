@@ -1,0 +1,28 @@
+{
+  "id": 2000574465,
+  "first_name": "Jonathan",
+  "last_name": "Vázquez",
+  "birth_date": "2006-05-12",
+  "country_id": 379,
+  "club_id": 1254,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "mar": 4, "tck": 4},
+      "mental": {"otb": 9, "pos": 4},
+      "physical": {"str": 13, "jum": 10},
+      "hidden": {"ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 65,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 1254, "p": 0 },
+    { "s": 2025, "c": 51012479, "p": 16, "g": 16 }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 2000547930,
+  "first_name": "Noa",
+  "last_name": "Vandenabeele",
+  "birth_date": "2010-06-01",
+  "country_id": 757,
+  "club_id": 2000181439,
+  "attrs": {
+    "person": {"ada": 14, "amb": 13},
+    "player": {
+      "mental": {"dec": 9, "pos": 9, "bra": 8},
+      "physical": {"acc": 10, "str": 9, "agi": 10},
+      "goalkeeping": {"han": 8, "aer": 11, "cmd": 10, "com": 8, "kic": 11, "thr": 11, "one": 12, "ref": 13, "ecc": 8, "rus": 10, "pun": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 78,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 215, "p": 0 },
+    { "s": 2017, "c": 215, "p": 0 },
+    { "s": 2018, "c": 215, "p": 0 },
+    { "s": 2019, "c": 2000371628, "p": 0 },
+    { "s": 2020, "c": 2000371628, "p": 0 },
+    { "s": 2021, "c": 2000371628, "p": 0 },
+    { "s": 2022, "c": 168, "p": 0 },
+    { "s": 2023, "c": 168, "p": 0 },
+    { "s": 2024, "c": 168, "p": 0 },
+    { "s": 2025, "c": 168, "p": 0 }
+  ]
+}

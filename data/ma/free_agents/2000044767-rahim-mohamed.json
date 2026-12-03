@@ -4,6 +4,13 @@
   "last_name": "Rahim",
   "birth_date": "1995-01-01",
   "country_id": 34,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "hea": 12, "mar": 14, "pas": 12, "tck": 12},
+      "mental": {"vis": 13, "ant": 12, "dec": 12, "pos": 12, "bra": 11, "agg": 9},
+      "physical": {"acc": 14, "str": 11, "pac": 13, "jum": 10, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -19,5 +26,14 @@
     "right": 100
   },
   "current_ability": 108,
-  "potential_ability": 120
+  "potential_ability": 120,
+  "history": [
+    { "s": 2019, "c": 1201001, "p": 4 },
+    { "s": 2020, "c": 1201001, "p": 14 },
+    { "s": 2021, "c": 1201001, "p": 8 },
+    { "s": 2022, "c": 1201001, "p": 0 },
+    { "s": 2022, "c": 5380015, "p": 7 },
+    { "s": 2023, "c": 13225926, "p": 14 },
+    { "s": 2024, "c": 5380023, "p": 11, "g": 1 }
+  ]
 }

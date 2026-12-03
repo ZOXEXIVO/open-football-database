@@ -1,0 +1,38 @@
+{
+  "id": 2000543037,
+  "first_name": "Pelle",
+  "last_name": "Luxhøi",
+  "birth_date": "2010-01-26",
+  "country_id": 764,
+  "club_id": 2142,
+  "attrs": {
+    "person": {"amb": 12, "loy": 12, "pro": 12, "con": 5},
+    "player": {
+      "technical": {"hea": 12, "tec": 6},
+      "mental": {"otb": 12, "pos": 6, "fla": 6, "tea": 13, "wor": 11, "bra": 12, "det": 13},
+      "physical": {"acc": 9, "str": 11, "sta": 12, "pac": 11, "jum": 13, "bal": 11, "agi": 8},
+      "hidden": {"ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 29848,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 2142, "p": 0 }
+  ]
+}

@@ -4,6 +4,14 @@
   "last_name": "",
   "birth_date": "1998-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 9, "hea": 8, "lon": 9, "mar": 10, "pas": 10, "pen": 9, "tck": 10, "fir": 11, "tec": 11, "cor": 9, "lth": 9, "fre": 7},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 11, "pos": 10, "tea": 10, "wor": 11, "ldr": 3, "bra": 12, "agg": 10, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 14, "bal": 8, "agi": 13, "nat": 12},
+      "hidden": {"cns": 13, "inj": 4}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -19,5 +27,14 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": 118
+  "potential_ability": 118,
+  "history": [
+    { "s": 2018, "c": 19020572, "p": 5 },
+    { "s": 2020, "c": 19020572, "p": 11, "g": 1 },
+    { "s": 2021, "c": 107203, "p": 8 },
+    { "s": 2021, "c": 301129, "p": 6, "g": 1 },
+    { "s": 2022, "c": 313749, "p": 14, "g": 1 },
+    { "s": 2025, "c": 19189354, "p": 2 },
+    { "s": 2026, "c": 301172, "p": 1 }
+  ]
 }

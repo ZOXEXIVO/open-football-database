@@ -5,11 +5,12 @@
   "birth_date": "1997-12-16",
   "country_id": 1649,
   "attrs": {
+    "person": {"amb": 9, "loy": 10, "pre": 13, "pro": 12, "spo": 11, "tem": 14, "con": 10},
     "player": {
-      "technical": {"cro": 12, "dri": 12, "fin": 6, "hea": 7, "lon": 16, "mar": 9, "pas": 12, "tck": 9, "fir": 11, "tec": 12, "cor": 13, "lth": 12, "fre": 14},
-      "mental": {"otb": 12, "vis": 12, "ant": 9, "dec": 12, "pos": 13, "fla": 10, "tea": 12, "wor": 13, "ldr": 10, "bra": 12, "agg": 11, "cmp": 12, "cnt": 12},
-      "physical": {"acc": 15, "str": 11, "sta": 12, "pac": 13, "jum": 11, "bal": 13, "agi": 13, "nat": 10},
-      "hidden": {"dir": 9, "cns": 12, "imp": 11, "inj": 7, "ver": 15}
+      "technical": {"cro": 13, "dri": 12, "fin": 6, "hea": 7, "lon": 16, "mar": 9, "pas": 12, "pen": 12, "tck": 9, "fir": 11, "tec": 12, "cor": 13, "lth": 12, "fre": 14},
+      "mental": {"otb": 12, "vis": 12, "ant": 11, "dec": 12, "pos": 13, "fla": 11, "tea": 12, "wor": 13, "ldr": 10, "bra": 12, "agg": 11, "det": 12, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 15, "str": 11, "sta": 12, "pac": 14, "jum": 11, "bal": 14, "agi": 13, "nat": 10},
+      "hidden": {"dir": 11, "cns": 13, "imp": 11, "inj": 7, "ver": 15}
     }
   },
   "positions": [
@@ -34,7 +35,13 @@
   "potential_ability": 120,
   "value": 11000000,
   "history": [
-    { "s": 2022, "c": 952707, "p": 34 },
+    { "s": 2018, "c": 108510, "p": 0 },
+    { "s": 2019, "c": 102493, "p": 9 },
+    { "s": 2020, "c": 102493, "p": 6 },
+    { "s": 2021, "c": 102493, "p": 21, "g": 2 },
+    { "s": 2022, "c": 952707, "p": 34, "g": 2 },
+    { "s": 2023, "c": 952695, "p": 28 },
+    { "s": 2024, "c": 952695, "p": 39, "g": 3 },
     { "s": 2025, "c": 952695, "p": 29, "g": 5 }
   ],
   "ids": {

@@ -1,0 +1,49 @@
+{
+  "id": 78098944,
+  "first_name": "Anthony",
+  "last_name": "Cutti",
+  "birth_date": "2000-07-30",
+  "country_id": 1657,
+  "club_id": 78014831,
+  "attrs": {
+    "person": {"amb": 5, "loy": 8},
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 9, "lon": 9, "mar": 6, "pas": 11, "tck": 6, "fir": 14, "tec": 12, "cor": 12, "lth": 13},
+      "mental": {"otb": 12, "vis": 9, "ant": 9, "dec": 6, "pos": 7, "fla": 14, "tea": 8, "wor": 10, "bra": 9, "agg": 7, "det": 11, "cmp": 8, "cnt": 5},
+      "physical": {"acc": 13, "str": 5, "sta": 10, "pac": 13, "jum": 7, "bal": 9, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 90,
+  "potential_ability": 103,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 130851, "p": 3 },
+    { "s": 2019, "c": 1919, "p": 0 },
+    { "s": 2020, "c": 1919, "p": 0 },
+    { "s": 2021, "c": 8825223, "p": 6 },
+    { "s": 2022, "c": 130851, "p": 23, "g": 4 },
+    { "s": 2022, "c": 8825223, "p": 1 },
+    { "s": 2023, "c": 78041593, "p": 29, "g": 3 },
+    { "s": 2024, "c": 5512787, "p": 17 },
+    { "s": 2025, "c": 78012164, "p": 13, "g": 2 }
+  ]
+}

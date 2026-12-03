@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 13, "pro": 14, "spo": 14},
     "player": {
-      "technical": {"dri": 11, "mar": 8, "tck": 6, "fir": 10, "tec": 11},
-      "mental": {"dec": 9, "tea": 12, "wor": 11, "ldr": 6, "det": 13},
-      "physical": {"acc": 13, "str": 11, "sta": 11, "pac": 13, "bal": 9, "agi": 9},
+      "technical": {"cro": 12, "dri": 12, "fin": 10, "hea": 9, "lon": 9, "mar": 8, "pas": 10, "pen": 9, "tck": 6, "fir": 12, "tec": 12, "cor": 11, "lth": 9, "fre": 7},
+      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 9, "pos": 9, "fla": 13, "tea": 12, "wor": 12, "ldr": 6, "bra": 9, "agg": 9, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 11, "sta": 11, "pac": 13, "jum": 10, "bal": 9, "agi": 13},
       "hidden": {"cns": 10}
     }
   },
@@ -37,10 +37,13 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
   "history": [
+    { "s": 2021, "c": 2000174278, "p": 1 },
+    { "s": 2022, "c": 2000174278, "p": 0 },
     { "s": 2023, "c": 96069350, "p": 15, "g": 2 },
     { "s": 2024, "c": 1455, "p": 13, "g": 1 },
     { "s": 2024, "c": 96069350, "p": 12, "g": 4 },
-    { "s": 2025, "c": 1455, "p": 13 }
+    { "s": 2025, "c": 1455, "p": 13 },
+    { "s": 2025, "c": 96069350, "p": 2 }
   ],
   "ids": {
     "transfermarkt.com": "1148082"

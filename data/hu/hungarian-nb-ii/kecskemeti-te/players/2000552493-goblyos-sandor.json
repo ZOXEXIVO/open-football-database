@@ -1,0 +1,44 @@
+{
+  "id": 2000552493,
+  "first_name": "Sándor",
+  "last_name": "Göblyös",
+  "birth_date": "2007-05-20",
+  "country_id": 773,
+  "club_id": 38042162,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "hea": 6, "mar": 9, "pas": 9, "tck": 10, "fir": 11, "tec": 10},
+      "mental": {"otb": 12, "ant": 10, "dec": 8, "pos": 10, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 10, "jum": 7, "bal": 12, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 38041489, "p": 4 },
+    { "s": 2025, "c": 7521264, "p": 29, "g": 2 }
+  ]
+}

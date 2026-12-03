@@ -1,0 +1,55 @@
+{
+  "id": 96127064,
+  "first_name": "Bartłomiej",
+  "last_name": "Kukułowicz",
+  "birth_date": "2000-10-11",
+  "country_id": 787,
+  "club_id": 715911,
+  "attrs": {
+    "person": {"ada": 12, "amb": 8, "loy": 7, "pre": 9, "pro": 10, "spo": 10, "tem": 9, "con": 10},
+    "player": {
+      "technical": {"cro": 13, "dri": 9, "fin": 7, "hea": 10, "lon": 8, "mar": 12, "pas": 10, "pen": 7, "tck": 11, "fir": 9, "tec": 11, "cor": 10, "lth": 9, "fre": 11},
+      "mental": {"otb": 10, "vis": 7, "ant": 8, "dec": 11, "pos": 13, "fla": 9, "tea": 13, "wor": 12, "ldr": 7, "bra": 10, "agg": 10, "det": 12, "cmp": 11, "cnt": 7},
+      "physical": {"acc": 11, "str": 9, "sta": 14, "pac": 11, "jum": 10, "bal": 11, "agi": 8, "nat": 10},
+      "hidden": {"dir": 13, "cns": 10, "imp": 11, "inj": 5, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 96,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 129565, "p": 6 },
+    { "s": 2019, "c": 722123, "p": 18 },
+    { "s": 2020, "c": 129565, "p": 19, "g": 1 },
+    { "s": 2020, "c": 96136112, "p": 5, "g": 3 },
+    { "s": 2021, "c": 96000060, "p": 14 },
+    { "s": 2021, "c": 2000185018, "p": 9, "g": 3 },
+    { "s": 2022, "c": 96000060, "p": 7 },
+    { "s": 2023, "c": 588, "p": 9 },
+    { "s": 2024, "c": 588, "p": 2 },
+    { "s": 2024, "c": 129571, "p": 22, "g": 1 },
+    { "s": 2025, "c": 129571, "p": 26, "g": 4 }
+  ]
+}

@@ -5,6 +5,13 @@
   "birth_date": "2008-06-17",
   "country_id": 34,
   "club_id": 1028,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 14, "dri": 13, "fin": 10, "mar": 6, "pas": 12, "tck": 6, "fir": 15, "tec": 16},
+      "mental": {"vis": 11, "pos": 5, "fla": 14, "tea": 11, "ldr": 5},
+      "physical": {"acc": 14, "str": 8, "sta": 8, "pac": 12, "jum": 8, "bal": 11, "agi": 14}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -23,6 +30,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 37044806, "p": 1 }
+    { "s": 2024, "c": 37044806, "p": 1 },
+    { "s": 2025, "c": 37044806, "p": 10, "g": 1 }
   ]
 }

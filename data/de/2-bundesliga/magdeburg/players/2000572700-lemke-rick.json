@@ -1,0 +1,35 @@
+{
+  "id": 2000572700,
+  "first_name": "Rick",
+  "last_name": "Lemke",
+  "birth_date": "2009-02-14",
+  "country_id": 771,
+  "club_id": 2233,
+  "attrs": {
+    "person": {"amb": 12, "pro": 12, "spo": 12, "tem": 12, "con": 3},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 5, "hea": 12, "lon": 6, "mar": 12, "pas": 10, "pen": 6, "tck": 12, "fir": 9, "tec": 9, "cor": 3, "lth": 8, "fre": 4},
+      "mental": {"otb": 7, "vis": 9, "ant": 11, "dec": 8, "pos": 12, "fla": 6, "tea": 11, "wor": 13, "ldr": 7, "bra": 13, "agg": 11, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 11, "pac": 11, "jum": 13, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 6, "cns": 10, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 42796,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

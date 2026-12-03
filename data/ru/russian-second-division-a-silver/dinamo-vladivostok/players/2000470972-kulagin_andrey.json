@@ -6,8 +6,11 @@
   "country_id": 791,
   "club_id": 2000101878,
   "attrs": {
+    "person": {"pre": 5},
     "player": {
-      "goalkeeping": {"han": 4, "kic": 6, "ref": 11},
+      "mental": {"ant": 7, "cmp": 6},
+      "physical": {"acc": 11, "str": 13, "pac": 13, "jum": 16, "agi": 11},
+      "goalkeeping": {"han": 6, "aer": 13, "cmd": 5, "com": 7, "kic": 6, "thr": 6, "ref": 11},
       "hidden": {"cns": 10}
     }
   },
@@ -31,7 +34,8 @@
   },
   "history": [
     { "s": 2024, "c": 8067075, "p": 7 },
-    { "s": 2025, "c": 477429, "p": 25 }
+    { "s": 2025, "c": 477429, "p": 25 },
+    { "s": 2025, "c": 2000101878, "p": 2 }
   ],
   "ids": {
     "transfermarkt.com": "1161705"

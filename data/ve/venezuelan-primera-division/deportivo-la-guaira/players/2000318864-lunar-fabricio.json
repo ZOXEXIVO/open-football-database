@@ -1,0 +1,44 @@
+{
+  "id": 2000318864,
+  "first_name": "Fabricio",
+  "last_name": "Lunar",
+  "birth_date": "2007-01-03",
+  "country_id": 1658,
+  "club_id": 86034571,
+  "attrs": {
+    "player": {
+      "hidden": {"ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 2000169167, "p": 0 },
+    { "s": 2023, "c": 2000169167, "p": 12, "g": 1 },
+    { "s": 2024, "c": 2000169167, "p": 14 },
+    { "s": 2025, "c": 86034571, "p": 0 }
+  ]
+}

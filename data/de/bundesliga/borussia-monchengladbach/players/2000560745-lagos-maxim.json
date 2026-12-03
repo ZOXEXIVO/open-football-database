@@ -1,0 +1,36 @@
+{
+  "id": 2000560745,
+  "first_name": "Maxim",
+  "last_name": "Lagos",
+  "birth_date": "2010-08-03",
+  "country_id": 757,
+  "club_id": 908,
+  "attrs": {
+    "person": {"ada": 12, "loy": 9},
+    "player": {
+      "technical": {"tec": 10},
+      "mental": {"pos": 11},
+      "physical": {"jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "current_ability": 74,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 250, "p": 0 },
+    { "s": 2022, "c": 250, "p": 0 },
+    { "s": 2023, "c": 258, "p": 0 },
+    { "s": 2024, "c": 908, "p": 0 },
+    { "s": 2025, "c": 908, "p": 0 }
+  ]
+}

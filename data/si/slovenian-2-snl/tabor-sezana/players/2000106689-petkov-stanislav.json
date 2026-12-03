@@ -1,0 +1,46 @@
+{
+  "id": 2000106689,
+  "first_name": "Stanislav",
+  "last_name": "Petkov",
+  "birth_date": "2004-06-10",
+  "country_id": 760,
+  "club_id": 138169,
+  "attrs": {
+    "person": {"ada": 12, "pro": 11, "spo": 11, "tem": 11},
+    "player": {
+      "technical": {"fin": 10, "lon": 14, "pas": 12, "pen": 12, "tck": 11, "fir": 11, "tec": 14, "fre": 11},
+      "mental": {"vis": 12, "ant": 12, "dec": 12, "pos": 11, "agg": 13, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 11, "agi": 12},
+      "hidden": {"cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 98,
+  "potential_ability": 121,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 22003932, "p": 1 },
+    { "s": 2021, "c": 2000098844, "p": 2 },
+    { "s": 2022, "c": 2000098844, "p": 16 },
+    { "s": 2024, "c": 138169, "p": 28, "g": 6 },
+    { "s": 2025, "c": 138169, "p": 9 },
+    { "s": 2025, "c": 8351453, "p": 9 }
+  ]
+}

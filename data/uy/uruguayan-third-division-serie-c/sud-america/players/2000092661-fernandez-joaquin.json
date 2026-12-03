@@ -1,0 +1,53 @@
+{
+  "id": 2000092661,
+  "first_name": "Joaquín",
+  "last_name": "Fernández",
+  "birth_date": "2003-02-08",
+  "country_id": 1657,
+  "club_id": 5512556,
+  "attrs": {
+    "person": {"amb": 7},
+    "player": {
+      "technical": {"dri": 10, "fin": 11, "mar": 11, "pas": 10, "tck": 12, "fir": 12, "tec": 12, "cor": 13, "fre": 13},
+      "mental": {"otb": 9, "vis": 10, "dec": 10, "pos": 9, "fla": 10, "tea": 12, "wor": 10, "bra": 11, "det": 9, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 11, "jum": 7, "agi": 12},
+      "hidden": {"inj": 13, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 91,
+  "potential_ability": 114,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 8825225, "p": 0 },
+    { "s": 2020, "c": 8825225, "p": 0 },
+    { "s": 2021, "c": 8825225, "p": 17 },
+    { "s": 2022, "c": 8825225, "p": 16 },
+    { "s": 2023, "c": 8825223, "p": 10 },
+    { "s": 2023, "c": 8825225, "p": 14 },
+    { "s": 2024, "c": 1918, "p": 2 },
+    { "s": 2024, "c": 78014931, "p": 9, "g": 1 },
+    { "s": 2025, "c": 1918, "p": 24, "g": 1 }
+  ]
+}

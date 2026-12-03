@@ -5,6 +5,14 @@
   "birth_date": "2006-02-20",
   "country_id": 38,
   "club_id": 24014012,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 7, "fin": 6, "hea": 10, "lon": 6, "mar": 12, "pas": 9, "tck": 13, "fir": 8, "tec": 8, "lth": 14},
+      "mental": {"otb": 8, "vis": 9, "ant": 9, "dec": 8, "pos": 10, "fla": 6, "tea": 12, "wor": 13, "bra": 13, "agg": 13, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 11, "str": 12, "sta": 13, "pac": 12, "jum": 13, "bal": 9, "agi": 10, "nat": 13},
+      "hidden": {"ver": 12}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -27,6 +35,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 24014012, "p": 7 }
+    { "s": 2024, "c": 24014012, "p": 7 },
+    { "s": 2025, "c": 24014012, "p": 17, "g": 1 }
   ]
 }

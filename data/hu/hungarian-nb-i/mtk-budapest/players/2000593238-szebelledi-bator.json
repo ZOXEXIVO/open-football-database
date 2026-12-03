@@ -1,0 +1,30 @@
+{
+  "id": 2000593238,
+  "first_name": "Bátor",
+  "last_name": "Szebellédi",
+  "birth_date": "2008-03-03",
+  "country_id": 773,
+  "club_id": 1060,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 4, "fin": 5, "hea": 11, "mar": 11, "pas": 10, "tck": 11},
+      "mental": {"vis": 10, "ant": 8, "dec": 9, "pos": 10, "cnt": 9},
+      "physical": {"acc": 7, "str": 11, "pac": 10, "jum": 14, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 38006332, "p": 3 }
+  ]
+}

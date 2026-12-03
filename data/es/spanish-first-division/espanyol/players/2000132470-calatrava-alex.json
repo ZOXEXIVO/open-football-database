@@ -6,10 +6,11 @@
   "country_id": 796,
   "club_id": 1725,
   "attrs": {
+    "person": {"ada": 12, "amb": 16, "loy": 10, "pre": 14, "pro": 16, "spo": 12, "tem": 14, "con": 8},
     "player": {
-      "technical": {"cro": 14, "dri": 15, "fin": 10, "hea": 8, "lon": 10, "mar": 5, "pas": 15, "pen": 9, "tck": 6, "fir": 15, "tec": 16, "cor": 14, "lth": 8, "fre": 10},
+      "technical": {"cro": 14, "dri": 16, "fin": 10, "hea": 8, "lon": 10, "mar": 5, "pas": 15, "pen": 9, "tck": 6, "fir": 15, "tec": 16, "cor": 14, "lth": 8, "fre": 10},
       "mental": {"otb": 12, "vis": 14, "ant": 12, "dec": 13, "pos": 6, "fla": 14, "tea": 10, "wor": 12, "ldr": 7, "bra": 13, "agg": 10, "det": 14, "cmp": 12, "cnt": 12},
-      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 13, "jum": 7, "bal": 11, "agi": 14, "nat": 14},
+      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 12, "jum": 7, "bal": 11, "agi": 15, "nat": 14},
       "hidden": {"dir": 10, "cns": 13, "imp": 10, "inj": 10, "ver": 12}
     }
   },
@@ -37,6 +38,7 @@
   "history": [
     { "s": 2017, "c": 4212387, "p": 1 },
     { "s": 2018, "c": 4212395, "p": 0 },
+    { "s": 2018, "c": 7446368, "p": 0 },
     { "s": 2019, "c": 16027118, "p": 20, "g": 3 },
     { "s": 2020, "c": 67128933, "p": 28, "g": 6 },
     { "s": 2021, "c": 1666, "p": 15, "g": 1 },

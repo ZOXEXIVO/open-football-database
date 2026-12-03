@@ -5,6 +5,12 @@
   "birth_date": "2006-02-18",
   "country_id": 1649,
   "club_id": 78037929,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "tec": 11},
+      "physical": {"acc": 14, "pac": 13, "agi": 12}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -12,5 +18,8 @@
     }
   ],
   "current_ability": 80,
-  "potential_ability": -55
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 78037929, "p": 0 }
+  ]
 }

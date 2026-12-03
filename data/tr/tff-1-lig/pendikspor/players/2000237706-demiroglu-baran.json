@@ -1,0 +1,44 @@
+{
+  "id": 2000237706,
+  "first_name": "Baran",
+  "last_name": "Demiroğlu",
+  "birth_date": "2005-05-02",
+  "country_id": 799,
+  "club_id": 130362,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 12, "hea": 12, "lon": 10, "mar": 4, "pas": 9, "pen": 12, "tck": 5, "fir": 11, "tec": 12, "cor": 4, "lth": 5, "fre": 7},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 9, "pos": 5, "fla": 10, "tea": 10, "wor": 10, "ldr": 5, "bra": 10, "agg": 7, "det": 13, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 13, "jum": 11, "bal": 13, "agi": 12, "nat": 14},
+      "hidden": {"ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1871, "p": 0 },
+    { "s": 2023, "c": 1871, "p": 2 },
+    { "s": 2024, "c": 458631, "p": 14, "g": 2 },
+    { "s": 2025, "c": 1301254, "p": 0 },
+    { "s": 2025, "c": 70028001, "p": 28, "g": 6 }
+  ]
+}

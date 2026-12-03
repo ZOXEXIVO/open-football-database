@@ -6,11 +6,11 @@
   "country_id": 757,
   "club_id": 299,
   "attrs": {
-    "person": {"ada": 11},
+    "person": {"ada": 12, "amb": 11},
     "player": {
-      "technical": {"fin": 7, "lon": 8, "mar": 9},
-      "mental": {"vis": 9, "pos": 9, "ldr": 7, "bra": 9, "cmp": 9},
-      "physical": {"str": 8, "agi": 11}
+      "technical": {"fin": 7, "lon": 8, "mar": 9, "tck": 11},
+      "mental": {"vis": 9, "pos": 10, "tea": 11, "ldr": 7, "bra": 9, "det": 12, "cmp": 9},
+      "physical": {"str": 9, "jum": 14, "agi": 11}
     }
   },
   "positions": [
@@ -29,5 +29,8 @@
   "contract": {    "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 299, "p": 0 }
+  ]
 }

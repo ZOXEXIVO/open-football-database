@@ -7,9 +7,9 @@
   "club_id": 1871,
   "attrs": {
     "player": {
-      "technical": {"cro": 5, "dri": 8, "fin": 4, "hea": 9, "lon": 6, "mar": 9, "pas": 12, "tck": 12, "fir": 9, "tec": 11, "cor": 3, "lth": 6, "fre": 4},
-      "mental": {"otb": 5, "vis": 9, "ant": 8, "dec": 7, "pos": 9, "fla": 7, "tea": 13, "wor": 10, "ldr": 6, "bra": 11, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 11, "jum": 9, "bal": 9, "agi": 11}
+      "technical": {"cro": 5, "dri": 8, "fin": 5, "hea": 10, "lon": 6, "mar": 10, "pas": 12, "pen": 7, "tck": 12, "fir": 9, "tec": 11, "cor": 4, "lth": 7, "fre": 5},
+      "mental": {"otb": 5, "vis": 9, "ant": 9, "dec": 8, "pos": 10, "fla": 7, "tea": 13, "wor": 11, "ldr": 8, "bra": 11, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 12, "jum": 10, "bal": 10, "agi": 12}
     }
   },
   "positions": [
@@ -28,5 +28,8 @@
   "contract": {    "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1871, "p": 0 }
+  ]
 }

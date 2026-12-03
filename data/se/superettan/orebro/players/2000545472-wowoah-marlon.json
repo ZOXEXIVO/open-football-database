@@ -1,0 +1,39 @@
+{
+  "id": 2000545472,
+  "first_name": "Marlon",
+  "last_name": "Wowoah",
+  "birth_date": "2009-09-23",
+  "country_id": 797,
+  "club_id": 1842,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 1560,
+    "expiration": "2028-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2598, "p": 0 },
+    { "s": 2025, "c": 1842, "p": 0 }
+  ]
+}

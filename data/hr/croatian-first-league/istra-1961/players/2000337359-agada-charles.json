@@ -6,10 +6,11 @@
   "country_id": 38,
   "club_id": 662735,
   "attrs": {
+    "person": {"amb": 12, "pro": 10},
     "player": {
-      "technical": {"cro": 6, "dri": 8, "fin": 12, "hea": 4, "lon": 5, "mar": 5, "pas": 6, "tck": 6, "fir": 7, "tec": 8, "cor": 5, "lth": 5},
-      "mental": {"otb": 13, "vis": 8, "ant": 9, "dec": 8, "pos": 4, "fla": 7, "tea": 9, "wor": 9, "ldr": 4, "bra": 11, "agg": 8, "cmp": 8, "cnt": 9},
-      "physical": {"acc": 15, "str": 8, "sta": 12, "pac": 14, "jum": 8, "bal": 8, "agi": 12, "nat": 12},
+      "technical": {"cro": 6, "dri": 12, "fin": 12, "hea": 4, "lon": 11, "mar": 5, "pas": 6, "tck": 6, "fir": 9, "tec": 10, "cor": 6, "lth": 6},
+      "mental": {"otb": 13, "vis": 8, "ant": 9, "dec": 8, "pos": 6, "fla": 9, "tea": 9, "wor": 10, "ldr": 4, "bra": 12, "agg": 8, "det": 12, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 15, "str": 8, "sta": 12, "pac": 14, "jum": 8, "bal": 14, "agi": 14, "nat": 12},
       "hidden": {"cns": 8, "imp": 5, "ver": 5}
     }
   },
@@ -33,6 +34,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 129852, "p": 7, "g": 1 },
     { "s": 2025, "c": 662735, "p": 14, "g": 1 }
   ],
   "ids": {

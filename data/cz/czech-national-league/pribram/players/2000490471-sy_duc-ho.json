@@ -6,11 +6,7 @@
   "country_id": 763,
   "club_id": 116156,
   "attrs": {
-    "person": {"amb": 12, "spo": 9},
-    "player": {
-      "technical": {"hea": 9, "mar": 8, "tck": 9},
-      "physical": {"acc": 10, "str": 9, "sta": 12, "pac": 10, "jum": 10}
-    }
+    "person": {"amb": 12, "spo": 9}
   },
   "positions": [
     {
@@ -28,5 +24,9 @@
   "contract": {    "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2024, "c": 116156, "p": 0 },
+    { "s": 2025, "c": 116156, "p": 0 }
+  ]
 }

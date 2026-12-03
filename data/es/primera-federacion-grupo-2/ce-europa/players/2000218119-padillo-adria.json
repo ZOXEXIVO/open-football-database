@@ -1,0 +1,55 @@
+{
+  "id": 2000218119,
+  "first_name": "Adrià",
+  "last_name": "Padillo",
+  "birth_date": "2000-05-06",
+  "country_id": 796,
+  "club_id": 4212395,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 9, "hea": 5, "lon": 9, "mar": 5, "pas": 11, "pen": 7, "tck": 6, "fir": 12, "tec": 12, "cor": 10, "lth": 3, "fre": 9},
+      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 11, "pos": 5, "tea": 8, "wor": 9, "ldr": 9, "bra": 7, "agg": 8, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 13, "str": 3, "sta": 11, "pac": 12, "jum": 4, "bal": 8, "agi": 13},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 96,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 67258306, "p": 0 },
+    { "s": 2018, "c": 67258306, "p": 0 },
+    { "s": 2020, "c": 1503267, "p": 16, "g": 6 },
+    { "s": 2021, "c": 1503267, "p": 25, "g": 5 },
+    { "s": 2022, "c": 67181500, "p": 32, "g": 1 },
+    { "s": 2023, "c": 67270073, "p": 34, "g": 7 },
+    { "s": 2024, "c": 67270073, "p": 34, "g": 3 },
+    { "s": 2025, "c": 67270073, "p": 31, "g": 7 }
+  ]
+}

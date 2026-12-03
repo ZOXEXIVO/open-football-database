@@ -1,0 +1,41 @@
+{
+  "id": 2000573215,
+  "first_name": "Kalle",
+  "last_name": "Cederholm",
+  "birth_date": "2008-07-01",
+  "country_id": 797,
+  "club_id": 1786,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 7, "lon": 8, "mar": 8, "pas": 9, "pen": 7, "tck": 7, "fir": 10, "tec": 10, "cor": 6, "lth": 6, "fre": 6},
+      "mental": {"otb": 9, "vis": 9, "ant": 8, "dec": 8, "pos": 8, "fla": 7, "tea": 8, "wor": 8, "ldr": 5, "bra": 8, "agg": 7, "det": 12, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 12, "str": 7, "sta": 12, "pac": 12, "bal": 8, "agi": 11, "nat": 13},
+      "hidden": {"dir": 5, "cns": 10, "inj": 5, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -55
+}

@@ -1,0 +1,52 @@
+{
+  "id": 2000272037,
+  "first_name": "Rubén",
+  "last_name": "Richarte",
+  "birth_date": "2006-10-25",
+  "country_id": 796,
+  "club_id": 4203003,
+  "attrs": {
+    "person": {"ada": 8, "amb": 12, "loy": 12, "pre": 12, "pro": 10, "spo": 10, "tem": 8, "con": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 7, "lon": 7, "mar": 6, "pas": 10, "pen": 8, "tck": 7, "fir": 11, "tec": 12, "cor": 8, "lth": 7, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 9, "dec": 8, "pos": 7, "fla": 12, "tea": 8, "wor": 9, "ldr": 8, "bra": 9, "agg": 10, "det": 10, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 14, "str": 7, "sta": 12, "pac": 15, "jum": 5, "bal": 12, "agi": 13, "nat": 13},
+      "hidden": {"dir": 12, "cns": 10, "imp": 10, "inj": 12, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 93,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 67070379, "p": 0 },
+    { "s": 2022, "c": 67070379, "p": 0 },
+    { "s": 2022, "c": 67260836, "p": 16, "g": 2 },
+    { "s": 2023, "c": 67070379, "p": 0 },
+    { "s": 2023, "c": 67260836, "p": 25, "g": 4 },
+    { "s": 2024, "c": 1733, "p": 0 },
+    { "s": 2025, "c": 4203036, "p": 0 },
+    { "s": 2025, "c": 67060765, "p": 12 }
+  ]
+}

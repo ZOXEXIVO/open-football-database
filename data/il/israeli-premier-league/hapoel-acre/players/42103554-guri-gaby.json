@@ -1,0 +1,58 @@
+{
+  "id": 42103554,
+  "first_name": "Gaby",
+  "last_name": "Guri",
+  "birth_date": "2000-10-16",
+  "country_id": 775,
+  "club_id": 7861698,
+  "attrs": {
+    "person": {"amb": 6, "pro": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 6, "fin": 7, "hea": 9, "lon": 6, "mar": 8, "pas": 10, "tck": 10, "fir": 8, "tec": 8, "cor": 6, "lth": 8, "fre": 7},
+      "mental": {"otb": 10, "vis": 11, "ant": 10, "dec": 10, "pos": 10, "fla": 8, "tea": 12, "wor": 10, "ldr": 11, "bra": 10, "agg": 11, "det": 8, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 8, "str": 11, "sta": 8, "pac": 11, "jum": 12, "bal": 8, "agi": 9, "nat": 6},
+      "hidden": {"cns": 7, "inj": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 95,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 42104149, "p": 0 },
+    { "s": 2016, "c": 42090243, "p": 0 },
+    { "s": 2017, "c": 42104149, "p": 0 },
+    { "s": 2018, "c": 7861700, "p": 0 },
+    { "s": 2018, "c": 42050943, "p": 0 },
+    { "s": 2019, "c": 7580043, "p": 0 },
+    { "s": 2019, "c": 42018613, "p": 1 },
+    { "s": 2020, "c": 42018613, "p": 19, "g": 3 },
+    { "s": 2021, "c": 7860421, "p": 1 },
+    { "s": 2022, "c": 7860421, "p": 11 },
+    { "s": 2023, "c": 7860421, "p": 18, "g": 1 },
+    { "s": 2024, "c": 7860421, "p": 0 },
+    { "s": 2025, "c": 7862560, "p": 0 },
+    { "s": 2026, "c": 7862560, "p": 0 }
+  ]
+}

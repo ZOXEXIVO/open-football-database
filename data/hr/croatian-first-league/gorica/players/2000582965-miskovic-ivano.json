@@ -1,0 +1,38 @@
+{
+  "id": 2000582965,
+  "first_name": "Ivano",
+  "last_name": "Mišković",
+  "birth_date": "2010-01-25",
+  "country_id": 761,
+  "club_id": 24013516,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12, "pen": 10},
+      "mental": {"vis": 12},
+      "physical": {"jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 24013516, "p": 0 }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 83336399,
+  "first_name": "Matheus",
+  "last_name": "Taumaturgo",
+  "birth_date": "1999-08-15",
+  "country_id": 1651,
+  "club_id": 301157,
+  "attrs": {
+    "person": {"ada": 12, "spo": 7, "tem": 12},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 10, "hea": 9, "lon": 10, "mar": 7, "pas": 8, "pen": 11, "tck": 7, "fir": 9, "tec": 9, "cor": 4, "lth": 2, "fre": 3},
+      "mental": {"otb": 10, "vis": 6, "ant": 7, "dec": 6, "pos": 6, "fla": 7, "tea": 11, "wor": 12, "ldr": 6, "bra": 11, "agg": 6, "det": 11, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 8, "str": 12, "sta": 10, "pac": 10, "jum": 11, "bal": 11, "agi": 9, "nat": 11},
+      "hidden": {"dir": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 58,
+  "potential_ability": 70,
+  "history": [
+    { "s": 2017, "c": 19189179, "p": 1 },
+    { "s": 2019, "c": 2429, "p": 0 },
+    { "s": 2019, "c": 301245, "p": 1 },
+    { "s": 2019, "c": 83301115, "p": 6 },
+    { "s": 2020, "c": 53020043, "p": 0 },
+    { "s": 2021, "c": 53020043, "p": 13, "g": 9 },
+    { "s": 2022, "c": 53020043, "p": 16, "g": 6 },
+    { "s": 2024, "c": 1244, "p": 10 },
+    { "s": 2025, "c": 19043091, "p": 6, "g": 1 },
+    { "s": 2026, "c": 2000326401, "p": 12, "g": 3 }
+  ]
+}

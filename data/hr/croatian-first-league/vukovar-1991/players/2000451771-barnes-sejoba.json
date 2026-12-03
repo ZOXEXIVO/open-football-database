@@ -1,0 +1,38 @@
+{
+  "id": 2000451771,
+  "first_name": "Sejoba",
+  "last_name": "Barnes",
+  "birth_date": "2007-02-06",
+  "country_id": 771,
+  "club_id": 126302,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 12, "pre": 11, "pro": 11, "spo": 12, "tem": 11, "con": 3},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 10, "hea": 9, "lon": 7, "mar": 2, "pas": 7, "pen": 7, "tck": 3, "fir": 9, "tec": 10, "cor": 5, "lth": 3, "fre": 5},
+      "mental": {"otb": 11, "vis": 8, "ant": 9, "dec": 8, "pos": 2, "fla": 11, "tea": 9, "wor": 9, "ldr": 5, "bra": 9, "agg": 9, "det": 13, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 9, "pac": 11, "jum": 11, "bal": 11, "agi": 9, "nat": 12},
+      "hidden": {"dir": 4, "cns": 9, "imp": 10, "inj": 5, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 933, "p": 0 },
+    { "s": 2025, "c": 933, "p": 0 }
+  ]
+}

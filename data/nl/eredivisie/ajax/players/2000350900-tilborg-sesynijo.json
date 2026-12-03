@@ -7,9 +7,10 @@
   "club_id": 992,
   "attrs": {
     "player": {
-      "technical": {"pas": 12},
-      "mental": {"vis": 12},
-      "physical": {"str": 12}
+      "technical": {"cro": 9, "pas": 12},
+      "mental": {"vis": 12, "ldr": 12},
+      "physical": {"str": 12},
+      "hidden": {"inj": 10}
     }
   },
   "positions": [
@@ -36,5 +37,8 @@
   "contract": {    "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 856118, "p": 0 }
+  ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": 2000232746,
+  "first_name": "Oscar",
+  "last_name": "Ezejiofor",
+  "birth_date": "2006-01-10",
+  "country_id": 38,
+  "club_id": 133179,
+  "attrs": {
+    "player": {
+      "technical": {"mar": 3, "tck": 3},
+      "mental": {"pos": 3, "ldr": 3},
+      "physical": {"acc": 15, "pac": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 80,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": 85,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 57015200, "p": 18, "g": 7 }
+  ]
+}

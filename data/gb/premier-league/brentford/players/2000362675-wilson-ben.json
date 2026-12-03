@@ -1,0 +1,52 @@
+{
+  "id": 2000362675,
+  "first_name": "Ben",
+  "last_name": "Wilson",
+  "birth_date": "2008-08-12",
+  "country_id": 785,
+  "club_id": 617,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 7, "hea": 8, "lon": 6, "mar": 10, "pas": 11, "pen": 5, "tck": 9, "fir": 10, "tec": 8, "cor": 6, "lth": 7, "fre": 6},
+      "mental": {"otb": 9, "vis": 11, "ant": 9, "dec": 9, "pos": 10, "fla": 6, "tea": 9, "wor": 11, "ldr": 5, "bra": 8, "agg": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 12, "pac": 10, "jum": 6, "bal": 9, "agi": 10, "nat": 11},
+      "hidden": {"dir": 8, "inj": 4, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 10,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 39000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 1281, "p": 0 },
+    { "s": 2024, "c": 1281, "p": 6 },
+    { "s": 2025, "c": 1281, "p": 13, "g": 1 },
+    { "s": 2026, "c": 1281, "p": 0 }
+  ]
+}

@@ -5,6 +5,12 @@
   "birth_date": "2003-07-14",
   "country_id": 1651,
   "club_id": 301304,
+  "attrs": {
+    "person": {"con": 12},
+    "player": {
+      "physical": {"jum": 14}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -16,5 +22,8 @@
     "right": 100
   },
   "current_ability": 81,
-  "potential_ability": 112
+  "potential_ability": 112,
+  "history": [
+    { "s": 2026, "c": 319160, "p": 14 }
+  ]
 }

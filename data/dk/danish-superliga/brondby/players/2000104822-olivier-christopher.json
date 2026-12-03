@@ -1,0 +1,48 @@
+{
+  "id": 2000104822,
+  "first_name": "Christopher",
+  "last_name": "Olivier",
+  "birth_date": "2006-01-31",
+  "country_id": 755,
+  "club_id": 496,
+  "attrs": {
+    "person": {"ada": 8, "amb": 13, "loy": 12, "pre": 12, "pro": 16, "spo": 13, "tem": 13, "con": 4},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 7, "hea": 11, "lon": 10, "mar": 12, "pas": 12, "pen": 10, "tck": 12, "fir": 12, "tec": 12, "cor": 10, "lth": 12, "fre": 9},
+      "mental": {"otb": 11, "vis": 12, "ant": 12, "dec": 12, "pos": 12, "fla": 12, "tea": 16, "wor": 12, "ldr": 8, "bra": 13, "agg": 13, "det": 13, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 13, "sta": 13, "pac": 13, "jum": 13, "bal": 12, "agi": 11, "nat": 12},
+      "hidden": {"dir": 8, "cns": 14, "imp": 10, "inj": 10, "ver": 18}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 116,
+  "potential_ability": 142,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
+  "history": [
+    { "s": 2020, "c": 16018733, "p": 0 },
+    { "s": 2021, "c": 16009433, "p": 0 },
+    { "s": 2022, "c": 960, "p": 0 },
+    { "s": 2023, "c": 960, "p": 0 },
+    { "s": 2024, "c": 121206, "p": 13, "g": 1 },
+    { "s": 2025, "c": 121206, "p": 34 },
+    { "s": 2026, "c": 121206, "p": 0 }
+  ]
+}

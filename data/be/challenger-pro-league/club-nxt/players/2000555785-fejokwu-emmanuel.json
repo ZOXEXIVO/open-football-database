@@ -1,0 +1,34 @@
+{
+  "id": 2000555785,
+  "first_name": "Emmanuel",
+  "last_name": "Fejokwu",
+  "birth_date": "2010-04-29",
+  "country_id": 765,
+  "club_id": 2000022413,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 9, "pre": 12},
+    "player": {
+      "technical": {"hea": 13},
+      "mental": {"otb": 12, "tea": 11, "wor": 12, "cmp": 11},
+      "physical": {"str": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 87,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 156312,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

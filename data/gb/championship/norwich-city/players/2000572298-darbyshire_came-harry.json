@@ -1,0 +1,35 @@
+{
+  "id": 2000572298,
+  "first_name": "Harry",
+  "last_name": "Darbyshire-Came",
+  "birth_date": "2009-09-02",
+  "country_id": 765,
+  "club_id": 691,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 11, "pro": 12, "spo": 11, "tem": 13, "con": 5},
+    "player": {
+      "technical": {"hea": 4, "pas": 7, "fir": 6, "tec": 8},
+      "mental": {"vis": 7, "ant": 8, "dec": 11, "pos": 8, "tea": 8, "wor": 7, "ldr": 8, "bra": 9, "det": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 7, "str": 8, "sta": 8, "pac": 6, "jum": 11, "bal": 8, "agi": 8},
+      "goalkeeping": {"han": 9, "aer": 11, "cmd": 9, "com": 9, "kic": 9, "thr": 9, "one": 10, "ref": 11, "ecc": 6, "rus": 10, "pun": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

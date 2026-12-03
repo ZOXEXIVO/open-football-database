@@ -6,9 +6,12 @@
   "country_id": 133,
   "club_id": 1535,
   "attrs": {
+    "person": {"pro": 10},
     "player": {
-      "mental": {"wor": 12, "cmp": 9, "cnt": 8},
-      "physical": {"acc": 13, "pac": 11}
+      "technical": {"cro": 10},
+      "mental": {"ant": 9, "pos": 9, "wor": 12, "agg": 14, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 13, "str": 8, "pac": 11, "jum": 8},
+      "hidden": {"dir": 12}
     }
   },
   "positions": [

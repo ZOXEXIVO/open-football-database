@@ -1,0 +1,44 @@
+{
+  "id": 2000548906,
+  "first_name": "Rayan",
+  "last_name": "Bardghji",
+  "birth_date": "2009-11-11",
+  "country_id": 797,
+  "club_id": 932443,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 12, "fin": 13, "hea": 5, "lon": 9, "mar": 3, "pas": 9, "pen": 9, "tck": 5, "fir": 12, "tec": 13, "cor": 8, "lth": 2, "fre": 4},
+      "mental": {"otb": 12, "vis": 8, "ant": 12, "dec": 9, "pos": 6, "tea": 12, "wor": 12, "ldr": 3, "bra": 12, "agg": 11, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 13, "str": 7, "sta": 8, "pac": 12, "jum": 6, "bal": 9, "agi": 12, "nat": 12},
+      "hidden": {"dir": 9, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 932443, "p": 0 }
+  ]
+}

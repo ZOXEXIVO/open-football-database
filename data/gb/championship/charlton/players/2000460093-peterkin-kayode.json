@@ -7,7 +7,7 @@
   "club_id": 628,
   "attrs": {
     "player": {
-      "physical": {"str": 10}
+      "physical": {"str": 10, "jum": 8}
     }
   },
   "positions": [
@@ -36,5 +36,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 628, "p": 0 }
+  ]
 }

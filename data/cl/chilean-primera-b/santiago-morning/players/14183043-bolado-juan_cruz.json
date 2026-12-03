@@ -1,0 +1,48 @@
+{
+  "id": 14183043,
+  "first_name": "Juan Cruz",
+  "last_name": "Bolado",
+  "birth_date": "1997-07-22",
+  "country_id": 1649,
+  "club_id": 130779,
+  "attrs": {
+    "person": {"amb": 11, "loy": 9, "pre": 14, "pro": 9, "spo": 13, "tem": 15, "con": 13},
+    "player": {
+      "technical": {"pas": 9, "fir": 7, "tec": 10},
+      "mental": {"otb": 10, "vis": 7, "ant": 11, "dec": 12, "pos": 12, "fla": 7, "tea": 11, "wor": 11, "bra": 11, "agg": 14, "det": 9, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 13, "str": 11, "sta": 12, "pac": 11, "jum": 11, "bal": 12, "agi": 11, "nat": 13},
+      "goalkeeping": {"han": 11, "aer": 9, "cmd": 7, "com": 12, "kic": 12, "thr": 14, "one": 10, "ref": 12, "ecc": 7, "rus": 12, "pun": 10},
+      "hidden": {"dir": 5, "cns": 8, "imp": 7, "inj": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 99,
+  "potential_ability": 109,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 102491, "p": 0 },
+    { "s": 2017, "c": 102491, "p": 0 },
+    { "s": 2018, "c": 102491, "p": 0 },
+    { "s": 2019, "c": 102491, "p": 4 },
+    { "s": 2020, "c": 102491, "p": 2 },
+    { "s": 2021, "c": 14008993, "p": 29 },
+    { "s": 2022, "c": 14008993, "p": 3 },
+    { "s": 2023, "c": 3101453, "p": 3 },
+    { "s": 2023, "c": 2000075054, "p": 8 },
+    { "s": 2024, "c": 2000075054, "p": 9 },
+    { "s": 2025, "c": 308107, "p": 19 }
+  ]
+}

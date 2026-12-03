@@ -1,0 +1,42 @@
+{
+  "id": 11035306,
+  "first_name": "Eko",
+  "last_name": "Barine",
+  "birth_date": "1997-05-12",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "person": {"ada": 12, "amb": 16, "loy": 11, "pro": 15, "spo": 15, "tem": 16, "con": 3},
+    "player": {
+      "technical": {"cro": 6, "dri": 9, "fin": 11, "hea": 9, "lon": 7, "mar": 2, "pas": 8, "pen": 9, "tck": 2, "fir": 9, "tec": 9, "cor": 4, "lth": 3, "fre": 4},
+      "mental": {"otb": 11, "vis": 7, "ant": 10, "dec": 10, "pos": 3, "fla": 9, "tea": 9, "wor": 11, "ldr": 5, "bra": 10, "agg": 10, "det": 20, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 10, "sta": 10, "pac": 12, "jum": 10, "bal": 10, "agi": 9, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 10, "inj": 6, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 75
+  },
+  "current_ability": 79,
+  "potential_ability": 102,
+  "contract": {
+    "salary": 3796,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 71, "p": 1 },
+    { "s": 2017, "c": 1300034, "p": 0 },
+    { "s": 2018, "c": 70054202, "p": 12, "g": 6 },
+    { "s": 2020, "c": 23017476, "p": 1 },
+    { "s": 2025, "c": 5340749, "p": 0 }
+  ]
+}

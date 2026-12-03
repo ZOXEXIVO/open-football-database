@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 12, "amb": 12, "loy": 16, "pre": 10, "pro": 16, "spo": 18, "tem": 14, "con": 1},
     "player": {
-      "technical": {"hea": 6, "pen": 6, "tec": 11},
-      "mental": {"pos": 10, "ldr": 6, "agg": 15, "det": 18},
-      "physical": {"acc": 13, "str": 12, "sta": 14, "pac": 11, "jum": 6, "agi": 13},
-      "hidden": {"dir": 17, "inj": 13}
+      "technical": {"hea": 6, "pen": 6, "tec": 10},
+      "mental": {"pos": 10, "wor": 14, "ldr": 6, "agg": 15, "det": 18},
+      "physical": {"acc": 13, "str": 11, "sta": 12, "pac": 11, "jum": 6, "agi": 12},
+      "hidden": {"dir": 17, "inj": 15}
     }
   },
   "positions": [
@@ -37,7 +37,8 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
   "history": [
-    { "s": 2025, "c": 1884, "p": 3 }
+    { "s": 2025, "c": 1884, "p": 3 },
+    { "s": 2025, "c": 5313344, "p": 2 }
   ],
   "ids": {
     "transfermarkt.com": "1111910"

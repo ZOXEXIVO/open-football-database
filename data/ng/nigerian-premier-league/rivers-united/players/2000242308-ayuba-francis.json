@@ -1,0 +1,40 @@
+{
+  "id": 2000242308,
+  "first_name": "Francis",
+  "last_name": "Ayuba",
+  "birth_date": "2003-06-07",
+  "country_id": 38,
+  "club_id": 13185587,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 11, "fin": 12, "hea": 11, "lon": 9, "mar": 3, "pas": 8, "pen": 11, "tck": 4, "fir": 10, "tec": 10, "cor": 5, "lth": 4, "fre": 6},
+      "mental": {"otb": 12, "vis": 8, "ant": 13, "dec": 10, "pos": 4, "fla": 9, "tea": 9, "wor": 12, "ldr": 7, "bra": 11, "agg": 10, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 11, "str": 12, "sta": 11, "pac": 13, "jum": 11, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 5, "cns": 11, "imp": 10, "inj": 5, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 105,
+  "contract": {
+    "salary": 2340,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 8632213, "p": 6 },
+    { "s": 2023, "c": 8632213, "p": 8, "g": 1 },
+    { "s": 2024, "c": 95055261, "p": 18, "g": 3 },
+    { "s": 2025, "c": 95055261, "p": 6 }
+  ]
+}

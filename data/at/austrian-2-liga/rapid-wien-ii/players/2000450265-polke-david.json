@@ -1,0 +1,38 @@
+{
+  "id": 2000450265,
+  "first_name": "David",
+  "last_name": "Polke",
+  "birth_date": "2008-09-22",
+  "country_id": 755,
+  "club_id": 5605434,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 6, "fir": 7, "tec": 7},
+      "mental": {"otb": 2, "vis": 12, "ant": 12, "dec": 11, "pos": 13, "fla": 6, "tea": 11, "wor": 11, "ldr": 9, "bra": 13, "agg": 8, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 10, "str": 13, "sta": 10, "pac": 12, "jum": 14, "bal": 15, "agi": 10, "nat": 12},
+      "goalkeeping": {"han": 13, "aer": 14, "cmd": 12, "com": 11, "kic": 12, "thr": 12, "one": 12, "ref": 14, "ecc": 6, "rus": 11, "pun": 8},
+      "hidden": {"dir": 4, "cns": 12, "imp": 13, "inj": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 8892,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 155, "p": 0 }
+  ]
+}

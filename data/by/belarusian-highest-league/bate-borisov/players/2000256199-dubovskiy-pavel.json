@@ -7,7 +7,10 @@
   "club_id": 130875,
   "attrs": {
     "player": {
-      "mental": {"ldr": 13}
+      "technical": {"hea": 13, "tck": 13},
+      "mental": {"pos": 13, "ldr": 13},
+      "physical": {"str": 13, "jum": 13},
+      "hidden": {"cns": 8}
     }
   },
   "positions": [

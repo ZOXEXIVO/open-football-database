@@ -1,0 +1,42 @@
+{
+  "id": 23208519,
+  "first_name": "Saud",
+  "last_name": "Fallatah",
+  "birth_date": "1993-12-17",
+  "country_id": 133,
+  "club_id": 23002952,
+  "attrs": {
+    "person": {"ada": 4, "amb": 10, "loy": 7, "pre": 10, "pro": 12, "tem": 8},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 3, "hea": 12, "lon": 5, "mar": 11, "pas": 10, "pen": 4, "tck": 13, "fir": 9, "tec": 8, "cor": 4, "lth": 13, "fre": 4},
+      "mental": {"otb": 6, "vis": 7, "ant": 11, "dec": 10, "pos": 12, "fla": 5, "tea": 13, "wor": 12, "ldr": 11, "bra": 12, "agg": 14, "det": 11, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 12, "sta": 11, "pac": 10, "jum": 11, "bal": 13, "agi": 12, "nat": 12},
+      "hidden": {"dir": 12, "cns": 11, "imp": 11, "inj": 6, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2012, "c": 102862, "p": 0 },
+    { "s": 2013, "c": 7920357, "p": 0 },
+    { "s": 2020, "c": 23269740, "p": 25 },
+    { "s": 2022, "c": 1104149, "p": 21 },
+    { "s": 2023, "c": 23469190, "p": 19 },
+    { "s": 2024, "c": 23469190, "p": 25 },
+    { "s": 2025, "c": 23469190, "p": 25 }
+  ]
+}

@@ -4,6 +4,12 @@
   "last_name": "Cotto",
   "birth_date": "2000-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 5, "fin": 8, "hea": 12, "mar": 13, "pas": 9, "tck": 11, "fir": 9, "tec": 8},
+      "physical": {"acc": 12, "str": 12, "sta": 10, "pac": 11, "bal": 9, "agi": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -16,6 +22,11 @@
   },
   "current_ability": 98,
   "potential_ability": 112,
+  "history": [
+    { "s": 2021, "c": 14031191, "p": 8 },
+    { "s": 2023, "c": 14031208, "p": 6 },
+    { "s": 2023, "c": 14046676, "p": 15 }
+  ],
   "ids": {
     "transfermarkt.com": "1117200"
   }

@@ -5,6 +5,13 @@
   "birth_date": "2005-09-16",
   "country_id": 1651,
   "club_id": 19382040,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 10},
+      "physical": {"str": 11, "jum": 13, "agi": 11},
+      "goalkeeping": {"one": 11, "ref": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",

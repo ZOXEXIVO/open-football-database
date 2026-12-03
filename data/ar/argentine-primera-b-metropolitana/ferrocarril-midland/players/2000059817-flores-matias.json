@@ -5,6 +5,14 @@
   "birth_date": "2000-08-25",
   "country_id": 379,
   "club_id": 952710,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 14, "fin": 12, "hea": 6, "mar": 8, "pas": 14, "fir": 6, "tec": 13},
+      "mental": {"vis": 13, "dec": 12, "pos": 14, "fla": 14, "ldr": 12, "cnt": 11},
+      "physical": {"acc": 12, "str": 6, "sta": 14, "pac": 13, "jum": 6, "bal": 7, "agi": 12},
+      "hidden": {"imp": 13, "ver": 13}
+    }
+  },
   "positions": [
     {
       "code": "ML",

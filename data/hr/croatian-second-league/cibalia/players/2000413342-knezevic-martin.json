@@ -8,7 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"fin": 9},
-      "physical": {"pac": 9}
+      "physical": {"sta": 10, "pac": 9},
+      "hidden": {"ver": 14}
     }
   },
   "positions": [
@@ -37,6 +38,7 @@
   },
   "history": [
     { "s": 2023, "c": 430, "p": 0 },
-    { "s": 2024, "c": 430, "p": 0 }
+    { "s": 2024, "c": 430, "p": 0 },
+    { "s": 2025, "c": 430, "p": 0 }
   ]
 }

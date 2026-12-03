@@ -1,0 +1,78 @@
+{
+  "id": 28049757,
+  "first_name": "Gwion",
+  "last_name": "Edwards",
+  "birth_date": "1993-03-01",
+  "country_id": 801,
+  "club_id": 651,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 10, "pre": 10, "pro": 15, "spo": 17, "tem": 18, "con": 5},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 8, "hea": 8, "lon": 11, "mar": 6, "pas": 8, "pen": 8, "tck": 7, "fir": 8, "tec": 9, "cor": 9, "lth": 4, "fre": 9},
+      "mental": {"otb": 9, "vis": 9, "ant": 8, "dec": 8, "pos": 10, "fla": 11, "tea": 11, "wor": 12, "ldr": 9, "bra": 9, "agg": 7, "det": 14, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 7, "sta": 8, "pac": 11, "jum": 7, "bal": 10, "agi": 10, "nat": 13},
+      "hidden": {"dir": 14, "cns": 9, "imp": 11, "inj": 17, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 6, "u21_goals": 1},
+  "history": [
+    { "s": 2009, "c": 724, "p": 0 },
+    { "s": 2010, "c": 724, "p": 0 },
+    { "s": 2011, "c": 724, "p": 0 },
+    { "s": 2012, "c": 724, "p": 0 },
+    { "s": 2012, "c": 1596, "p": 6 },
+    { "s": 2013, "c": 724, "p": 0 },
+    { "s": 2013, "c": 1596, "p": 13 },
+    { "s": 2014, "c": 640, "p": 37, "g": 4 },
+    { "s": 2015, "c": 640, "p": 42, "g": 8 },
+    { "s": 2016, "c": 696, "p": 33, "g": 7 },
+    { "s": 2017, "c": 696, "p": 26, "g": 4 },
+    { "s": 2018, "c": 667, "p": 33, "g": 6 },
+    { "s": 2019, "c": 667, "p": 28, "g": 2 },
+    { "s": 2020, "c": 667, "p": 36, "g": 6 },
+    { "s": 2021, "c": 737, "p": 30, "g": 1 },
+    { "s": 2022, "c": 737, "p": 2 },
+    { "s": 2022, "c": 1593, "p": 5 },
+    { "s": 2023, "c": 687, "p": 21, "g": 3 },
+    { "s": 2024, "c": 687, "p": 25, "g": 3 },
+    { "s": 2025, "c": 687, "p": 34, "g": 6 }
+  ]
+}

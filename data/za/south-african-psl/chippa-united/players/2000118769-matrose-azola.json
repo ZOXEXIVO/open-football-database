@@ -5,6 +5,15 @@
   "birth_date": "2003-03-27",
   "country_id": 45,
   "club_id": 65010424,
+  "attrs": {
+    "person": {"ada": 9, "amb": 9, "loy": 13, "pro": 11, "tem": 13, "con": 4},
+    "player": {
+      "technical": {"cro": 11, "dri": 16, "fin": 8, "hea": 6, "lon": 11, "mar": 6, "pas": 9, "pen": 9, "tck": 8, "fir": 12, "tec": 14, "cor": 9, "lth": 3, "fre": 9},
+      "mental": {"otb": 12, "vis": 9, "ant": 8, "dec": 9, "pos": 8, "fla": 13, "tea": 9, "wor": 11, "ldr": 3, "bra": 8, "agg": 4, "det": 11, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 16, "str": 3, "sta": 9, "pac": 15, "jum": 6, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 6, "cns": 9, "inj": 11, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -30,6 +39,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2021, "c": 65010424, "p": 14, "g": 1 },
     { "s": 2022, "c": 1645, "p": 0 },

@@ -1,0 +1,40 @@
+{
+  "id": 2000553926,
+  "first_name": "Jude",
+  "last_name": "Crawford",
+  "birth_date": "2010-06-08",
+  "country_id": 785,
+  "club_id": 665,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 5, "lon": 5, "mar": 7, "pas": 6, "tck": 7},
+      "mental": {"vis": 7, "ant": 7, "dec": 7, "pos": 8, "ldr": 11},
+      "physical": {"acc": 12, "str": 4, "sta": 7, "pac": 12, "bal": 6, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1283, "p": 0 }
+  ]
+}

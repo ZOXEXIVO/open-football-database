@@ -1,0 +1,34 @@
+{
+  "id": 2000542212,
+  "first_name": "Bastian",
+  "last_name": "Assomo",
+  "birth_date": "2010-01-03",
+  "country_id": 771,
+  "club_id": 915,
+  "attrs": {
+    "person": {"amb": 14, "loy": 7, "pro": 12, "spo": 14, "tem": 16, "con": 4},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 11, "hea": 10, "lon": 10, "mar": 3, "pas": 8, "pen": 12, "tck": 3, "fir": 9, "tec": 10, "cor": 6, "lth": 6, "fre": 13},
+      "mental": {"otb": 10, "vis": 8, "ant": 10, "dec": 7, "pos": 3, "fla": 10, "tea": 8, "wor": 12, "ldr": 4, "bra": 12, "agg": 8, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 14, "sta": 11, "pac": 13, "jum": 14, "bal": 13, "agi": 10, "nat": 10},
+      "hidden": {"dir": 3, "cns": 11, "imp": 10, "inj": 10, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

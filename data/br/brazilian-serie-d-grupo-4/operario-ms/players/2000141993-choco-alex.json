@@ -1,0 +1,32 @@
+{
+  "id": 2000141993,
+  "first_name": "Alex",
+  "last_name": "Choco",
+  "birth_date": "2001-07-12",
+  "country_id": 1651,
+  "club_id": 107242,
+  "attrs": {
+    "player": {
+      "mental": {"agg": 13},
+      "physical": {"jum": 10},
+      "hidden": {"dir": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 93,
+  "history": [
+    { "s": 2022, "c": 301306, "p": 0 },
+    { "s": 2026, "c": 107242, "p": 8, "g": 1 },
+    { "s": 2026, "c": 303018, "p": 4, "g": 1 }
+  ]
+}

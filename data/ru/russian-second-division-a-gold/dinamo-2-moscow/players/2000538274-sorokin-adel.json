@@ -1,0 +1,31 @@
+{
+  "id": 2000538274,
+  "first_name": "Adel",
+  "last_name": "Sorokin",
+  "birth_date": "2009-01-31",
+  "country_id": 791,
+  "club_id": 479504,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 9},
+      "mental": {"dec": 7, "cmp": 10},
+      "physical": {"str": 10, "jum": 13},
+      "goalkeeping": {"han": 9, "aer": 10, "cmd": 7, "com": 8, "kic": 10, "thr": 9, "one": 9, "ref": 13, "ecc": 7, "rus": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2025, "c": 479504, "p": 13 }
+  ]
+}

@@ -10,7 +10,7 @@
     "player": {
       "technical": {"hea": 10, "pas": 9, "fir": 8, "tec": 8},
       "mental": {"otb": 7, "vis": 9, "ant": 14, "dec": 11, "pos": 14, "fla": 7, "tea": 8, "wor": 11, "ldr": 8, "bra": 14, "agg": 8, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 8, "str": 16, "sta": 8, "pac": 9, "jum": 15, "bal": 11, "agi": 8, "nat": 14},
+      "physical": {"acc": 8, "str": 16, "sta": 8, "pac": 9, "jum": 15, "bal": 10, "agi": 8, "nat": 14},
       "goalkeeping": {"han": 11, "aer": 13, "cmd": 12, "com": 10, "kic": 9, "thr": 10, "one": 10, "ref": 12, "ecc": 14, "rus": 7, "pun": 8},
       "hidden": {"dir": 5, "cns": 13, "imp": 18, "inj": 6}
     }
@@ -57,6 +57,7 @@
     { "s": 2021, "c": 130498, "p": 3 },
     { "s": 2022, "c": 130498, "p": 6 },
     { "s": 2023, "c": 130510, "p": 33 },
-    { "s": 2024, "c": 1529, "p": 1 }
+    { "s": 2024, "c": 1529, "p": 1 },
+    { "s": 2025, "c": 1529, "p": 0 }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "id": 2000144193,
+  "first_name": "Anderson",
+  "last_name": "Villacorta",
+  "birth_date": "2005-07-25",
+  "country_id": 1656,
+  "club_id": 1449,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 9, "lon": 10, "mar": 11, "pas": 13, "pen": 10, "tck": 11, "fir": 11, "tec": 10, "cor": 9, "lth": 11, "fre": 8},
+      "mental": {"otb": 14, "vis": 13, "ant": 13, "dec": 12, "pos": 12, "fla": 8, "tea": 15, "wor": 13, "ldr": 10, "bra": 12, "agg": 11, "cmp": 10, "cnt": 13},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 10, "jum": 9, "bal": 12, "agi": 11, "nat": 11},
+      "hidden": {"dir": 9, "cns": 12, "imp": 11, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 97,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 3, "u21_goals": 0},
+  "history": [
+    { "s": 2021, "c": 5290566, "p": 0 },
+    { "s": 2022, "c": 5290566, "p": 0 },
+    { "s": 2023, "c": 5290566, "p": 14 },
+    { "s": 2023, "c": 51045865, "p": 6 },
+    { "s": 2024, "c": 51045865, "p": 23, "g": 1 },
+    { "s": 2025, "c": 51045865, "p": 27 }
+  ]
+}

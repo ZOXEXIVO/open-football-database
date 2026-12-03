@@ -1,0 +1,30 @@
+{
+  "id": 2000579006,
+  "first_name": "Bautista",
+  "last_name": "Sosa",
+  "birth_date": "2009-12-28",
+  "country_id": 1649,
+  "club_id": 3101453,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 9},
+      "goalkeeping": {"aer": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 3101453, "p": 0 },
+    { "s": 2025, "c": 3101453, "p": 0 }
+  ]
+}

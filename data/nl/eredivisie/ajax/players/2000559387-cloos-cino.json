@@ -1,0 +1,34 @@
+{
+  "id": 2000559387,
+  "first_name": "Cino",
+  "last_name": "Cloos",
+  "birth_date": "2010-07-26",
+  "country_id": 784,
+  "club_id": 992,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 11, "fir": 6, "tec": 9},
+      "mental": {"ant": 10, "dec": 11, "pos": 11, "cnt": 10},
+      "physical": {"jum": 12, "agi": 12},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 8, "com": 8, "kic": 11, "thr": 8, "one": 11, "ref": 10, "rus": 9, "pun": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

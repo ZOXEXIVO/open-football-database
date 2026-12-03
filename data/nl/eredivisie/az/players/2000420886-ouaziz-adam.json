@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 10, "amb": 12, "loy": 10, "pre": 12, "pro": 10, "spo": 10, "tem": 12, "con": 7},
     "player": {
-      "technical": {"cro": 9, "dri": 13, "fin": 9, "hea": 7, "lon": 8, "mar": 4, "pas": 12, "pen": 11, "tck": 4, "fir": 13, "tec": 13, "cor": 7, "fre": 8},
-      "mental": {"otb": 10, "vis": 12, "ant": 10, "dec": 10, "pos": 6, "fla": 15, "tea": 8, "wor": 9, "bra": 7, "agg": 9, "det": 12, "cmp": 11, "cnt": 9},
-      "physical": {"acc": 12, "str": 6, "sta": 8, "pac": 11, "jum": 7, "bal": 8, "agi": 13, "nat": 10},
-      "hidden": {"cns": 10, "imp": 12}
+      "technical": {"cro": 9, "dri": 13, "fin": 9, "hea": 7, "lon": 8, "mar": 5, "pas": 12, "pen": 11, "tck": 7, "fir": 13, "tec": 13, "cor": 10, "fre": 10},
+      "mental": {"otb": 11, "vis": 13, "ant": 11, "dec": 10, "pos": 8, "fla": 15, "tea": 12, "wor": 12, "ldr": 10, "bra": 7, "agg": 9, "det": 12, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 6, "sta": 10, "pac": 11, "jum": 7, "bal": 11, "agi": 13, "nat": 12},
+      "hidden": {"cns": 10, "imp": 12, "ver": 12}
     }
   },
   "positions": [
@@ -30,5 +30,8 @@
   "contract": {    "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 37060576, "p": 1 }
+  ]
 }

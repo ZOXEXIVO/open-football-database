@@ -1,0 +1,43 @@
+{
+  "id": 2000457887,
+  "first_name": "Josué",
+  "last_name": "Vergara",
+  "birth_date": "2007-07-25",
+  "country_id": 382,
+  "club_id": 168,
+  "attrs": {
+    "person": {"ada": 14, "amb": 12, "loy": 8, "pre": 12, "pro": 11, "spo": 8, "con": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 14, "hea": 13, "lon": 13, "mar": 12, "pas": 12, "tck": 8, "fir": 11, "tec": 12},
+      "mental": {"otb": 10, "vis": 9, "ant": 13, "dec": 12, "pos": 12, "fla": 7, "tea": 10, "wor": 10, "ldr": 8, "bra": 12, "agg": 7, "det": 13, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 14, "sta": 13, "pac": 13, "jum": 15, "bal": 13, "agi": 10, "nat": 14},
+      "hidden": {"dir": 8, "cns": 10, "imp": 12, "inj": 9, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 115,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 2},
+  "history": [
+    { "s": 2024, "c": 308272, "p": 11 },
+    { "s": 2025, "c": 308272, "p": 27, "g": 2 }
+  ]
+}

@@ -5,6 +5,15 @@
   "birth_date": "1996-09-20",
   "country_id": 772,
   "club_id": 977,
+  "attrs": {
+    "person": {"amb": 15, "loy": 12},
+    "player": {
+      "technical": {"dri": 5, "hea": 13, "fir": 6, "tec": 8},
+      "mental": {"fla": 6, "cmp": 11},
+      "physical": {"str": 13, "jum": 13},
+      "hidden": {"imp": 12, "ver": 12}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -40,6 +49,7 @@
     { "s": 2023, "c": 129704, "p": 21, "g": 1 },
     { "s": 2024, "c": 977, "p": 13, "g": 2 },
     { "s": 2024, "c": 1300567, "p": 0 },
+    { "s": 2025, "c": 977, "p": 9 },
     { "s": 2025, "c": 129658, "p": 14, "g": 2 }
   ]
 }

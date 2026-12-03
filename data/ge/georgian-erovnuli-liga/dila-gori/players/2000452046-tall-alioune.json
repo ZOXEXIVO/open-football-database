@@ -6,10 +6,11 @@
   "country_id": 41,
   "club_id": 13107466,
   "attrs": {
+    "person": {"amb": 12, "pro": 12, "spo": 7, "tem": 10},
     "player": {
-      "technical": {"cro": 11, "dri": 12, "fin": 10, "hea": 5, "lon": 9, "mar": 9, "pas": 12, "pen": 12, "tck": 11, "fir": 15, "tec": 12, "cor": 10, "lth": 5, "fre": 10},
-      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 11, "pos": 5, "fla": 12, "tea": 13, "wor": 12, "ldr": 11, "bra": 5, "agg": 11, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 9, "jum": 7, "bal": 11, "agi": 13, "nat": 11},
+      "technical": {"cro": 8, "dri": 9, "fin": 10, "hea": 8, "lon": 10, "mar": 11, "pas": 11, "pen": 8, "tck": 12, "fir": 11, "tec": 9, "cor": 5, "lth": 10, "fre": 6},
+      "mental": {"otb": 12, "vis": 10, "ant": 10, "dec": 8, "pos": 11, "fla": 9, "tea": 13, "wor": 14, "ldr": 6, "bra": 12, "agg": 12, "det": 14, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 14, "jum": 13, "bal": 10, "agi": 12, "nat": 11},
       "hidden": {"dir": 2, "cns": 10, "imp": 10, "inj": 6, "ver": 8}
     }
   },
@@ -39,6 +40,8 @@
     "expiration": "2027-12-31",    "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2024, "c": 13107466, "p": 16, "g": 2 }
+    { "s": 2024, "c": 13107466, "p": 16, "g": 2 },
+    { "s": 2025, "c": 13107466, "p": 9 },
+    { "s": 2026, "c": 890, "p": 18 }
   ]
 }

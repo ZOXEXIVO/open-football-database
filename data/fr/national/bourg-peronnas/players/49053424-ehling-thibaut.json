@@ -1,0 +1,50 @@
+{
+  "id": 49053424,
+  "first_name": "Thibaut",
+  "last_name": "Ehling",
+  "birth_date": "2001-02-15",
+  "country_id": 769,
+  "club_id": 1980,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "fin": 12, "lon": 7, "mar": 8, "pen": 8, "tck": 8},
+      "mental": {"otb": 11, "tea": 13, "ldr": 7},
+      "physical": {"acc": 11, "str": 13, "sta": 9, "pac": 13, "jum": 14, "bal": 10, "agi": 11},
+      "hidden": {"cns": 12, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 87,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2017, "c": 865, "p": 0 },
+    { "s": 2018, "c": 865, "p": 0 },
+    { "s": 2018, "c": 59110445, "p": 1 },
+    { "s": 2019, "c": 865, "p": 0 },
+    { "s": 2020, "c": 865, "p": 0 },
+    { "s": 2020, "c": 59110445, "p": 2 },
+    { "s": 2021, "c": 1485, "p": 0 },
+    { "s": 2022, "c": 865, "p": 0 },
+    { "s": 2022, "c": 59110445, "p": 4, "g": 3 },
+    { "s": 2023, "c": 865, "p": 0 },
+    { "s": 2023, "c": 59110445, "p": 1, "g": 1 },
+    { "s": 2025, "c": 8162173, "p": 16, "g": 9 }
+  ]
+}

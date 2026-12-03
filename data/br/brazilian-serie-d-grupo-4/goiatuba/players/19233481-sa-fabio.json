@@ -5,6 +5,12 @@
   "birth_date": "1995-05-29",
   "country_id": 1651,
   "club_id": 301159,
+  "attrs": {
+    "player": {
+      "physical": {"str": 7, "jum": 6, "bal": 14},
+      "hidden": {"ver": 13}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -26,6 +32,7 @@
   "current_ability": 78,
   "potential_ability": 84,
   "history": [
-    { "s": 2018, "c": 301163, "p": 0 }
+    { "s": 2018, "c": 301163, "p": 0 },
+    { "s": 2026, "c": 301159, "p": 5 }
   ]
 }

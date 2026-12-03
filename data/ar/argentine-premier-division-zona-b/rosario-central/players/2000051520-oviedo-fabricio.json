@@ -7,8 +7,9 @@
   "club_id": 95,
   "attrs": {
     "player": {
-      "technical": {"cro": 10, "fin": 13, "pas": 12, "fir": 11, "tec": 12},
-      "physical": {"acc": 14, "pac": 13, "agi": 13}
+      "technical": {"cro": 10, "fin": 12, "pas": 11, "fir": 11, "tec": 12},
+      "mental": {"dec": 9},
+      "physical": {"acc": 13, "sta": 10, "pac": 13, "jum": 10, "agi": 13}
     }
   },
   "positions": [
@@ -44,7 +45,8 @@
     { "s": 2024, "c": 95, "p": 0 },
     { "s": 2024, "c": 1856, "p": 19, "g": 3 },
     { "s": 2024, "c": 5723700, "p": 1, "g": 1 },
-    { "s": 2025, "c": 95, "p": 1 }
+    { "s": 2025, "c": 95, "p": 1 },
+    { "s": 2026, "c": 95, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1022385"

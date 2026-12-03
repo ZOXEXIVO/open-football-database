@@ -1,0 +1,46 @@
+{
+  "id": 2000463800,
+  "first_name": "David",
+  "last_name": "Loreto",
+  "birth_date": "2001-10-20",
+  "country_id": 1658,
+  "club_id": 86005820,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 7, "hea": 6, "lon": 8, "pas": 8, "pen": 11, "fir": 10, "tec": 10},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 10, "pos": 6, "fla": 13, "tea": 10, "wor": 10, "ldr": 7, "bra": 8, "agg": 12, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 13, "str": 6, "sta": 10, "pac": 12, "jum": 6, "bal": 10, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 91,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 86064078, "p": 0 },
+    { "s": 2020, "c": 86064078, "p": 0 },
+    { "s": 2025, "c": 5300361, "p": 11, "g": 1 },
+    { "s": 2025, "c": 86049075, "p": 15 }
+  ]
+}

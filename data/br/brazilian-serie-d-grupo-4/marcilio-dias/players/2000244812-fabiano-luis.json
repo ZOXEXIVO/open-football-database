@@ -1,0 +1,38 @@
+{
+  "id": 2000244812,
+  "first_name": "Luis",
+  "last_name": "Fabiano",
+  "birth_date": "2004-06-22",
+  "country_id": 1651,
+  "club_id": 301316,
+  "attrs": {
+    "player": {
+      "technical": {"pen": 11, "tec": 11},
+      "physical": {"jum": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 79,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2025, "c": 301316, "p": 11 },
+    { "s": 2025, "c": 23154119, "p": 6, "g": 2 }
+  ]
+}

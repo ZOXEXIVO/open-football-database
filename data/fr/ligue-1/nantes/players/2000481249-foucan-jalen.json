@@ -6,9 +6,12 @@
   "country_id": 769,
   "club_id": 846,
   "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 12, "pre": 11, "pro": 12, "spo": 13, "tem": 10, "con": 8},
     "player": {
-      "technical": {"hea": 12},
-      "physical": {"jum": 12}
+      "technical": {"cro": 8, "dri": 11, "fin": 10, "hea": 11, "lon": 10, "mar": 8, "pas": 12, "tck": 8, "fir": 12, "tec": 11, "cor": 10, "lth": 6, "fre": 10},
+      "mental": {"otb": 11, "vis": 12, "ant": 9, "dec": 10, "pos": 9, "fla": 12, "tea": 11, "wor": 12, "ldr": 7, "bra": 10, "agg": 11, "det": 13, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 11, "str": 8, "sta": 11, "pac": 11, "jum": 11, "bal": 9, "agi": 11, "nat": 12},
+      "hidden": {"dir": 9, "cns": 10, "imp": 8, "inj": 4, "ver": 12}
     }
   },
   "positions": [
@@ -27,5 +30,8 @@
   "contract": {    "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 846, "p": 0 }
+  ]
 }

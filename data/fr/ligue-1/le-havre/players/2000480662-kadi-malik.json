@@ -1,0 +1,44 @@
+{
+  "id": 2000480662,
+  "first_name": "Malik",
+  "last_name": "Kadi",
+  "birth_date": "2002-02-22",
+  "country_id": 769,
+  "club_id": 856,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 11, "pas": 10},
+      "physical": {"acc": 12, "str": 9, "pac": 11, "jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 76,
+  "potential_ability": 82,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 50042144, "p": 1 },
+    { "s": 2022, "c": 85067516, "p": 4 },
+    { "s": 2025, "c": 49033829, "p": 21, "g": 3 }
+  ]
+}

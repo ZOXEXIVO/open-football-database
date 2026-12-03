@@ -1,0 +1,43 @@
+{
+  "id": 2000303800,
+  "first_name": "Joel",
+  "last_name": "Ruiz",
+  "birth_date": "2006-10-20",
+  "country_id": 798,
+  "club_id": 1853,
+  "attrs": {
+    "person": {"loy": 16},
+    "player": {
+      "technical": {"cro": 13, "dri": 9, "fin": 7, "hea": 8, "lon": 5, "mar": 14, "pas": 11, "pen": 7, "tck": 14, "fir": 12, "tec": 11, "cor": 8, "lth": 9, "fre": 5},
+      "mental": {"otb": 12, "vis": 10, "ant": 12, "dec": 12, "pos": 12, "fla": 4, "tea": 13, "wor": 14, "ldr": 7, "bra": 13, "agg": 12, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 13, "pac": 11, "jum": 8, "bal": 12, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 9, "inj": 6, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 102,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 108888,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1853, "p": 14 },
+    { "s": 2025, "c": 98000670, "p": 17 }
+  ]
+}

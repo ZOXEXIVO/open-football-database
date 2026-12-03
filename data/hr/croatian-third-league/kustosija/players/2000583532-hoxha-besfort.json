@@ -1,0 +1,43 @@
+{
+  "id": 2000583532,
+  "first_name": "Besfort",
+  "last_name": "Hoxha",
+  "birth_date": "2008-08-20",
+  "country_id": 217945,
+  "club_id": 24005249,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 10},
+      "physical": {"acc": 11, "str": 8, "jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 2000439702, "p": 0 },
+    { "s": 2025, "c": 129859, "p": 0 },
+    { "s": 2025, "c": 2000439702, "p": 0 }
+  ]
+}

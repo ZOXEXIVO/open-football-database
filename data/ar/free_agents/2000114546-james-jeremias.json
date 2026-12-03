@@ -4,6 +4,13 @@
   "last_name": "James",
   "birth_date": "2001-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 7, "tck": 13, "tec": 6},
+      "mental": {"otb": 6, "pos": 12},
+      "physical": {"acc": 10, "jum": 16, "agi": 10}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -16,6 +23,16 @@
   },
   "current_ability": 106,
   "potential_ability": 114,
+  "history": [
+    { "s": 2021, "c": 96, "p": 0 },
+    { "s": 2022, "c": 96, "p": 10 },
+    { "s": 2023, "c": 96, "p": 0 },
+    { "s": 2023, "c": 952695, "p": 2 },
+    { "s": 2024, "c": 96, "p": 2 },
+    { "s": 2024, "c": 952707, "p": 2, "g": 1 },
+    { "s": 2025, "c": 130797, "p": 11 },
+    { "s": 2025, "c": 14004603, "p": 8 }
+  ],
   "ids": {
     "transfermarkt.com": "986408"
   }

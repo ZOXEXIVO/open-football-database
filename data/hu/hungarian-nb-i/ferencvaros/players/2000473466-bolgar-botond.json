@@ -8,8 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"cro": 9, "dri": 10, "fin": 5, "hea": 7, "lon": 7, "mar": 9, "tck": 10, "fir": 9, "tec": 10},
-      "mental": {"otb": 10, "ant": 9, "dec": 9, "pos": 9, "tea": 10, "wor": 10, "cmp": 8, "cnt": 7},
-      "physical": {"acc": 12, "str": 7, "sta": 9, "pac": 11, "jum": 7, "bal": 10, "agi": 11}
+      "mental": {"otb": 10, "ant": 9, "dec": 10, "pos": 10, "tea": 10, "wor": 10, "bra": 10, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 9, "pac": 11, "jum": 10, "bal": 10, "agi": 11}
     }
   },
   "positions": [
@@ -38,7 +38,8 @@
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2024, "c": 38015174, "p": 28 }
+    { "s": 2024, "c": 38015174, "p": 28 },
+    { "s": 2025, "c": 38042162, "p": 27, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1123196"

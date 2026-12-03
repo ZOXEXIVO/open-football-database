@@ -5,6 +5,15 @@
   "birth_date": "2008-03-05",
   "country_id": 752,
   "club_id": 1174,
+  "attrs": {
+    "person": {"amb": 12},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 10, "hea": 10, "lon": 7, "mar": 4, "pas": 9, "pen": 9, "tck": 10, "fir": 9, "tec": 8, "cor": 5, "lth": 4, "fre": 5},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 9, "pos": 7, "fla": 8, "tea": 8, "wor": 12, "ldr": 7, "bra": 13, "agg": 14, "det": 15, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 10, "sta": 9, "pac": 13, "jum": 10, "bal": 13, "agi": 11, "nat": 13},
+      "hidden": {"dir": 7, "cns": 12, "imp": 12, "inj": 6, "ver": 12}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -31,6 +40,7 @@
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2024, "c": 1174, "p": 0 }
+    { "s": 2024, "c": 1174, "p": 0 },
+    { "s": 2025, "c": 1157, "p": 0 }
   ]
 }

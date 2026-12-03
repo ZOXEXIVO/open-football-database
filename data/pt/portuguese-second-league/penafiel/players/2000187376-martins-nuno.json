@@ -1,0 +1,45 @@
+{
+  "id": 2000187376,
+  "first_name": "Nuno",
+  "last_name": "Martins",
+  "birth_date": "2003-02-05",
+  "country_id": 788,
+  "club_id": 1477,
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 96,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 2460, "p": 0 },
+    { "s": 2020, "c": 2460, "p": 0 },
+    { "s": 2021, "c": 2000133241, "p": 1 },
+    { "s": 2022, "c": 2460, "p": 6 },
+    { "s": 2023, "c": 2460, "p": 15 },
+    { "s": 2023, "c": 2000133241, "p": 1 },
+    { "s": 2024, "c": 47000014, "p": 1 },
+    { "s": 2024, "c": 67196246, "p": 25, "g": 4 },
+    { "s": 2025, "c": 52077895, "p": 24, "g": 6 }
+  ]
+}

@@ -5,6 +5,13 @@
   "birth_date": "2007-09-07",
   "country_id": 757,
   "club_id": 8157175,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 8, "pos": 9, "bra": 8, "cnt": 8},
+      "physical": {"str": 8, "agi": 11},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 8, "com": 7, "kic": 9, "one": 10, "ref": 10}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -24,6 +31,7 @@
   },
   "history": [
     { "s": 2023, "c": 289, "p": 0 },
-    { "s": 2024, "c": 289, "p": 0 }
+    { "s": 2024, "c": 289, "p": 0 },
+    { "s": 2025, "c": 8157175, "p": 0 }
   ]
 }

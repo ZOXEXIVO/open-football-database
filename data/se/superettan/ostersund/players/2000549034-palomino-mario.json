@@ -1,0 +1,35 @@
+{
+  "id": 2000549034,
+  "first_name": "Mario",
+  "last_name": "Palomino",
+  "birth_date": "2006-05-09",
+  "country_id": 796,
+  "club_id": 1101813,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 9, "hea": 11, "lon": 8, "mar": 5, "pas": 8, "tck": 6, "fir": 12, "tec": 11, "cor": 5, "fre": 7},
+      "mental": {"otb": 11, "vis": 8, "ant": 9, "dec": 9, "pos": 7, "fla": 10, "tea": 12, "wor": 12, "bra": 12, "agg": 11, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 12, "sta": 11, "pac": 13, "jum": 16, "bal": 13, "agi": 10},
+      "hidden": {"cns": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 27976,
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2000566240,
+  "first_name": "Anton",
+  "last_name": "Romasyuk",
+  "birth_date": "2007-03-11",
+  "country_id": 758,
+  "club_id": 7485067,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 1924,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -5,6 +5,15 @@
   "birth_date": "1993-01-17",
   "country_id": 1651,
   "club_id": 314206,
+  "attrs": {
+    "person": {"pre": 9, "pro": 12, "spo": 7, "tem": 9},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 7, "hea": 8, "lon": 10, "mar": 9, "pas": 11, "pen": 8, "tck": 10, "fir": 11, "tec": 11, "cor": 10, "lth": 9, "fre": 9},
+      "mental": {"otb": 10, "vis": 11, "ant": 9, "dec": 10, "pos": 9, "fla": 14, "tea": 11, "wor": 11, "ldr": 7, "bra": 10, "agg": 10, "det": 11, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 13, "str": 10, "sta": 13, "pac": 13, "jum": 11, "bal": 9, "agi": 12, "nat": 13},
+      "hidden": {"dir": 11, "cns": 11, "imp": 10, "ver": 12}
+    }
+  },
   "positions": [
     {
       "code": "DL",

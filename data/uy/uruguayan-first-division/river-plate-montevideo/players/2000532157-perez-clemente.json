@@ -1,0 +1,38 @@
+{
+  "id": 2000532157,
+  "first_name": "Clemente",
+  "last_name": "Pérez",
+  "birth_date": "2007-05-06",
+  "country_id": 1657,
+  "club_id": 1925,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "tec": 12, "fre": 12},
+      "physical": {"acc": 8, "jum": 14, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 78074530, "p": 0 },
+    { "s": 2023, "c": 1925, "p": 0 },
+    { "s": 2023, "c": 78074530, "p": 0 },
+    { "s": 2024, "c": 1925, "p": 0 },
+    { "s": 2025, "c": 1925, "p": 0 }
+  ]
+}

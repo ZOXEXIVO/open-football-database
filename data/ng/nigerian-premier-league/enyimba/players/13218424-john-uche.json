@@ -1,0 +1,49 @@
+{
+  "id": 13218424,
+  "first_name": "Uche",
+  "last_name": "John",
+  "birth_date": "1991-10-26",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "person": {"amb": 13, "pre": 16, "pro": 16, "spo": 13},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 5, "hea": 12, "lon": 6, "mar": 12, "pas": 8, "pen": 5, "tck": 11, "fir": 9, "tec": 8, "cor": 5, "lth": 7, "fre": 5},
+      "mental": {"otb": 7, "vis": 8, "ant": 10, "dec": 12, "pos": 12, "fla": 6, "tea": 12, "wor": 12, "ldr": 9, "bra": 13, "agg": 11, "det": 14, "cmp": 9, "cnt": 12},
+      "physical": {"acc": 8, "str": 11, "sta": 12, "pac": 8, "jum": 12, "bal": 9, "agi": 9, "nat": 9},
+      "hidden": {"cns": 12, "imp": 12, "inj": 10, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 101,
+  "contract": {
+    "salary": 3692,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 5340749, "p": 1 },
+    { "s": 2019, "c": 5340761, "p": 14 },
+    { "s": 2020, "c": 5340761, "p": 24 },
+    { "s": 2021, "c": 5340761, "p": 14 },
+    { "s": 2022, "c": 5340761, "p": 4, "g": 1 },
+    { "s": 2023, "c": 13185587, "p": 12 },
+    { "s": 2024, "c": 13185587, "p": 2 },
+    { "s": 2025, "c": 5340749, "p": 0 }
+  ]
+}

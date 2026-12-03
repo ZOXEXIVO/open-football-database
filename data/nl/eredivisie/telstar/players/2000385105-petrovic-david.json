@@ -5,6 +5,13 @@
   "birth_date": "2005-12-31",
   "country_id": 784,
   "club_id": 1043,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "mar": 3, "tck": 4},
+      "mental": {"dec": 10, "pos": 4, "ldr": 5},
+      "physical": {"acc": 11, "str": 14, "pac": 12}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -18,6 +25,7 @@
   "current_ability": 73,
   "potential_ability": -55,
   "history": [
-    { "s": 2024, "c": 1011, "p": 0 }
+    { "s": 2024, "c": 1011, "p": 0 },
+    { "s": 2025, "c": 1043, "p": 0 }
   ]
 }

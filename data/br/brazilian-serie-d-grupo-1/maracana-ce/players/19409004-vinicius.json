@@ -5,6 +5,12 @@
   "birth_date": "2001-05-09",
   "country_id": 1651,
   "club_id": 19043091,
+  "attrs": {
+    "player": {
+      "technical": {"lth": 10},
+      "physical": {"agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -23,6 +29,7 @@
   "potential_ability": 90,
   "history": [
     { "s": 2021, "c": 302144, "p": 2 },
-    { "s": 2022, "c": 302144, "p": 3 }
+    { "s": 2022, "c": 302144, "p": 3 },
+    { "s": 2026, "c": 19043091, "p": 10 }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "id": 2000158936,
+  "first_name": "Roni",
+  "last_name": "Mikhailovskiy",
+  "birth_date": "2003-02-21",
+  "country_id": 791,
+  "club_id": 58070696,
+  "attrs": {
+    "person": {"pre": 6},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 12, "lon": 10, "pas": 10, "tck": 8, "fir": 10, "tec": 10},
+      "mental": {"otb": 9, "vis": 10, "dec": 10, "cmp": 7},
+      "physical": {"acc": 12, "str": 5, "sta": 9, "pac": 8, "jum": 5, "agi": 10},
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": 75,
+  "contract": {
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 1301108, "p": 0 },
+    { "s": 2022, "c": 1301108, "p": 0 },
+    { "s": 2023, "c": 477432, "p": 4 },
+    { "s": 2024, "c": 477432, "p": 6 },
+    { "s": 2024, "c": 58070690, "p": 12, "g": 3 },
+    { "s": 2025, "c": 58070690, "p": 28, "g": 12 },
+    { "s": 2026, "c": 2000533931, "p": 18, "g": 7 }
+  ]
+}

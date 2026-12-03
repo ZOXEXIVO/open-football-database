@@ -1,0 +1,66 @@
+{
+  "id": 85145309,
+  "first_name": "Mohamed",
+  "last_name": "Mara",
+  "birth_date": "1996-12-12",
+  "country_id": 22,
+  "club_id": 59008221,
+  "attrs": {
+    "person": {"ada": 12, "amb": 7, "loy": 14, "pro": 12, "spo": 14, "con": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 13, "fin": 8, "hea": 8, "lon": 10, "mar": 5, "pas": 10, "pen": 10, "tck": 6, "fir": 13, "tec": 13, "cor": 11, "lth": 7, "fre": 10},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 8, "pos": 8, "fla": 14, "tea": 9, "wor": 13, "ldr": 5, "bra": 11, "agg": 10, "det": 14, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 9, "sta": 12, "pac": 13, "jum": 8, "bal": 10, "agi": 13, "nat": 13},
+      "hidden": {"dir": 8, "cns": 12, "imp": 11, "inj": 14, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 118,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2013, "c": 2005, "p": 0 },
+    { "s": 2014, "c": 2005, "p": 0 },
+    { "s": 2015, "c": 2005, "p": 0 },
+    { "s": 2016, "c": 2005, "p": 9 },
+    { "s": 2017, "c": 2005, "p": 6, "g": 2 },
+    { "s": 2018, "c": 2005, "p": 0 },
+    { "s": 2019, "c": 867, "p": 8 },
+    { "s": 2019, "c": 2005, "p": 3 },
+    { "s": 2020, "c": 2005, "p": 0 },
+    { "s": 2020, "c": 50077211, "p": 4, "g": 1 },
+    { "s": 2021, "c": 50077211, "p": 25, "g": 7 },
+    { "s": 2022, "c": 843, "p": 21, "g": 3 },
+    { "s": 2023, "c": 878, "p": 10, "g": 5 },
+    { "s": 2023, "c": 2000107798, "p": 12, "g": 4 },
+    { "s": 2024, "c": 23038393, "p": 15, "g": 2 },
+    { "s": 2024, "c": 97208564, "p": 13, "g": 6 },
+    { "s": 2025, "c": 97208564, "p": 28, "g": 3 }
+  ]
+}

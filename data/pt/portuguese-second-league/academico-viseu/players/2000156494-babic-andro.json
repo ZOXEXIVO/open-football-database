@@ -1,0 +1,47 @@
+{
+  "id": 2000156494,
+  "first_name": "Andro",
+  "last_name": "Babić",
+  "birth_date": "2004-09-08",
+  "country_id": 761,
+  "club_id": 2388,
+  "attrs": {
+    "person": {"pro": 8, "spo": 8, "tem": 8, "con": 12},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 6, "hea": 8, "lon": 7, "mar": 12, "pas": 13, "tck": 13, "fir": 11, "tec": 11, "cor": 6, "lth": 6, "fre": 6},
+      "mental": {"otb": 7, "vis": 11, "ant": 11, "dec": 10, "pos": 12, "fla": 7, "tea": 13, "wor": 15, "ldr": 8, "bra": 13, "agg": 13, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 13, "str": 10, "sta": 13, "pac": 13, "jum": 10, "bal": 11, "agi": 14},
+      "hidden": {"dir": 13, "cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 104,
+  "potential_ability": 127,
+  "contract": {
+    "salary": 111644,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 441, "p": 0 },
+    { "s": 2022, "c": 441, "p": 1 },
+    { "s": 2023, "c": 652657, "p": 26 },
+    { "s": 2024, "c": 441, "p": 0 },
+    { "s": 2024, "c": 129847, "p": 16 },
+    { "s": 2025, "c": 1300163, "p": 33, "g": 1 }
+  ]
+}

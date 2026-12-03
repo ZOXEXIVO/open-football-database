@@ -1,0 +1,47 @@
+{
+  "id": 2000295462,
+  "first_name": "Iker",
+  "last_name": "Vadillo",
+  "birth_date": "2005-09-11",
+  "country_id": 796,
+  "club_id": 1749,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 11, "hea": 8, "lon": 12, "mar": 5, "pas": 11, "pen": 11, "tck": 6, "fir": 10, "tec": 11, "cor": 9, "lth": 4, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 8, "dec": 8, "pos": 7, "fla": 12, "tea": 12, "wor": 10, "ldr": 8, "bra": 13, "agg": 8, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 14, "str": 8, "sta": 11, "pac": 16, "jum": 8, "bal": 8, "agi": 13, "nat": 11},
+      "hidden": {"dir": 8, "cns": 13, "inj": 9, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 135,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 67016721, "p": 24, "g": 2 },
+    { "s": 2025, "c": 1750, "p": 12, "g": 6 },
+    { "s": 2025, "c": 814907, "p": 5, "g": 1 },
+    { "s": 2025, "c": 67105811, "p": 14, "g": 7 }
+  ]
+}

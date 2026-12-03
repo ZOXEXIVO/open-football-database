@@ -1,0 +1,28 @@
+{
+  "id": 2000582276,
+  "first_name": "Ted",
+  "last_name": "Wilcox",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 650,
+  "attrs": {
+    "player": {
+      "mental": {"bra": 13},
+      "goalkeeping": {"cmd": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 62,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 29233994,
+  "first_name": "Coniah",
+  "last_name": "Boyce-Clarke",
+  "birth_date": "2003-03-01",
+  "country_id": 377,
+  "club_id": 729,
+  "attrs": {
+    "person": {"ada": 13, "amb": 9, "loy": 12, "pre": 15, "pro": 13, "spo": 12, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"hea": 3, "pas": 10, "fir": 10, "tec": 9},
+      "mental": {"vis": 9, "ant": 8, "dec": 7, "pos": 9, "tea": 11, "wor": 11, "ldr": 8, "bra": 8, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 10, "str": 10, "sta": 8, "pac": 11, "jum": 11, "bal": 11, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 8, "com": 8, "kic": 12, "thr": 11, "one": 10, "ref": 12, "ecc": 9, "rus": 8, "pun": 6},
+      "hidden": {"cns": 9, "inj": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": 125,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2027-01-01",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 4, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2018, "c": 702, "p": 0 },
+    { "s": 2019, "c": 702, "p": 0 },
+    { "s": 2020, "c": 702, "p": 0 },
+    { "s": 2021, "c": 702, "p": 0 },
+    { "s": 2021, "c": 716, "p": 3 },
+    { "s": 2021, "c": 733, "p": 11 },
+    { "s": 2022, "c": 702, "p": 1 },
+    { "s": 2023, "c": 702, "p": 0 },
+    { "s": 2024, "c": 702, "p": 1 },
+    { "s": 2025, "c": 573, "p": 25 }
+  ]
+}

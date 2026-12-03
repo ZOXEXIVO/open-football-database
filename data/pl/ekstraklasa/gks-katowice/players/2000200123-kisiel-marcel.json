@@ -5,6 +5,9 @@
   "birth_date": "2005-07-01",
   "country_id": 787,
   "club_id": 1451,
+  "attrs": {
+    "person": {"ada": 11, "amb": 10, "loy": 11, "pre": 9, "pro": 8, "spo": 10, "tem": 7, "con": 5}
+  },
   "positions": [
     {
       "code": "DM",
@@ -22,6 +25,7 @@
   "current_ability": 48,
   "potential_ability": 79,
   "history": [
-    { "s": 2024, "c": 1451, "p": 0 }
+    { "s": 2024, "c": 1451, "p": 0 },
+    { "s": 2025, "c": 1451, "p": 0 }
   ]
 }

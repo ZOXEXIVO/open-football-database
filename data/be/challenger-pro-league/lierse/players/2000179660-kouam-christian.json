@@ -1,0 +1,47 @@
+{
+  "id": 2000179660,
+  "first_name": "Christian",
+  "last_name": "Kouam",
+  "birth_date": "2006-04-06",
+  "country_id": 757,
+  "club_id": 18008817,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 4, "hea": 13},
+      "physical": {"str": 13, "jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 915, "p": 0 },
+    { "s": 2023, "c": 103287, "p": 2 },
+    { "s": 2024, "c": 915, "p": 0 },
+    { "s": 2024, "c": 103287, "p": 1 },
+    { "s": 2025, "c": 1855, "p": 1 },
+    { "s": 2025, "c": 98000666, "p": 22, "g": 5 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2000490557,
+  "first_name": "Rareş",
+  "last_name": "Leescu",
+  "birth_date": "2009-08-07",
+  "country_id": 790,
+  "club_id": 57151160,
+  "attrs": {
+    "person": {"ada": 3},
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "fin": 10, "hea": 10, "lon": 8, "mar": 5, "pas": 9, "pen": 9, "tck": 7, "fir": 9, "tec": 10, "cor": 5, "lth": 3, "fre": 5},
+      "mental": {"otb": 8, "vis": 8, "ant": 8, "dec": 8, "pos": 6, "fla": 11, "tea": 12, "wor": 12, "ldr": 4, "bra": 12, "agg": 12, "det": 13, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 12, "jum": 11, "bal": 11, "agi": 12, "nat": 13},
+      "hidden": {"ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000298580, "p": 2 },
+    { "s": 2025, "c": 2000298580, "p": 24, "g": 3 }
+  ]
+}

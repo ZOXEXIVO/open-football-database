@@ -1,0 +1,41 @@
+{
+  "id": 2000306647,
+  "first_name": "Xander",
+  "last_name": "Van der Velde",
+  "birth_date": "2005-12-30",
+  "country_id": 757,
+  "club_id": 1017,
+  "attrs": {
+    "player": {
+      "technical": {"mar": 8, "tck": 8},
+      "physical": {"str": 9, "pac": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 280, "p": 0 },
+    { "s": 2023, "c": 2000181441, "p": 33, "g": 8 },
+    { "s": 2025, "c": 232, "p": 0 },
+    { "s": 2025, "c": 2000181441, "p": 28, "g": 6 }
+  ]
+}

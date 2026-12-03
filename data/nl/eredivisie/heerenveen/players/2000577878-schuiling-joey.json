@@ -1,0 +1,35 @@
+{
+  "id": 2000577878,
+  "first_name": "Joey",
+  "last_name": "Schuiling",
+  "birth_date": "2010-08-11",
+  "country_id": 784,
+  "club_id": 1036,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "pas": 12, "tec": 12},
+      "mental": {"vis": 12, "dec": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

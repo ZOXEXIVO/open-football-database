@@ -1,0 +1,48 @@
+{
+  "id": 57201727,
+  "first_name": "Sergiu",
+  "last_name": "Rimovecz",
+  "birth_date": "2003-07-29",
+  "country_id": 790,
+  "club_id": 57131211,
+  "attrs": {
+    "person": {"ada": 10, "amb": 14, "loy": 12, "pre": 12, "pro": 13, "spo": 14},
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 6, "hea": 13, "lon": 7, "mar": 12, "pas": 10, "pen": 7, "tck": 12, "fir": 10, "tec": 10, "cor": 5, "lth": 8, "fre": 5},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 10, "pos": 11, "fla": 9, "tea": 12, "wor": 11, "ldr": 5, "bra": 12, "agg": 13, "det": 13, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 10, "str": 11, "sta": 9, "pac": 12, "jum": 11, "bal": 11, "agi": 11, "nat": 13},
+      "hidden": {"dir": 10, "cns": 12, "imp": 10, "inj": 5, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 88,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 57131211, "p": 2 },
+    { "s": 2019, "c": 57131211, "p": 0 },
+    { "s": 2020, "c": 57190062, "p": 16, "g": 3 },
+    { "s": 2021, "c": 57131211, "p": 17, "g": 1 },
+    { "s": 2022, "c": 57131211, "p": 24, "g": 3 },
+    { "s": 2023, "c": 57131211, "p": 24, "g": 2 },
+    { "s": 2024, "c": 57131211, "p": 16, "g": 1 },
+    { "s": 2025, "c": 57131211, "p": 0 }
+  ]
+}

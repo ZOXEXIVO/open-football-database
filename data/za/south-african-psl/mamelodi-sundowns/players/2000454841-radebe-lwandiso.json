@@ -5,6 +5,13 @@
   "birth_date": "2009-03-25",
   "country_id": 45,
   "club_id": 1644,
+  "attrs": {
+    "player": {
+      "mental": {"pos": 12},
+      "physical": {"jum": 14},
+      "goalkeeping": {"aer": 12, "cmd": 6, "kic": 7, "one": 7}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -24,6 +31,7 @@
   },
   "history": [
     { "s": 2024, "c": 1646, "p": 0 },
+    { "s": 2025, "c": 1644, "p": 0 },
     { "s": 2025, "c": 2000472395, "p": 0 }
   ]
 }

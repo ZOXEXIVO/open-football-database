@@ -1,0 +1,45 @@
+{
+  "id": 2000187859,
+  "first_name": "Gabriel",
+  "last_name": "Henin",
+  "birth_date": "2003-06-26",
+  "country_id": 757,
+  "club_id": 2191,
+  "attrs": {
+    "person": {"ada": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 10, "hea": 11, "lon": 6, "mar": 7, "pas": 8, "pen": 9, "tck": 5, "fir": 10, "tec": 9, "cor": 5, "lth": 8, "fre": 8},
+      "mental": {"otb": 13, "vis": 8, "ant": 8, "dec": 8, "pos": 8, "fla": 10, "tea": 8, "wor": 10, "ldr": 9, "bra": 12, "agg": 10, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 13, "jum": 9, "bal": 11, "agi": 10, "nat": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": 84,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 263, "p": 0 },
+    { "s": 2021, "c": 1157, "p": 0 },
+    { "s": 2022, "c": 831168, "p": 31, "g": 1 },
+    { "s": 2023, "c": 108979, "p": 24, "g": 3 },
+    { "s": 2024, "c": 2000015391, "p": 25, "g": 4 },
+    { "s": 2025, "c": 43076659, "p": 1 }
+  ]
+}

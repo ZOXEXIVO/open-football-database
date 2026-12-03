@@ -5,6 +5,11 @@
   "birth_date": "2006-10-19",
   "country_id": 917508,
   "club_id": 857,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 9}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -14,6 +19,7 @@
   "current_ability": 68,
   "potential_ability": -5,
   "history": [
-    { "s": 2024, "c": 2010, "p": 0 }
+    { "s": 2024, "c": 2010, "p": 0 },
+    { "s": 2025, "c": 857, "p": 0 }
   ]
 }

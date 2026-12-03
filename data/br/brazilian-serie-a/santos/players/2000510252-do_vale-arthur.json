@@ -7,8 +7,10 @@
   "club_id": 335,
   "attrs": {
     "player": {
-      "mental": {"dec": 11},
-      "goalkeeping": {"ref": 12}
+      "technical": {"pas": 8, "fir": 7, "tec": 7},
+      "mental": {"otb": 9, "vis": 8, "dec": 11, "pos": 12, "tea": 12},
+      "physical": {"acc": 11, "str": 11, "pac": 11, "jum": 13, "bal": 10, "agi": 12},
+      "goalkeeping": {"han": 11, "aer": 10, "cmd": 10, "com": 10, "kic": 7, "ref": 12}
     }
   },
   "positions": [

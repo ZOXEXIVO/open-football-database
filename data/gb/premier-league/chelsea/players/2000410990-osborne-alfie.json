@@ -1,0 +1,46 @@
+{
+  "id": 2000410990,
+  "first_name": "Alfie",
+  "last_name": "Osborne",
+  "birth_date": "2008-07-16",
+  "country_id": 793,
+  "club_id": 630,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 7},
+      "mental": {"dec": 10, "pos": 8},
+      "physical": {"acc": 12, "pac": 13, "jum": 18, "bal": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 156000,
+    "expiration": "2030-07-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 1573, "p": 0 },
+    { "s": 2024, "c": 2000181307, "p": 15 },
+    { "s": 2025, "c": 2000181307, "p": 28, "g": 1 }
+  ]
+}

@@ -5,6 +5,11 @@
   "birth_date": "1999-09-24",
   "country_id": 787,
   "club_id": 722115,
+  "attrs": {
+    "player": {
+      "mental": {"ldr": 13}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -26,6 +31,7 @@
   "current_ability": 63,
   "potential_ability": 80,
   "history": [
-    { "s": 2024, "c": 2000008356, "p": 25, "g": 4 }
+    { "s": 2024, "c": 2000008356, "p": 25, "g": 4 },
+    { "s": 2025, "c": 2000008356, "p": 23, "g": 4 }
   ]
 }

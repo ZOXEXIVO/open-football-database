@@ -11,7 +11,7 @@
       "technical": {"cro": 11, "dri": 13, "fin": 8, "hea": 8, "mar": 7, "pas": 12, "tck": 7, "fir": 12, "tec": 13, "cor": 12, "lth": 7},
       "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 12, "pos": 8, "fla": 15, "tea": 12, "wor": 13, "ldr": 8, "bra": 10, "agg": 8, "det": 12, "cmp": 13, "cnt": 11},
       "physical": {"acc": 14, "str": 7, "sta": 12, "pac": 13, "jum": 8, "bal": 11, "agi": 14, "nat": 12},
-      "hidden": {"dir": 6, "cns": 10}
+      "hidden": {"dir": 6, "cns": 12}
     }
   },
   "positions": [
@@ -44,6 +44,7 @@
   },
   "history": [
     { "s": 2024, "c": 337, "p": 1 },
+    { "s": 2025, "c": 337, "p": 3 },
     { "s": 2025, "c": 338, "p": 3 },
     { "s": 2025, "c": 1518, "p": 19, "g": 1 }
   ]

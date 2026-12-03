@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 14, "amb": 13, "loy": 10, "pre": 11, "pro": 14, "spo": 12, "tem": 13, "con": 2},
     "player": {
-      "technical": {"hea": 10, "pas": 9, "fir": 8, "tec": 8},
+      "technical": {"hea": 3, "pas": 9, "fir": 7, "tec": 8},
       "mental": {"otb": 9, "vis": 8, "ant": 11, "dec": 9, "pos": 10, "tea": 10, "wor": 10, "ldr": 5, "bra": 10, "det": 13, "cmp": 8, "cnt": 9},
-      "physical": {"acc": 9, "str": 12, "sta": 11, "pac": 9, "jum": 15, "bal": 9, "agi": 9, "nat": 14},
-      "goalkeeping": {"han": 11, "aer": 16, "cmd": 14, "com": 9, "kic": 10, "thr": 13, "one": 11, "ref": 10, "ecc": 8, "rus": 10, "pun": 7},
+      "physical": {"acc": 9, "str": 12, "sta": 11, "pac": 9, "jum": 18, "bal": 9, "agi": 10, "nat": 14},
+      "goalkeeping": {"han": 11, "aer": 18, "cmd": 14, "com": 10, "kic": 11, "thr": 13, "one": 11, "ref": 11, "ecc": 8, "rus": 10, "pun": 7},
       "hidden": {"cns": 12, "imp": 11, "inj": 5}
     }
   },
@@ -46,6 +46,7 @@
     { "s": 2025, "c": 597, "p": 11 },
     { "s": 2025, "c": 20030048, "p": 3 },
     { "s": 2025, "c": 2000152200, "p": 6 },
+    { "s": 2026, "c": 597, "p": 24 },
     { "s": 2026, "c": 20030048, "p": 0 }
   ],
   "ids": {

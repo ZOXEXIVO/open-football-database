@@ -1,0 +1,39 @@
+{
+  "id": 2000102306,
+  "first_name": "Roman",
+  "last_name": "Kolmakov",
+  "birth_date": "2004-01-18",
+  "country_id": 791,
+  "club_id": 477174,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 10, "hea": 5, "lon": 9, "mar": 7, "pas": 10, "pen": 10, "tck": 6, "fir": 10, "tec": 9, "cor": 10, "lth": 9, "fre": 6},
+      "mental": {"vis": 8, "ant": 6, "dec": 9, "pos": 7, "fla": 7, "tea": 12, "wor": 10, "bra": 6, "cmp": 6, "cnt": 10},
+      "physical": {"acc": 10, "str": 9, "pac": 10, "jum": 7, "bal": 10, "agi": 10},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": 80,
+  "history": [
+    { "s": 2020, "c": 1525, "p": 0 },
+    { "s": 2022, "c": 1525, "p": 0 },
+    { "s": 2023, "c": 495359, "p": 15, "g": 2 },
+    { "s": 2024, "c": 495359, "p": 24, "g": 3 },
+    { "s": 2025, "c": 495359, "p": 10, "g": 1 }
+  ]
+}

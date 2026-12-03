@@ -1,0 +1,45 @@
+{
+  "id": 2000552982,
+  "first_name": "Aleksander",
+  "last_name": "Juvan",
+  "birth_date": "2008-04-05",
+  "country_id": 795,
+  "club_id": 7581081,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 9, "hea": 13, "pas": 11},
+      "mental": {"otb": 11, "dec": 12, "tea": 10, "cmp": 10},
+      "physical": {"acc": 9, "str": 8, "sta": 8, "pac": 9, "jum": 15},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 60
+  },
+  "current_ability": 84,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 64000753, "p": 0 },
+    { "s": 2025, "c": 64000753, "p": 0 }
+  ]
+}

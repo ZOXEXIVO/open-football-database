@@ -1,0 +1,49 @@
+{
+  "id": 18110438,
+  "first_name": "Mehdi",
+  "last_name": "Ouamri",
+  "birth_date": "1999-08-02",
+  "country_id": 5,
+  "club_id": 2000353406,
+  "attrs": {
+    "person": {"ada": 12, "amb": 16, "loy": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 12, "hea": 7, "lon": 7, "mar": 6, "pas": 8, "fir": 14, "tec": 12, "cor": 8, "fre": 7},
+      "mental": {"otb": 10, "vis": 6, "ant": 7, "dec": 8, "pos": 2, "tea": 7, "wor": 7, "ldr": 4, "bra": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 11, "str": 12, "sta": 9, "pac": 10, "jum": 12, "bal": 13, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 250, "p": 0 },
+    { "s": 2019, "c": 1224, "p": 3 },
+    { "s": 2019, "c": 536240, "p": 4, "g": 3 },
+    { "s": 2020, "c": 248, "p": 1 },
+    { "s": 2021, "c": 353, "p": 26, "g": 6 },
+    { "s": 2022, "c": 353, "p": 31, "g": 6 },
+    { "s": 2023, "c": 126423, "p": 13, "g": 3 },
+    { "s": 2024, "c": 72022096, "p": 27, "g": 12 },
+    { "s": 2025, "c": 2000026351, "p": 4 },
+    { "s": 2025, "c": 2000038055, "p": 15 }
+  ]
+}

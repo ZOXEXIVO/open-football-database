@@ -7,7 +7,7 @@
   "club_id": 1025,
   "attrs": {
     "player": {
-      "mental": {"ldr": 14}
+      "mental": {"ldr": 11}
     }
   },
   "positions": [
@@ -26,5 +26,8 @@
   "contract": {    "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1025, "p": 0 }
+  ]
 }

@@ -1,0 +1,55 @@
+{
+  "id": 22069394,
+  "first_name": "Vasil",
+  "last_name": "Bozhinov",
+  "birth_date": "1996-08-12",
+  "country_id": 760,
+  "club_id": 130856,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 6, "hea": 8, "lon": 7, "mar": 9, "pas": 10, "tck": 11, "fir": 8, "tec": 9, "cor": 9, "lth": 8},
+      "mental": {"otb": 8, "vis": 8, "ant": 9, "dec": 7, "pos": 9, "fla": 8, "tea": 12, "wor": 13, "ldr": 9, "bra": 12, "agg": 11, "det": 10, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 11, "pac": 12, "jum": 8, "bal": 8, "agi": 13},
+      "hidden": {"dir": 8, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2015, "c": 354, "p": 1 },
+    { "s": 2016, "c": 354, "p": 0 },
+    { "s": 2017, "c": 354, "p": 0 },
+    { "s": 2018, "c": 7500426, "p": 19 },
+    { "s": 2020, "c": 7500388, "p": 6 },
+    { "s": 2020, "c": 22070141, "p": 2 },
+    { "s": 2021, "c": 7508605, "p": 25, "g": 1 },
+    { "s": 2022, "c": 22033716, "p": 24, "g": 2 },
+    { "s": 2023, "c": 130856, "p": 14, "g": 5 },
+    { "s": 2023, "c": 7506018, "p": 17, "g": 3 },
+    { "s": 2024, "c": 130856, "p": 26, "g": 1 },
+    { "s": 2025, "c": 130856, "p": 11 },
+    { "s": 2025, "c": 22033716, "p": 7 }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2000425760,
+  "first_name": "Franciszek",
+  "last_name": "Zabrowarny",
+  "birth_date": "2005-02-14",
+  "country_id": 787,
+  "club_id": 717313,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 6, "mar": 11, "tck": 10},
+      "mental": {"otb": 8},
+      "physical": {"jum": 11, "bal": 10, "nat": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 80,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 2000274502, "p": 0 },
+    { "s": 2023, "c": 2000203979, "p": 1 },
+    { "s": 2024, "c": 2000203979, "p": 0 },
+    { "s": 2025, "c": 2000203979, "p": 22 },
+    { "s": 2026, "c": 2000203979, "p": 0 }
+  ]
+}

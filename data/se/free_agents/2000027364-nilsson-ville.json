@@ -5,11 +5,11 @@
   "birth_date": "2004-06-12",
   "country_id": 797,
   "attrs": {
-    "person": {"amb": 12, "loy": 14, "pre": 12, "pro": 12, "spo": 15, "tem": 15, "con": 2},
+    "person": {"amb": 10, "loy": 12, "pre": 12, "pro": 12, "spo": 15, "tem": 15, "con": 2},
     "player": {
       "technical": {"cro": 6, "dri": 8, "fin": 8, "hea": 6, "lon": 8, "mar": 6, "pas": 7, "pen": 7, "tck": 6, "fir": 8, "tec": 9, "cor": 5, "lth": 5, "fre": 6},
-      "mental": {"otb": 11, "vis": 7, "ant": 8, "dec": 8, "pos": 7, "fla": 8, "tea": 7, "wor": 11, "ldr": 6, "bra": 8, "agg": 11, "det": 12, "cmp": 8, "cnt": 8},
-      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 12, "bal": 7, "agi": 13, "nat": 10},
+      "mental": {"otb": 11, "vis": 7, "ant": 8, "dec": 8, "pos": 7, "fla": 8, "tea": 7, "wor": 11, "ldr": 6, "bra": 8, "agg": 11, "det": 11, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 12, "jum": 10, "bal": 7, "agi": 13, "nat": 10},
       "hidden": {"dir": 6, "cns": 9, "inj": 5, "ver": 6}
     }
   },
@@ -41,7 +41,9 @@
     { "s": 2023, "c": 1809, "p": 0 },
     { "s": 2024, "c": 1809, "p": 1 },
     { "s": 2025, "c": 1809, "p": 0 },
-    { "s": 2025, "c": 4300744, "p": 21, "g": 3 }
+    { "s": 2025, "c": 4300744, "p": 21, "g": 3 },
+    { "s": 2026, "c": 1809, "p": 0 },
+    { "s": 2026, "c": 93053134, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1178536"

@@ -1,0 +1,37 @@
+{
+  "id": 2000545412,
+  "first_name": "Kit",
+  "last_name": "Fleming",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 628,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 9, "hea": 6, "lon": 11, "pas": 12, "tck": 7, "fir": 10, "tec": 11, "cor": 11, "fre": 13},
+      "mental": {"otb": 6, "vis": 12, "ant": 5, "dec": 7, "pos": 5, "fla": 10, "tea": 10, "wor": 10, "ldr": 8, "bra": 7, "agg": 7, "cmp": 8, "cnt": 5},
+      "physical": {"acc": 7, "str": 7, "sta": 9, "pac": 8, "jum": 10, "bal": 10, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 52,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

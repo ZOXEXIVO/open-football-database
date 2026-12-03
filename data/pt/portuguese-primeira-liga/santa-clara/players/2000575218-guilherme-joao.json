@@ -1,0 +1,37 @@
+{
+  "id": 2000575218,
+  "first_name": "João",
+  "last_name": "Guilherme",
+  "birth_date": "2009-06-01",
+  "country_id": 788,
+  "club_id": 2448,
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2406, "p": 0 },
+    { "s": 2025, "c": 2406, "p": 0 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2000505786,
+  "first_name": "Edoardo",
+  "last_name": "Bagnoli",
+  "birth_date": "2008-12-30",
+  "country_id": 776,
+  "club_id": 1125,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 10, "pre": 10, "pro": 12, "spo": 8, "tem": 11, "con": 6},
+    "player": {
+      "technical": {"cro": 12, "dri": 9, "fin": 6, "hea": 6, "lon": 11, "mar": 8, "pas": 10, "tck": 10, "fir": 9, "tec": 9},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 8, "pos": 8, "fla": 3, "tea": 10, "wor": 11, "ldr": 11, "bra": 12, "agg": 8, "det": 11, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 11, "pac": 11, "jum": 8, "bal": 10, "agi": 9, "nat": 10},
+      "hidden": {"dir": 6, "cns": 8, "imp": 10, "inj": 6, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 15
+  },
+  "current_ability": 67,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 2229, "p": 0 },
+    { "s": 2025, "c": 2229, "p": 2 }
+  ]
+}

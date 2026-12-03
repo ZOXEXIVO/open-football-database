@@ -1,0 +1,42 @@
+{
+  "id": 2000579350,
+  "first_name": "Maks",
+  "last_name": "Barišić",
+  "birth_date": "2010-01-05",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "person": {"amb": 14, "loy": 14, "pro": 11, "spo": 10, "tem": 10, "con": 5},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 8, "mar": 8, "pas": 13, "tck": 9, "fir": 12, "tec": 11, "cor": 8, "lth": 6},
+      "mental": {"otb": 8, "vis": 12, "ant": 11, "dec": 8, "pos": 10, "fla": 10, "tea": 12, "wor": 10, "ldr": 10, "bra": 10, "agg": 9, "det": 12, "cmp": 10},
+      "physical": {"acc": 10, "str": 8, "sta": 11, "pac": 8, "jum": 9, "bal": 11, "agi": 10},
+      "hidden": {"ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

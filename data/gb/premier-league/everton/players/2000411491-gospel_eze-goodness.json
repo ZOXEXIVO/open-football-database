@@ -5,6 +5,11 @@
   "birth_date": "2008-05-06",
   "country_id": 38,
   "club_id": 650,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -26,6 +31,7 @@
   },
   "history": [
     { "s": 2024, "c": 650, "p": 0 },
+    { "s": 2025, "c": 650, "p": 0 },
     { "s": 2025, "c": 5103634, "p": 25 }
   ]
 }

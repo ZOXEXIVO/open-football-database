@@ -1,0 +1,52 @@
+{
+  "id": 2000134556,
+  "first_name": "Martin",
+  "last_name": "Ens",
+  "birth_date": "2001-12-20",
+  "country_id": 771,
+  "club_id": 121198,
+  "attrs": {
+    "person": {"ada": 6, "amb": 13, "loy": 18, "pre": 15, "pro": 16, "spo": 12, "tem": 12, "con": 3},
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 8, "hea": 13, "lon": 9, "mar": 12, "pas": 13, "pen": 11, "tck": 12, "fir": 12, "tec": 12, "cor": 6, "lth": 6, "fre": 6},
+      "mental": {"otb": 8, "vis": 12, "ant": 13, "dec": 12, "pos": 12, "fla": 8, "tea": 15, "wor": 12, "ldr": 12, "bra": 13, "agg": 14, "det": 13, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 9, "str": 13, "sta": 13, "pac": 11, "jum": 14, "bal": 13, "agi": 10, "nat": 14},
+      "hidden": {"dir": 10, "cns": 16, "imp": 12, "inj": 3, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 128,
+  "contract": {
+    "salary": 128492,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 121198, "p": 0 },
+    { "s": 2019, "c": 121198, "p": 0 },
+    { "s": 2020, "c": 893051, "p": 0 },
+    { "s": 2021, "c": 893051, "p": 16 },
+    { "s": 2022, "c": 893051, "p": 32, "g": 9 },
+    { "s": 2023, "c": 121198, "p": 4 },
+    { "s": 2023, "c": 893051, "p": 21, "g": 2 },
+    { "s": 2024, "c": 121198, "p": 1 },
+    { "s": 2024, "c": 893051, "p": 20, "g": 2 },
+    { "s": 2025, "c": 121196, "p": 37, "g": 3 },
+    { "s": 2026, "c": 121198, "p": 0 }
+  ]
+}

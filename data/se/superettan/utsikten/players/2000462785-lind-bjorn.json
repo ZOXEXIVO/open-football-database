@@ -1,0 +1,39 @@
+{
+  "id": 2000462785,
+  "first_name": "Björn",
+  "last_name": "Lind",
+  "birth_date": "2003-02-22",
+  "country_id": 797,
+  "club_id": 619076,
+  "attrs": {
+    "person": {"amb": 7, "loy": 7, "pre": 9, "pro": 9, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"fin": 9},
+      "mental": {"det": 8},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": 72,
+  "contract": {
+    "salary": 1976,
+    "expiration": "2026-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 4302017, "p": 6, "g": 1 },
+    { "s": 2025, "c": 8100363, "p": 8, "g": 4 },
+    { "s": 2025, "c": 68000172, "p": 3 }
+  ]
+}

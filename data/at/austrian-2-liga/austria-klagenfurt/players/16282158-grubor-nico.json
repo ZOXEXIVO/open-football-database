@@ -1,0 +1,51 @@
+{
+  "id": 16282158,
+  "first_name": "Nico",
+  "last_name": "Grubor",
+  "birth_date": "2000-07-20",
+  "country_id": 755,
+  "club_id": 16057026,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 3, "dri": 3, "fin": 2, "hea": 5, "lon": 7, "mar": 5, "pas": 7, "pen": 4, "tck": 6, "fir": 7, "tec": 5, "cor": 2, "lth": 8, "fre": 6},
+      "mental": {"otb": 3, "vis": 9, "ant": 11, "dec": 8, "pos": 13, "fla": 7, "tea": 10, "wor": 12, "ldr": 8, "bra": 12, "agg": 8, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 9, "str": 13, "sta": 12, "pac": 10, "jum": 14, "bal": 13, "agi": 10, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 10, "com": 11, "kic": 12, "thr": 12, "one": 9, "ref": 11, "ecc": 8, "rus": 8, "pun": 13},
+      "hidden": {"dir": 6, "cns": 12, "imp": 9, "ver": 1}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 107,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 16033052, "p": 2 },
+    { "s": 2016, "c": 16060480, "p": 1 },
+    { "s": 2017, "c": 16060480, "p": 4 },
+    { "s": 2017, "c": 16114548, "p": 8 },
+    { "s": 2018, "c": 16114548, "p": 13 },
+    { "s": 2019, "c": 16114548, "p": 3 },
+    { "s": 2020, "c": 130838, "p": 0 },
+    { "s": 2020, "c": 16114548, "p": 3 },
+    { "s": 2021, "c": 6002479, "p": 17 },
+    { "s": 2022, "c": 137958, "p": 13 },
+    { "s": 2022, "c": 5608968, "p": 2 },
+    { "s": 2023, "c": 6002479, "p": 0 },
+    { "s": 2023, "c": 16033052, "p": 8 },
+    { "s": 2024, "c": 6002479, "p": 0 },
+    { "s": 2025, "c": 16074924, "p": 11 }
+  ]
+}

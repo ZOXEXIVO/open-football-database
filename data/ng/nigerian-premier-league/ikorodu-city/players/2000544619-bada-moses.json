@@ -1,0 +1,37 @@
+{
+  "id": 2000544619,
+  "first_name": "Moses",
+  "last_name": "Bada",
+  "birth_date": "2008-12-04",
+  "country_id": 38,
+  "club_id": 13174363,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 10, "fin": 11, "hea": 8, "lon": 7, "mar": 3, "pas": 7, "pen": 9, "tck": 4, "fir": 10, "tec": 10, "cor": 4, "lth": 3, "fre": 4},
+      "mental": {"otb": 10, "vis": 8, "ant": 10, "dec": 9, "pos": 4, "fla": 10, "tea": 9, "wor": 10, "ldr": 5, "bra": 9, "agg": 9, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 12, "jum": 7, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 7, "cns": 9, "imp": 9, "inj": 5, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 624,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 13174363, "p": 4 }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2000202572,
+  "first_name": "Zé",
+  "last_name": "Mendes",
+  "birth_date": "2002-03-19",
+  "country_id": 1651,
+  "club_id": 301316,
+  "attrs": {
+    "person": {"amb": 10, "pro": 14, "spo": 8, "con": 18},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 5, "hea": 11, "lon": 7, "mar": 12, "pas": 9, "tck": 12, "fir": 9, "tec": 9, "cor": 5, "lth": 7},
+      "mental": {"otb": 8, "vis": 9, "ant": 10, "dec": 10, "pos": 12, "fla": 7, "tea": 10, "wor": 13, "ldr": 13, "bra": 13, "agg": 13, "det": 14, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 11, "sta": 11, "pac": 10, "jum": 12, "bal": 10, "agi": 10, "nat": 12},
+      "hidden": {"dir": 13, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 83,
+  "potential_ability": 97,
+  "history": [
+    { "s": 2026, "c": 19018706, "p": 8 }
+  ]
+}

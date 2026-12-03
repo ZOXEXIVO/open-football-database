@@ -1,0 +1,35 @@
+{
+  "id": 2000151750,
+  "first_name": "Obinna",
+  "last_name": "Akuchie",
+  "birth_date": "1996-07-07",
+  "country_id": 38,
+  "club_id": 2000199402,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 11, "pre": 11, "pro": 11, "spo": 11, "tem": 10, "con": 7},
+    "player": {
+      "mental": {"det": 10},
+      "physical": {"acc": 10, "str": 11, "sta": 10, "pac": 10, "jum": 11, "bal": 10, "agi": 10, "nat": 10},
+      "goalkeeping": {"han": 10, "aer": 11, "cmd": 10, "com": 10, "kic": 10, "thr": 10, "one": 10, "ref": 11, "ecc": 8, "rus": 10, "pun": 9},
+      "hidden": {"cns": 12, "inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 96,
+  "contract": {
+    "salary": 2288,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

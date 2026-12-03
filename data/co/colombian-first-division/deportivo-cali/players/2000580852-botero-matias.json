@@ -1,0 +1,37 @@
+{
+  "id": 2000580852,
+  "first_name": "Matías",
+  "last_name": "Botero",
+  "birth_date": "2008-12-12",
+  "country_id": 1653,
+  "club_id": 421,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 421, "p": 0 }
+  ]
+}

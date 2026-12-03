@@ -7,9 +7,10 @@
   "club_id": 868,
   "attrs": {
     "player": {
-      "technical": {"dri": 12, "mar": 5, "pas": 11, "tck": 7, "fir": 13, "tec": 12, "lth": 4},
-      "mental": {"otb": 9, "vis": 12, "ant": 11, "dec": 8, "pos": 6, "fla": 15, "tea": 10, "wor": 10, "cmp": 10, "cnt": 9},
-      "physical": {"acc": 10, "str": 10, "sta": 9, "pac": 12, "jum": 12, "bal": 13, "agi": 11, "nat": 11}
+      "technical": {"dri": 12, "hea": 10, "mar": 5, "pas": 12, "tck": 7, "fir": 13, "tec": 12, "lth": 4},
+      "mental": {"otb": 9, "vis": 12, "ant": 11, "dec": 8, "pos": 6, "fla": 15, "tea": 11, "wor": 10, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 12, "jum": 12, "bal": 13, "agi": 11, "nat": 11},
+      "hidden": {"inj": 5}
     }
   },
   "positions": [
@@ -33,6 +34,9 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "history": [
+    { "s": 2025, "c": 868, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "1310346"
   }

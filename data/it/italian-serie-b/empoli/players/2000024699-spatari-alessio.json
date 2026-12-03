@@ -1,0 +1,47 @@
+{
+  "id": 2000024699,
+  "first_name": "Alessio",
+  "last_name": "Spatari",
+  "birth_date": "2004-08-08",
+  "country_id": 776,
+  "club_id": 1126,
+  "attrs": {
+    "person": {"ada": 11, "amb": 10, "loy": 10, "pre": 12, "pro": 13, "spo": 11, "tem": 11, "con": 4},
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 11, "hea": 11, "lon": 7, "mar": 5, "pas": 8, "pen": 8, "tck": 6, "fir": 8, "tec": 8, "cor": 3, "lth": 7, "fre": 4},
+      "mental": {"otb": 13, "vis": 5, "ant": 12, "dec": 10, "pos": 7, "fla": 7, "tea": 6, "wor": 12, "ldr": 7, "bra": 11, "agg": 11, "det": 11, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 8, "sta": 10, "pac": 11, "jum": 12, "bal": 11, "agi": 9, "nat": 9},
+      "hidden": {"dir": 6, "cns": 11, "imp": 10, "inj": 6, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 73,
+  "potential_ability": 80,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1167, "p": 0 },
+    { "s": 2020, "c": 1167, "p": 0 },
+    { "s": 2021, "c": 1167, "p": 0 },
+    { "s": 2022, "c": 1120, "p": 0 },
+    { "s": 2022, "c": 6100024, "p": 0 },
+    { "s": 2023, "c": 108981, "p": 11, "g": 2 },
+    { "s": 2023, "c": 6100024, "p": 7, "g": 2 },
+    { "s": 2024, "c": 43058719, "p": 36, "g": 8 },
+    { "s": 2025, "c": 1126, "p": 0 },
+    { "s": 2025, "c": 43048802, "p": 15, "g": 1 },
+    { "s": 2025, "c": 43095992, "p": 19, "g": 4 }
+  ]
+}

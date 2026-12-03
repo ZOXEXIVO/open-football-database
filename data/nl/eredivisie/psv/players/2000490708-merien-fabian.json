@@ -8,7 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"hea": 13, "pas": 11},
-      "physical": {"str": 11, "sta": 11, "jum": 13, "bal": 15, "agi": 12}
+      "mental": {"ldr": 8},
+      "physical": {"str": 11, "sta": 11, "jum": 14, "bal": 15, "agi": 12}
     }
   },
   "positions": [
@@ -48,7 +49,8 @@
   },
   "history": [
     { "s": 2024, "c": 37044806, "p": 2 },
-    { "s": 2025, "c": 1028, "p": 1 }
+    { "s": 2025, "c": 1028, "p": 1 },
+    { "s": 2025, "c": 37044806, "p": 33, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1135623"

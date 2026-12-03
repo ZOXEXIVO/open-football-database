@@ -7,9 +7,10 @@
   "club_id": 152,
   "attrs": {
     "player": {
-      "technical": {"cro": 7, "dri": 8, "fin": 5, "hea": 12, "lon": 5, "mar": 11, "pas": 11, "tck": 11, "fir": 9, "tec": 9},
-      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 10, "pos": 13, "fla": 8, "tea": 12, "wor": 11, "bra": 11, "agg": 11, "cnt": 10},
-      "physical": {"acc": 10, "str": 14, "sta": 11, "pac": 10, "jum": 14, "bal": 9, "agi": 10, "nat": 11}
+      "technical": {"cro": 7, "dri": 8, "fin": 5, "hea": 11, "lon": 5, "mar": 10, "pas": 10, "pen": 6, "tck": 10, "fir": 9, "tec": 9, "cor": 5, "lth": 10, "fre": 8},
+      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 10, "pos": 13, "fla": 8, "tea": 12, "wor": 11, "ldr": 9, "bra": 11, "agg": 11, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 10, "str": 13, "sta": 11, "pac": 10, "jum": 14, "bal": 14, "agi": 8, "nat": 11},
+      "hidden": {"dir": 9, "cns": 11, "imp": 9, "ver": 8}
     }
   },
   "positions": [
@@ -35,6 +36,7 @@
     { "s": 2022, "c": 2000378938, "p": 0 },
     { "s": 2023, "c": 337, "p": 3 },
     { "s": 2024, "c": 337, "p": 0 },
-    { "s": 2025, "c": 16077360, "p": 0 }
+    { "s": 2025, "c": 16077360, "p": 0 },
+    { "s": 2025, "c": 16273047, "p": 0 }
   ]
 }

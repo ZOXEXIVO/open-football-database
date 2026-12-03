@@ -1,0 +1,34 @@
+{
+  "id": 2000583624,
+  "first_name": "Izak",
+  "last_name": "Ježić",
+  "birth_date": "2010-03-23",
+  "country_id": 761,
+  "club_id": 440,
+  "attrs": {
+    "person": {"amb": 14, "pre": 14},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 6, "hea": 11, "lon": 6, "mar": 12, "pas": 10, "pen": 7, "tck": 12, "fir": 12, "tec": 11, "cor": 4, "lth": 8, "fre": 5},
+      "mental": {"otb": 10, "vis": 11, "ant": 12, "dec": 10, "pos": 11, "fla": 11, "tea": 12, "wor": 10, "ldr": 8, "bra": 13, "agg": 13, "det": 15, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "sta": 12, "pac": 11, "jum": 12, "bal": 12, "agi": 11, "nat": 13},
+      "hidden": {"dir": 8, "cns": 13, "imp": 12, "inj": 6, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

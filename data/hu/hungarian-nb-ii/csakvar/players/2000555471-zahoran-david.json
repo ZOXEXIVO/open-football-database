@@ -1,0 +1,35 @@
+{
+  "id": 2000555471,
+  "first_name": "Dávid",
+  "last_name": "Zahorán",
+  "birth_date": "2007-01-20",
+  "country_id": 773,
+  "club_id": 38019804,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 9, "fin": 10, "hea": 11, "fir": 10, "tec": 10},
+      "mental": {"otb": 10, "ant": 10, "dec": 9, "tea": 11, "wor": 11, "cmp": 9},
+      "physical": {"acc": 8, "str": 12, "sta": 11, "pac": 10, "jum": 13, "bal": 10, "agi": 9, "nat": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 38041490, "p": 25, "g": 8 }
+  ]
+}

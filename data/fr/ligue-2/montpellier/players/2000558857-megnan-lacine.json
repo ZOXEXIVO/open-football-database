@@ -1,0 +1,35 @@
+{
+  "id": 2000558857,
+  "first_name": "Laciné",
+  "last_name": "Megnan",
+  "birth_date": "2010-03-07",
+  "country_id": 769,
+  "club_id": 859,
+  "attrs": {
+    "person": {"ada": 12, "amb": 15, "pro": 16, "spo": 14, "tem": 13, "con": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 13, "fin": 11, "hea": 10, "lon": 13, "mar": 6, "pas": 11, "pen": 12, "tck": 6, "fir": 12, "tec": 13, "cor": 5, "lth": 5, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 12, "pos": 6, "fla": 12, "tea": 12, "wor": 13, "ldr": 13, "bra": 10, "agg": 10, "det": 15, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 14, "jum": 13, "bal": 10, "agi": 12, "nat": 13},
+      "hidden": {"dir": 8, "cns": 13, "imp": 12, "inj": 8, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 98,
+  "potential_ability": -9,
+  "contract": {
+    "salary": 154180,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

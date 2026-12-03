@@ -1,0 +1,51 @@
+{
+  "id": 2000549964,
+  "first_name": "Estefânio",
+  "last_name": "Domingos",
+  "birth_date": "2009-09-05",
+  "country_id": 788,
+  "club_id": 1489,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 13, "str": 3, "pac": 11, "jum": 5, "bal": 12, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 75920,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1489, "p": 0 },
+    { "s": 2025, "c": 1489, "p": 0 }
+  ]
+}

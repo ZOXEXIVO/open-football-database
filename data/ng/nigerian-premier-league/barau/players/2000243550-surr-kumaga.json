@@ -1,0 +1,48 @@
+{
+  "id": 2000243550,
+  "first_name": "Kumaga",
+  "last_name": "Surr",
+  "birth_date": "2003-12-05",
+  "country_id": 38,
+  "club_id": 2000378388,
+  "attrs": {
+    "person": {"amb": 15, "pre": 11, "pro": 12, "spo": 12},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 10, "hea": 8, "lon": 10, "mar": 5, "pas": 10, "pen": 9, "tck": 6, "fir": 10, "tec": 11, "cor": 9, "lth": 4, "fre": 11},
+      "mental": {"otb": 12, "vis": 9, "ant": 9, "dec": 9, "pos": 6, "fla": 12, "tea": 9, "wor": 12, "ldr": 6, "bra": 10, "agg": 10, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 14, "str": 8, "sta": 11, "pac": 12, "jum": 8, "bal": 9, "agi": 11, "nat": 13},
+      "hidden": {"dir": 4, "cns": 11, "imp": 12, "inj": 5, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 104,
+  "contract": {
+    "salary": 1716,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 5340758, "p": 14, "g": 4 },
+    { "s": 2023, "c": 5340758, "p": 30, "g": 6 },
+    { "s": 2024, "c": 5340758, "p": 34, "g": 1 }
+  ]
+}

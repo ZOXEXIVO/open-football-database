@@ -1,0 +1,38 @@
+{
+  "id": 2000560335,
+  "first_name": "Lovro",
+  "last_name": "Lojen",
+  "birth_date": "2010-07-27",
+  "country_id": 761,
+  "club_id": 24013516,
+  "attrs": {
+    "person": {"amb": 15, "pre": 13, "pro": 12, "spo": 9, "tem": 9, "con": 5},
+    "player": {
+      "technical": {"hea": 6, "pas": 10, "fir": 8, "tec": 8},
+      "mental": {"vis": 8, "ant": 10, "dec": 8, "pos": 11, "tea": 9, "wor": 10, "ldr": 6, "bra": 10, "agg": 11, "det": 14, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 10, "str": 11, "sta": 8, "pac": 7, "jum": 13, "bal": 10, "agi": 11},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 11, "com": 9, "kic": 12, "thr": 11, "one": 11, "ref": 12, "ecc": 8, "rus": 12, "pun": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 24013516, "p": 0 },
+    { "s": 2025, "c": 24013516, "p": 0 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2000579686,
+  "first_name": "Jakov",
+  "last_name": "Kučić",
+  "birth_date": "2010-03-16",
+  "country_id": 761,
+  "club_id": 441,
+  "attrs": {
+    "player": {
+      "technical": {"tck": 8},
+      "physical": {"str": 6, "jum": 7, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 441, "p": 0 },
+    { "s": 2025, "c": 441, "p": 0 }
+  ]
+}

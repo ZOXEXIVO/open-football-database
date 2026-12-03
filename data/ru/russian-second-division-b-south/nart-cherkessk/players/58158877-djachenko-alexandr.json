@@ -1,0 +1,36 @@
+{
+  "id": 58158877,
+  "first_name": "Alexandr",
+  "last_name": "Djachenko",
+  "birth_date": "2002-01-16",
+  "country_id": 791,
+  "club_id": 475802,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 7, "pos": 6, "bra": 9, "agg": 6, "cmp": 6, "cnt": 8},
+      "physical": {"str": 10, "pac": 9, "jum": 13, "nat": 8},
+      "goalkeeping": {"aer": 9, "com": 9, "kic": 12, "ref": 11},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2019, "c": 58145347, "p": 0 },
+    { "s": 2020, "c": 58145347, "p": 0 },
+    { "s": 2021, "c": 2000099807, "p": 12 },
+    { "s": 2022, "c": 58129518, "p": 17 },
+    { "s": 2024, "c": 475802, "p": 30 },
+    { "s": 2025, "c": 475802, "p": 5 }
+  ]
+}

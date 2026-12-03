@@ -1,0 +1,41 @@
+{
+  "id": 2000544085,
+  "first_name": "Augusto",
+  "last_name": "Pucci",
+  "birth_date": "2007-11-03",
+  "country_id": 1651,
+  "club_id": 338,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 9, "lon": 9, "mar": 13, "pas": 11, "pen": 10, "tck": 10, "fir": 10, "tec": 10, "lth": 8},
+      "mental": {"otb": 11, "vis": 12, "ant": 10, "dec": 10, "pos": 12, "fla": 8, "tea": 11, "wor": 12, "ldr": 10, "bra": 12, "det": 14, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 12, "jum": 7, "bal": 10, "agi": 12, "nat": 12},
+      "hidden": {"ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 99,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

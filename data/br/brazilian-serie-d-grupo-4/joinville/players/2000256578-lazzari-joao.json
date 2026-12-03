@@ -1,0 +1,32 @@
+{
+  "id": 2000256578,
+  "first_name": "João",
+  "last_name": "Lazzari",
+  "birth_date": "2000-03-15",
+  "country_id": 1651,
+  "club_id": 301310,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 16}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 80,
+  "potential_ability": 88,
+  "history": [
+    { "s": 2022, "c": 318860, "p": 0 },
+    { "s": 2022, "c": 26031758, "p": 4 },
+    { "s": 2024, "c": 311036, "p": 0 },
+    { "s": 2025, "c": 301356, "p": 0 },
+    { "s": 2026, "c": 301310, "p": 0 }
+  ]
+}

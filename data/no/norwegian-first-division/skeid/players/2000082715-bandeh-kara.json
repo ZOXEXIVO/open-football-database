@@ -1,0 +1,53 @@
+{
+  "id": 2000082715,
+  "first_name": "Kara",
+  "last_name": "Bandeh",
+  "birth_date": "2003-04-03",
+  "country_id": 786,
+  "club_id": 1387,
+  "attrs": {
+    "person": {"ada": 7, "amb": 14, "loy": 8, "pre": 9, "pro": 10, "spo": 7, "tem": 12, "con": 10},
+    "player": {
+      "technical": {"cro": 9, "dri": 13, "fin": 11, "hea": 8, "lon": 10, "mar": 6, "pas": 7, "pen": 7, "tck": 7, "fir": 11, "tec": 11, "cor": 9, "lth": 4, "fre": 12},
+      "mental": {"otb": 10, "vis": 6, "ant": 9, "dec": 8, "pos": 4, "fla": 16, "tea": 10, "wor": 12, "ldr": 6, "bra": 13, "agg": 11, "det": 14, "cmp": 6, "cnt": 6},
+      "physical": {"acc": 13, "str": 5, "sta": 12, "pac": 13, "bal": 5, "agi": 11, "nat": 12},
+      "hidden": {"dir": 13, "cns": 13, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 12376,
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1300613, "p": 0 },
+    { "s": 2021, "c": 53162029, "p": 11, "g": 1 },
+    { "s": 2022, "c": 1300613, "p": 7 },
+    { "s": 2022, "c": 53162029, "p": 23, "g": 19 },
+    { "s": 2023, "c": 1300613, "p": 21, "g": 7 },
+    { "s": 2024, "c": 1300613, "p": 20, "g": 4 },
+    { "s": 2025, "c": 1300613, "p": 24, "g": 5 },
+    { "s": 2026, "c": 8113017, "p": 3 }
+  ]
+}

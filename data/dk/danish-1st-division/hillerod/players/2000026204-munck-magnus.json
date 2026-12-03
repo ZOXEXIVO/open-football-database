@@ -1,0 +1,48 @@
+{
+  "id": 2000026204,
+  "first_name": "Magnus",
+  "last_name": "Munck",
+  "birth_date": "2005-01-05",
+  "country_id": 764,
+  "club_id": 520,
+  "attrs": {
+    "person": {"amb": 13, "loy": 10, "pre": 7, "pro": 12, "spo": 10, "tem": 12, "con": 9},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 8, "hea": 7, "lon": 9, "mar": 7, "pas": 13, "pen": 10, "tck": 6, "fir": 12, "tec": 12, "cor": 10, "lth": 6, "fre": 10},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 8, "pos": 7, "tea": 13, "wor": 13, "ldr": 7, "bra": 10, "agg": 11, "det": 12, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 12, "jum": 6, "bal": 9, "agi": 12, "nat": 13},
+      "hidden": {"cns": 11, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 932443, "p": 0 },
+    { "s": 2021, "c": 932443, "p": 0 },
+    { "s": 2022, "c": 932443, "p": 1 },
+    { "s": 2023, "c": 932443, "p": 0 },
+    { "s": 2024, "c": 521, "p": 9 },
+    { "s": 2024, "c": 932443, "p": 0 },
+    { "s": 2024, "c": 2000173150, "p": 4 },
+    { "s": 2025, "c": 521, "p": 24, "g": 7 }
+  ]
+}

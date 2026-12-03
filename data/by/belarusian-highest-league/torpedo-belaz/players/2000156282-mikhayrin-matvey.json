@@ -7,7 +7,10 @@
   "club_id": 485665,
   "attrs": {
     "player": {
-      "hidden": {"cns": 8}
+      "technical": {"cro": 11, "dri": 8, "fin": 4, "hea": 8, "lon": 8, "mar": 8, "pas": 8, "pen": 12, "tck": 13, "fir": 9, "tec": 8, "cor": 4, "lth": 8, "fre": 8},
+      "mental": {"otb": 12, "vis": 6, "ant": 8, "dec": 10, "pos": 7, "fla": 7, "tea": 4, "wor": 12, "ldr": 7, "bra": 8, "agg": 8, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 12, "jum": 8, "bal": 10, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 8, "imp": 8, "inj": 8, "ver": 8}
     }
   },
   "positions": [

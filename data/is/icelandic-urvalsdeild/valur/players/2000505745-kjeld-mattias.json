@@ -5,6 +5,9 @@
   "birth_date": "2009-01-27",
   "country_id": 774,
   "club_id": 1080,
+  "attrs": {
+    "person": {"ada": 16, "amb": 14, "pro": 14, "tem": 8}
+  },
   "positions": [
     {
       "code": "MC",
@@ -31,6 +34,7 @@
     "expiration": "2027-11-16",    "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2025, "c": 1080, "p": 1 }
+    { "s": 2025, "c": 1080, "p": 1 },
+    { "s": 2026, "c": 39001207, "p": 22, "g": 10 }
   ]
 }

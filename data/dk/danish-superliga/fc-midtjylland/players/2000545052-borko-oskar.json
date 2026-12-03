@@ -1,0 +1,40 @@
+{
+  "id": 2000545052,
+  "first_name": "Oskar",
+  "last_name": "Borko",
+  "birth_date": "2010-04-21",
+  "country_id": 787,
+  "club_id": 526,
+  "attrs": {
+    "person": {"amb": 12, "tem": 16},
+    "player": {
+      "technical": {"tec": 11},
+      "mental": {"dec": 10, "det": 14},
+      "physical": {"str": 7},
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 52,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 526, "p": 0 }
+  ]
+}

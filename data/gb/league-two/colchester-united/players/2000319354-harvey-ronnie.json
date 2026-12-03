@@ -8,8 +8,8 @@
   "attrs": {
     "person": {"amb": 13, "pro": 13, "spo": 14},
     "player": {
-      "technical": {"cro": 5, "dri": 10, "fin": 5, "lon": 7, "mar": 8, "pas": 11, "tck": 10, "fir": 11, "tec": 11},
-      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 10, "pos": 9, "tea": 11, "wor": 14, "bra": 11, "agg": 11, "det": 14, "cmp": 11, "cnt": 10},
+      "technical": {"cro": 5, "dri": 11, "fin": 5, "lon": 11, "mar": 8, "pas": 11, "tck": 11, "fir": 11, "tec": 11},
+      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 10, "pos": 9, "tea": 11, "wor": 14, "bra": 11, "agg": 13, "det": 14, "cmp": 11, "cnt": 10},
       "physical": {"acc": 10, "str": 7, "sta": 11, "pac": 10, "bal": 9, "agi": 10, "nat": 14},
       "hidden": {"inj": 4}
     }
@@ -37,6 +37,9 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 636, "p": 0 }
+    { "s": 2024, "c": 636, "p": 0 },
+    { "s": 2025, "c": 629, "p": 0 },
+    { "s": 2025, "c": 636, "p": 1 },
+    { "s": 2025, "c": 47053673, "p": 4 }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "id": 2000552377,
+  "first_name": "Ali",
+  "last_name": "Rouba",
+  "birth_date": "2003-09-05",
+  "country_id": 769,
+  "club_id": 50039209,
+  "attrs": {
+    "person": {"amb": 13},
+    "player": {
+      "technical": {"hea": 12},
+      "mental": {"wor": 13, "det": 14},
+      "physical": {"str": 14, "jum": 17},
+      "hidden": {"ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "current_ability": 75,
+  "potential_ability": 93,
+  "history": [
+    { "s": 2025, "c": 845, "p": 22, "g": 3 }
+  ]
+}

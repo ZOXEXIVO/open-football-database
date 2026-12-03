@@ -1,0 +1,49 @@
+{
+  "id": 19372934,
+  "first_name": "Yohan",
+  "last_name": "",
+  "birth_date": "2000-04-25",
+  "country_id": 1651,
+  "club_id": 301100,
+  "attrs": {
+    "person": {"pro": 13, "spo": 12},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 11, "hea": 5, "lon": 13, "mar": 6, "pas": 11, "pen": 13, "tck": 7, "fir": 13, "tec": 13, "cor": 11, "lth": 4, "fre": 13},
+      "mental": {"otb": 12, "vis": 12, "ant": 11, "dec": 10, "pos": 5, "fla": 13, "tea": 10, "wor": 10, "ldr": 5, "bra": 10, "agg": 9, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 13, "str": 12, "sta": 9, "pac": 13, "jum": 10, "bal": 8, "agi": 13, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 8, "inj": 7, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2018, "c": 2456, "p": 11, "g": 2 },
+    { "s": 2019, "c": 2456, "p": 1 },
+    { "s": 2020, "c": 2456, "p": 19, "g": 1 },
+    { "s": 2021, "c": 2480, "p": 4 },
+    { "s": 2022, "c": 2410, "p": 9 },
+    { "s": 2026, "c": 301100, "p": 12, "g": 1 }
+  ]
+}

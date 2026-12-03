@@ -7,7 +7,9 @@
   "club_id": 951312,
   "attrs": {
     "player": {
-      "physical": {"jum": 9}
+      "technical": {"dri": 11, "hea": 8, "mar": 11, "pas": 13, "tck": 10, "fir": 11, "tec": 12},
+      "mental": {"otb": 9, "vis": 13, "ant": 12, "pos": 12, "tea": 12, "cmp": 13},
+      "physical": {"acc": 10, "str": 11, "sta": 12, "pac": 11, "jum": 9, "bal": 11, "agi": 12}
     }
   },
   "positions": [
@@ -31,7 +33,8 @@
   },
   "history": [
     { "s": 2024, "c": 958199, "p": 16 },
-    { "s": 2025, "c": 958199, "p": 23, "g": 1 }
+    { "s": 2025, "c": 958199, "p": 23, "g": 1 },
+    { "s": 2026, "c": 951312, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1230914"

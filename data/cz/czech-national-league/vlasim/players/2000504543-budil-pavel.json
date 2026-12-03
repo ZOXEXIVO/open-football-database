@@ -5,6 +5,12 @@
   "birth_date": "2008-11-07",
   "country_id": 763,
   "club_id": 25001307,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "fir": 10},
+      "physical": {"acc": 10, "str": 8, "sta": 10, "pac": 10, "nat": 8}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -12,5 +18,10 @@
     }
   ],
   "current_ability": 70,
-  "potential_ability": -65
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 25001307, "p": 0 },
+    { "s": 2025, "c": 136198, "p": 4, "g": 1 },
+    { "s": 2025, "c": 25001307, "p": 1 }
+  ]
 }

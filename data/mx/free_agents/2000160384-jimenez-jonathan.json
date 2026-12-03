@@ -4,6 +4,13 @@
   "last_name": "Jiménez",
   "birth_date": "2001-01-01",
   "country_id": 379,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 11, "hea": 7, "lon": 8, "mar": 6, "pas": 10, "pen": 9, "tck": 7, "fir": 10, "tec": 10, "cor": 10, "fre": 7},
+      "mental": {"otb": 9, "vis": 9, "ant": 9, "dec": 9, "pos": 7, "wor": 10, "cmp": 9, "cnt": 7},
+      "physical": {"acc": 13, "str": 11, "sta": 9, "pac": 12, "jum": 9, "bal": 12, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "MR",
@@ -27,5 +34,16 @@
     "right": 100
   },
   "current_ability": 88,
-  "potential_ability": 100
+  "potential_ability": 100,
+  "history": [
+    { "s": 2019, "c": 981817, "p": 12, "g": 2 },
+    { "s": 2020, "c": 981817, "p": 18, "g": 1 },
+    { "s": 2021, "c": 981817, "p": 19, "g": 1 },
+    { "s": 2022, "c": 72041885, "p": 0 },
+    { "s": 2022, "c": 2000152199, "p": 19, "g": 10 },
+    { "s": 2023, "c": 72041885, "p": 0 },
+    { "s": 2023, "c": 2000152199, "p": 27, "g": 8 },
+    { "s": 2024, "c": 2000152199, "p": 24, "g": 5 },
+    { "s": 2025, "c": 20047501, "p": 26, "g": 2 }
+  ]
 }

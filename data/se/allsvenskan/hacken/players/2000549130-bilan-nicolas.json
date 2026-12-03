@@ -1,0 +1,30 @@
+{
+  "id": 2000549130,
+  "first_name": "Nicolas",
+  "last_name": "Bilan",
+  "birth_date": "2010-01-20",
+  "country_id": 797,
+  "club_id": 1783,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "mental": {"det": 12},
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 70,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2025, "c": 1783, "p": 0 }
+  ]
+}

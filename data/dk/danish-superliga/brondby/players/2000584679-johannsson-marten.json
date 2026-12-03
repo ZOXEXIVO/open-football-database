@@ -1,0 +1,31 @@
+{
+  "id": 2000584679,
+  "first_name": "Marten",
+  "last_name": "Jóhannsson",
+  "birth_date": "2010-02-10",
+  "country_id": 774,
+  "club_id": 496,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 18},
+      "goalkeeping": {"aer": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

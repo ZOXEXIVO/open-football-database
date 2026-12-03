@@ -5,6 +5,16 @@
   "birth_date": "2001-11-30",
   "country_id": 775,
   "club_id": 1300665,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"pas": 11, "tec": 11},
+      "mental": {"pos": 9, "agg": 14, "cnt": 8},
+      "physical": {"acc": 14, "agi": 13},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 11, "com": 10, "kic": 12, "thr": 9, "ref": 12, "ecc": 12, "rus": 13, "pun": 11},
+      "hidden": {"dir": 11, "cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -34,7 +44,8 @@
     { "s": 2022, "c": 7861698, "p": 32 },
     { "s": 2023, "c": 7861698, "p": 31 },
     { "s": 2024, "c": 1300665, "p": 35 },
-    { "s": 2025, "c": 1009580, "p": 36 }
+    { "s": 2025, "c": 1009580, "p": 36 },
+    { "s": 2025, "c": 1300665, "p": 36 }
   ],
   "ids": {
     "transfermarkt.com": "817460"

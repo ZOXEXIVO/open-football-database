@@ -1,0 +1,34 @@
+{
+  "id": 2000563277,
+  "first_name": "Duarte",
+  "last_name": "Marques",
+  "birth_date": "2009-11-13",
+  "country_id": 788,
+  "club_id": 103283,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 6, "pre": 12, "pro": 13, "spo": 10, "tem": 9, "con": 12},
+    "player": {
+      "technical": {"hea": 6, "pas": 9, "fir": 8, "tec": 7},
+      "mental": {"vis": 8, "ant": 9, "dec": 7, "pos": 9, "fla": 12, "tea": 8, "wor": 12, "ldr": 7, "bra": 9, "agg": 11, "det": 13, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 8, "str": 10, "sta": 9, "pac": 7, "jum": 11, "bal": 12, "agi": 11, "nat": 12},
+      "goalkeeping": {"han": 12, "aer": 8, "cmd": 8, "com": 9, "kic": 10, "thr": 9, "one": 11, "ref": 11, "ecc": 10, "rus": 12, "pun": 13},
+      "hidden": {"dir": 7, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 53088629, "p": 5 },
+    { "s": 2026, "c": 758599, "p": 9 }
+  ]
+}

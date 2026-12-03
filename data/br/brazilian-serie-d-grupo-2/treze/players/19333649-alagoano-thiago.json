@@ -5,6 +5,15 @@
   "birth_date": "1989-05-30",
   "country_id": 1651,
   "club_id": 301212,
+  "attrs": {
+    "person": {"pre": 11, "pro": 13, "tem": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 13, "hea": 7, "lon": 10, "mar": 5, "pas": 12, "pen": 13, "tck": 7, "fir": 11, "tec": 13, "cor": 11, "lth": 5, "fre": 11},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 12, "pos": 8, "fla": 12, "tea": 11, "wor": 10, "ldr": 12, "bra": 13, "agg": 10, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 11, "jum": 7, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 11, "cns": 7, "imp": 11, "inj": 8, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "AML",

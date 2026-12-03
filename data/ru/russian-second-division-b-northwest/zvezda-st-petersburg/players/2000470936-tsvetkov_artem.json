@@ -7,7 +7,9 @@
   "club_id": 58070690,
   "attrs": {
     "player": {
-      "physical": {"acc": 12}
+      "technical": {"tec": 8},
+      "physical": {"acc": 12},
+      "hidden": {"cns": 15}
     }
   },
   "positions": [
@@ -29,7 +31,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 58070690, "p": 17, "g": 3 }
+    { "s": 2025, "c": 58070690, "p": 17, "g": 3 },
+    { "s": 2025, "c": 2000435171, "p": 15, "g": 5 }
   ],
   "ids": {
     "transfermarkt.com": "1398762"

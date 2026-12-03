@@ -9,8 +9,8 @@
     "person": {"amb": 11},
     "player": {
       "technical": {"cro": 12, "dri": 12, "fin": 10, "hea": 8, "lon": 10, "mar": 8, "pas": 13, "tck": 11, "fir": 13, "tec": 13, "cor": 10, "lth": 10, "fre": 10},
-      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 9, "pos": 10, "fla": 11, "tea": 12, "wor": 11, "ldr": 4, "bra": 8, "agg": 9, "det": 11, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 14, "str": 6, "sta": 11, "pac": 10, "jum": 6, "bal": 12, "agi": 15, "nat": 10},
+      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 10, "pos": 10, "fla": 11, "tea": 12, "wor": 11, "ldr": 4, "bra": 8, "agg": 9, "det": 11, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 14, "str": 6, "sta": 11, "pac": 12, "jum": 6, "bal": 12, "agi": 15, "nat": 10},
       "hidden": {"ver": 17}
     }
   },
@@ -46,5 +46,8 @@
   "loan": {
     "to_club_id": 59006806,
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 59006806, "p": 24, "g": 3 }
+  ]
 }

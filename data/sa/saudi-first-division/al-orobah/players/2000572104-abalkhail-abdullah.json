@@ -1,0 +1,36 @@
+{
+  "id": 2000572104,
+  "first_name": "Abdullah",
+  "last_name": "Abalkhail",
+  "birth_date": "1999-05-22",
+  "country_id": 133,
+  "club_id": 7920357,
+  "attrs": {
+    "person": {"pre": 8, "pro": 10},
+    "player": {
+      "technical": {"dri": 12, "fin": 11, "lon": 10, "mar": 5, "pas": 10, "tck": 5, "fir": 10, "tec": 11, "cor": 5, "lth": 4, "fre": 6},
+      "mental": {"otb": 10, "ant": 9, "dec": 7, "pos": 5, "tea": 9, "ldr": 4, "bra": 10, "agg": 9, "det": 10, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 12, "str": 9, "sta": 11, "pac": 12, "jum": 8, "bal": 13, "agi": 13, "nat": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 80,
+  "history": [
+    { "s": 2017, "c": 7920364, "p": 0 },
+    { "s": 2018, "c": 7920364, "p": 0 }
+  ]
+}

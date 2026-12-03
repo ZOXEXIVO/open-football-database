@@ -8,7 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"lon": 6, "lth": 8},
-      "physical": {"acc": 12, "str": 5, "jum": 7},
+      "mental": {"ant": 7, "dec": 8, "cmp": 7},
+      "physical": {"acc": 12, "str": 5, "pac": 12, "jum": 7, "bal": 7},
       "hidden": {"cns": 14}
     }
   },

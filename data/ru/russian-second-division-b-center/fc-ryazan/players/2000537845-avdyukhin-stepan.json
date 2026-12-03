@@ -1,0 +1,36 @@
+{
+  "id": 2000537845,
+  "first_name": "Stepan",
+  "last_name": "Avdyukhin",
+  "birth_date": "2010-03-11",
+  "country_id": 791,
+  "club_id": 58014340,
+  "attrs": {
+    "person": {"pro": 17, "spo": 17},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 11, "hea": 8, "lon": 6, "mar": 7, "pas": 8, "tck": 5, "fir": 9, "tec": 8},
+      "mental": {"otb": 9, "vis": 7, "ant": 6, "dec": 7, "pos": 6, "fla": 12, "tea": 9, "wor": 9, "bra": 7, "cmp": 6, "cnt": 6},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 12, "jum": 13, "bal": 11, "agi": 11},
+      "hidden": {"cns": 9, "imp": 11, "inj": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 58014340, "p": 8, "g": 1 }
+  ]
+}

@@ -7,9 +7,11 @@
   "club_id": 58070690,
   "attrs": {
     "player": {
-      "physical": {"acc": 7, "str": 17, "sta": 8, "pac": 9, "jum": 16, "agi": 8},
-      "goalkeeping": {"aer": 14, "com": 6, "thr": 7, "ref": 12},
-      "hidden": {"cns": 11}
+      "technical": {"fir": 6},
+      "mental": {"pos": 10, "bra": 10, "cnt": 11},
+      "physical": {"acc": 7, "str": 17, "sta": 8, "pac": 9, "jum": 16, "bal": 10, "agi": 8},
+      "goalkeeping": {"han": 7, "aer": 14, "cmd": 9, "com": 7, "kic": 12, "thr": 7, "one": 9, "ref": 10, "rus": 6, "pun": 13},
+      "hidden": {"cns": 12}
     }
   },
   "positions": [

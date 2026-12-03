@@ -7,8 +7,10 @@
   "attrs": {
     "person": {"amb": 10, "pro": 10},
     "player": {
-      "mental": {"dec": 10, "det": 10, "cnt": 9},
-      "physical": {"acc": 12, "str": 10, "sta": 11, "pac": 12, "jum": 8, "bal": 10, "agi": 11, "nat": 12}
+      "technical": {"cro": 10, "dri": 10, "fin": 6, "hea": 8, "lon": 7, "mar": 10, "pas": 8, "tck": 11, "fir": 8, "tec": 12, "cor": 8, "lth": 12},
+      "mental": {"otb": 8, "vis": 9, "ant": 12, "dec": 10, "pos": 11, "fla": 7, "tea": 11, "wor": 11, "bra": 11, "agg": 10, "det": 10, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "sta": 11, "pac": 12, "jum": 8, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"dir": 9, "ver": 12}
     }
   },
   "positions": [
@@ -35,6 +37,15 @@
   },
   "current_ability": 88,
   "potential_ability": 120,
+  "history": [
+    { "s": 2019, "c": 309348, "p": 0 },
+    { "s": 2020, "c": 309348, "p": 0 },
+    { "s": 2021, "c": 309348, "p": 3 },
+    { "s": 2022, "c": 309348, "p": 4 },
+    { "s": 2023, "c": 309348, "p": 1 },
+    { "s": 2024, "c": 2000256020, "p": 12, "g": 2 },
+    { "s": 2025, "c": 2000256020, "p": 6, "g": 1 }
+  ],
   "ids": {
     "transfermarkt.com": "908439"
   }

@@ -1,0 +1,41 @@
+{
+  "id": 2000383194,
+  "first_name": "Valentín",
+  "last_name": "Pezzolesi",
+  "birth_date": "2007-04-16",
+  "country_id": 796,
+  "club_id": 1772,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 9, "hea": 12, "lon": 9, "mar": 11, "pas": 11, "tck": 13, "fir": 12, "tec": 12},
+      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 10, "pos": 11, "fla": 10, "tea": 12, "wor": 13, "bra": 14, "agg": 14, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 13, "sta": 13, "pac": 14, "jum": 11, "bal": 12, "agi": 11},
+      "hidden": {"cns": 12, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1772, "p": 0 },
+    { "s": 2025, "c": 4212261, "p": 11 }
+  ]
+}

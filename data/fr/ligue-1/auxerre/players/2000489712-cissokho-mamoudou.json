@@ -5,6 +5,12 @@
   "birth_date": "2007-12-20",
   "country_id": 769,
   "club_id": 824,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 10},
+      "physical": {"jum": 10}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -24,6 +30,7 @@
   },
   "history": [
     { "s": 2024, "c": 824, "p": 0 },
-    { "s": 2024, "c": 2083, "p": 0 }
+    { "s": 2024, "c": 2083, "p": 0 },
+    { "s": 2025, "c": 824, "p": 16, "g": 3 }
   ]
 }

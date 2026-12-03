@@ -1,0 +1,54 @@
+{
+  "id": 86072868,
+  "first_name": "Darwin",
+  "last_name": "Matheus",
+  "birth_date": "2001-04-09",
+  "country_id": 1658,
+  "club_id": 109189,
+  "attrs": {
+    "person": {"ada": 10, "spo": 8, "tem": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 13, "fin": 8, "hea": 10, "lon": 11, "mar": 4, "pas": 12, "tck": 5, "fir": 12, "tec": 13, "cor": 11, "lth": 6, "fre": 12},
+      "mental": {"otb": 13, "vis": 12, "ant": 12, "dec": 8, "pos": 6, "fla": 16, "tea": 9, "wor": 10, "ldr": 4, "bra": 11, "agg": 14, "det": 8, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 14, "str": 7, "sta": 12, "pac": 11, "jum": 5, "bal": 12, "agi": 13, "nat": 13},
+      "hidden": {"dir": 7, "cns": 8, "inj": 7, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 100,
+  "potential_ability": 117,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 76003517, "p": 9, "g": 2 },
+    { "s": 2019, "c": 76003517, "p": 22, "g": 4 },
+    { "s": 2020, "c": 76003517, "p": 13, "g": 3 },
+    { "s": 2021, "c": 20046402, "p": 31, "g": 6 },
+    { "s": 2022, "c": 662735, "p": 8, "g": 2 },
+    { "s": 2022, "c": 20046402, "p": 28, "g": 3 },
+    { "s": 2023, "c": 662735, "p": 16, "g": 1 },
+    { "s": 2024, "c": 20046409, "p": 6, "g": 1 },
+    { "s": 2025, "c": 1128, "p": 8 },
+    { "s": 2025, "c": 76003517, "p": 5 }
+  ]
+}

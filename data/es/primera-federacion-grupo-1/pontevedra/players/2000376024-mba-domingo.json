@@ -1,0 +1,41 @@
+{
+  "id": 2000376024,
+  "first_name": "Domingo",
+  "last_name": "Mba",
+  "birth_date": "2000-02-24",
+  "country_id": 17,
+  "club_id": 1723,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 9, "fin": 9, "hea": 14, "tec": 9},
+      "mental": {"dec": 9, "agg": 15, "cmp": 9},
+      "physical": {"acc": 10, "str": 15, "pac": 12, "jum": 14, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 93,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2020, "c": 2000193843, "p": 5 },
+    { "s": 2021, "c": 2000193843, "p": 33, "g": 8 },
+    { "s": 2022, "c": 4212259, "p": 19, "g": 5 },
+    { "s": 2023, "c": 4212259, "p": 36, "g": 6 },
+    { "s": 2024, "c": 4212259, "p": 32 },
+    { "s": 2025, "c": 814834, "p": 33, "g": 9 }
+  ]
+}

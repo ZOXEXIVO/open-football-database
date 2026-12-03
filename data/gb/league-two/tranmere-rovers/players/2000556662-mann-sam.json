@@ -1,0 +1,38 @@
+{
+  "id": 2000556662,
+  "first_name": "Sam",
+  "last_name": "Mann",
+  "birth_date": "2008-06-23",
+  "country_id": 765,
+  "club_id": 729,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 7, "fin": 8, "hea": 7, "lon": 5, "mar": 3, "pas": 7, "pen": 6, "tck": 4, "fir": 7, "tec": 8, "cor": 5, "lth": 3, "fre": 5},
+      "mental": {"otb": 7, "vis": 6, "ant": 7, "dec": 8, "pos": 8, "fla": 8, "tea": 8, "wor": 8, "ldr": 6, "bra": 5, "agg": 5, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 11, "jum": 7, "bal": 8, "agi": 9, "nat": 11},
+      "hidden": {"dir": 7, "cns": 8, "imp": 5, "inj": 3, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 43,
+  "potential_ability": 80,
+  "contract": {
+    "salary": 23400,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 729, "p": 0 },
+    { "s": 2025, "c": 729, "p": 0 }
+  ]
+}

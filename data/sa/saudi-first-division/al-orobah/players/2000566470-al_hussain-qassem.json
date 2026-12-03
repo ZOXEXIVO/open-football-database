@@ -1,0 +1,35 @@
+{
+  "id": 2000566470,
+  "first_name": "Qassem",
+  "last_name": "Al-Hussain",
+  "birth_date": "2004-08-01",
+  "country_id": 133,
+  "club_id": 7920357,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 9, "tck": 10, "fir": 11, "tec": 11},
+      "mental": {"dec": 8, "pos": 10, "bra": 12, "agg": 12},
+      "physical": {"acc": 11, "str": 10, "pac": 13, "jum": 10, "bal": 9, "agi": 11},
+      "hidden": {"dir": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2022, "c": 7920366, "p": 0 }
+  ]
+}

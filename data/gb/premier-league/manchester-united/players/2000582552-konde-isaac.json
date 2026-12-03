@@ -1,0 +1,42 @@
+{
+  "id": 2000582552,
+  "first_name": "Isaac",
+  "last_name": "Konde",
+  "birth_date": "2009-10-22",
+  "country_id": 765,
+  "club_id": 680,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 70,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 93600,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 676, "p": 0 }
+  ]
+}

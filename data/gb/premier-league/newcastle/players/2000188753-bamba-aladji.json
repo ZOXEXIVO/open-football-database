@@ -6,10 +6,12 @@
   "country_id": 769,
   "club_id": 688,
   "attrs": {
-    "person": {"pro": 13},
+    "person": {"pro": 15},
     "player": {
-      "technical": {"pas": 12},
-      "physical": {"acc": 10, "pac": 11, "jum": 11}
+      "technical": {"dri": 12, "fin": 9, "hea": 12, "lon": 10, "mar": 11, "pas": 13, "tck": 13, "fir": 13, "tec": 12},
+      "mental": {"otb": 10, "vis": 14, "ant": 12, "dec": 12, "pos": 14, "fla": 12, "tea": 14, "wor": 13, "ldr": 9, "bra": 14, "agg": 14, "det": 14, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 10, "str": 14, "sta": 12, "pac": 13, "jum": 11, "bal": 13, "agi": 11, "nat": 13},
+      "hidden": {"dir": 8, "cns": 13, "imp": 12, "inj": 4, "ver": 12}
     }
   },
   "positions": [

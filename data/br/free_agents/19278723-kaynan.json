@@ -4,6 +4,14 @@
   "last_name": "",
   "birth_date": "1997-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 13, "fin": 11, "hea": 7, "lon": 9, "mar": 6, "pas": 10, "pen": 11, "tck": 5, "fir": 12, "tec": 12, "cor": 7, "lth": 1, "fre": 7},
+      "mental": {"otb": 11, "vis": 11, "ant": 9, "dec": 8, "pos": 4, "fla": 13, "tea": 10, "wor": 11, "ldr": 3, "bra": 9, "agg": 9, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 14, "str": 5, "sta": 12, "pac": 14, "jum": 5, "bal": 14, "agi": 14, "nat": 11},
+      "hidden": {"dir": 8, "cns": 9, "inj": 10, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -19,5 +27,8 @@
     "right": 100
   },
   "current_ability": 94,
-  "potential_ability": 102
+  "potential_ability": 102,
+  "history": [
+    { "s": 2020, "c": 301310, "p": 10, "g": 1 }
+  ]
 }

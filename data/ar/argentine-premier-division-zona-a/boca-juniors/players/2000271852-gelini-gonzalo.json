@@ -7,8 +7,9 @@
   "club_id": 82,
   "attrs": {
     "player": {
-      "technical": {"cro": 12, "dri": 11, "fin": 10, "hea": 7},
-      "physical": {"acc": 17, "str": 8, "sta": 12, "pac": 15, "jum": 8, "bal": 12, "agi": 15}
+      "technical": {"cro": 12, "dri": 11, "fin": 10, "hea": 7, "tec": 12},
+      "mental": {"dec": 8},
+      "physical": {"acc": 17, "str": 8, "sta": 12, "pac": 13, "jum": 8, "bal": 12, "agi": 15}
     }
   },
   "positions": [
@@ -50,7 +51,8 @@
     { "s": 2016, "c": 2000259575, "p": 19 },
     { "s": 2017, "c": 2000259575, "p": 18 },
     { "s": 2018, "c": 2000259575, "p": 20 },
-    { "s": 2019, "c": 2000259575, "p": 18 }
+    { "s": 2019, "c": 2000259575, "p": 18 },
+    { "s": 2026, "c": 82, "p": 5 }
   ],
   "ids": {
     "transfermarkt.com": "1342677"

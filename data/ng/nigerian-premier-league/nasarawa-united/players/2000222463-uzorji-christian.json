@@ -1,0 +1,39 @@
+{
+  "id": 2000222463,
+  "first_name": "Christian",
+  "last_name": "Uzorji",
+  "birth_date": "2004-11-23",
+  "country_id": 38,
+  "club_id": 8632213,
+  "attrs": {
+    "person": {"amb": 16, "pre": 9, "pro": 13, "spo": 14},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 6, "lon": 6, "mar": 7, "pas": 11, "tck": 8, "fir": 11, "tec": 10, "cor": 6, "lth": 6},
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 9, "pos": 8, "tea": 10, "wor": 10, "ldr": 4, "bra": 10, "agg": 5, "det": 14, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 9, "sta": 11, "pac": 12, "jum": 9, "bal": 11, "agi": 10, "nat": 12},
+      "hidden": {"cns": 8, "imp": 3, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": 103,
+  "contract": {
+    "salary": 988,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 13145304, "p": 4 },
+    { "s": 2023, "c": 13145304, "p": 0 }
+  ]
+}

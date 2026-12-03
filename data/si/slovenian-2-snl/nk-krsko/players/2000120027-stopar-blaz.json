@@ -1,0 +1,38 @@
+{
+  "id": 2000120027,
+  "first_name": "Blaž",
+  "last_name": "Stopar",
+  "birth_date": "2002-09-27",
+  "country_id": 795,
+  "club_id": 7580708,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 8, "hea": 6, "lon": 9, "pas": 9, "tck": 9, "fir": 8},
+      "mental": {"otb": 8, "vis": 6, "pos": 8, "tea": 12, "wor": 11, "bra": 11, "agg": 12, "cnt": 7},
+      "physical": {"acc": 12, "str": 5, "sta": 10, "pac": 12, "jum": 6, "agi": 14},
+      "hidden": {"dir": 11, "cns": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 92,
+  "history": [
+    { "s": 2019, "c": 1639, "p": 0 },
+    { "s": 2020, "c": 1639, "p": 0 },
+    { "s": 2021, "c": 7580708, "p": 24 },
+    { "s": 2022, "c": 7580708, "p": 7 }
+  ]
+}

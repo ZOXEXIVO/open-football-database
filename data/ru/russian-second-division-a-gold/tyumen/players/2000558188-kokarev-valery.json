@@ -1,0 +1,28 @@
+{
+  "id": 2000558188,
+  "first_name": "Valery",
+  "last_name": "Kokarev",
+  "birth_date": "2006-07-07",
+  "country_id": 791,
+  "club_id": 1519,
+  "attrs": {
+    "player": {
+      "technical": {"fir": 6, "tec": 8},
+      "mental": {"bra": 7},
+      "physical": {"str": 15},
+      "goalkeeping": {"aer": 12, "one": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 50,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 1519, "p": 0 },
+    { "s": 2025, "c": 8067075, "p": 12 }
+  ]
+}

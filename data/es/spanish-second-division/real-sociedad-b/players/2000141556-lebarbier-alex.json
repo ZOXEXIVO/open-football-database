@@ -5,6 +5,14 @@
   "birth_date": "2004-08-23",
   "country_id": 769,
   "club_id": 1743,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "mar": 12, "pas": 10, "tck": 12, "tec": 9},
+      "mental": {"vis": 9, "ant": 10, "wor": 13, "agg": 12},
+      "physical": {"str": 15, "nat": 16},
+      "hidden": {"cns": 12, "inj": 11}
+    }
+  },
   "positions": [
     {
       "code": "DM",

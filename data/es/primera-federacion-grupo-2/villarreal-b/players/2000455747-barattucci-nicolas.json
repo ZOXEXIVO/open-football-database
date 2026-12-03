@@ -1,0 +1,42 @@
+{
+  "id": 2000455747,
+  "first_name": "Nicolás",
+  "last_name": "Barattucci",
+  "birth_date": "2006-01-07",
+  "country_id": 796,
+  "club_id": 7452072,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 11, "tec": 12, "cor": 12, "fre": 13},
+      "mental": {"vis": 11, "wor": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 113,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1726, "p": 0 },
+    { "s": 2023, "c": 1726, "p": 0 },
+    { "s": 2024, "c": 1726, "p": 0 },
+    { "s": 2025, "c": 7452072, "p": 3 },
+    { "s": 2025, "c": 67004779, "p": 32, "g": 13 }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 2000553231,
+  "first_name": "Matvey",
+  "last_name": "Ivashov",
+  "birth_date": "2008-01-04",
+  "country_id": 791,
+  "club_id": 130507,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "tck": 5, "tec": 10},
+      "mental": {"ant": 6, "dec": 7, "fla": 11, "wor": 12, "agg": 6, "cmp": 5},
+      "physical": {"acc": 11, "str": 7, "sta": 6, "pac": 12, "bal": 12, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

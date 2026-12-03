@@ -1,0 +1,37 @@
+{
+  "id": 2000501338,
+  "first_name": "Mitchell",
+  "last_name": "Smith",
+  "birth_date": "2007-08-28",
+  "country_id": 1435,
+  "club_id": 8457492,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 10, "hea": 10, "lon": 10, "mar": 6, "pas": 8, "pen": 11, "tck": 7, "fir": 10, "tec": 10, "cor": 7, "lth": 4, "fre": 9},
+      "mental": {"otb": 12, "vis": 9, "ant": 8, "dec": 8, "pos": 7, "fla": 11, "tea": 8, "wor": 7, "ldr": 6, "bra": 9, "agg": 7, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 10, "str": 11, "sta": 9, "pac": 11, "jum": 11, "bal": 8, "agi": 9},
+      "hidden": {"dir": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

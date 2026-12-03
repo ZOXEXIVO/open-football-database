@@ -1,0 +1,59 @@
+{
+  "id": 27143309,
+  "first_name": "Alexander",
+  "last_name": "Jensen",
+  "birth_date": "2001-08-24",
+  "country_id": 764,
+  "club_id": 1802,
+  "attrs": {
+    "person": {"ada": 14, "amb": 12, "loy": 10, "pre": 14, "pro": 15, "spo": 14, "tem": 16, "con": 4},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 8, "hea": 7, "lon": 8, "mar": 11, "pas": 12, "pen": 6, "tck": 10, "fir": 11, "tec": 11, "cor": 12, "lth": 7, "fre": 12},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 12, "pos": 11, "fla": 4, "tea": 14, "wor": 15, "ldr": 7, "bra": 11, "agg": 11, "det": 13, "cmp": 13, "cnt": 13},
+      "physical": {"acc": 11, "str": 9, "sta": 14, "pac": 12, "jum": 11, "bal": 12, "agi": 13, "nat": 13},
+      "hidden": {"dir": 6, "cns": 15, "inj": 3, "ver": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 111,
+  "potential_ability": 130,
+  "contract": {
+    "salary": 119964,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 2142, "p": 0 },
+    { "s": 2018, "c": 2142, "p": 0 },
+    { "s": 2019, "c": 2142, "p": 2 },
+    { "s": 2020, "c": 504, "p": 29 },
+    { "s": 2021, "c": 504, "p": 32, "g": 2 },
+    { "s": 2022, "c": 504, "p": 16, "g": 1 },
+    { "s": 2023, "c": 2157, "p": 30, "g": 2 },
+    { "s": 2024, "c": 1536, "p": 15 },
+    { "s": 2024, "c": 2157, "p": 30, "g": 3 },
+    { "s": 2025, "c": 1536, "p": 27 }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 2000450425,
+  "first_name": "Jonas",
+  "last_name": "Petritsch",
+  "birth_date": "2007-10-08",
+  "country_id": 755,
+  "club_id": 5602973,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 7, "fin": 5, "hea": 8, "lon": 7, "mar": 10, "pas": 11, "pen": 4, "tck": 12, "fir": 10, "tec": 10, "cor": 3, "lth": 4, "fre": 3},
+      "mental": {"otb": 9, "vis": 10, "ant": 12, "dec": 11, "pos": 12, "fla": 7, "tea": 12, "wor": 12, "ldr": 8, "bra": 12, "agg": 11, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 10, "sta": 10, "pac": 11, "jum": 11, "bal": 13, "agi": 10, "nat": 13},
+      "hidden": {"dir": 5, "cns": 9, "imp": 9, "inj": 4, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 22204,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5602973, "p": 7 }
+  ]
+}

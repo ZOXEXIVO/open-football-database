@@ -5,6 +5,15 @@
   "birth_date": "1993-11-18",
   "country_id": 784,
   "club_id": 1014,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 3, "pas": 10, "fir": 3, "tec": 11},
+      "mental": {"vis": 11, "ant": 10, "dec": 12, "pos": 12, "tea": 8, "wor": 15, "ldr": 12, "bra": 10, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 11, "str": 12, "sta": 14, "pac": 11, "jum": 13, "bal": 12, "agi": 14, "nat": 13},
+      "goalkeeping": {"han": 13, "aer": 13, "cmd": 10, "com": 10, "kic": 8, "thr": 11, "one": 14, "ref": 11, "rus": 10},
+      "hidden": {"cns": 9, "inj": 9}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -39,6 +48,7 @@
     { "s": 2021, "c": 986, "p": 23 },
     { "s": 2022, "c": 986, "p": 6 },
     { "s": 2023, "c": 1014, "p": 5 },
-    { "s": 2024, "c": 1014, "p": 6 }
+    { "s": 2024, "c": 1014, "p": 6 },
+    { "s": 2025, "c": 1014, "p": 10 }
   ]
 }

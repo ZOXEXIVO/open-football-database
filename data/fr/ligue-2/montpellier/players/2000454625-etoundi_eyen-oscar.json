@@ -1,0 +1,36 @@
+{
+  "id": 2000454625,
+  "first_name": "Oscar",
+  "last_name": "Etoundi Eyen",
+  "birth_date": "2008-09-01",
+  "country_id": 11,
+  "club_id": 859,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 6, "hea": 7, "lon": 6, "mar": 10, "pas": 11, "pen": 5, "tck": 10, "fir": 10, "tec": 12, "cor": 6, "lth": 10, "fre": 11},
+      "mental": {"otb": 8, "ant": 11, "dec": 9, "pos": 10, "tea": 13, "wor": 12, "ldr": 7, "bra": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 14, "sta": 11, "pac": 12, "jum": 10, "bal": 12, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 85,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

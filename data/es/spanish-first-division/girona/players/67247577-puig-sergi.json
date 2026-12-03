@@ -1,0 +1,51 @@
+{
+  "id": 67247577,
+  "first_name": "Sergi",
+  "last_name": "Puig",
+  "birth_date": "1998-11-19",
+  "country_id": 796,
+  "club_id": 814089,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 12, "pre": 11, "pro": 12, "spo": 11, "tem": 15, "con": 5},
+    "player": {
+      "technical": {"hea": 7, "pas": 7, "pen": 7, "fir": 7, "tec": 7, "fre": 7},
+      "mental": {"otb": 2, "vis": 9, "ant": 12, "dec": 10, "pos": 15, "fla": 5, "tea": 9, "wor": 7, "ldr": 10, "bra": 12, "agg": 8, "det": 11, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 12, "str": 11, "sta": 10, "pac": 10, "jum": 12, "bal": 10, "agi": 14, "nat": 12},
+      "goalkeeping": {"han": 13, "aer": 12, "cmd": 12, "com": 10, "kic": 10, "thr": 10, "one": 12, "ref": 14, "ecc": 5, "rus": 9, "pun": 10},
+      "hidden": {"dir": 5, "cns": 10, "imp": 10, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 81484,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2013, "c": 1708, "p": 0 },
+    { "s": 2014, "c": 1708, "p": 0 },
+    { "s": 2015, "c": 1708, "p": 0 },
+    { "s": 2016, "c": 1668, "p": 1 },
+    { "s": 2017, "c": 4203009, "p": 0 },
+    { "s": 2018, "c": 4200576, "p": 3 },
+    { "s": 2019, "c": 1668, "p": 6 },
+    { "s": 2020, "c": 4212261, "p": 19 },
+    { "s": 2021, "c": 4212307, "p": 1 },
+    { "s": 2022, "c": 1675, "p": 18 },
+    { "s": 2023, "c": 6706369, "p": 33 },
+    { "s": 2024, "c": 67148325, "p": 34 },
+    { "s": 2025, "c": 67148325, "p": 25 }
+  ]
+}

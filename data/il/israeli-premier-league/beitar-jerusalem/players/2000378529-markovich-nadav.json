@@ -5,6 +5,15 @@
   "birth_date": "2004-04-18",
   "country_id": 775,
   "club_id": 1083,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 11, "hea": 9, "lon": 10, "mar": 9, "pas": 10, "tck": 10, "fir": 9, "tec": 10, "cor": 9},
+      "mental": {"otb": 8, "vis": 11, "ant": 11, "pos": 10, "fla": 10, "wor": 13, "bra": 11, "agg": 12, "cmp": 14, "cnt": 9},
+      "physical": {"acc": 11, "str": 10, "pac": 11, "jum": 8, "bal": 10, "agi": 10},
+      "hidden": {"dir": 9, "cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -38,7 +47,9 @@
     { "s": 2023, "c": 1083, "p": 0 },
     { "s": 2024, "c": 1083, "p": 2 },
     { "s": 2024, "c": 1300665, "p": 11 },
-    { "s": 2025, "c": 1083, "p": 0 }
+    { "s": 2025, "c": 1083, "p": 0 },
+    { "s": 2025, "c": 7860423, "p": 32, "g": 1 },
+    { "s": 2026, "c": 1083, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1306588"

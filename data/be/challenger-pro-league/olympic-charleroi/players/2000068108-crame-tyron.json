@@ -1,0 +1,43 @@
+{
+  "id": 2000068108,
+  "first_name": "Tyron",
+  "last_name": "Crame",
+  "birth_date": "2002-04-18",
+  "country_id": 757,
+  "club_id": 536240,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 14, "hea": 11, "tck": 9},
+      "mental": {"ant": 9, "dec": 10},
+      "physical": {"str": 12, "sta": 11, "bal": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 169, "p": 2 },
+    { "s": 2021, "c": 169, "p": 8 },
+    { "s": 2021, "c": 530153, "p": 3 },
+    { "s": 2022, "c": 206, "p": 14, "g": 7 },
+    { "s": 2022, "c": 18108490, "p": 17, "g": 14 },
+    { "s": 2023, "c": 2000274502, "p": 32, "g": 13 },
+    { "s": 2024, "c": 2000274502, "p": 31, "g": 10 },
+    { "s": 2025, "c": 2000274502, "p": 30, "g": 12 },
+    { "s": 2026, "c": 52077943, "p": 0 }
+  ]
+}

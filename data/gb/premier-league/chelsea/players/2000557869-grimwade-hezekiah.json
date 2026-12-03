@@ -1,0 +1,41 @@
+{
+  "id": 2000557869,
+  "first_name": "Hezekiah",
+  "last_name": "Grimwade",
+  "birth_date": "2010-06-18",
+  "country_id": 765,
+  "club_id": 630,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 12, "pas": 10, "tec": 15},
+      "mental": {"otb": 8, "vis": 12, "dec": 12, "pos": 6, "tea": 15, "wor": 15},
+      "physical": {"acc": 18, "str": 7, "pac": 15, "jum": 8, "bal": 7, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 78000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

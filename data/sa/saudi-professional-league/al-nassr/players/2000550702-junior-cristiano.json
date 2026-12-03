@@ -1,0 +1,31 @@
+{
+  "id": 2000550702,
+  "first_name": "Cristiano",
+  "last_name": "Júnior",
+  "birth_date": "2010-06-17",
+  "country_id": 788,
+  "club_id": 102862,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "pen": 12, "tec": 13, "fre": 12},
+      "mental": {"otb": 11, "dec": 6, "cmp": 12},
+      "physical": {"acc": 10, "str": 6, "pac": 13, "jum": 10, "bal": 8, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -7
+}

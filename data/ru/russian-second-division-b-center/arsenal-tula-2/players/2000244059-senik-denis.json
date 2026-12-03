@@ -1,0 +1,37 @@
+{
+  "id": 2000244059,
+  "first_name": "Denis",
+  "last_name": "Senik",
+  "birth_date": "2005-03-08",
+  "country_id": 791,
+  "club_id": 476302,
+  "attrs": {
+    "person": {"tem": 8},
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 7, "hea": 6, "lon": 8, "mar": 7, "pas": 9, "pen": 8, "tck": 9, "fir": 11, "tec": 11, "cor": 6, "lth": 3, "fre": 7},
+      "mental": {"otb": 11, "vis": 11, "ant": 9, "dec": 8, "pos": 8, "fla": 9, "tea": 10, "wor": 10, "ldr": 7, "bra": 11, "agg": 11, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 10, "str": 5, "sta": 8, "pac": 12, "jum": 7, "bal": 8, "agi": 11, "nat": 10},
+      "hidden": {"dir": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 477421, "p": 15, "g": 1 },
+    { "s": 2025, "c": 477421, "p": 13, "g": 1 }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": 2000065537,
+  "first_name": "Topi",
+  "last_name": "Keskinen",
+  "birth_date": "2003-03-07",
+  "country_id": 768,
+  "club_id": 545,
+  "attrs": {
+    "person": {"ada": 11, "amb": 17, "loy": 6, "pre": 11, "pro": 13, "spo": 13, "tem": 9, "con": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 13, "fin": 8, "hea": 8, "lon": 9, "mar": 3, "pas": 8, "pen": 7, "tck": 4, "fir": 8, "tec": 10, "cor": 4, "lth": 2, "fre": 5},
+      "mental": {"otb": 12, "vis": 11, "ant": 7, "dec": 8, "pos": 6, "fla": 12, "tea": 10, "wor": 12, "bra": 12, "agg": 13, "det": 13, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 17, "str": 8, "sta": 10, "pac": 16, "jum": 10, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"cns": 11, "imp": 14, "inj": 4, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 107,
+  "potential_ability": 135,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 13, "goals": 0, "u21_apps": 12, "u21_goals": 2},
+  "history": [
+    { "s": 2020, "c": 510222, "p": 19 },
+    { "s": 2020, "c": 518707, "p": 3 },
+    { "s": 2021, "c": 510222, "p": 24, "g": 3 },
+    { "s": 2021, "c": 518707, "p": 2, "g": 2 },
+    { "s": 2022, "c": 510222, "p": 24, "g": 10 },
+    { "s": 2023, "c": 816, "p": 25, "g": 2 },
+    { "s": 2024, "c": 816, "p": 17, "g": 6 },
+    { "s": 2024, "c": 1536, "p": 36, "g": 5 },
+    { "s": 2025, "c": 1536, "p": 34, "g": 3 }
+  ]
+}

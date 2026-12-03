@@ -1,0 +1,39 @@
+{
+  "id": 2000426992,
+  "first_name": "Jasper",
+  "last_name": "Reinhold",
+  "birth_date": "2008-06-16",
+  "country_id": 771,
+  "club_id": 927,
+  "attrs": {
+    "person": {"amb": 11, "pro": 14, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 7, "hea": 11, "lon": 9, "mar": 11, "pas": 11, "pen": 8, "tck": 12, "fir": 11, "tec": 11, "cor": 6, "lth": 10, "fre": 6},
+      "mental": {"otb": 8, "vis": 10, "ant": 10, "dec": 9, "pos": 11, "fla": 7, "tea": 13, "wor": 13, "ldr": 6, "bra": 13, "agg": 12, "det": 12, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 11, "jum": 12, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 6, "cns": 11, "inj": 6, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 51376,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

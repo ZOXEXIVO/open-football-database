@@ -5,6 +5,14 @@
   "birth_date": "2004-03-14",
   "country_id": 1657,
   "club_id": 8825221,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "pas": 10, "fir": 13, "tec": 13, "fre": 13},
+      "mental": {"otb": 9, "ant": 9, "dec": 8, "pos": 7, "fla": 13, "wor": 7, "bra": 6, "cnt": 5},
+      "physical": {"acc": 14, "str": 4, "pac": 9, "jum": 5, "agi": 13},
+      "hidden": {"cns": 8, "ver": 14}
+    }
+  },
   "positions": [
     {
       "code": "ML",

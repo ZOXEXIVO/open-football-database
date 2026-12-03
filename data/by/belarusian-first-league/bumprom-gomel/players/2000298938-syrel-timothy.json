@@ -1,0 +1,40 @@
+{
+  "id": 2000298938,
+  "first_name": "Timothy",
+  "last_name": "Syrel",
+  "birth_date": "2003-11-18",
+  "country_id": 390,
+  "club_id": 17037713,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 7},
+      "physical": {"jum": 15},
+      "goalkeeping": {"aer": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 90,
+  "contract": {
+    "salary": 52,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 981817, "p": 0 },
+    { "s": 2023, "c": 981817, "p": 0 },
+    { "s": 2023, "c": 20049734, "p": 0 },
+    { "s": 2024, "c": 20049734, "p": 6 },
+    { "s": 2025, "c": 20049734, "p": 0 }
+  ]
+}

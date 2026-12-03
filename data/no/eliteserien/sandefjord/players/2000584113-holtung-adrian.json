@@ -1,0 +1,40 @@
+{
+  "id": 2000584113,
+  "first_name": "Adrian",
+  "last_name": "Holtung",
+  "birth_date": "2009-10-21",
+  "country_id": 786,
+  "club_id": 1380,
+  "attrs": {
+    "person": {"ada": 13, "amb": 15, "loy": 12, "pre": 12, "pro": 12, "spo": 10, "tem": 8, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 6, "lon": 9, "mar": 7, "pas": 10, "pen": 10, "tck": 5, "fir": 11, "tec": 11, "cor": 11, "lth": 4, "fre": 11},
+      "mental": {"otb": 10, "vis": 11, "ant": 10, "dec": 8, "pos": 7, "fla": 14, "tea": 11, "wor": 11, "ldr": 7, "bra": 10, "agg": 12, "det": 14, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 12, "str": 6, "sta": 11, "pac": 12, "jum": 7, "bal": 8, "agi": 11, "nat": 12},
+      "hidden": {"dir": 8, "cns": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2025, "c": 53061903, "p": 14, "g": 3 }
+  ]
+}

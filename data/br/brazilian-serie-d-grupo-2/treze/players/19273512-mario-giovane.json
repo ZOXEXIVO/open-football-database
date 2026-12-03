@@ -1,0 +1,39 @@
+{
+  "id": 19273512,
+  "first_name": "Giovane",
+  "last_name": "Mário",
+  "birth_date": "1998-03-23",
+  "country_id": 1651,
+  "club_id": 301212,
+  "attrs": {
+    "person": {"ada": 12, "amb": 10, "pro": 10},
+    "player": {
+      "technical": {"lon": 9, "pas": 12, "fir": 10, "tec": 11},
+      "mental": {"otb": 12, "vis": 13, "dec": 10, "tea": 11, "wor": 10, "det": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "pac": 11, "jum": 6, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 60
+  },
+  "current_ability": 83,
+  "potential_ability": 97,
+  "history": [
+    { "s": 2019, "c": 104386, "p": 7 },
+    { "s": 2020, "c": 340, "p": 0 },
+    { "s": 2022, "c": 301113, "p": 10 },
+    { "s": 2023, "c": 19300025, "p": 8 },
+    { "s": 2026, "c": 301212, "p": 1 }
+  ]
+}

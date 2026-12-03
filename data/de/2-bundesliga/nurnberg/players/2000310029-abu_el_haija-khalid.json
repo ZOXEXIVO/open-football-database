@@ -1,0 +1,41 @@
+{
+  "id": 2000310029,
+  "first_name": "Khalid",
+  "last_name": "Abu El Haija",
+  "birth_date": "2005-11-13",
+  "country_id": 1662,
+  "club_id": 899,
+  "attrs": {
+    "person": {"ada": 6, "amb": 11, "loy": 10, "pre": 10, "pro": 12, "spo": 14, "tem": 16, "con": 5},
+    "player": {
+      "technical": {"cro": 7, "dri": 12, "fin": 5, "hea": 12, "lon": 7, "mar": 12, "pas": 11, "pen": 8, "tck": 12, "fir": 10, "tec": 10, "cor": 4, "lth": 8, "fre": 14},
+      "mental": {"otb": 7, "vis": 11, "ant": 10, "dec": 10, "pos": 12, "fla": 8, "tea": 12, "wor": 12, "ldr": 7, "bra": 13, "agg": 11, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 10, "str": 15, "sta": 11, "pac": 12, "jum": 15, "bal": 14, "agi": 10, "nat": 12},
+      "hidden": {"dir": 3, "cns": 14, "imp": 10, "inj": 8, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 128,
+  "contract": {
+    "salary": 51376,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 11, "u21_goals": 1},
+  "history": [
+    { "s": 2023, "c": 942, "p": 7 },
+    { "s": 2024, "c": 942, "p": 21 },
+    { "s": 2025, "c": 876841, "p": 24, "g": 2 }
+  ]
+}

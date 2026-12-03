@@ -9,7 +9,7 @@
     "player": {
       "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 11, "lon": 8, "mar": 12, "pas": 11, "pen": 9, "tck": 12, "fir": 12, "tec": 12, "cor": 9, "lth": 6, "fre": 9},
       "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 4, "pos": 11, "tea": 12, "wor": 12, "bra": 10, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 12, "str": 4, "sta": 5, "pac": 12, "jum": 11, "bal": 8, "agi": 11, "nat": 13}
+      "physical": {"acc": 13, "str": 4, "sta": 5, "pac": 11, "jum": 11, "bal": 8, "agi": 11, "nat": 13}
     }
   },
   "positions": [
@@ -32,5 +32,8 @@
   "contract": {    "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 932443, "p": 0 }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": 2000278339,
+  "first_name": "Pedrinho",
+  "last_name": "",
+  "birth_date": "2001-02-01",
+  "country_id": 1651,
+  "club_id": 19189354,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 13, "fin": 11, "lon": 11, "pas": 12, "tck": 6, "fir": 12, "tec": 12},
+      "mental": {"otb": 8, "vis": 14, "ant": 8, "dec": 8, "pos": 7, "tea": 11, "wor": 8, "ldr": 7, "bra": 7, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 14, "str": 7, "sta": 11, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 110,
+  "history": [
+    { "s": 2023, "c": 19189354, "p": 13 },
+    { "s": 2023, "c": 2000208042, "p": 11, "g": 3 },
+    { "s": 2024, "c": 19189354, "p": 19, "g": 1 },
+    { "s": 2025, "c": 319141, "p": 2 },
+    { "s": 2026, "c": 19189354, "p": 11 }
+  ]
+}

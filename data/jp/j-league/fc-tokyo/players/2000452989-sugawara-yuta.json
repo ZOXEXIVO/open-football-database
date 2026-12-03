@@ -1,0 +1,51 @@
+{
+  "id": 2000452989,
+  "first_name": "Yuta",
+  "last_name": "Sugawara",
+  "birth_date": "2007-09-07",
+  "country_id": 116,
+  "club_id": 107313,
+  "attrs": {
+    "person": {"loy": 15},
+    "player": {
+      "technical": {"cro": 7, "dri": 12, "fin": 5, "hea": 6, "mar": 8, "pas": 9, "tck": 9, "fir": 8, "tec": 11},
+      "mental": {"otb": 9, "vis": 5, "ant": 7, "dec": 10, "pos": 9, "fla": 12, "tea": 8, "wor": 9, "ldr": 7, "bra": 6, "agg": 9, "det": 15, "cmp": 6, "cnt": 8},
+      "physical": {"acc": 13, "str": 5, "sta": 12, "pac": 12, "jum": 5, "bal": 12, "agi": 12, "nat": 12},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 70
+  },
+  "current_ability": 85,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 16692,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

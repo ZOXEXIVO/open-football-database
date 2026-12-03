@@ -1,0 +1,36 @@
+{
+  "id": 2000406222,
+  "first_name": "Francis",
+  "last_name": "Koroma",
+  "birth_date": "2000-05-15",
+  "country_id": 43,
+  "club_id": 13188906,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 6, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 10, "dec": 10, "pos": 11, "fla": 3, "tea": 10, "wor": 8, "ldr": 9, "bra": 12, "agg": 9, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 9, "str": 12, "sta": 9, "pac": 10, "jum": 15, "bal": 11, "agi": 8, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 10, "com": 11, "kic": 10, "thr": 11, "one": 11, "ref": 12, "ecc": 4, "rus": 9, "pun": 8},
+      "hidden": {"dir": 5, "cns": 11, "imp": 11, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 86,
+  "contract": {
+    "salary": 1352,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 6, "goals": 0, "u21_apps": 0, "u21_goals": 0}
+}

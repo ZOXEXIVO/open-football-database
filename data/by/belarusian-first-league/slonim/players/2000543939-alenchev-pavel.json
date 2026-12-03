@@ -1,0 +1,41 @@
+{
+  "id": 2000543939,
+  "first_name": "Pavel",
+  "last_name": "Alenchev",
+  "birth_date": "2005-05-21",
+  "country_id": 791,
+  "club_id": 17026902,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 12, "fin": 4, "hea": 6, "lon": 8, "mar": 6, "pas": 12, "tck": 8, "fir": 10, "tec": 12},
+      "mental": {"otb": 13, "vis": 6, "ant": 12, "dec": 10, "pos": 8, "fla": 8, "tea": 6, "wor": 12, "ldr": 8, "bra": 13, "agg": 13, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 12, "jum": 8, "bal": 6, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 8, "imp": 8, "inj": 8, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 3848,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 58074844, "p": 7 }
+  ]
+}

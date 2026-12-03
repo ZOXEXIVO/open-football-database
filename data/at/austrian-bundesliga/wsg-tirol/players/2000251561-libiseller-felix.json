@@ -1,0 +1,38 @@
+{
+  "id": 2000251561,
+  "first_name": "Felix",
+  "last_name": "Libiseller",
+  "birth_date": "2007-02-27",
+  "country_id": 755,
+  "club_id": 16324690,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 11, "pre": 9, "pro": 11, "spo": 12, "tem": 11, "con": 2},
+    "player": {
+      "technical": {"pas": 7, "fir": 6, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 9, "dec": 9, "pos": 9, "fla": 2, "tea": 10, "wor": 10, "ldr": 6, "bra": 11, "agg": 9, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 10, "sta": 9, "pac": 8, "jum": 13, "bal": 10, "agi": 10, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 11, "com": 10, "kic": 10, "thr": 11, "one": 11, "ref": 12, "ecc": 4, "rus": 10, "pun": 7},
+      "hidden": {"dir": 6, "cns": 9, "imp": 8, "inj": 5, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 16009432, "p": 0 }
+  ]
+}

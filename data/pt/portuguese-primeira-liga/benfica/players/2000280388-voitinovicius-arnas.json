@@ -6,11 +6,12 @@
   "country_id": 779,
   "club_id": 1487,
   "attrs": {
+    "person": {"ada": 9},
     "player": {
       "technical": {"hea": 5, "pas": 12, "fir": 9, "tec": 12},
-      "mental": {"otb": 6, "vis": 10, "ant": 12, "dec": 9, "pos": 10, "fla": 14, "tea": 11, "wor": 12, "ldr": 6, "bra": 10, "agg": 12, "cmp": 11, "cnt": 11},
+      "mental": {"otb": 6, "vis": 10, "ant": 12, "dec": 11, "pos": 12, "fla": 14, "tea": 11, "wor": 12, "ldr": 6, "bra": 11, "agg": 12, "det": 12, "cmp": 12, "cnt": 13},
       "physical": {"acc": 11, "str": 12, "sta": 11, "pac": 10, "jum": 14, "bal": 11, "agi": 13, "nat": 16},
-      "goalkeeping": {"han": 11, "aer": 11, "cmd": 9, "com": 9, "kic": 9, "thr": 9, "one": 11, "ref": 12, "ecc": 12, "rus": 10, "pun": 13},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 10, "com": 11, "kic": 9, "thr": 9, "one": 12, "ref": 12, "ecc": 12, "rus": 10, "pun": 13},
       "hidden": {"dir": 6, "cns": 14, "imp": 12, "inj": 6}
     }
   },
@@ -38,6 +39,7 @@
     { "s": 2023, "c": 1487, "p": 0 },
     { "s": 2023, "c": 47094382, "p": 4 },
     { "s": 2023, "c": 47094384, "p": 17 },
-    { "s": 2024, "c": 1487, "p": 0 }
+    { "s": 2024, "c": 1487, "p": 0 },
+    { "s": 2025, "c": 55000306, "p": 5 }
   ]
 }

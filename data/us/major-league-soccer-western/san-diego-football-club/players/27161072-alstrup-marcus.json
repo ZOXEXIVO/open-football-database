@@ -1,0 +1,43 @@
+{
+  "id": 27161072,
+  "first_name": "Marcus",
+  "last_name": "Alstrup",
+  "birth_date": "2004-03-24",
+  "country_id": 764,
+  "club_id": 2000259716,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 8},
+      "physical": {"str": 11, "jum": 13, "bal": 8},
+      "goalkeeping": {"aer": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 65312,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 545, "p": 0 },
+    { "s": 2020, "c": 545, "p": 0 },
+    { "s": 2021, "c": 545, "p": 0 },
+    { "s": 2022, "c": 926867, "p": 0 },
+    { "s": 2023, "c": 493, "p": 0 },
+    { "s": 2023, "c": 926867, "p": 0 },
+    { "s": 2024, "c": 2000152203, "p": 21 },
+    { "s": 2025, "c": 2000152203, "p": 7 }
+  ]
+}

@@ -5,6 +5,14 @@
   "birth_date": "2003-03-21",
   "country_id": 763,
   "club_id": 477,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 15, "mar": 11, "tck": 11, "fir": 14},
+      "mental": {"dec": 11, "pos": 12, "fla": 12, "tea": 13, "wor": 13, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 13, "str": 10, "sta": 13, "jum": 9, "bal": 9, "agi": 13},
+      "hidden": {"cns": 11}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -42,7 +50,7 @@
     { "s": 2022, "c": 475, "p": 15, "g": 1 },
     { "s": 2023, "c": 475, "p": 21 },
     { "s": 2024, "c": 475, "p": 31, "g": 9 },
-    { "s": 2025, "c": 477, "p": 23, "g": 6 }
+    { "s": 2025, "c": 477, "p": 27, "g": 8 }
   ],
   "ids": {
     "transfermarkt.com": "652060"

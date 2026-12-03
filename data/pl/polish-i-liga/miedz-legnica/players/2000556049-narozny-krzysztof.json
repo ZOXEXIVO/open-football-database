@@ -1,0 +1,34 @@
+{
+  "id": 2000556049,
+  "first_name": "Krzysztof",
+  "last_name": "Narożny",
+  "birth_date": "2010-02-27",
+  "country_id": 787,
+  "club_id": 710017,
+  "attrs": {
+    "person": {"ada": 15, "amb": 14},
+    "player": {
+      "technical": {"mar": 7},
+      "mental": {"dec": 12, "pos": 12, "bra": 5, "cnt": 14},
+      "physical": {"acc": 4, "str": 3, "jum": 5, "bal": 9, "agi": 6},
+      "goalkeeping": {"han": 8, "aer": 6, "cmd": 6, "com": 8, "kic": 6, "one": 6, "ref": 10, "ecc": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": 2000579351,
+  "first_name": "Mateo",
+  "last_name": "Crnić",
+  "birth_date": "2010-01-21",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12, "lon": 9, "mar": 11, "pas": 9, "tck": 11, "tec": 9},
+      "mental": {"vis": 9, "fla": 7, "bra": 13, "agg": 12},
+      "physical": {"str": 9, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 68,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

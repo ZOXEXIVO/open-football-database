@@ -1,0 +1,40 @@
+{
+  "id": 2000478526,
+  "first_name": "Mathéo",
+  "last_name": "Tyburn",
+  "birth_date": "2005-07-03",
+  "country_id": 769,
+  "club_id": 1980,
+  "attrs": {
+    "person": {"pro": 11},
+    "player": {
+      "technical": {"tec": 10, "fre": 11},
+      "mental": {"dec": 10, "cmp": 11},
+      "physical": {"str": 13, "jum": 16},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 73,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2025, "c": 914544, "p": 25, "g": 1 }
+  ]
+}

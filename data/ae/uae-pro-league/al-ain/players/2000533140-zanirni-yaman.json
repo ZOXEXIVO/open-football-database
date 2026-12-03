@@ -6,10 +6,7 @@
   "country_id": 137,
   "club_id": 950376,
   "attrs": {
-    "person": {"ada": 15, "amb": 17, "loy": 12, "pre": 9, "pro": 13, "spo": 14, "tem": 8, "con": 8},
-    "player": {
-      "mental": {"det": 16}
-    }
+    "person": {"ada": 15, "amb": 17, "loy": 12, "pre": 9, "pro": 13, "spo": 14, "tem": 8, "con": 8}
   },
   "positions": [
     {
@@ -28,5 +25,8 @@
     "salary": 156000,
     "expiration": "2028-06-30",
     "started": "2025-07-01"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 950376, "p": 0 }
+  ]
 }

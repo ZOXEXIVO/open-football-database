@@ -1,0 +1,45 @@
+{
+  "id": 2000489793,
+  "first_name": "Noah",
+  "last_name": "Mortensen",
+  "birth_date": "2009-01-02",
+  "country_id": 764,
+  "club_id": 482,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 9, "hea": 8, "lon": 8, "pen": 5},
+      "mental": {"ant": 10, "ldr": 3},
+      "physical": {"str": 6, "sta": 8, "jum": 10},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 45,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 539, "p": 0 },
+    { "s": 2025, "c": 539, "p": 0 }
+  ]
+}

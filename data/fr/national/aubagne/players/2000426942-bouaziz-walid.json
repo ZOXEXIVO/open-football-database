@@ -1,0 +1,49 @@
+{
+  "id": 2000426942,
+  "first_name": "Walid",
+  "last_name": "Bouaziz",
+  "birth_date": "2004-12-19",
+  "country_id": 769,
+  "club_id": 2000475359,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 9},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "current_ability": 83,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 878, "p": 0 },
+    { "s": 2021, "c": 50082833, "p": 2 },
+    { "s": 2022, "c": 878, "p": 4 },
+    { "s": 2022, "c": 50082833, "p": 21 },
+    { "s": 2023, "c": 878, "p": 7 },
+    { "s": 2023, "c": 50082833, "p": 18, "g": 1 },
+    { "s": 2024, "c": 2042, "p": 18, "g": 6 },
+    { "s": 2025, "c": 2000475115, "p": 26, "g": 6 }
+  ]
+}

@@ -5,6 +5,14 @@
   "birth_date": "2005-12-14",
   "country_id": 795,
   "club_id": 138169,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 10, "tec": 10},
+      "mental": {"vis": 11, "ant": 11, "dec": 11, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 11, "str": 8, "sta": 10, "pac": 11},
+      "hidden": {"cns": 11}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -24,6 +32,7 @@
   "history": [
     { "s": 2022, "c": 138169, "p": 0 },
     { "s": 2023, "c": 138169, "p": 1 },
-    { "s": 2024, "c": 138169, "p": 3 }
+    { "s": 2024, "c": 138169, "p": 3 },
+    { "s": 2025, "c": 62232074, "p": 17 }
   ]
 }

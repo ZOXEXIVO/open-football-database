@@ -5,6 +5,11 @@
   "birth_date": "2008-01-25",
   "country_id": 773,
   "club_id": 63032360,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 6}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -26,6 +31,8 @@
   "current_ability": 60,
   "potential_ability": -45,
   "history": [
-    { "s": 2024, "c": 16009438, "p": 0 }
+    { "s": 2024, "c": 16009438, "p": 0 },
+    { "s": 2025, "c": 63032360, "p": 0 },
+    { "s": 2026, "c": 1063, "p": 0 }
   ]
 }

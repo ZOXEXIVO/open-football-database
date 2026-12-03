@@ -1,0 +1,28 @@
+{
+  "id": 2000579987,
+  "first_name": "Anthony",
+  "last_name": "Ramírez",
+  "birth_date": "2007-04-02",
+  "country_id": 379,
+  "club_id": 136021,
+  "attrs": {
+    "person": {"ada": 7, "amb": 9, "loy": 9, "pro": 10, "con": 3},
+    "player": {
+      "technical": {"dri": 8, "fin": 8, "mar": 3, "tck": 2, "tec": 8},
+      "mental": {"agg": 3, "det": 10},
+      "physical": {"str": 7, "jum": 4},
+      "hidden": {"dir": 3, "cns": 8, "ver": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 65,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 136021, "p": 0 }
+  ]
+}

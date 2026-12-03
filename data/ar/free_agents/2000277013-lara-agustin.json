@@ -4,6 +4,11 @@
   "last_name": "Lara",
   "birth_date": "2005-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -16,6 +21,9 @@
   },
   "current_ability": 92,
   "potential_ability": -65,
+  "history": [
+    { "s": 2026, "c": 2000532116, "p": 18 }
+  ],
   "ids": {
     "transfermarkt.com": "1298501"
   }

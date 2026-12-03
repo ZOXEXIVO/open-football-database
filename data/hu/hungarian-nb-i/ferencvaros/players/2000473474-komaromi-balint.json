@@ -5,6 +5,13 @@
   "birth_date": "2006-01-25",
   "country_id": 773,
   "club_id": 1055,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 5, "fin": 5, "hea": 10, "mar": 11, "tck": 10, "fir": 6, "tec": 8},
+      "mental": {"ant": 9, "dec": 9, "pos": 11, "fla": 4, "cnt": 8},
+      "physical": {"acc": 8, "str": 10, "sta": 11, "pac": 9, "jum": 13, "agi": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -23,7 +30,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 38015174, "p": 0 }
+    { "s": 2024, "c": 38015174, "p": 0 },
+    { "s": 2025, "c": 38015174, "p": 22 }
   ],
   "ids": {
     "transfermarkt.com": "1424113"

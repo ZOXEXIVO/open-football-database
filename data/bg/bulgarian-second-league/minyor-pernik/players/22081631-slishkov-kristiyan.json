@@ -1,0 +1,52 @@
+{
+  "id": 22081631,
+  "first_name": "Kristiyan",
+  "last_name": "Slishkov",
+  "birth_date": "1999-12-26",
+  "country_id": 760,
+  "club_id": 1300203,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 12, "pas": 11, "tck": 9, "fir": 10, "tec": 6},
+      "mental": {"otb": 9, "vis": 10, "ant": 11, "dec": 8, "pos": 11, "fla": 8, "tea": 13, "wor": 11, "ldr": 11, "bra": 6, "agg": 8, "det": 13, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 6, "sta": 10, "pac": 13, "jum": 6, "bal": 10, "agi": 12},
+      "hidden": {"cns": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 10,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2020, "c": 1300203, "p": 28, "g": 3 },
+    { "s": 2021, "c": 1300203, "p": 7 },
+    { "s": 2021, "c": 7506018, "p": 14, "g": 1 },
+    { "s": 2022, "c": 1300203, "p": 32, "g": 2 },
+    { "s": 2024, "c": 1300203, "p": 37, "g": 1 },
+    { "s": 2025, "c": 7500915, "p": 10 }
+  ]
+}

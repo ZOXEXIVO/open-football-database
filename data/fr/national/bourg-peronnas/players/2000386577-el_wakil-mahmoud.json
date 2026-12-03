@@ -1,0 +1,39 @@
+{
+  "id": 2000386577,
+  "first_name": "Mahmoud",
+  "last_name": "El Wakil",
+  "birth_date": "2002-02-15",
+  "country_id": 16,
+  "club_id": 1980,
+  "attrs": {
+    "person": {"tem": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 11, "hea": 7, "mar": 5, "pas": 11, "tck": 6, "lth": 5},
+      "mental": {"otb": 11, "vis": 11, "dec": 11, "pos": 7, "fla": 13, "tea": 13, "wor": 12, "ldr": 7, "bra": 8, "agg": 8, "cmp": 12},
+      "physical": {"acc": 12, "str": 8, "pac": 13, "nat": 13},
+      "hidden": {"dir": 7, "cns": 10, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2024, "c": 8426573, "p": 13, "g": 1 },
+    { "s": 2024, "c": 8431000, "p": 13, "g": 3 },
+    { "s": 2025, "c": 8426573, "p": 0 },
+    { "s": 2025, "c": 34003166, "p": 23, "g": 7 }
+  ]
+}

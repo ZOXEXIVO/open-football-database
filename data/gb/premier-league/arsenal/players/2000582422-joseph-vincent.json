@@ -1,0 +1,36 @@
+{
+  "id": 2000582422,
+  "first_name": "Vincent",
+  "last_name": "Joseph",
+  "birth_date": "2010-01-11",
+  "country_id": 765,
+  "club_id": 602,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "fin": 12, "pas": 8, "fir": 10, "tec": 10},
+      "mental": {"wor": 14, "agg": 14},
+      "physical": {"acc": 13, "str": 13, "pac": 14, "jum": 10, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 83200,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2026, "c": 676, "p": 0 }
+  ]
+}

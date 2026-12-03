@@ -9,9 +9,9 @@
     "person": {"pro": 10},
     "player": {
       "technical": {"cro": 8, "dri": 12, "fin": 10, "hea": 6, "lon": 12, "mar": 3, "pas": 11, "tck": 7, "fir": 11, "tec": 10, "cor": 9, "lth": 3, "fre": 6},
-      "mental": {"otb": 8, "vis": 8, "ant": 12, "dec": 7, "pos": 8, "fla": 12, "tea": 10, "wor": 13, "bra": 5, "agg": 13, "cnt": 10},
-      "physical": {"acc": 17, "str": 9, "sta": 12, "pac": 20, "jum": 5, "bal": 11, "agi": 14},
-      "hidden": {"cns": 12, "imp": 13, "ver": 10}
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 7, "pos": 8, "fla": 12, "tea": 10, "wor": 13, "bra": 5, "agg": 13, "cnt": 10},
+      "physical": {"acc": 20, "str": 9, "sta": 12, "pac": 17, "jum": 5, "bal": 11, "agi": 14},
+      "hidden": {"cns": 10, "imp": 13, "ver": 10}
     }
   },
   "positions": [
@@ -53,6 +53,7 @@
     { "s": 2022, "c": 58029064, "p": 24, "g": 5 },
     { "s": 2023, "c": 58029064, "p": 27, "g": 3 },
     { "s": 2024, "c": 58029064, "p": 19, "g": 2 },
+    { "s": 2025, "c": 58029064, "p": 0 },
     { "s": 2025, "c": 58145944, "p": 26, "g": 5 }
   ]
 }

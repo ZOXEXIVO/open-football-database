@@ -5,6 +5,15 @@
   "birth_date": "2002-07-18",
   "country_id": 765,
   "club_id": 5740900,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 10, "pre": 10, "pro": 11, "spo": 10, "tem": 8, "con": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 9, "hea": 9, "lon": 7, "mar": 6, "pas": 8, "pen": 8, "tck": 6, "fir": 8, "tec": 8, "cor": 10, "lth": 4, "fre": 6},
+      "mental": {"otb": 9, "vis": 7, "ant": 7, "dec": 7, "pos": 6, "fla": 13, "tea": 7, "wor": 8, "ldr": 8, "bra": 9, "agg": 11, "det": 11, "cmp": 6, "cnt": 8},
+      "physical": {"acc": 13, "str": 11, "sta": 9, "pac": 15, "jum": 10, "bal": 9, "agi": 11, "nat": 10},
+      "hidden": {"dir": 10, "cns": 8, "imp": 10, "inj": 5, "ver": 14}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -45,6 +54,7 @@
     { "s": 2023, "c": 5100047, "p": 17 },
     { "s": 2024, "c": 723, "p": 20, "g": 2 },
     { "s": 2024, "c": 7563783, "p": 14, "g": 2 },
-    { "s": 2025, "c": 593, "p": 8 }
+    { "s": 2025, "c": 593, "p": 8 },
+    { "s": 2025, "c": 5740900, "p": 3 }
   ]
 }

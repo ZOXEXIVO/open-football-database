@@ -8,9 +8,9 @@
   "attrs": {
     "player": {
       "mental": {"vis": 10, "ant": 8, "dec": 7, "pos": 12, "bra": 8, "cmp": 8, "cnt": 11},
-      "physical": {"acc": 8, "str": 9, "pac": 10, "jum": 12, "agi": 9},
-      "goalkeeping": {"han": 12, "aer": 10, "cmd": 8, "com": 7, "kic": 10, "thr": 11, "one": 7, "ref": 10, "ecc": 6, "rus": 7, "pun": 9},
-      "hidden": {"cns": 14}
+      "physical": {"acc": 9, "str": 8, "sta": 11, "pac": 11, "jum": 12, "bal": 13, "agi": 10},
+      "goalkeeping": {"han": 12, "aer": 10, "cmd": 10, "com": 10, "kic": 11, "thr": 12, "one": 7, "ref": 10, "ecc": 9, "rus": 9, "pun": 9},
+      "hidden": {"cns": 14, "imp": 8}
     }
   },
   "positions": [
@@ -32,6 +32,9 @@
   },
   "history": [
     { "s": 2024, "c": 8064339, "p": 4 },
-    { "s": 2025, "c": 8064339, "p": 8 }
+    { "s": 2025, "c": 130509, "p": 0 },
+    { "s": 2025, "c": 8064339, "p": 8 },
+    { "s": 2026, "c": 130550, "p": 0 },
+    { "s": 2026, "c": 8064339, "p": 9 }
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "id": 2000567311,
+  "first_name": "Pedro",
+  "last_name": "Pit",
+  "birth_date": "2009-09-27",
+  "country_id": 1651,
+  "club_id": 316,
+  "attrs": {
+    "person": {"pro": 12, "spo": 8, "con": 12},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 9, "hea": 8, "lon": 8, "mar": 8, "pas": 12, "tck": 7, "fir": 10, "tec": 11, "cor": 10, "fre": 10},
+      "mental": {"otb": 10, "vis": 12, "ant": 10, "dec": 10, "pos": 9, "fla": 12, "tea": 8, "ldr": 9, "bra": 9, "agg": 11, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 11, "jum": 8, "bal": 10, "agi": 12, "nat": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 79,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-10-20",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

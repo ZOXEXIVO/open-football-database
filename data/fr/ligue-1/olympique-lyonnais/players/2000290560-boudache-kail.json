@@ -6,9 +6,12 @@
   "country_id": 769,
   "club_id": 865,
   "attrs": {
-    "person": {"amb": 15, "loy": 12, "pro": 14, "tem": 12, "con": 8},
+    "person": {"ada": 11, "amb": 16, "loy": 10, "pro": 12, "tem": 12, "con": 14},
     "player": {
-      "mental": {"det": 14}
+      "technical": {"dri": 14, "tec": 15},
+      "mental": {"det": 14},
+      "physical": {"str": 6},
+      "hidden": {"cns": 11}
     }
   },
   "positions": [

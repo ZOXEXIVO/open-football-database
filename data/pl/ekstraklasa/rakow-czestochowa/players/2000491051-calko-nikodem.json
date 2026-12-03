@@ -5,6 +5,14 @@
   "birth_date": "2008-11-10",
   "country_id": 787,
   "club_id": 722115,
+  "attrs": {
+    "person": {"amb": 15, "pre": 15},
+    "player": {
+      "mental": {"tea": 14, "wor": 15, "bra": 15, "agg": 13, "det": 16},
+      "physical": {"pac": 13, "jum": 13},
+      "hidden": {"dir": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",

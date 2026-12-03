@@ -1,0 +1,40 @@
+{
+  "id": 2000539572,
+  "first_name": "Hatim",
+  "last_name": "Dabdoubi",
+  "birth_date": "2010-02-25",
+  "country_id": 34,
+  "club_id": 168,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 13, "tec": 12},
+      "physical": {"str": 11, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 78,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 2000210869, "p": 0 },
+    { "s": 2017, "c": 256, "p": 0 },
+    { "s": 2025, "c": 168, "p": 0 }
+  ]
+}

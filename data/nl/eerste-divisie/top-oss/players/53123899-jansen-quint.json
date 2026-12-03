@@ -1,0 +1,50 @@
+{
+  "id": 53123899,
+  "first_name": "Quint",
+  "last_name": "Jansen",
+  "birth_date": "1990-09-10",
+  "country_id": 784,
+  "club_id": 1042,
+  "attrs": {
+    "person": {"ada": 18, "amb": 10, "loy": 12, "pre": 11, "pro": 16, "spo": 13, "tem": 13, "con": 5},
+    "player": {
+      "technical": {"cro": 5, "dri": 3, "fin": 4, "hea": 13, "lon": 9, "mar": 9, "pas": 8, "pen": 6, "tck": 12, "fir": 7, "tec": 6, "cor": 2, "lth": 8, "fre": 11},
+      "mental": {"otb": 10, "vis": 7, "ant": 12, "dec": 11, "pos": 12, "fla": 6, "tea": 13, "wor": 9, "ldr": 11, "bra": 8, "agg": 6, "det": 14, "cmp": 14, "cnt": 11},
+      "physical": {"acc": 7, "str": 13, "sta": 9, "pac": 9, "jum": 17, "bal": 13, "agi": 9, "nat": 13},
+      "hidden": {"dir": 12, "cns": 12, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 96,
+  "contract": {
+    "salary": 44668,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 53000245, "p": 8, "g": 1 },
+    { "s": 2015, "c": 1309, "p": 26 },
+    { "s": 2016, "c": 1309, "p": 26, "g": 4 },
+    { "s": 2017, "c": 1351, "p": 24, "g": 4 },
+    { "s": 2018, "c": 1351, "p": 28, "g": 4 },
+    { "s": 2019, "c": 1351, "p": 29, "g": 1 },
+    { "s": 2020, "c": 1351, "p": 16, "g": 1 },
+    { "s": 2021, "c": 1289, "p": 30, "g": 2 },
+    { "s": 2022, "c": 1380, "p": 24, "g": 2 },
+    { "s": 2023, "c": 1351, "p": 14, "g": 1 },
+    { "s": 2023, "c": 26001627, "p": 40, "g": 1 },
+    { "s": 2024, "c": 832138, "p": 19, "g": 4 },
+    { "s": 2025, "c": 1101, "p": 8 }
+  ]
+}

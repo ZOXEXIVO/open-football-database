@@ -1,0 +1,46 @@
+{
+  "id": 2000214007,
+  "first_name": "Hugo",
+  "last_name": "Mbongue",
+  "birth_date": "2004-07-27",
+  "country_id": 364,
+  "club_id": 2000032491,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 12, "hea": 11, "lon": 8, "pas": 8, "pen": 13, "tck": 7, "fir": 11, "tec": 10},
+      "mental": {"otb": 12, "ant": 11, "fla": 8, "cmp": 12},
+      "physical": {"acc": 12, "str": 13, "sta": 11, "pac": 13, "jum": 11, "bal": 10, "agi": 9, "nat": 13},
+      "hidden": {"imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 65312,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 72043492, "p": 10 },
+    { "s": 2022, "c": 72000789, "p": 1 },
+    { "s": 2022, "c": 72043492, "p": 16, "g": 4 },
+    { "s": 2023, "c": 72000789, "p": 11 },
+    { "s": 2023, "c": 72043492, "p": 15, "g": 5 },
+    { "s": 2024, "c": 20041486, "p": 21, "g": 3 },
+    { "s": 2024, "c": 72000789, "p": 0 },
+    { "s": 2025, "c": 72000789, "p": 0 },
+    { "s": 2025, "c": 2000142307, "p": 6 },
+    { "s": 2025, "c": 2000238561, "p": 12, "g": 6 }
+  ]
+}

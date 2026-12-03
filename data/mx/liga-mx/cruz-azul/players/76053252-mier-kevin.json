@@ -1,0 +1,51 @@
+{
+  "id": 76053252,
+  "first_name": "Kevin",
+  "last_name": "Mier",
+  "birth_date": "2000-05-18",
+  "country_id": 1653,
+  "club_id": 1254,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 14, "pre": 8, "pro": 13, "spo": 12, "tem": 12, "con": 7},
+    "player": {
+      "technical": {"hea": 8, "pas": 13, "pen": 13, "fir": 11, "tec": 12},
+      "mental": {"otb": 8, "vis": 14, "ant": 12, "dec": 12, "pos": 13, "fla": 9, "tea": 13, "wor": 11, "ldr": 11, "bra": 13, "agg": 12, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 12, "sta": 11, "pac": 11, "jum": 14, "bal": 12, "agi": 13, "nat": 12},
+      "goalkeeping": {"han": 13, "aer": 15, "cmd": 14, "com": 14, "kic": 15, "thr": 11, "one": 12, "ref": 14, "ecc": 11, "rus": 12, "pun": 11},
+      "hidden": {"dir": 8, "cns": 15, "imp": 11, "inj": 7, "ver": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 130,
+  "potential_ability": 140,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 14, "u21_goals": 0},
+  "history": [
+    { "s": 2015, "c": 76003798, "p": 0 },
+    { "s": 2016, "c": 427, "p": 0 },
+    { "s": 2017, "c": 427, "p": 0 },
+    { "s": 2018, "c": 427, "p": 0 },
+    { "s": 2019, "c": 423, "p": 0 },
+    { "s": 2019, "c": 427, "p": 0 },
+    { "s": 2020, "c": 8830832, "p": 16 },
+    { "s": 2021, "c": 427, "p": 8 },
+    { "s": 2022, "c": 427, "p": 41 },
+    { "s": 2023, "c": 427, "p": 37 },
+    { "s": 2023, "c": 1254, "p": 23 },
+    { "s": 2024, "c": 1254, "p": 41 },
+    { "s": 2025, "c": 1254, "p": 26 }
+  ]
+}

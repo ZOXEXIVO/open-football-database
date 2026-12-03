@@ -6,11 +6,12 @@
   "country_id": 784,
   "club_id": 992,
   "attrs": {
+    "person": {"ada": 14, "amb": 15, "loy": 13, "pre": 13, "pro": 14, "spo": 14, "tem": 12, "con": 7},
     "player": {
       "technical": {"hea": 3, "fir": 5},
       "mental": {"ant": 7, "dec": 9, "ldr": 4, "bra": 9, "det": 13, "cmp": 9, "cnt": 8},
       "physical": {"jum": 17, "bal": 11, "agi": 15},
-      "goalkeeping": {"han": 12, "aer": 16, "cmd": 13, "com": 10, "one": 11, "ref": 14}
+      "goalkeeping": {"han": 12, "aer": 16, "cmd": 13, "com": 10, "kic": 11, "thr": 13, "one": 11, "ref": 14, "ecc": 13, "rus": 12, "pun": 12}
     }
   },
   "positions": [
@@ -36,7 +37,9 @@
   "history": [
     { "s": 2023, "c": 856118, "p": 0 },
     { "s": 2024, "c": 992, "p": 0 },
-    { "s": 2024, "c": 856118, "p": 14 }
+    { "s": 2024, "c": 856118, "p": 14 },
+    { "s": 2025, "c": 992, "p": 0 },
+    { "s": 2025, "c": 856118, "p": 16 }
   ],
   "ids": {
     "transfermarkt.com": "1015401"

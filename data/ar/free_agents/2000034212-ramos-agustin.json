@@ -5,7 +5,12 @@
   "birth_date": "2001-01-01",
   "country_id": 1649,
   "attrs": {
-    "person": {"amb": 13, "pro": 13, "con": 6}
+    "person": {"amb": 13, "pro": 13, "con": 6},
+    "player": {
+      "technical": {"cro": 11, "fin": 7, "hea": 9, "lon": 6, "mar": 9, "tck": 12, "lth": 12, "fre": 4},
+      "mental": {"fla": 8, "tea": 13, "wor": 14, "agg": 12, "det": 13},
+      "physical": {"acc": 12, "str": 8, "sta": 13, "pac": 12, "bal": 8, "agi": 12, "nat": 13}
+    }
   },
   "positions": [
     {
@@ -22,5 +27,12 @@
     "right": 100
   },
   "current_ability": 96,
-  "potential_ability": 112
+  "potential_ability": 112,
+  "history": [
+    { "s": 2023, "c": 3101457, "p": 2 },
+    { "s": 2024, "c": 3101457, "p": 5 },
+    { "s": 2025, "c": 3101457, "p": 0 },
+    { "s": 2025, "c": 14020248, "p": 11, "g": 2 },
+    { "s": 2026, "c": 14020248, "p": 11 }
+  ]
 }

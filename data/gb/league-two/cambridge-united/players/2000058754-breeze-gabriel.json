@@ -1,0 +1,46 @@
+{
+  "id": 2000058754,
+  "first_name": "Gabriel",
+  "last_name": "Breeze",
+  "birth_date": "2003-12-30",
+  "country_id": 765,
+  "club_id": 624,
+  "attrs": {
+    "person": {"pre": 13},
+    "player": {
+      "technical": {"hea": 4, "pas": 10, "fir": 8, "tec": 8},
+      "mental": {"vis": 6, "ant": 10, "dec": 11, "pos": 10, "tea": 11, "wor": 11, "ldr": 10, "bra": 12, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 8, "str": 10, "sta": 13, "pac": 8, "jum": 13, "bal": 11, "agi": 13, "nat": 10},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 10, "com": 9, "kic": 8, "thr": 10, "one": 10, "ref": 11, "ecc": 6, "rus": 12, "pun": 12},
+      "hidden": {"cns": 10, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 156000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 626, "p": 0 },
+    { "s": 2021, "c": 626, "p": 0 },
+    { "s": 2022, "c": 626, "p": 0 },
+    { "s": 2022, "c": 90053393, "p": 2 },
+    { "s": 2023, "c": 626, "p": 4 },
+    { "s": 2024, "c": 626, "p": 32 },
+    { "s": 2025, "c": 626, "p": 45 },
+    { "s": 2026, "c": 626, "p": 0 }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 49055778,
+  "first_name": "Isyakha",
+  "last_name": "Touré",
+  "birth_date": "2001-02-02",
+  "country_id": 769,
+  "club_id": 1131,
+  "attrs": {
+    "person": {"ada": 15, "amb": 5, "loy": 11, "pre": 8, "pro": 11, "spo": 11, "tem": 11, "con": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 10, "lon": 8, "mar": 7, "pas": 11, "pen": 8, "tck": 9, "fir": 12, "tec": 10, "cor": 8, "lth": 8, "fre": 7},
+      "mental": {"otb": 11, "vis": 8, "ant": 9, "dec": 9, "pos": 8, "fla": 7, "tea": 10, "wor": 9, "ldr": 7, "bra": 8, "agg": 8, "det": 8, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 11, "pac": 13, "jum": 11, "bal": 12, "agi": 11, "nat": 13},
+      "hidden": {"dir": 7, "cns": 10, "imp": 8, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 96,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 844, "p": 0 },
+    { "s": 2018, "c": 844, "p": 0 },
+    { "s": 2019, "c": 844, "p": 0 },
+    { "s": 2020, "c": 844, "p": 0 },
+    { "s": 2021, "c": 867, "p": 0 },
+    { "s": 2022, "c": 85066817, "p": 10, "g": 1 },
+    { "s": 2023, "c": 50050954, "p": 14, "g": 2 },
+    { "s": 2024, "c": 1121, "p": 30, "g": 3 },
+    { "s": 2025, "c": 700206, "p": 30, "g": 6 }
+  ]
+}

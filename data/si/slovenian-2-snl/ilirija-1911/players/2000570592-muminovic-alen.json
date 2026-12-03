@@ -1,0 +1,45 @@
+{
+  "id": 2000570592,
+  "first_name": "Alen",
+  "last_name": "Muminović",
+  "birth_date": "2007-09-04",
+  "country_id": 795,
+  "club_id": 5777059,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 9, "fir": 8, "tec": 10},
+      "mental": {"vis": 7, "pos": 7, "tea": 6, "wor": 8, "agg": 10},
+      "physical": {"acc": 12, "str": 7, "sta": 5, "pac": 13, "jum": 11},
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1639, "p": 0 },
+    { "s": 2025, "c": 5777059, "p": 1 }
+  ]
+}

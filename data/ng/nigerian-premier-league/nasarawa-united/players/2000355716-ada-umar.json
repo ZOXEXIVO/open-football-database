@@ -1,0 +1,38 @@
+{
+  "id": 2000355716,
+  "first_name": "Umar",
+  "last_name": "Ada",
+  "birth_date": "2000-12-24",
+  "country_id": 38,
+  "club_id": 8632213,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 12, "hea": 8, "lon": 8, "mar": 2, "pas": 8, "pen": 10, "tck": 3, "fir": 10, "tec": 11, "cor": 4, "lth": 4, "fre": 5},
+      "mental": {"otb": 12, "vis": 8, "ant": 11, "dec": 11, "pos": 4, "fla": 11, "tea": 9, "wor": 11, "ldr": 7, "bra": 11, "agg": 11, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 12, "jum": 8, "bal": 8, "agi": 11, "nat": 12},
+      "hidden": {"dir": 5, "cns": 12, "imp": 11, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 988,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 8632213, "p": 5 },
+    { "s": 2025, "c": 8632213, "p": 28 }
+  ]
+}

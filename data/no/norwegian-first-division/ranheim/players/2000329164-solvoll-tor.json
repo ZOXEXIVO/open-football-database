@@ -5,6 +5,16 @@
   "birth_date": "2003-05-03",
   "country_id": 786,
   "club_id": 1300612,
+  "attrs": {
+    "person": {"ada": 13, "amb": 13, "loy": 11, "pre": 12, "pro": 12, "spo": 7, "tem": 7, "con": 12},
+    "player": {
+      "technical": {"hea": 6, "pas": 9, "fir": 7, "tec": 7},
+      "mental": {"vis": 7, "ant": 11, "dec": 9, "pos": 11, "fla": 9, "tea": 12, "wor": 10, "ldr": 10, "bra": 11, "agg": 6, "det": 12, "cmp": 9, "cnt": 6},
+      "physical": {"acc": 7, "str": 12, "sta": 8, "pac": 7, "jum": 16, "bal": 14, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 11, "aer": 15, "cmd": 11, "com": 12, "kic": 14, "thr": 10, "one": 9, "ref": 10, "ecc": 14, "rus": 8, "pun": 13},
+      "hidden": {"dir": 14, "cns": 7}
+    }
+  },
   "positions": [
     {
       "code": "GK",

@@ -1,0 +1,45 @@
+{
+  "id": 2000583155,
+  "first_name": "Esteban",
+  "last_name": "Páez",
+  "birth_date": "2009-04-22",
+  "country_id": 1652,
+  "club_id": 130789,
+  "attrs": {
+    "person": {"amb": 12, "loy": 11, "pre": 11, "pro": 10, "tem": 11},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 5, "hea": 12, "lon": 5, "mar": 11, "pas": 4, "pen": 5, "tck": 10, "fir": 9, "tec": 9, "cor": 4, "lth": 5, "fre": 4},
+      "mental": {"vis": 6, "ant": 11, "dec": 10, "pos": 12, "fla": 1, "tea": 11, "wor": 13, "ldr": 11, "bra": 12, "agg": 10, "det": 13, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 12, "sta": 13, "pac": 11, "jum": 11, "bal": 10, "agi": 11, "nat": 14},
+      "hidden": {"imp": 13, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 130789, "p": 0 }
+  ]
+}

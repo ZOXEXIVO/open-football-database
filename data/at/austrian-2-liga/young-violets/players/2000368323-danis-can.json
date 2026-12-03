@@ -1,0 +1,42 @@
+{
+  "id": 2000368323,
+  "first_name": "Can",
+  "last_name": "Danis",
+  "birth_date": "2008-03-13",
+  "country_id": 755,
+  "club_id": 16273047,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 9, "hea": 6, "lon": 9, "mar": 5, "pas": 11, "pen": 8, "tck": 6, "fir": 11, "tec": 11, "cor": 9, "lth": 5, "fre": 9},
+      "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 9, "pos": 7, "fla": 12, "tea": 10, "wor": 9, "ldr": 8, "bra": 8, "agg": 7, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 11, "jum": 7, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 9, "imp": 10, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 8892,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 152, "p": 0 },
+    { "s": 2025, "c": 16273047, "p": 1 }
+  ]
+}

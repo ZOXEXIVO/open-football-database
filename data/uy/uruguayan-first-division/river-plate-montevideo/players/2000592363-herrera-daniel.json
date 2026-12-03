@@ -1,0 +1,30 @@
+{
+  "id": 2000592363,
+  "first_name": "Daniel",
+  "last_name": "Herrera",
+  "birth_date": "2009-01-19",
+  "country_id": 1657,
+  "club_id": 1925,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 5, "tec": 9},
+      "physical": {"jum": 13, "agi": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 1925, "p": 0 },
+    { "s": 2025, "c": 1925, "p": 0 }
+  ]
+}

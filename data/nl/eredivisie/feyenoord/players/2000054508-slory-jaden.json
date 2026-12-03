@@ -8,9 +8,9 @@
   "attrs": {
     "player": {
       "technical": {"cro": 12, "dri": 13, "fin": 10, "hea": 8, "mar": 5, "pas": 12, "pen": 11, "tck": 5, "fir": 14, "tec": 13, "cor": 13},
-      "mental": {"otb": 13, "vis": 11, "ant": 9, "dec": 9, "pos": 5, "fla": 12, "tea": 9, "wor": 11, "ldr": 11, "bra": 11, "det": 11, "cmp": 9, "cnt": 10},
-      "physical": {"acc": 16, "str": 9, "sta": 10, "pac": 16, "jum": 9, "bal": 11, "agi": 16},
-      "hidden": {"cns": 8, "imp": 7}
+      "mental": {"otb": 13, "vis": 11, "ant": 9, "dec": 8, "pos": 5, "fla": 13, "tea": 9, "wor": 11, "ldr": 11, "bra": 11, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 17, "str": 9, "sta": 10, "pac": 15, "jum": 9, "bal": 11, "agi": 16, "nat": 14},
+      "hidden": {"cns": 8, "imp": 7, "inj": 7}
     }
   },
   "positions": [
@@ -48,6 +48,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 1001, "p": 34, "g": 10 },
-    { "s": 2025, "c": 1013, "p": 6 }
+    { "s": 2025, "c": 1013, "p": 6 },
+    { "s": 2025, "c": 1015, "p": 13 }
   ]
 }

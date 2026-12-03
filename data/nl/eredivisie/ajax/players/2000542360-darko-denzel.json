@@ -1,0 +1,35 @@
+{
+  "id": 2000542360,
+  "first_name": "Denzel",
+  "last_name": "Darko",
+  "birth_date": "2010-02-28",
+  "country_id": 784,
+  "club_id": 992,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 11, "tec": 13},
+      "physical": {"acc": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -8,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

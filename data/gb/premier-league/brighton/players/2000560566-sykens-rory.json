@@ -1,0 +1,31 @@
+{
+  "id": 2000560566,
+  "first_name": "Rory",
+  "last_name": "Sykens",
+  "birth_date": "2010-02-20",
+  "country_id": 765,
+  "club_id": 618,
+  "attrs": {
+    "player": {
+      "physical": {"str": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 31200,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

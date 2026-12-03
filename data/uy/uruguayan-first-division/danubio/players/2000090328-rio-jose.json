@@ -7,8 +7,9 @@
   "club_id": 1918,
   "attrs": {
     "player": {
+      "mental": {"ant": 8, "dec": 8, "cnt": 8},
       "physical": {"jum": 15},
-      "goalkeeping": {"ref": 14}
+      "goalkeeping": {"ref": 14, "rus": 13}
     }
   },
   "positions": [
@@ -39,6 +40,7 @@
     { "s": 2022, "c": 1918, "p": 0 },
     { "s": 2023, "c": 1918, "p": 0 },
     { "s": 2024, "c": 1918, "p": 7 },
+    { "s": 2025, "c": 1918, "p": 0 },
     { "s": 2025, "c": 1926, "p": 1 }
   ],
   "ids": {

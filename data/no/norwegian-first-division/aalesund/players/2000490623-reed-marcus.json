@@ -5,6 +5,14 @@
   "birth_date": "2008-02-14",
   "country_id": 786,
   "club_id": 1289,
+  "attrs": {
+    "person": {"pre": 11},
+    "player": {
+      "technical": {"dri": 9, "fin": 11, "fir": 10},
+      "mental": {"otb": 11, "dec": 10, "tea": 10, "cmp": 12},
+      "physical": {"acc": 10, "sta": 11, "pac": 11, "jum": 11, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "MC",

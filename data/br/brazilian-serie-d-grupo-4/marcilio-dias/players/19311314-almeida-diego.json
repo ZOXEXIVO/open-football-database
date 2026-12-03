@@ -1,0 +1,49 @@
+{
+  "id": 19311314,
+  "first_name": "Diego",
+  "last_name": "Almeida",
+  "birth_date": "1995-09-28",
+  "country_id": 1651,
+  "club_id": 301316,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"hea": 7, "pas": 8, "fir": 7, "tec": 6},
+      "mental": {"vis": 7, "ant": 11, "dec": 10, "pos": 11, "tea": 11, "wor": 8, "ldr": 7, "bra": 12, "det": 8, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 8, "str": 9, "sta": 6, "pac": 7, "jum": 16, "bal": 8, "agi": 10, "nat": 9},
+      "goalkeeping": {"han": 12, "aer": 15, "cmd": 9, "com": 10, "kic": 11, "thr": 10, "one": 11, "ref": 11, "ecc": 6, "rus": 6, "pun": 5},
+      "hidden": {"cns": 11, "imp": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2027-09-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 104749, "p": 0 },
+    { "s": 2018, "c": 310700, "p": 0 },
+    { "s": 2018, "c": 19019881, "p": 0 },
+    { "s": 2019, "c": 301129, "p": 0 },
+    { "s": 2019, "c": 19019881, "p": 14 },
+    { "s": 2020, "c": 2481, "p": 12 },
+    { "s": 2020, "c": 313293, "p": 6 },
+    { "s": 2021, "c": 661545, "p": 10 },
+    { "s": 2022, "c": 301210, "p": 1 },
+    { "s": 2023, "c": 301258, "p": 16 },
+    { "s": 2024, "c": 301258, "p": 13 },
+    { "s": 2026, "c": 301316, "p": 10 }
+  ]
+}

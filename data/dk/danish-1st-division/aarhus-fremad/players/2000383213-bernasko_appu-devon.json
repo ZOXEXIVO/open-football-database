@@ -1,0 +1,40 @@
+{
+  "id": 2000383213,
+  "first_name": "Devon",
+  "last_name": "Bernasko-Appu",
+  "birth_date": "2006-10-13",
+  "country_id": 764,
+  "club_id": 925050,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 12, "fin": 11, "hea": 9, "lon": 7, "mar": 2, "pas": 9, "pen": 8, "tck": 3, "fir": 11, "tec": 12, "cor": 2, "lth": 5, "fre": 3},
+      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 8, "pos": 3, "tea": 9, "wor": 9, "ldr": 1, "bra": 9, "agg": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 9, "pac": 14, "jum": 10, "bal": 8, "agi": 12},
+      "hidden": {"cns": 12, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2021, "c": 2111, "p": 0 },
+    { "s": 2022, "c": 2000255511, "p": 12, "g": 1 },
+    { "s": 2023, "c": 2000255511, "p": 25, "g": 20 },
+    { "s": 2024, "c": 933945, "p": 15, "g": 1 },
+    { "s": 2024, "c": 2000096882, "p": 3, "g": 2 },
+    { "s": 2025, "c": 933945, "p": 29, "g": 8 }
+  ]
+}

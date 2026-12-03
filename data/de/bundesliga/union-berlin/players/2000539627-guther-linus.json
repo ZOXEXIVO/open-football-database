@@ -1,0 +1,50 @@
+{
+  "id": 2000539627,
+  "first_name": "Linus",
+  "last_name": "Güther",
+  "birth_date": "2010-04-08",
+  "country_id": 771,
+  "club_id": 121182,
+  "attrs": {
+    "person": {"amb": 15, "loy": 5, "pre": 10, "pro": 8, "spo": 14, "tem": 16, "con": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 8, "hea": 4, "lon": 10, "mar": 3, "pas": 12, "pen": 11, "tck": 4, "fir": 13, "tec": 14, "cor": 12, "lth": 6, "fre": 13},
+      "mental": {"otb": 10, "vis": 12, "ant": 8, "dec": 8, "pos": 3, "fla": 16, "tea": 8, "wor": 8, "ldr": 4, "bra": 7, "agg": 4, "det": 12, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 14, "str": 6, "sta": 11, "pac": 12, "jum": 6, "bal": 12, "agi": 14, "nat": 14},
+      "hidden": {"dir": 2, "cns": 11, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 171340,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 121182, "p": 1 }
+  ]
+}

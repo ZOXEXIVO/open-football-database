@@ -1,0 +1,47 @@
+{
+  "id": 2000275031,
+  "first_name": "Denilson",
+  "last_name": "Muñoz",
+  "birth_date": "2004-03-15",
+  "country_id": 379,
+  "club_id": 136014,
+  "attrs": {
+    "person": {"ada": 7, "amb": 9, "loy": 9, "pre": 9, "pro": 10, "spo": 8, "tem": 9, "con": 3},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 11, "hea": 9, "lon": 6, "mar": 7, "pas": 7, "pen": 10, "tck": 8, "fir": 12, "tec": 12, "cor": 11, "lth": 6, "fre": 6},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 12, "pos": 12, "fla": 10, "tea": 11, "wor": 8, "ldr": 7, "bra": 12, "agg": 11, "det": 10, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 12, "jum": 10, "bal": 11, "agi": 12, "nat": 11},
+      "hidden": {"dir": 10, "cns": 11, "imp": 8, "inj": 10, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 106,
+  "history": [
+    { "s": 2020, "c": 106027, "p": 0 },
+    { "s": 2021, "c": 106027, "p": 0 },
+    { "s": 2022, "c": 5661084, "p": 10 },
+    { "s": 2022, "c": 51042170, "p": 8 },
+    { "s": 2023, "c": 5661084, "p": 1 },
+    { "s": 2023, "c": 51042170, "p": 26, "g": 15 },
+    { "s": 2024, "c": 51042170, "p": 17, "g": 1 },
+    { "s": 2025, "c": 5661084, "p": 27, "g": 9 }
+  ]
+}

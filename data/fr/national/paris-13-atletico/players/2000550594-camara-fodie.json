@@ -1,0 +1,34 @@
+{
+  "id": 2000550594,
+  "first_name": "Fodié",
+  "last_name": "Camara",
+  "birth_date": "2003-05-22",
+  "country_id": 769,
+  "club_id": 2000020415,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2023, "c": 85076079, "p": 16, "g": 6 },
+    { "s": 2024, "c": 85076079, "p": 21, "g": 8 },
+    { "s": 2025, "c": 85036458, "p": 25, "g": 8 }
+  ]
+}

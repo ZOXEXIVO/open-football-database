@@ -4,6 +4,14 @@
   "last_name": "Al-Amri",
   "birth_date": "1994-01-01",
   "country_id": 133,
+  "attrs": {
+    "person": {"ada": 4, "amb": 9, "loy": 11},
+    "player": {
+      "mental": {"otb": 2, "ant": 10, "pos": 10, "fla": 2, "tea": 12, "ldr": 14, "bra": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 9, "pac": 9, "jum": 12, "bal": 11, "agi": 14, "nat": 11},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 9, "com": 11, "ref": 12}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -15,5 +23,15 @@
     "right": 100
   },
   "current_ability": 90,
-  "potential_ability": 96
+  "potential_ability": 96,
+  "history": [
+    { "s": 2014, "c": 106063, "p": 0 },
+    { "s": 2016, "c": 106063, "p": 2 },
+    { "s": 2017, "c": 106063, "p": 0 },
+    { "s": 2020, "c": 7920351, "p": 16 },
+    { "s": 2022, "c": 7920361, "p": 0 },
+    { "s": 2023, "c": 7920361, "p": 28 },
+    { "s": 2024, "c": 7920361, "p": 18 },
+    { "s": 2025, "c": 7920361, "p": 16 }
+  ]
 }

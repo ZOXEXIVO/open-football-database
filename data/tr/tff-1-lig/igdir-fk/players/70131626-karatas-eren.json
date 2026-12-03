@@ -1,0 +1,45 @@
+{
+  "id": 70131626,
+  "first_name": "Eren",
+  "last_name": "Karataş",
+  "birth_date": "2001-07-27",
+  "country_id": 799,
+  "club_id": 70108557,
+  "attrs": {
+    "person": {"amb": 10, "loy": 14, "pre": 9, "pro": 18, "spo": 15, "tem": 17, "con": 6},
+    "player": {
+      "technical": {"hea": 9, "pas": 8, "fir": 7, "tec": 7},
+      "mental": {"vis": 7, "ant": 10, "dec": 8, "pos": 12, "fla": 6, "tea": 12, "wor": 10, "ldr": 10, "bra": 10, "det": 14, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 8, "str": 10, "sta": 11, "pac": 7, "jum": 15, "bal": 11, "agi": 8},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 13, "com": 10, "kic": 9, "thr": 10, "one": 11, "ref": 12, "ecc": 5, "rus": 14, "pun": 11},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1863, "p": 0 },
+    { "s": 2020, "c": 1863, "p": 0 },
+    { "s": 2021, "c": 456134, "p": 10 },
+    { "s": 2022, "c": 1863, "p": 13 },
+    { "s": 2023, "c": 1863, "p": 14 },
+    { "s": 2023, "c": 70042969, "p": 1 },
+    { "s": 2024, "c": 70042969, "p": 0 },
+    { "s": 2025, "c": 70108813, "p": 15 }
+  ]
+}

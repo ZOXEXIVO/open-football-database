@@ -7,10 +7,10 @@
   "club_id": 872,
   "attrs": {
     "player": {
-      "technical": {"cro": 4, "dri": 5, "fin": 4, "hea": 12, "lon": 5, "mar": 11, "pas": 10, "pen": 3, "tck": 12, "fir": 8, "tec": 8, "cor": 2, "lth": 3, "fre": 3},
-      "mental": {"ant": 13, "dec": 9, "pos": 13, "bra": 12, "agg": 15, "cmp": 8, "cnt": 7},
-      "physical": {"acc": 10, "str": 15, "pac": 10, "jum": 14, "bal": 12, "agi": 8, "nat": 12},
-      "hidden": {"inj": 6}
+      "technical": {"cro": 6, "dri": 5, "fin": 4, "hea": 12, "lon": 5, "mar": 11, "pas": 10, "pen": 3, "tck": 12, "fir": 8, "tec": 8, "cor": 2, "lth": 3, "fre": 3},
+      "mental": {"otb": 7, "ant": 13, "dec": 9, "pos": 13, "fla": 10, "tea": 11, "ldr": 8, "bra": 12, "agg": 15, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 10, "str": 13, "sta": 12, "pac": 12, "jum": 14, "bal": 10, "agi": 8, "nat": 12},
+      "hidden": {"dir": 4, "cns": 10, "imp": 8, "inj": 6, "ver": 8}
     }
   },
   "positions": [
@@ -30,9 +30,12 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 872, "p": 0 },
     { "s": 2024, "c": 49034756, "p": 14 },
-    { "s": 2025, "c": 857, "p": 0 }
+    { "s": 2025, "c": 857, "p": 0 },
+    { "s": 2025, "c": 872, "p": 1 },
+    { "s": 2025, "c": 49034756, "p": 9 }
   ]
 }

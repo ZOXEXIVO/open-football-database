@@ -5,6 +5,16 @@
   "birth_date": "1997-02-12",
   "country_id": 1651,
   "club_id": 311086,
+  "attrs": {
+    "person": {"con": 11},
+    "player": {
+      "technical": {"pas": 8},
+      "mental": {"pos": 14},
+      "physical": {"acc": 11, "str": 10, "pac": 11, "jum": 13, "bal": 10, "agi": 13},
+      "goalkeeping": {"han": 10, "ref": 12},
+      "hidden": {"imp": 13}
+    }
+  },
   "positions": [
     {
       "code": "GK",

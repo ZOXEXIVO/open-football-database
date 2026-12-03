@@ -1,0 +1,49 @@
+{
+  "id": 2000027843,
+  "first_name": "Nikola",
+  "last_name": "Ignjatović",
+  "birth_date": "1998-02-02",
+  "country_id": 802,
+  "club_id": 138199,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 6, "fin": 5, "hea": 12, "lon": 7, "mar": 12, "pas": 10, "tck": 13, "fir": 10, "tec": 9, "cor": 5, "lth": 9, "fre": 5},
+      "mental": {"otb": 7, "vis": 7, "ant": 10, "dec": 12, "pos": 13, "fla": 9, "tea": 11, "wor": 12, "ldr": 12, "bra": 12, "agg": 13, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 9, "str": 13, "sta": 13, "pac": 9, "jum": 14, "bal": 12, "agi": 10},
+      "hidden": {"dir": 13, "cns": 14, "imp": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 1951, "p": 0 },
+    { "s": 2016, "c": 1951, "p": 6 },
+    { "s": 2017, "c": 1951, "p": 27, "g": 1 },
+    { "s": 2018, "c": 1951, "p": 27 },
+    { "s": 2019, "c": 1951, "p": 12 },
+    { "s": 2020, "c": 5742700, "p": 32, "g": 1 },
+    { "s": 2021, "c": 5742700, "p": 17 },
+    { "s": 2021, "c": 5748006, "p": 4 },
+    { "s": 2022, "c": 5748006, "p": 7 },
+    { "s": 2022, "c": 5766280, "p": 23, "g": 2 },
+    { "s": 2023, "c": 677885, "p": 10 },
+    { "s": 2023, "c": 678102, "p": 11, "g": 1 },
+    { "s": 2024, "c": 120783, "p": 27, "g": 2 },
+    { "s": 2025, "c": 5395665, "p": 20, "g": 1 }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 2000570594,
+  "first_name": "Nejc Roman",
+  "last_name": "Leljak",
+  "birth_date": "2010-06-04",
+  "country_id": 795,
+  "club_id": 1630,
+  "attrs": {
+    "person": {"amb": 11, "pro": 12, "spo": 11, "tem": 11},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 13, "hea": 6, "lon": 9, "mar": 8, "pas": 9, "tck": 4, "fir": 12, "tec": 13, "cor": 11, "fre": 10},
+      "mental": {"otb": 7, "vis": 13, "ant": 8, "dec": 11, "pos": 5, "fla": 12, "tea": 7, "wor": 7, "ldr": 5, "bra": 5, "agg": 7, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 8, "pac": 14, "jum": 8, "bal": 7, "agi": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 85,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1630, "p": 0 }
+  ]
+}

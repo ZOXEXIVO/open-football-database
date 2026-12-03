@@ -5,6 +5,15 @@
   "birth_date": "2002-07-15",
   "country_id": 5,
   "club_id": 920,
+  "attrs": {
+    "person": {"ada": 11, "amb": 15, "loy": 6, "pre": 12, "pro": 8, "spo": 10, "tem": 12, "con": 12},
+    "player": {
+      "technical": {"cro": 13, "dri": 15, "fin": 8, "hea": 6, "lon": 12, "mar": 7, "pas": 14, "pen": 13, "tck": 8, "fir": 15, "tec": 16, "cor": 13, "lth": 6, "fre": 13},
+      "mental": {"otb": 12, "vis": 14, "ant": 12, "dec": 12, "pos": 8, "fla": 16, "tea": 12, "wor": 14, "ldr": 10, "bra": 12, "agg": 13, "det": 11, "cmp": 13, "cnt": 10},
+      "physical": {"acc": 13, "str": 9, "sta": 14, "pac": 13, "jum": 10, "bal": 12, "agi": 14, "nat": 13},
+      "hidden": {"dir": 8, "cns": 13, "imp": 10, "inj": 8, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -31,6 +40,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2018, "c": 868, "p": 0 },
     { "s": 2019, "c": 868, "p": 1 },
@@ -43,6 +53,7 @@
     { "s": 2024, "c": 699, "p": 12, "g": 1 },
     { "s": 2024, "c": 722, "p": 8 },
     { "s": 2025, "c": 722, "p": 0 },
+    { "s": 2025, "c": 920, "p": 14, "g": 3 },
     { "s": 2025, "c": 1536, "p": 20, "g": 3 }
   ]
 }

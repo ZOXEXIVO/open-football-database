@@ -6,11 +6,13 @@
   "country_id": 32,
   "club_id": 1410,
   "attrs": {
+    "person": {"ada": 13, "amb": 15, "loy": 11, "pre": 11, "pro": 14, "spo": 11, "tem": 11, "con": 9},
     "player": {
-      "technical": {"hea": 1, "fir": 3},
-      "mental": {"pos": 11, "ldr": 7, "agg": 13},
-      "physical": {"jum": 12, "bal": 9, "agi": 12},
-      "goalkeeping": {"han": 12, "aer": 12, "cmd": 12, "com": 9, "ref": 13, "ecc": 14, "rus": 8}
+      "technical": {"hea": 1, "pas": 7, "fir": 3, "tec": 6},
+      "mental": {"vis": 6, "ant": 9, "dec": 8, "pos": 11, "fla": 14, "tea": 10, "wor": 14, "ldr": 7, "bra": 12, "agg": 13, "det": 14, "cmp": 9, "cnt": 7},
+      "physical": {"acc": 10, "str": 12, "sta": 11, "pac": 10, "jum": 12, "bal": 11, "agi": 12, "nat": 13},
+      "goalkeeping": {"han": 12, "aer": 11, "cmd": 11, "com": 9, "kic": 9, "thr": 11, "one": 12, "ref": 13, "ecc": 14, "rus": 8, "pun": 13},
+      "hidden": {"dir": 9, "cns": 14}
     }
   },
   "positions": [
@@ -34,7 +36,8 @@
   "history": [
     { "s": 2019, "c": 426805, "p": 20, "g": 5 },
     { "s": 2020, "c": 426805, "p": 9 },
-    { "s": 2022, "c": 15070317, "p": 21, "g": 5 }
+    { "s": 2022, "c": 15070317, "p": 21, "g": 5 },
+    { "s": 2026, "c": 103278, "p": 10 }
   ],
   "ids": {
     "transfermarkt.com": "1144153"

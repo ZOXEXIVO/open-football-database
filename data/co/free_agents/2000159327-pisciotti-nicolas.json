@@ -4,6 +4,11 @@
   "last_name": "Pisciotti",
   "birth_date": "2003-01-01",
   "country_id": 1653,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 11}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -19,5 +24,11 @@
     "right": 40
   },
   "current_ability": 88,
-  "potential_ability": 112
+  "potential_ability": 112,
+  "history": [
+    { "s": 2020, "c": 423, "p": 0 },
+    { "s": 2021, "c": 423, "p": 0 },
+    { "s": 2022, "c": 423, "p": 0 },
+    { "s": 2023, "c": 5261737, "p": 6 }
+  ]
 }

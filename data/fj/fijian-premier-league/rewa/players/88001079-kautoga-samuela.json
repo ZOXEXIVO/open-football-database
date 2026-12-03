@@ -1,0 +1,42 @@
+{
+  "id": 88001079,
+  "first_name": "Samuela",
+  "last_name": "Kautoga",
+  "birth_date": "1987-05-21",
+  "country_id": 1437,
+  "club_id": 425921,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "hea": 11, "mar": 7, "pas": 7, "tck": 12, "fir": 10, "tec": 10, "cor": 6},
+      "mental": {"dec": 8, "pos": 8, "fla": 8, "tea": 12, "agg": 13},
+      "physical": {"acc": 9, "str": 13, "sta": 12, "pac": 12, "jum": 11, "bal": 10, "agi": 10, "nat": 12},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": 88,
+  "international": {"apps": 16, "goals": 1, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2016, "c": 425921, "p": 10, "g": 2 },
+    { "s": 2017, "c": 88024005, "p": 0 },
+    { "s": 2020, "c": 425921, "p": 2, "g": 2 },
+    { "s": 2020, "c": 23210148, "p": 5 },
+    { "s": 2021, "c": 23210148, "p": 7 },
+    { "s": 2022, "c": 130058, "p": 2, "g": 1 },
+    { "s": 2022, "c": 432307, "p": 5 }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": 13181653,
+  "first_name": "Honoré",
+  "last_name": "Gomis",
+  "birth_date": "1996-02-27",
+  "country_id": 41,
+  "club_id": 17000059,
+  "attrs": {
+    "person": {"ada": 15, "amb": 10, "pro": 11, "spo": 10, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 11, "hea": 8, "lon": 9, "mar": 6, "pas": 10, "pen": 8, "tck": 6, "fir": 12, "tec": 12, "cor": 9, "lth": 4, "fre": 7},
+      "mental": {"otb": 13, "vis": 11, "ant": 12, "dec": 10, "pos": 6, "fla": 12, "tea": 10, "wor": 12, "ldr": 5, "bra": 8, "agg": 12, "det": 11, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 14, "str": 7, "sta": 10, "pac": 10, "jum": 7, "bal": 13, "agi": 15, "nat": 11},
+      "hidden": {"cns": 13, "imp": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 28912,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 13107466, "p": 24, "g": 9 },
+    { "s": 2016, "c": 13107466, "p": 25, "g": 12 },
+    { "s": 2017, "c": 85125733, "p": 13, "g": 4 },
+    { "s": 2018, "c": 130342, "p": 1, "g": 1 },
+    { "s": 2019, "c": 453567, "p": 24, "g": 3 },
+    { "s": 2020, "c": 453567, "p": 26, "g": 2 },
+    { "s": 2021, "c": 70028001, "p": 1 },
+    { "s": 2022, "c": 890, "p": 26, "g": 4 },
+    { "s": 2023, "c": 890, "p": 33, "g": 8 },
+    { "s": 2024, "c": 891, "p": 29, "g": 4 },
+    { "s": 2024, "c": 485667, "p": 6 },
+    { "s": 2025, "c": 892, "p": 18, "g": 3 },
+    { "s": 2026, "c": 59017484, "p": 11 }
+  ]
+}

@@ -4,6 +4,14 @@
   "last_name": "",
   "birth_date": "1999-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 5, "fin": 7, "hea": 13, "lon": 3, "mar": 12, "pas": 10, "pen": 4, "tck": 12, "fir": 8, "tec": 8, "cor": 2, "lth": 6, "fre": 5},
+      "mental": {"ant": 12, "dec": 11, "pos": 12, "wor": 12, "ldr": 12, "bra": 13, "agg": 11, "det": 11, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 12, "jum": 12, "bal": 11, "agi": 10, "nat": 12},
+      "hidden": {"cns": 12, "imp": 12, "inj": 9, "ver": 6}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -15,5 +23,9 @@
     "right": 100
   },
   "current_ability": 102,
-  "potential_ability": 112
+  "potential_ability": 112,
+  "history": [
+    { "s": 2024, "c": 107230, "p": 11 },
+    { "s": 2025, "c": 107210, "p": 16, "g": 2 }
+  ]
 }

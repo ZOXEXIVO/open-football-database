@@ -1,0 +1,37 @@
+{
+  "id": 2000536809,
+  "first_name": "Joachim",
+  "last_name": "Gursli",
+  "birth_date": "2009-04-24",
+  "country_id": 786,
+  "club_id": 1295,
+  "attrs": {
+    "person": {"ada": 12, "amb": 15, "loy": 8, "pre": 11, "pro": 14, "spo": 13, "tem": 13, "con": 6},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 8, "hea": 7, "lon": 11, "mar": 8, "pas": 11, "pen": 8, "tck": 7, "fir": 10, "tec": 11, "cor": 10, "lth": 7, "fre": 9},
+      "mental": {"otb": 10, "vis": 11, "ant": 10, "dec": 9, "pos": 9, "fla": 11, "tea": 11, "wor": 10, "ldr": 8, "bra": 9, "agg": 11, "det": 13, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 8, "sta": 11, "pac": 10, "jum": 11, "bal": 10, "agi": 10, "nat": 12},
+      "hidden": {"dir": 7, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 1295, "p": 0 },
+    { "s": 2025, "c": 1310, "p": 4, "g": 1 }
+  ]
+}

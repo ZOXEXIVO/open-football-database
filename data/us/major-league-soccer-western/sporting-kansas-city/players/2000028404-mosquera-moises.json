@@ -1,0 +1,48 @@
+{
+  "id": 2000028404,
+  "first_name": "Moisés",
+  "last_name": "Mosquera",
+  "birth_date": "2001-05-24",
+  "country_id": 1653,
+  "club_id": 72023746,
+  "attrs": {
+    "person": {"ada": 10},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 6, "hea": 14, "lon": 6, "mar": 13, "pas": 10, "pen": 6, "tck": 13, "fir": 11, "tec": 9, "cor": 4, "lth": 10, "fre": 10},
+      "mental": {"otb": 6, "vis": 12, "ant": 14, "dec": 13, "pos": 12, "fla": 11, "tea": 12, "wor": 14, "ldr": 10, "bra": 13, "agg": 14, "det": 14, "cmp": 12, "cnt": 14},
+      "physical": {"acc": 12, "str": 14, "sta": 13, "pac": 13, "jum": 14, "bal": 12, "agi": 12, "nat": 14},
+      "hidden": {"dir": 11, "cns": 11, "imp": 11, "inj": 6, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 119,
+  "potential_ability": 131,
+  "contract": {
+    "salary": 630708,
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 2000110653, "p": 0 },
+    { "s": 2019, "c": 1476, "p": 0 },
+    { "s": 2019, "c": 2000110653, "p": 0 },
+    { "s": 2020, "c": 7000097, "p": 11 },
+    { "s": 2021, "c": 1476, "p": 2 },
+    { "s": 2021, "c": 7000097, "p": 20 },
+    { "s": 2022, "c": 1476, "p": 20 },
+    { "s": 2022, "c": 7000097, "p": 5 },
+    { "s": 2023, "c": 51051219, "p": 25 },
+    { "s": 2024, "c": 51051219, "p": 26 },
+    { "s": 2025, "c": 51051219, "p": 27 }
+  ]
+}

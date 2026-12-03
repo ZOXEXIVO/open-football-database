@@ -1,0 +1,39 @@
+{
+  "id": 2000561532,
+  "first_name": "Szabolcs",
+  "last_name": "Nyitra",
+  "birth_date": "2008-10-12",
+  "country_id": 790,
+  "club_id": 57110301,
+  "attrs": {
+    "person": {"ada": 5, "amb": 13, "pro": 14},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 8, "hea": 7, "lon": 7, "mar": 6, "pas": 11, "pen": 7, "tck": 8, "fir": 11, "tec": 11, "cor": 8, "lth": 3, "fre": 8},
+      "mental": {"otb": 8, "vis": 11, "ant": 8, "dec": 9, "pos": 7, "fla": 12, "tea": 12, "wor": 12, "ldr": 5, "bra": 9, "agg": 9, "det": 13, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 9, "pac": 11, "jum": 8, "bal": 11, "agi": 13, "nat": 14},
+      "hidden": {"ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 37960,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

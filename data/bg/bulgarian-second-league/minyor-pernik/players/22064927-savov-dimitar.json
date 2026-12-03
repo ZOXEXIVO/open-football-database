@@ -1,0 +1,37 @@
+{
+  "id": 22064927,
+  "first_name": "Dimitar",
+  "last_name": "Savov",
+  "birth_date": "1998-01-29",
+  "country_id": 760,
+  "club_id": 1300203,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 7, "tck": 11, "lth": 12},
+      "mental": {"otb": 7, "pos": 11, "wor": 8},
+      "physical": {"acc": 13, "str": 8, "sta": 9, "pac": 12, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2016, "c": 356, "p": 0 },
+    { "s": 2020, "c": 22070174, "p": 5 },
+    { "s": 2021, "c": 1300203, "p": 22 },
+    { "s": 2022, "c": 1300203, "p": 4 }
+  ]
+}

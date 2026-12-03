@@ -7,9 +7,9 @@
   "club_id": 2384,
   "attrs": {
     "player": {
-      "technical": {"cro": 5, "dri": 3, "fin": 5, "hea": 11, "lon": 5, "mar": 12, "pas": 10, "tck": 11, "fir": 7, "tec": 10, "cor": 3, "lth": 7},
-      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 8, "pos": 11, "fla": 7, "tea": 11, "bra": 10, "agg": 10, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 10, "str": 8, "sta": 12, "pac": 12, "jum": 12, "bal": 7, "agi": 13, "nat": 10}
+      "technical": {"cro": 6, "dri": 7, "fin": 8, "hea": 14, "lon": 5, "mar": 13, "pas": 7, "tck": 13, "fir": 12, "tec": 7, "cor": 3, "lth": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 11, "dec": 11, "pos": 14, "fla": 7, "tea": 11, "wor": 10, "bra": 13, "agg": 7, "cmp": 8, "cnt": 5},
+      "physical": {"acc": 9, "str": 8, "sta": 12, "pac": 12, "jum": 12, "bal": 7, "agi": 13, "nat": 10}
     }
   },
   "positions": [
@@ -32,10 +32,15 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2019, "c": 301306, "p": 0 },
     { "s": 2020, "c": 1126, "p": 0 },
+    { "s": 2021, "c": 337, "p": 0 },
     { "s": 2021, "c": 43204832, "p": 0 },
+    { "s": 2022, "c": 337, "p": 0 },
+    { "s": 2022, "c": 107206, "p": 0 },
     { "s": 2022, "c": 43204832, "p": 0 },
     { "s": 2023, "c": 43204832, "p": 18 },
-    { "s": 2024, "c": 43204832, "p": 0 }
+    { "s": 2024, "c": 43204832, "p": 0 },
+    { "s": 2025, "c": 2384, "p": 5 }
   ]
 }

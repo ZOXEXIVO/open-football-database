@@ -4,6 +4,11 @@
   "last_name": "Gómez",
   "birth_date": "1997-01-01",
   "country_id": 1656,
+  "attrs": {
+    "player": {
+      "goalkeeping": {"han": 12, "aer": 12, "cmd": 9, "com": 10, "kic": 12, "thr": 9, "one": 12, "ref": 13, "ecc": 5, "rus": 8, "pun": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -16,5 +21,17 @@
   },
   "current_ability": 98,
   "potential_ability": 114,
-  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 0}
+  "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 0},
+  "history": [
+    { "s": 2014, "c": 117754, "p": 0 },
+    { "s": 2015, "c": 117754, "p": 0 },
+    { "s": 2016, "c": 117754, "p": 0 },
+    { "s": 2017, "c": 77029606, "p": 4 },
+    { "s": 2018, "c": 117754, "p": 0 },
+    { "s": 2018, "c": 5290571, "p": 0 },
+    { "s": 2019, "c": 5290187, "p": 20 },
+    { "s": 2020, "c": 77017082, "p": 5 },
+    { "s": 2021, "c": 77044601, "p": 4 },
+    { "s": 2022, "c": 5290523, "p": 1 }
+  ]
 }

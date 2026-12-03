@@ -7,8 +7,10 @@
   "club_id": 1644,
   "attrs": {
     "player": {
-      "physical": {"jum": 11},
-      "goalkeeping": {"han": 9, "aer": 11, "cmd": 9, "com": 9, "kic": 11, "thr": 11, "one": 12, "ref": 12, "ecc": 8, "rus": 8, "pun": 10},
+      "technical": {"hea": 3, "fir": 4},
+      "mental": {"pos": 13, "ldr": 12},
+      "physical": {"jum": 12},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 12, "com": 13, "kic": 11, "thr": 13, "one": 12, "ref": 12, "ecc": 12, "rus": 8, "pun": 10},
       "hidden": {"cns": 11}
     }
   },
@@ -47,7 +49,8 @@
     { "s": 2021, "c": 1644, "p": 2 },
     { "s": 2022, "c": 1646, "p": 23 },
     { "s": 2023, "c": 1646, "p": 25 },
-    { "s": 2024, "c": 1646, "p": 16 }
+    { "s": 2024, "c": 1646, "p": 16 },
+    { "s": 2025, "c": 2000472395, "p": 29 }
   ],
   "ids": {
     "transfermarkt.com": "258304"

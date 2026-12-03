@@ -1,0 +1,32 @@
+{
+  "id": 2000550551,
+  "first_name": "Matteo",
+  "last_name": "Şerban",
+  "birth_date": "2010-02-01",
+  "country_id": 790,
+  "club_id": 1502,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 13, "pre": 11, "pro": 12, "spo": 14, "tem": 11, "con": 2},
+    "player": {
+      "mental": {"det": 13},
+      "goalkeeping": {"han": 9, "aer": 8, "cmd": 9, "com": 8, "kic": 8, "thr": 8, "one": 9, "ref": 9, "ecc": 9, "rus": 8, "pun": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 47,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

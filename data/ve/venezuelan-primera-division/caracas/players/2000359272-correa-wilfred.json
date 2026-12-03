@@ -7,7 +7,10 @@
   "club_id": 109188,
   "attrs": {
     "player": {
-      "physical": {"jum": 4}
+      "technical": {"cro": 8, "dri": 11, "fin": 8, "lon": 8, "mar": 7, "pas": 10, "tck": 8, "fir": 10, "tec": 12},
+      "mental": {"otb": 10, "vis": 11, "pos": 10},
+      "physical": {"acc": 13, "str": 8, "pac": 12, "jum": 6, "bal": 14, "agi": 13},
+      "hidden": {"ver": 14}
     }
   },
   "positions": [

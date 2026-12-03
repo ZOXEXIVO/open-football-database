@@ -1,0 +1,42 @@
+{
+  "id": 16283747,
+  "first_name": "Valentin",
+  "last_name": "Akrap",
+  "birth_date": "2003-01-13",
+  "country_id": 761,
+  "club_id": 447,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "physical": {"jum": 19},
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 88,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2028-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 16238407, "p": 0 },
+    { "s": 2021, "c": 16238407, "p": 24, "g": 5 },
+    { "s": 2022, "c": 16238407, "p": 22, "g": 10 },
+    { "s": 2023, "c": 5609646, "p": 3 },
+    { "s": 2023, "c": 2000376060, "p": 15, "g": 6 },
+    { "s": 2024, "c": 2000263051, "p": 28, "g": 8 },
+    { "s": 2025, "c": 16036182, "p": 24, "g": 14 },
+    { "s": 2026, "c": 16036182, "p": 4, "g": 2 }
+  ]
+}

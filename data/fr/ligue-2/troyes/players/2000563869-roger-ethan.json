@@ -1,0 +1,32 @@
+{
+  "id": 2000563869,
+  "first_name": "Ethan",
+  "last_name": "Roger",
+  "birth_date": "2010-05-14",
+  "country_id": 769,
+  "club_id": 1971,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 12, "pre": 9, "pro": 11, "spo": 11, "tem": 9, "con": 10},
+    "player": {
+      "mental": {"det": 12},
+      "goalkeeping": {"han": 9, "aer": 10, "cmd": 9, "com": 8, "kic": 10, "thr": 9, "one": 9, "ref": 10, "ecc": 11, "rus": 10, "pun": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2000509333,
+  "first_name": "Andrea",
+  "last_name": "Braida",
+  "birth_date": "2008-12-14",
+  "country_id": 776,
+  "club_id": 43106513,
+  "attrs": {
+    "person": {"pre": 12},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 10, "hea": 10, "lon": 7, "mar": 5, "pas": 10, "pen": 4, "tck": 7, "fir": 10, "tec": 10, "cor": 5, "lth": 8, "fre": 4},
+      "mental": {"otb": 13, "vis": 8, "ant": 11, "dec": 8, "pos": 7, "fla": 6, "tea": 10, "wor": 11, "ldr": 5, "bra": 8, "agg": 7, "det": 10, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 13, "jum": 13, "bal": 10, "agi": 12, "nat": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2023, "c": 2205, "p": 0 },
+    { "s": 2024, "c": 43048791, "p": 0 },
+    { "s": 2025, "c": 43048791, "p": 24, "g": 2 }
+  ]
+}

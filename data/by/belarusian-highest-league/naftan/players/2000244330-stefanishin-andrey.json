@@ -1,0 +1,43 @@
+{
+  "id": 2000244330,
+  "first_name": "Andrey",
+  "last_name": "Stefanishin",
+  "birth_date": "2004-06-02",
+  "country_id": 791,
+  "club_id": 1300134,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 5, "fin": 7, "hea": 9, "lon": 7, "mar": 10, "pas": 8, "pen": 10, "tck": 12, "fir": 9, "tec": 10, "cor": 4, "lth": 9, "fre": 10},
+      "mental": {"otb": 8, "vis": 8, "ant": 8, "dec": 8, "pos": 9, "tea": 13, "wor": 13, "bra": 12, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 11, "str": 12, "sta": 12, "pac": 11, "jum": 15, "bal": 14, "agi": 9},
+      "hidden": {"imp": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 95,
+  "contract": {
+    "salary": 7696,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 8071691, "p": 8 },
+    { "s": 2022, "c": 58070716, "p": 26, "g": 2 },
+    { "s": 2023, "c": 8071691, "p": 17, "g": 2 },
+    { "s": 2023, "c": 2000032541, "p": 12 },
+    { "s": 2024, "c": 2000032541, "p": 18 },
+    { "s": 2025, "c": 2000032541, "p": 15 },
+    { "s": 2026, "c": 2000032541, "p": 0 }
+  ]
+}

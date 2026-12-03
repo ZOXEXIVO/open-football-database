@@ -5,6 +5,15 @@
   "birth_date": "2006-12-05",
   "country_id": 24,
   "club_id": 1878,
+  "attrs": {
+    "person": {"ada": 16, "amb": 15, "loy": 8, "pre": 8, "pro": 12, "spo": 12, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 8, "hea": 11, "lon": 8, "mar": 12, "pas": 15, "pen": 6, "tck": 12, "fir": 12, "tec": 13, "cor": 4, "lth": 12, "fre": 6},
+      "mental": {"otb": 10, "vis": 13, "ant": 9, "dec": 8, "pos": 9, "fla": 16, "tea": 11, "wor": 15, "ldr": 4, "bra": 12, "agg": 15, "det": 16, "cmp": 14, "cnt": 8},
+      "physical": {"acc": 13, "str": 10, "sta": 14, "pac": 16, "jum": 14, "bal": 7, "agi": 13, "nat": 12},
+      "hidden": {"dir": 9, "inj": 8, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -21,5 +30,8 @@
     "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1878, "p": 6 }
+  ]
 }

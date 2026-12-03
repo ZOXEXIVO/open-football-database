@@ -5,6 +5,13 @@
   "birth_date": "2001-04-30",
   "country_id": 1651,
   "club_id": 301286,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 9},
+      "mental": {"dec": 10, "bra": 15},
+      "physical": {"acc": 11, "pac": 12, "jum": 7, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -19,6 +26,7 @@
   "potential_ability": 92,
   "history": [
     { "s": 2024, "c": 19273578, "p": 15, "g": 5 },
-    { "s": 2025, "c": 301316, "p": 11 }
+    { "s": 2025, "c": 301316, "p": 11 },
+    { "s": 2026, "c": 301286, "p": 16 }
   ]
 }

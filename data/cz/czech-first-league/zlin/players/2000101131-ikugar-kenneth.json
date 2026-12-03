@@ -6,7 +6,12 @@
   "country_id": 38,
   "club_id": 467,
   "attrs": {
-    "person": {"amb": 13}
+    "person": {"amb": 13},
+    "player": {
+      "technical": {"fir": 12, "tec": 5},
+      "mental": {"ant": 7},
+      "physical": {"str": 16, "sta": 13, "jum": 18, "bal": 13, "nat": 13}
+    }
   },
   "positions": [
     {

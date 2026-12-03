@@ -7,10 +7,10 @@
   "club_id": 104360,
   "attrs": {
     "player": {
-      "technical": {"cro": 11, "dri": 11, "fin": 11, "hea": 4, "lon": 9, "mar": 10, "pas": 11, "pen": 8, "tck": 6, "fir": 9, "tec": 10, "cor": 8, "lth": 9, "fre": 6},
-      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 12, "pos": 12, "fla": 13, "tea": 10, "wor": 12, "ldr": 8, "bra": 10, "agg": 12, "cmp": 8, "cnt": 11},
-      "physical": {"acc": 11, "str": 9, "sta": 11, "pac": 14, "jum": 8, "bal": 11, "agi": 11, "nat": 11},
-      "hidden": {"dir": 7, "cns": 12, "imp": 11, "ver": 12}
+      "technical": {"cro": 11, "dri": 12, "fin": 11, "hea": 4, "lon": 9, "mar": 11, "pas": 12, "pen": 10, "tck": 9, "fir": 12, "tec": 12, "cor": 8, "lth": 9, "fre": 6},
+      "mental": {"otb": 9, "vis": 11, "ant": 12, "dec": 12, "pos": 13, "fla": 12, "tea": 11, "wor": 12, "ldr": 10, "bra": 11, "agg": 12, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 12, "jum": 8, "bal": 11, "agi": 11, "nat": 11},
+      "hidden": {"dir": 7, "cns": 12, "imp": 11, "inj": 10, "ver": 12}
     }
   },
   "positions": [
@@ -33,7 +33,7 @@
   "history": [
     { "s": 2023, "c": 104360, "p": 1 },
     { "s": 2024, "c": 104360, "p": 5 },
-    { "s": 2025, "c": 104360, "p": 17, "g": 4 }
+    { "s": 2025, "c": 104360, "p": 23, "g": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1094408"

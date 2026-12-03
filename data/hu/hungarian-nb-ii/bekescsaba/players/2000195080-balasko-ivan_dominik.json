@@ -1,0 +1,35 @@
+{
+  "id": 2000195080,
+  "first_name": "Iván Dominik",
+  "last_name": "Balaskó",
+  "birth_date": "2006-07-05",
+  "country_id": 773,
+  "club_id": 1050,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 11, "dec": 10, "pos": 10, "bra": 15, "cnt": 4},
+      "physical": {"acc": 7, "str": 5, "pac": 7, "jum": 12, "agi": 7},
+      "goalkeeping": {"han": 12, "aer": 10, "cmd": 5, "com": 4, "kic": 10, "one": 9, "ref": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 52,
+  "potential_ability": -4,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 38013525, "p": 0 }
+  ]
+}

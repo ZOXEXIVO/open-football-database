@@ -1,0 +1,51 @@
+{
+  "id": 14063041,
+  "first_name": "Fabricio",
+  "last_name": "Henricot",
+  "birth_date": "1990-04-26",
+  "country_id": 1649,
+  "club_id": 952734,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 5, "pas": 10, "fir": 10, "tec": 10},
+      "mental": {"otb": 10, "vis": 12, "ant": 12, "dec": 10, "pos": 11, "fla": 10, "tea": 11, "wor": 11, "ldr": 7, "bra": 12, "agg": 8, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 10, "str": 14, "sta": 10, "pac": 10, "jum": 15, "bal": 13, "agi": 9, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 12, "com": 12, "kic": 13, "thr": 13, "one": 10, "ref": 14, "ecc": 7, "rus": 14, "pun": 10},
+      "hidden": {"dir": 9, "cns": 10, "imp": 10, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 103,
+  "potential_ability": 114,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2012, "c": 14006366, "p": 0 },
+    { "s": 2013, "c": 14006366, "p": 1 },
+    { "s": 2014, "c": 14006366, "p": 4 },
+    { "s": 2015, "c": 14006366, "p": 13 },
+    { "s": 2016, "c": 14006366, "p": 25 },
+    { "s": 2017, "c": 102485, "p": 0 },
+    { "s": 2018, "c": 102485, "p": 5 },
+    { "s": 2019, "c": 102483, "p": 22 },
+    { "s": 2020, "c": 108578, "p": 5 },
+    { "s": 2021, "c": 108578, "p": 30 },
+    { "s": 2022, "c": 102483, "p": 4 },
+    { "s": 2022, "c": 952734, "p": 15 },
+    { "s": 2023, "c": 952734, "p": 34 },
+    { "s": 2024, "c": 952734, "p": 35 },
+    { "s": 2025, "c": 14004603, "p": 13 }
+  ]
+}

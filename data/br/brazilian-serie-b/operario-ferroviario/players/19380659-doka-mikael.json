@@ -5,6 +5,14 @@
   "birth_date": "2000-01-24",
   "country_id": 1651,
   "club_id": 311086,
+  "attrs": {
+    "person": {"ada": 15},
+    "player": {
+      "technical": {"cro": 13, "dri": 11, "fin": 8, "hea": 9, "lon": 10, "mar": 9, "pas": 12, "tck": 10, "fir": 12, "tec": 12, "cor": 11, "lth": 10, "fre": 13},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 12, "pos": 9, "fla": 9, "tea": 11, "wor": 11, "ldr": 7, "bra": 10, "agg": 11, "det": 15, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 15, "str": 9, "sta": 12, "pac": 13, "jum": 7, "bal": 9, "agi": 13, "nat": 13}
+    }
+  },
   "positions": [
     {
       "code": "DR",

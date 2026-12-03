@@ -1,0 +1,59 @@
+{
+  "id": 2000444021,
+  "first_name": "Zhasūlan",
+  "last_name": "Ämir",
+  "birth_date": "2006-12-26",
+  "country_id": 119,
+  "club_id": 483762,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 13, "hea": 8, "lon": 10, "mar": 6, "pas": 11, "pen": 12, "tck": 5, "fir": 11, "tec": 13, "cor": 10, "lth": 5, "fre": 11},
+      "mental": {"otb": 12, "vis": 13, "ant": 11, "dec": 8, "pos": 6, "fla": 11, "tea": 13, "wor": 10, "ldr": 11, "bra": 10, "agg": 9, "det": 15, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 14, "str": 6, "sta": 11, "pac": 12, "jum": 6, "bal": 9, "agi": 12},
+      "hidden": {"ver": 16}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 105,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2024, "c": 59130185, "p": 2 },
+    { "s": 2025, "c": 483762, "p": 13 },
+    { "s": 2025, "c": 59130185, "p": 8, "g": 5 }
+  ]
+}

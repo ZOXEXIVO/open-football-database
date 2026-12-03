@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 14, "amb": 11, "loy": 15, "pre": 15, "pro": 10, "spo": 7, "tem": 16, "con": 5},
     "player": {
-      "technical": {"hea": 5, "pas": 11, "fir": 9, "tec": 9},
-      "mental": {"vis": 9, "ant": 9, "dec": 10, "pos": 10, "tea": 13, "wor": 6, "ldr": 8, "bra": 13, "cmp": 13, "cnt": 8},
+      "technical": {"hea": 5, "pas": 11, "fir": 9, "tec": 10},
+      "mental": {"vis": 9, "ant": 9, "dec": 10, "pos": 11, "tea": 13, "wor": 6, "ldr": 8, "bra": 13, "cmp": 13, "cnt": 8},
       "physical": {"acc": 7, "str": 7, "sta": 7, "pac": 6, "bal": 6, "agi": 10},
-      "goalkeeping": {"han": 8, "aer": 8, "cmd": 8, "com": 9, "kic": 10, "thr": 9, "one": 9, "ref": 9, "rus": 18, "pun": 15},
+      "goalkeeping": {"han": 9, "aer": 9, "cmd": 9, "com": 10, "kic": 10, "thr": 9, "one": 9, "ref": 9, "ecc": 5, "rus": 18, "pun": 15},
       "hidden": {"dir": 13}
     }
   },
@@ -30,5 +30,8 @@
   "value": 21000,
   "contract": {    "expiration": "2027-12-31",
     "started": "2025-07-01"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 103279, "p": 0 }
+  ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": 2000131381,
+  "first_name": "Samuel",
+  "last_name": "Krasniqi",
+  "birth_date": "2005-01-03",
+  "country_id": 798,
+  "club_id": 1855,
+  "attrs": {
+    "person": {"amb": 17, "loy": 9, "pre": 14, "pro": 14, "spo": 11, "tem": 8, "con": 8},
+    "player": {
+      "technical": {"cro": 12, "dri": 14, "fin": 8, "hea": 5, "lon": 11, "mar": 6, "pas": 13, "pen": 12, "tck": 6, "fir": 14, "tec": 14, "cor": 12, "lth": 4, "fre": 11},
+      "mental": {"otb": 12, "vis": 13, "ant": 14, "dec": 13, "pos": 8, "fla": 13, "tea": 1, "wor": 13, "ldr": 8, "bra": 11, "agg": 14, "det": 14, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 14, "str": 6, "sta": 13, "pac": 13, "jum": 9, "bal": 10, "agi": 15, "nat": 13},
+      "hidden": {"dir": 7, "inj": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 115,
+  "potential_ability": 140,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1848, "p": 2 },
+    { "s": 2023, "c": 1848, "p": 2 },
+    { "s": 2024, "c": 98000666, "p": 26, "g": 2 },
+    { "s": 2025, "c": 1855, "p": 23, "g": 1 },
+    { "s": 2025, "c": 98000666, "p": 8, "g": 3 }
+  ]
+}

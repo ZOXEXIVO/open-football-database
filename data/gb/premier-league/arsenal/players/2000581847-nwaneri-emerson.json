@@ -1,0 +1,37 @@
+{
+  "id": 2000581847,
+  "first_name": "Emerson",
+  "last_name": "Nwaneri",
+  "birth_date": "2010-08-18",
+  "country_id": 765,
+  "club_id": 602,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 15, "fir": 15, "tec": 15},
+      "mental": {"fla": 17},
+      "physical": {"acc": 16, "pac": 14, "jum": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 85,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -9,
+  "contract": {
+    "salary": 104000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

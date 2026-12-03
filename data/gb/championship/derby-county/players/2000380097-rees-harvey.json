@@ -8,10 +8,11 @@
   "attrs": {
     "person": {"loy": 11},
     "player": {
-      "mental": {"agg": 5},
-      "physical": {"jum": 15, "nat": 14},
-      "goalkeeping": {"aer": 10},
-      "hidden": {"inj": 6}
+      "technical": {"hea": 3, "pas": 9, "fir": 6, "tec": 10},
+      "mental": {"vis": 5, "ant": 8, "dec": 9, "pos": 8, "tea": 10, "wor": 8, "ldr": 5, "bra": 12, "agg": 5, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 8, "str": 7, "sta": 6, "pac": 8, "jum": 13, "bal": 6, "agi": 11, "nat": 14},
+      "goalkeeping": {"han": 8, "aer": 10, "cmd": 7, "com": 5, "kic": 8, "thr": 7, "one": 7, "ref": 10, "ecc": 8, "rus": 4, "pun": 8},
+      "hidden": {"cns": 13, "imp": 12, "inj": 6}
     }
   },
   "positions": [
@@ -34,6 +35,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 645, "p": 0 }
+    { "s": 2024, "c": 645, "p": 0 },
+    { "s": 2025, "c": 645, "p": 0 }
   ]
 }

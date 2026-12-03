@@ -5,6 +5,11 @@
   "birth_date": "2008-02-26",
   "country_id": 754,
   "club_id": 2000287055,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -12,5 +17,10 @@
     }
   ],
   "current_ability": 51,
-  "potential_ability": -55
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 2000287055, "p": 7 },
+    { "s": 2025, "c": 59127607, "p": 1 },
+    { "s": 2025, "c": 2000287055, "p": 12, "g": 6 }
+  ]
 }

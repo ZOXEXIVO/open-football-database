@@ -8,9 +8,10 @@
   "attrs": {
     "person": {"amb": 10, "loy": 12, "pre": 12, "pro": 12, "con": 2},
     "player": {
-      "mental": {"ant": 8, "dec": 9, "pos": 9, "tea": 12, "bra": 9, "cmp": 6, "cnt": 8},
-      "physical": {"acc": 7, "str": 10, "pac": 7, "agi": 8},
-      "goalkeeping": {"han": 8, "aer": 8, "cmd": 9, "com": 10, "kic": 7, "thr": 6, "one": 9, "ref": 11, "ecc": 2, "rus": 9, "pun": 6},
+      "technical": {"pas": 9},
+      "mental": {"ant": 9, "dec": 9, "pos": 9, "tea": 12, "bra": 9, "det": 11, "cmp": 7, "cnt": 9},
+      "physical": {"acc": 10, "str": 10, "pac": 9, "agi": 11},
+      "goalkeeping": {"han": 9, "cmd": 9, "com": 10, "kic": 7, "thr": 6, "one": 10, "ref": 11, "ecc": 2, "rus": 9, "pun": 6},
       "hidden": {"cns": 10}
     }
   },

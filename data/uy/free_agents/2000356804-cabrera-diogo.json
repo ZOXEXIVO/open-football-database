@@ -4,6 +4,14 @@
   "last_name": "Cabrera",
   "birth_date": "2003-01-01",
   "country_id": 1657,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 6, "mar": 10, "pas": 10, "tck": 12, "fir": 10, "tec": 9},
+      "mental": {"otb": 9, "vis": 9, "ant": 8, "dec": 9, "pos": 10, "bra": 12, "cmp": 8},
+      "physical": {"acc": 8, "pac": 12, "jum": 14, "agi": 9},
+      "hidden": {"dir": 13}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -21,6 +29,13 @@
   "current_ability": 88,
   "potential_ability": 106,
   "history": [
+    { "s": 2019, "c": 1921, "p": 0 },
+    { "s": 2020, "c": 1921, "p": 0 },
+    { "s": 2021, "c": 1921, "p": 0 },
+    { "s": 2022, "c": 130849, "p": 0 },
+    { "s": 2023, "c": 130849, "p": 0 },
+    { "s": 2023, "c": 5512782, "p": 0 },
+    { "s": 2024, "c": 5512782, "p": 16 },
     { "s": 2025, "c": 5512782, "p": 13, "g": 1 }
   ],
   "ids": {

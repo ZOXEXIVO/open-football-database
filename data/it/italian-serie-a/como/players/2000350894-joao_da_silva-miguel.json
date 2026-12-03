@@ -5,6 +5,14 @@
   "birth_date": "2008-02-02",
   "country_id": 788,
   "club_id": 1123,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 9, "hea": 6, "lon": 8, "mar": 6, "pas": 9, "pen": 8, "tck": 6, "fir": 10, "tec": 9, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 9, "pos": 7, "fla": 12, "tea": 8, "wor": 12, "ldr": 6, "bra": 10, "agg": 10, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 12, "jum": 8, "bal": 9, "agi": 13, "nat": 12},
+      "hidden": {"dir": 10, "inj": 5, "ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -25,5 +33,8 @@
   "contract": {    "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1123, "p": 0 }
+  ]
 }

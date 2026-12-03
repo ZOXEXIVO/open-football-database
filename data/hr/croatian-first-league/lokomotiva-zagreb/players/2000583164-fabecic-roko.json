@@ -1,0 +1,39 @@
+{
+  "id": 2000583164,
+  "first_name": "Roko",
+  "last_name": "Fabečić",
+  "birth_date": "2010-01-25",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "player": {
+      "technical": {"tck": 11},
+      "physical": {"str": 10, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 129859, "p": 0 },
+    { "s": 2025, "c": 129859, "p": 0 }
+  ]
+}

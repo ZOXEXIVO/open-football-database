@@ -5,6 +5,12 @@
   "birth_date": "2005-01-27",
   "country_id": 761,
   "club_id": 129873,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 11},
+      "physical": {"str": 9, "jum": 12}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -31,6 +37,7 @@
   "potential_ability": -55,
   "history": [
     { "s": 2021, "c": 129873, "p": 2 },
-    { "s": 2024, "c": 129873, "p": 28, "g": 2 }
+    { "s": 2024, "c": 129873, "p": 28, "g": 2 },
+    { "s": 2025, "c": 129873, "p": 15, "g": 2 }
   ]
 }

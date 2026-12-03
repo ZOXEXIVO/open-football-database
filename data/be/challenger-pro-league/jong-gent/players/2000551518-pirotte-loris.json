@@ -1,0 +1,43 @@
+{
+  "id": 2000551518,
+  "first_name": "Loris",
+  "last_name": "Pirotte",
+  "birth_date": "2008-12-08",
+  "country_id": 757,
+  "club_id": 2000181439,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 14, "tec": 11, "lth": 6},
+      "mental": {"vis": 10, "tea": 12, "ldr": 7, "bra": 12, "det": 12},
+      "physical": {"str": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 216, "p": 0 },
+    { "s": 2022, "c": 280, "p": 0 },
+    { "s": 2023, "c": 194, "p": 0 },
+    { "s": 2024, "c": 254, "p": 0 },
+    { "s": 2025, "c": 254, "p": 1 }
+  ]
+}

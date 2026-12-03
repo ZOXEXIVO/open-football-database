@@ -1,0 +1,46 @@
+{
+  "id": 2000072516,
+  "first_name": "Maximilian",
+  "last_name": "Kinzig",
+  "birth_date": "2003-12-04",
+  "country_id": 771,
+  "club_id": 918,
+  "attrs": {
+    "person": {"ada": 5, "amb": 10, "loy": 10, "pre": 8, "pro": 12, "spo": 12, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"hea": 5, "pas": 10, "fir": 7, "tec": 8},
+      "mental": {"otb": 6, "vis": 10, "ant": 10, "dec": 10, "pos": 12, "fla": 4, "tea": 12, "wor": 12, "ldr": 8, "bra": 13, "agg": 12, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 7, "str": 13, "sta": 8, "pac": 8, "jum": 16, "bal": 12, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 11, "kic": 11, "thr": 12, "one": 12, "ref": 12, "ecc": 8, "rus": 14, "pun": 12},
+      "hidden": {"dir": 6, "cns": 12, "imp": 8, "inj": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 85644,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 6002530, "p": 0 },
+    { "s": 2020, "c": 101149, "p": 0 },
+    { "s": 2021, "c": 101149, "p": 0 },
+    { "s": 2022, "c": 101149, "p": 19 },
+    { "s": 2023, "c": 101149, "p": 16 },
+    { "s": 2023, "c": 879282, "p": 10 },
+    { "s": 2024, "c": 879282, "p": 29 },
+    { "s": 2025, "c": 879282, "p": 20 }
+  ]
+}

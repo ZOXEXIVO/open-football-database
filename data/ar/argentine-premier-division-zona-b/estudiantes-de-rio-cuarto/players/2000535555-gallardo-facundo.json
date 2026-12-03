@@ -1,0 +1,36 @@
+{
+  "id": 2000535555,
+  "first_name": "Facundo",
+  "last_name": "Gallardo",
+  "birth_date": "2006-01-13",
+  "country_id": 1649,
+  "club_id": 3101435,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 8, "hea": 11, "pas": 8, "tec": 9},
+      "mental": {"ant": 11, "wor": 13, "agg": 12, "cmp": 11},
+      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 13, "jum": 8, "bal": 8, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 99,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

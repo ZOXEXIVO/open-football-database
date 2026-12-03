@@ -1,0 +1,28 @@
+{
+  "id": 2000573171,
+  "first_name": "José Antonio",
+  "last_name": "Mendoza",
+  "birth_date": "2006-09-06",
+  "country_id": 379,
+  "club_id": 1254,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 4, "fin": 4, "hea": 9, "mar": 9, "tck": 10, "tec": 8},
+      "mental": {"agg": 5},
+      "physical": {"str": 10, "jum": 10},
+      "hidden": {"dir": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "current_ability": 65,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 51014408, "p": 22, "g": 6 },
+    { "s": 2025, "c": 1254, "p": 0 }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 43373959,
+  "first_name": "Giovanni",
+  "last_name": "Alessandretti",
+  "birth_date": "2001-01-01",
+  "country_id": 776,
+  "club_id": 43007150,
+  "attrs": {
+    "person": {"ada": 12, "amb": 8, "loy": 10, "pre": 8, "pro": 10, "spo": 10, "tem": 6, "con": 6},
+    "player": {
+      "technical": {"cro": 7, "dri": 6, "fin": 8, "hea": 14, "lon": 6, "mar": 10, "pas": 10, "pen": 5, "tck": 10, "fir": 11, "tec": 7, "cor": 4, "lth": 14, "fre": 7},
+      "mental": {"otb": 11, "vis": 6, "ant": 11, "dec": 9, "pos": 10, "fla": 7, "tea": 11, "wor": 8, "ldr": 8, "bra": 11, "agg": 9, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 12, "jum": 14, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"dir": 10, "cns": 11, "imp": 9, "inj": 7, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 1105, "p": 0 },
+    { "s": 2017, "c": 1105, "p": 0 },
+    { "s": 2018, "c": 1105, "p": 0 },
+    { "s": 2019, "c": 1105, "p": 0 },
+    { "s": 2020, "c": 7983747, "p": 9 },
+    { "s": 2021, "c": 7983747, "p": 11 },
+    { "s": 2022, "c": 43315321, "p": 28, "g": 6 },
+    { "s": 2023, "c": 108988, "p": 28 },
+    { "s": 2024, "c": 108988, "p": 29, "g": 3 },
+    { "s": 2025, "c": 2226, "p": 29, "g": 4 }
+  ]
+}

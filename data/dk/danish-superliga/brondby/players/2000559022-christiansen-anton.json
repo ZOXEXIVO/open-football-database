@@ -1,0 +1,37 @@
+{
+  "id": 2000559022,
+  "first_name": "Anton",
+  "last_name": "Christiansen",
+  "birth_date": "2010-06-28",
+  "country_id": 764,
+  "club_id": 496,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 496, "p": 0 }
+  ]
+}

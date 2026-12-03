@@ -1,0 +1,42 @@
+{
+  "id": 2000323619,
+  "first_name": "Khaled Ali",
+  "last_name": "Al-Blooshi",
+  "birth_date": "2002-04-20",
+  "country_id": 143,
+  "club_id": 950376,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "hea": 9, "mar": 10, "tck": 10, "fir": 10, "tec": 10, "cor": 6, "lth": 12},
+      "mental": {"otb": 8, "vis": 7, "ant": 8, "dec": 9, "pos": 10, "fla": 6, "tea": 12, "wor": 12, "ldr": 5, "bra": 11, "agg": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 12, "jum": 10, "bal": 9, "agi": 11},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 80,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2018, "c": 950376, "p": 1 },
+    { "s": 2019, "c": 950376, "p": 0 },
+    { "s": 2020, "c": 950376, "p": 1 },
+    { "s": 2021, "c": 950376, "p": 1 },
+    { "s": 2022, "c": 950376, "p": 0 },
+    { "s": 2023, "c": 950376, "p": 5 },
+    { "s": 2024, "c": 950376, "p": 0 },
+    { "s": 2025, "c": 7880052, "p": 0 }
+  ]
+}

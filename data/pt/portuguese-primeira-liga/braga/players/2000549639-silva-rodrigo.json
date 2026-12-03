@@ -1,0 +1,38 @@
+{
+  "id": 2000549639,
+  "first_name": "Rodrigo",
+  "last_name": "Silva",
+  "birth_date": "2009-12-17",
+  "country_id": 788,
+  "club_id": 1488,
+  "attrs": {
+    "person": {"pre": 7},
+    "player": {
+      "technical": {"hea": 14, "mar": 13, "pas": 8, "pen": 11, "tck": 12, "fir": 7, "tec": 8},
+      "mental": {"ant": 13, "dec": 8, "bra": 14, "agg": 16, "det": 14, "cmp": 8},
+      "physical": {"acc": 9, "pac": 11},
+      "hidden": {"dir": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1488, "p": 0 },
+    { "s": 2025, "c": 1488, "p": 0 }
+  ]
+}

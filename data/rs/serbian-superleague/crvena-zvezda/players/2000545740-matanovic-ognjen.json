@@ -1,0 +1,35 @@
+{
+  "id": 2000545740,
+  "first_name": "Ognjen",
+  "last_name": "Matanović",
+  "birth_date": "2010-01-14",
+  "country_id": 802,
+  "club_id": 1955,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 6, "lon": 9, "mar": 8, "pas": 11, "pen": 10, "tck": 8, "fir": 11, "tec": 12, "cor": 10, "lth": 4, "fre": 11},
+      "mental": {"otb": 9, "vis": 12, "ant": 10, "dec": 12, "pos": 7, "fla": 12, "tea": 11, "wor": 11, "ldr": 10, "bra": 10, "agg": 9, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 9, "str": 9, "sta": 9, "pac": 10, "jum": 7, "bal": 9, "agi": 10, "nat": 10},
+      "hidden": {"dir": 8, "cns": 12, "imp": 11, "inj": 5, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 65
+  },
+  "current_ability": 88,
+  "potential_ability": -8,
+  "history": [
+    { "s": 2025, "c": 1955, "p": 1 }
+  ]
+}

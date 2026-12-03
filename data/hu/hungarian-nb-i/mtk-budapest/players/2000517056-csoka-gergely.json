@@ -8,8 +8,8 @@
   "attrs": {
     "player": {
       "technical": {"hea": 10, "mar": 10, "tck": 11},
-      "mental": {"dec": 8, "pos": 10},
-      "physical": {"str": 8, "jum": 13}
+      "mental": {"dec": 9, "pos": 10},
+      "physical": {"acc": 8, "str": 10, "sta": 11, "pac": 10, "jum": 13, "agi": 10}
     }
   },
   "positions": [
@@ -32,5 +32,8 @@
   "contract": {    "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 38006332, "p": 12 }
+  ]
 }

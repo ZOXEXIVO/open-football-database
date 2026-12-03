@@ -7,10 +7,10 @@
   "club_id": 58126754,
   "attrs": {
     "player": {
-      "technical": {"cro": 11, "dri": 7, "fin": 7, "hea": 7, "lon": 7, "mar": 10, "pas": 11, "tck": 11, "fir": 10, "tec": 11, "cor": 6, "lth": 10, "fre": 6},
-      "mental": {"otb": 10, "vis": 11, "ant": 10, "dec": 11, "pos": 9, "tea": 12, "wor": 13, "bra": 11, "agg": 5, "cmp": 8, "cnt": 8},
-      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 12, "jum": 9, "bal": 9, "agi": 11},
-      "hidden": {"cns": 13, "imp": 12}
+      "technical": {"cro": 11, "dri": 7, "fin": 9, "hea": 8, "lon": 7, "mar": 10, "pas": 12, "tck": 12, "fir": 11, "tec": 11, "cor": 9, "lth": 10, "fre": 6},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 11, "pos": 11, "tea": 13, "wor": 14, "bra": 12, "agg": 5, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 12, "str": 9, "sta": 15, "pac": 12, "jum": 10, "bal": 11, "agi": 12},
+      "hidden": {"cns": 14, "imp": 12}
     }
   },
   "positions": [
@@ -33,6 +33,7 @@
   "history": [
     { "s": 2023, "c": 8066975, "p": 11, "g": 1 },
     { "s": 2024, "c": 130548, "p": 29, "g": 1 },
-    { "s": 2024, "c": 8066975, "p": 12 }
+    { "s": 2024, "c": 8066975, "p": 12 },
+    { "s": 2025, "c": 58126754, "p": 26, "g": 2 }
   ]
 }

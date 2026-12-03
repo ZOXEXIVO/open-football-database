@@ -7,9 +7,9 @@
   "club_id": 630,
   "attrs": {
     "player": {
-      "technical": {"pas": 8},
+      "technical": {"pas": 8, "fir": 8, "tec": 8},
       "mental": {"dec": 8, "pos": 8, "bra": 12, "cnt": 9},
-      "physical": {"acc": 10, "str": 11, "agi": 9},
+      "physical": {"acc": 10, "str": 11, "jum": 12, "agi": 9},
       "goalkeeping": {"han": 10, "aer": 12, "cmd": 11, "com": 11, "kic": 13, "one": 10, "ref": 11, "ecc": 5, "pun": 7}
     }
   },
@@ -31,5 +31,8 @@
     "expiration": "2027-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 630, "p": 0 }
+  ]
 }

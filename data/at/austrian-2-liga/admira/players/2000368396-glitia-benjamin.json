@@ -1,0 +1,42 @@
+{
+  "id": 2000368396,
+  "first_name": "Benjamin",
+  "last_name": "Glitia",
+  "birth_date": "2008-08-10",
+  "country_id": 755,
+  "club_id": 16030340,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 11, "pre": 10, "pro": 12, "spo": 11, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 8, "dri": 7, "fin": 5, "hea": 12, "lon": 6, "mar": 11, "pas": 10, "pen": 6, "tck": 11, "fir": 10, "tec": 10, "cor": 4, "lth": 6, "fre": 5},
+      "mental": {"otb": 6, "vis": 8, "ant": 11, "dec": 10, "pos": 11, "fla": 6, "tea": 11, "wor": 11, "ldr": 8, "bra": 12, "agg": 11, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 10, "pac": 12, "jum": 13, "bal": 11, "agi": 9, "nat": 11},
+      "hidden": {"dir": 6, "cns": 10, "imp": 9, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 26780,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 16033101, "p": 26, "g": 1 }
+  ]
+}

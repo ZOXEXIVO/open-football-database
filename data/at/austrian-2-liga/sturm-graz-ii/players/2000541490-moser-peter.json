@@ -1,0 +1,42 @@
+{
+  "id": 2000541490,
+  "first_name": "Peter",
+  "last_name": "Moser",
+  "birth_date": "2010-01-02",
+  "country_id": 755,
+  "club_id": 5602973,
+  "attrs": {
+    "person": {"ada": 13, "amb": 14, "loy": 11, "pre": 12, "pro": 13, "spo": 13, "tem": 13, "con": 3},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 8, "hea": 6, "lon": 8, "mar": 8, "pas": 10, "pen": 8, "tck": 9, "fir": 10, "tec": 10, "cor": 8, "lth": 5, "fre": 8},
+      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 9, "pos": 9, "fla": 10, "tea": 12, "wor": 14, "ldr": 8, "bra": 9, "agg": 10, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 13, "pac": 11, "jum": 6, "bal": 8, "agi": 12, "nat": 13},
+      "hidden": {"dir": 5, "cns": 9, "imp": 11, "inj": 6, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 9568,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 16034828, "p": 0 }
+  ]
+}

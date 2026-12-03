@@ -1,0 +1,40 @@
+{
+  "id": 2000573380,
+  "first_name": "Martim",
+  "last_name": "Correia",
+  "birth_date": "2008-02-23",
+  "country_id": 788,
+  "club_id": 1474,
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 40,
+  "potential_ability": -4,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1474, "p": 0 }
+  ]
+}

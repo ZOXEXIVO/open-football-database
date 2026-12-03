@@ -1,0 +1,38 @@
+{
+  "id": 2000447602,
+  "first_name": "James",
+  "last_name": "Johna",
+  "birth_date": "2001-12-26",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 9, "fin": 12, "hea": 13, "lon": 7, "mar": 2, "pas": 8, "pen": 9, "tck": 3, "fir": 10, "tec": 10, "cor": 4, "lth": 3, "fre": 4},
+      "mental": {"otb": 11, "vis": 7, "ant": 10, "dec": 10, "pos": 3, "fla": 8, "tea": 9, "wor": 11, "ldr": 5, "bra": 11, "agg": 10, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 13, "sta": 11, "pac": 12, "jum": 13, "bal": 11, "agi": 9, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 11, "inj": 6, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 98,
+  "contract": {
+    "salary": 1820,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 99, "p": 7, "g": 1 },
+    { "s": 2025, "c": 99, "p": 6 }
+  ]
+}

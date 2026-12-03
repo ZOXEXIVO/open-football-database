@@ -1,0 +1,36 @@
+{
+  "id": 2000085596,
+  "first_name": "Lyubomir",
+  "last_name": "Todorov",
+  "birth_date": "2005-01-13",
+  "country_id": 760,
+  "club_id": 130856,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 9, "hea": 7, "lon": 10, "pen": 11},
+      "mental": {"otb": 10, "cmp": 10},
+      "physical": {"acc": 11, "str": 4, "sta": 9, "pac": 10, "jum": 6, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 70,
+  "potential_ability": 98,
+  "history": [
+    { "s": 2022, "c": 354, "p": 5 },
+    { "s": 2023, "c": 354, "p": 9 },
+    { "s": 2024, "c": 354, "p": 0 }
+  ]
+}

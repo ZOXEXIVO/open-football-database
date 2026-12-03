@@ -1,0 +1,40 @@
+{
+  "id": 12094769,
+  "first_name": "Yawo",
+  "last_name": "Agbagno",
+  "birth_date": "2000-05-25",
+  "country_id": 50,
+  "club_id": 5340071,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 13, "hea": 11, "lon": 9, "mar": 5, "pas": 9, "pen": 11, "tck": 7, "fir": 11, "tec": 11, "cor": 5, "lth": 8, "fre": 6},
+      "mental": {"otb": 12, "vis": 11, "ant": 13, "dec": 11, "pos": 5, "fla": 7, "tea": 12, "wor": 13, "bra": 14, "agg": 12, "det": 14, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 12, "sta": 13, "pac": 14, "jum": 14, "bal": 12, "agi": 10},
+      "hidden": {"cns": 11, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 105,
+  "potential_ability": 115,
+  "international": {"apps": 11, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2023, "c": 7600575, "p": 25, "g": 12 },
+    { "s": 2024, "c": 7600575, "p": 27, "g": 10 },
+    { "s": 2025, "c": 5340071, "p": 6, "g": 1 },
+    { "s": 2025, "c": 5341592, "p": 3 }
+  ]
+}

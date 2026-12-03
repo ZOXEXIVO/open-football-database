@@ -1,0 +1,36 @@
+{
+  "id": 2000529900,
+  "first_name": "Mohammed",
+  "last_name": "Al-Hamdani",
+  "birth_date": "2001-08-03",
+  "country_id": 133,
+  "club_id": 7920356,
+  "attrs": {
+    "person": {"ada": 3, "amb": 9, "loy": 12, "pre": 12, "pro": 12, "tem": 9},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 8, "hea": 4, "lon": 9, "mar": 6, "pas": 10, "pen": 7, "tck": 6, "fir": 10, "tec": 12, "cor": 10, "lth": 5, "fre": 6},
+      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 8, "pos": 6, "fla": 12, "tea": 9, "wor": 11, "ldr": 8, "bra": 9, "agg": 10, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 15, "str": 6, "sta": 11, "pac": 9, "jum": 6, "bal": 14, "agi": 15, "nat": 10},
+      "hidden": {"dir": 11, "cns": 11, "imp": 12, "inj": 5, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2025, "c": 1030680, "p": 29, "g": 2 }
+  ]
+}

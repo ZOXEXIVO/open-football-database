@@ -1,0 +1,44 @@
+{
+  "id": 2000134239,
+  "first_name": "Víctor",
+  "last_name": "Barberà",
+  "birth_date": "2004-08-20",
+  "country_id": 796,
+  "club_id": 1747,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 11, "pre": 12, "pro": 13, "spo": 14, "tem": 13, "con": 5},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 13, "hea": 12, "lon": 10, "mar": 8, "pas": 11, "pen": 11, "tck": 9, "fir": 12, "tec": 12, "cor": 9, "lth": 7, "fre": 8},
+      "mental": {"otb": 13, "vis": 9, "ant": 9, "dec": 8, "pos": 11, "fla": 12, "tea": 10, "wor": 10, "ldr": 6, "bra": 10, "agg": 11, "det": 14, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 12, "sta": 12, "pac": 13, "jum": 11, "bal": 12, "agi": 12, "nat": 15},
+      "hidden": {"dir": 10, "cns": 10, "imp": 10, "inj": 12, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 140,
+  "contract": {
+    "salary": 428792,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 67035574, "p": 0 },
+    { "s": 2020, "c": 1708, "p": 0 },
+    { "s": 2021, "c": 1708, "p": 0 },
+    { "s": 2022, "c": 1668, "p": 23, "g": 8 },
+    { "s": 2023, "c": 186, "p": 4 },
+    { "s": 2024, "c": 186, "p": 0 },
+    { "s": 2024, "c": 1668, "p": 10, "g": 2 }
+  ]
+}

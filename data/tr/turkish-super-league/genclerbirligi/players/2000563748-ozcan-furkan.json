@@ -1,0 +1,43 @@
+{
+  "id": 2000563748,
+  "first_name": "Furkan",
+  "last_name": "Özcan",
+  "birth_date": "2009-10-01",
+  "country_id": 799,
+  "club_id": 1873,
+  "attrs": {
+    "person": {"ada": 13, "amb": 15, "loy": 12, "pre": 12, "pro": 13, "spo": 15, "tem": 15, "con": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 8, "hea": 5, "lon": 8, "mar": 4, "pas": 7, "pen": 9, "tck": 3, "fir": 10, "tec": 9, "cor": 7, "lth": 4, "fre": 8},
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 11, "pos": 4, "fla": 7, "tea": 11, "wor": 10, "ldr": 7, "bra": 12, "agg": 11, "det": 9, "cmp": 7, "cnt": 11},
+      "physical": {"acc": 12, "str": 5, "sta": 9, "pac": 12, "jum": 7, "bal": 8, "agi": 12, "nat": 10},
+      "hidden": {"dir": 8, "cns": 9, "imp": 10, "inj": 12, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 6240,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

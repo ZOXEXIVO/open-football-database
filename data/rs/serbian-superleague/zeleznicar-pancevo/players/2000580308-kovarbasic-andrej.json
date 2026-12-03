@@ -1,0 +1,41 @@
+{
+  "id": 2000580308,
+  "first_name": "Andrej",
+  "last_name": "Kovarbašić",
+  "birth_date": "2008-06-10",
+  "country_id": 802,
+  "club_id": 62159794,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 11, "tck": 10, "fir": 10, "tec": 12},
+      "mental": {"vis": 10, "ant": 11, "dec": 9, "pos": 12, "tea": 11, "agg": 10, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 12, "str": 10, "sta": 11, "bal": 10, "agi": 11, "nat": 11},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 5744631, "p": 0 },
+    { "s": 2025, "c": 5744631, "p": 0 },
+    { "s": 2025, "c": 62159794, "p": 0 }
+  ]
+}

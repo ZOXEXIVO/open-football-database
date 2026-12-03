@@ -1,0 +1,33 @@
+{
+  "id": 2000546812,
+  "first_name": "Ege",
+  "last_name": "İzmirli",
+  "birth_date": "2008-01-23",
+  "country_id": 799,
+  "club_id": 1865,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1865, "p": 0 }
+  ]
+}

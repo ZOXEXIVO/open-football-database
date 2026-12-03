@@ -1,0 +1,39 @@
+{
+  "id": 2000544888,
+  "first_name": "Ethan",
+  "last_name": "Low",
+  "birth_date": "2009-11-15",
+  "country_id": 765,
+  "club_id": 612,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 14, "pre": 13, "pro": 12, "spo": 9, "tem": 11, "con": 3},
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "fin": 6, "hea": 6, "lon": 6, "mar": 6, "pas": 9, "pen": 6, "tck": 7, "fir": 9, "tec": 10, "cor": 7, "lth": 10, "fre": 7},
+      "mental": {"otb": 8, "vis": 7, "ant": 7, "dec": 6, "pos": 7, "fla": 8, "tea": 12, "wor": 12, "ldr": 8, "bra": 12, "agg": 12, "det": 14, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 12, "jum": 8, "bal": 10, "agi": 10, "nat": 15},
+      "hidden": {"dir": 10, "cns": 9, "imp": 10, "inj": 2, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 64,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

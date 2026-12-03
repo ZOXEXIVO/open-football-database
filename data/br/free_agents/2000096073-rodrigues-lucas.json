@@ -4,6 +4,13 @@
   "last_name": "Rodrigues",
   "birth_date": "2002-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 5, "hea": 12, "lon": 5, "mar": 11, "pas": 10, "tck": 12, "fir": 9, "tec": 9, "lth": 7},
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 10, "pos": 12, "fla": 5, "tea": 12, "bra": 11, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 13, "jum": 14, "bal": 9, "agi": 10, "nat": 11}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -19,5 +26,10 @@
     "right": 100
   },
   "current_ability": 90,
-  "potential_ability": 110
+  "potential_ability": 110,
+  "history": [
+    { "s": 2024, "c": 19277538, "p": 13 },
+    { "s": 2025, "c": 107203, "p": 15, "g": 1 },
+    { "s": 2026, "c": 107203, "p": 12, "g": 1 }
+  ]
 }

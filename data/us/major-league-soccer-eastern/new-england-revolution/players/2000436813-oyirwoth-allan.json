@@ -7,10 +7,10 @@
   "club_id": 1909,
   "attrs": {
     "player": {
-      "technical": {"cro": 7, "dri": 11, "fin": 7, "hea": 11, "lon": 11, "mar": 6, "pas": 10, "tck": 9, "fir": 12, "tec": 12},
-      "mental": {"otb": 12, "vis": 7, "pos": 7, "fla": 13, "tea": 9, "wor": 8, "ldr": 6, "bra": 11, "agg": 15, "det": 12, "cnt": 8},
-      "physical": {"acc": 14, "sta": 12, "pac": 12, "jum": 12, "bal": 10, "agi": 13},
-      "hidden": {"dir": 11}
+      "technical": {"cro": 7, "dri": 11, "fin": 7, "hea": 11, "lon": 11, "mar": 6, "pas": 10, "tck": 9, "fir": 12, "tec": 13},
+      "mental": {"otb": 12, "vis": 9, "ant": 12, "pos": 7, "fla": 13, "tea": 9, "wor": 8, "ldr": 6, "bra": 11, "agg": 15, "det": 12, "cnt": 8},
+      "physical": {"acc": 14, "str": 12, "sta": 12, "pac": 12, "jum": 12, "bal": 10, "agi": 13},
+      "hidden": {"dir": 12}
     }
   },
   "positions": [
@@ -45,7 +45,9 @@
   "international": {"apps": 4, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2025, "c": 1909, "p": 5 },
-    { "s": 2025, "c": 2000015603, "p": 12, "g": 1 }
+    { "s": 2025, "c": 2000015603, "p": 12, "g": 1 },
+    { "s": 2026, "c": 1909, "p": 0 },
+    { "s": 2026, "c": 2000015603, "p": 15, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "1202417"

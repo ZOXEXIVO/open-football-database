@@ -1,0 +1,51 @@
+{
+  "id": 2000541443,
+  "first_name": "Malte",
+  "last_name": "Fismen",
+  "birth_date": "2010-04-06",
+  "country_id": 786,
+  "club_id": 1430,
+  "attrs": {
+    "person": {"amb": 18, "loy": 12, "pre": 12, "pro": 14, "spo": 12, "tem": 12, "con": 6},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 8, "mar": 6, "pas": 10, "pen": 9, "tck": 6, "fir": 11, "tec": 12, "cor": 8, "lth": 6, "fre": 10},
+      "mental": {"otb": 10, "vis": 12, "ant": 12, "dec": 11, "pos": 8, "fla": 13, "tea": 12, "wor": 12, "ldr": 6, "bra": 7, "agg": 8, "det": 17, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 6, "sta": 10, "pac": 12, "jum": 9, "bal": 9, "agi": 13, "nat": 14},
+      "hidden": {"dir": 10, "cns": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 87,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 14456,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1430, "p": 3 },
+    { "s": 2025, "c": 53088756, "p": 15, "g": 5 }
+  ]
+}

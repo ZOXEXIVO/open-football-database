@@ -1,0 +1,47 @@
+{
+  "id": 2000539556,
+  "first_name": "Elie",
+  "last_name": "Mbavu",
+  "birth_date": "2009-10-20",
+  "country_id": 757,
+  "club_id": 258,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 10, "pre": 11, "con": 7},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 7, "hea": 12, "lon": 7, "pas": 12, "tec": 12, "cor": 5, "lth": 6, "fre": 9},
+      "mental": {"otb": 7, "vis": 11, "dec": 9, "pos": 10, "fla": 9, "ldr": 10, "bra": 11, "det": 12, "cnt": 9},
+      "physical": {"str": 11, "sta": 9, "jum": 14, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"dir": 7, "inj": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": -8,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 527959, "p": 0 },
+    { "s": 2020, "c": 18009893, "p": 0 },
+    { "s": 2021, "c": 258, "p": 0 },
+    { "s": 2022, "c": 258, "p": 0 },
+    { "s": 2023, "c": 258, "p": 0 },
+    { "s": 2024, "c": 2000173149, "p": 12, "g": 1 },
+    { "s": 2025, "c": 258, "p": 0 }
+  ]
+}

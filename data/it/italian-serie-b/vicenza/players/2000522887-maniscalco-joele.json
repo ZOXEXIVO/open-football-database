@@ -1,0 +1,38 @@
+{
+  "id": 2000522887,
+  "first_name": "Joele",
+  "last_name": "Maniscalco",
+  "birth_date": "2008-09-11",
+  "country_id": 776,
+  "club_id": 1181,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 24,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1181, "p": 0 },
+    { "s": 2025, "c": 2000416155, "p": 22 }
+  ]
+}

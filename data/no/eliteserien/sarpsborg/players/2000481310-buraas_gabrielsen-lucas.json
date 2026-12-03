@@ -1,0 +1,38 @@
+{
+  "id": 2000481310,
+  "first_name": "Lucas",
+  "last_name": "Buraas Gabrielsen",
+  "birth_date": "2009-02-03",
+  "country_id": 786,
+  "club_id": 53021327,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 12, "pre": 11, "pro": 12, "spo": 11, "tem": 11, "con": 9},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 11, "hea": 4, "lon": 8, "mar": 4, "pas": 7, "pen": 9, "tck": 4, "fir": 11, "tec": 11, "cor": 5, "lth": 4, "fre": 10},
+      "mental": {"otb": 10, "vis": 7, "ant": 9, "dec": 6, "pos": 5, "fla": 12, "tea": 11, "wor": 10, "ldr": 6, "bra": 9, "agg": 11, "det": 13, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 5, "sta": 11, "pac": 12, "jum": 5, "bal": 6, "agi": 8, "nat": 12},
+      "hidden": {"dir": 7, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 801870, "p": 2 },
+    { "s": 2025, "c": 801870, "p": 2 },
+    { "s": 2026, "c": 801870, "p": 0 }
+  ]
+}

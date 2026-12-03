@@ -7,8 +7,8 @@
   "club_id": 14004603,
   "attrs": {
     "player": {
-      "technical": {"cro": 6, "dri": 6, "fin": 5, "hea": 8, "lon": 5, "mar": 11, "pas": 6, "tck": 10, "fir": 9, "tec": 7, "cor": 4, "fre": 4},
-      "physical": {"acc": 11, "str": 11, "sta": 9, "pac": 10, "jum": 17, "bal": 10, "agi": 7},
+      "technical": {"dri": 9, "hea": 10, "mar": 13, "pas": 10, "tck": 12, "fir": 10, "tec": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 9, "pac": 10, "jum": 15, "bal": 10, "agi": 7, "nat": 14},
       "hidden": {"ver": 12}
     }
   },
@@ -35,6 +35,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 14004603, "p": 0 }
+    { "s": 2025, "c": 14004603, "p": 0 },
+    { "s": 2026, "c": 14004603, "p": 0 }
   ]
 }

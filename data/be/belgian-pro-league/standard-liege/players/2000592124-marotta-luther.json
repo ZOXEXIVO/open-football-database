@@ -1,0 +1,32 @@
+{
+  "id": 2000592124,
+  "first_name": "Luther",
+  "last_name": "Marotta",
+  "birth_date": "2010-07-01",
+  "country_id": 757,
+  "club_id": 250,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"cro": 12},
+      "mental": {"ant": 13, "tea": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

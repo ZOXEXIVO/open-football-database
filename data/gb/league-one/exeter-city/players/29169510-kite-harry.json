@@ -1,0 +1,53 @@
+{
+  "id": 29169510,
+  "first_name": "Harry",
+  "last_name": "Kite",
+  "birth_date": "2000-06-29",
+  "country_id": 765,
+  "club_id": 651,
+  "attrs": {
+    "person": {"amb": 12, "loy": 10, "pre": 11, "pro": 16, "spo": 15, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "fin": 9, "hea": 8, "lon": 11, "mar": 9, "pas": 10, "pen": 7, "tck": 9, "fir": 10, "tec": 9, "cor": 9, "lth": 3, "fre": 11},
+      "mental": {"otb": 9, "vis": 9, "ant": 10, "dec": 9, "pos": 10, "fla": 5, "tea": 12, "wor": 12, "ldr": 9, "bra": 13, "agg": 12, "det": 11, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 9, "str": 7, "sta": 10, "pac": 9, "jum": 8, "bal": 9, "agi": 10, "nat": 10},
+      "hidden": {"dir": 12, "cns": 12, "imp": 13, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": 112,
+  "contract": {
+    "salary": 46800,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 651, "p": 0 },
+    { "s": 2017, "c": 651, "p": 0 },
+    { "s": 2018, "c": 4000392, "p": 35, "g": 3 },
+    { "s": 2019, "c": 651, "p": 0 },
+    { "s": 2019, "c": 5103671, "p": 26, "g": 3 },
+    { "s": 2020, "c": 651, "p": 4 },
+    { "s": 2021, "c": 651, "p": 14, "g": 1 },
+    { "s": 2022, "c": 651, "p": 40, "g": 3 },
+    { "s": 2023, "c": 651, "p": 20 },
+    { "s": 2024, "c": 743, "p": 7 },
+    { "s": 2025, "c": 112031, "p": 5 },
+    { "s": 2025, "c": 8325039, "p": 14 }
+  ]
+}

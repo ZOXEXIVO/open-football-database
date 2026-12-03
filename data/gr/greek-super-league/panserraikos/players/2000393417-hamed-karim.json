@@ -5,6 +5,12 @@
   "birth_date": "2005-09-17",
   "country_id": 16,
   "club_id": 129666,
+  "attrs": {
+    "person": {"amb": 13},
+    "player": {
+      "mental": {"det": 14}
+    }
+  },
   "positions": [
     {
       "code": "MR",
@@ -41,7 +47,8 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2020, "c": 106755, "p": 0 },
-    { "s": 2024, "c": 129666, "p": 1 }
+    { "s": 2024, "c": 129666, "p": 1 },
+    { "s": 2025, "c": 36043527, "p": 10 }
   ],
   "ids": {
     "transfermarkt.com": "1238127"

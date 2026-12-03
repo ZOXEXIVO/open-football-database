@@ -1,0 +1,34 @@
+{
+  "id": 2000544485,
+  "first_name": "Mario",
+  "last_name": "Reyes",
+  "birth_date": "2008-06-02",
+  "country_id": 796,
+  "club_id": 967,
+  "attrs": {
+    "person": {"ada": 11, "pro": 12},
+    "player": {
+      "technical": {"dri": 9, "pas": 9},
+      "mental": {"vis": 9, "ant": 8, "dec": 8, "tea": 8, "wor": 9, "ldr": 7, "bra": 9, "det": 11, "cmp": 8, "cnt": 7},
+      "physical": {"str": 7, "sta": 8, "bal": 7, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 8, "com": 8, "kic": 8, "thr": 9, "one": 9, "ref": 12, "ecc": 9, "pun": 8},
+      "hidden": {"cns": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 1710, "p": 0 },
+    { "s": 2025, "c": 969, "p": 0 }
+  ]
+}

@@ -7,8 +7,8 @@
   "club_id": 1028,
   "attrs": {
     "player": {
-      "technical": {"hea": 8, "fir": 12, "tec": 12},
-      "physical": {"jum": 9}
+      "technical": {"hea": 10, "fir": 12, "tec": 12},
+      "physical": {"str": 12, "pac": 12, "jum": 12, "bal": 15}
     }
   },
   "positions": [
@@ -32,7 +32,8 @@
   },
   "history": [
     { "s": 2024, "c": 1046, "p": 23, "g": 3 },
-    { "s": 2025, "c": 1028, "p": 2 }
+    { "s": 2025, "c": 1028, "p": 2 },
+    { "s": 2025, "c": 37044806, "p": 25, "g": 6 }
   ],
   "ids": {
     "transfermarkt.com": "987364"

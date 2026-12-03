@@ -1,0 +1,42 @@
+{
+  "id": 12093918,
+  "first_name": "Aliou",
+  "last_name": "Diao",
+  "birth_date": "2003-10-17",
+  "country_id": 41,
+  "club_id": 130859,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 105,
+  "contract": {
+    "salary": 30420,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 25001307, "p": 1 },
+    { "s": 2023, "c": 1624, "p": 27, "g": 2 },
+    { "s": 2024, "c": 1624, "p": 3 },
+    { "s": 2024, "c": 63000897, "p": 8, "g": 2 },
+    { "s": 2025, "c": 5645573, "p": 17, "g": 7 }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 2000452131,
+  "first_name": "Aleix",
+  "last_name": "Enríquez",
+  "birth_date": "2007-05-29",
+  "country_id": 796,
+  "club_id": 2388,
+  "attrs": {
+    "person": {"pre": 13},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 12, "hea": 6, "lon": 8, "mar": 4, "pas": 10, "tck": 5, "fir": 12, "tec": 13, "cor": 8, "lth": 5, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 7, "dec": 11, "pos": 5, "fla": 14, "tea": 12, "wor": 10, "ldr": 5, "bra": 7, "agg": 11, "det": 12, "cmp": 13, "cnt": 10},
+      "physical": {"acc": 14, "str": 8, "sta": 8, "pac": 12, "jum": 10, "bal": 12, "agi": 12, "nat": 13},
+      "hidden": {"imp": 12, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 89,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 37960,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1717, "p": 0 },
+    { "s": 2023, "c": 1717, "p": 0 },
+    { "s": 2024, "c": 814092, "p": 4 },
+    { "s": 2025, "c": 1717, "p": 0 }
+  ]
+}

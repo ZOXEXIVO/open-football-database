@@ -5,6 +5,11 @@
   "birth_date": "2007-07-23",
   "country_id": 794,
   "club_id": 1620,
+  "attrs": {
+    "player": {
+      "hidden": {"ver": 17}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -28,7 +33,7 @@
   },
   "history": [
     { "s": 2024, "c": 63002927, "p": 10, "g": 3 },
-    { "s": 2025, "c": 1620, "p": 2 }
+    { "s": 2025, "c": 1620, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1245790"

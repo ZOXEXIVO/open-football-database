@@ -5,6 +5,15 @@
   "birth_date": "1991-04-29",
   "country_id": 794,
   "club_id": 2000467935,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 12, "pre": 14, "pro": 15, "spo": 14, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 12, "dri": 10, "fin": 8, "hea": 10, "lon": 9, "mar": 11, "pas": 9, "pen": 8, "tck": 10, "fir": 10, "tec": 8, "cor": 10, "lth": 13, "fre": 6},
+      "mental": {"otb": 10, "vis": 10, "ant": 9, "dec": 8, "pos": 10, "fla": 8, "tea": 11, "wor": 11, "ldr": 9, "bra": 11, "agg": 12, "det": 14, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 6, "str": 9, "sta": 8, "pac": 6, "jum": 9, "bal": 11, "agi": 8, "nat": 13},
+      "hidden": {"dir": 8, "cns": 10, "imp": 11, "inj": 6, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -40,6 +49,7 @@
     { "s": 2018, "c": 6002590, "p": 18 },
     { "s": 2018, "c": 91147792, "p": 6 },
     { "s": 2019, "c": 6002590, "p": 2 },
-    { "s": 2019, "c": 91147792, "p": 9 }
+    { "s": 2019, "c": 91147792, "p": 9 },
+    { "s": 2025, "c": 2000467935, "p": 21 }
   ]
 }

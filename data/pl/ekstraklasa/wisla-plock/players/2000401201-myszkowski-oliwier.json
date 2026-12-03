@@ -1,0 +1,45 @@
+{
+  "id": 2000401201,
+  "first_name": "Oliwier",
+  "last_name": "Myszkowski",
+  "birth_date": "2006-06-22",
+  "country_id": 787,
+  "club_id": 1458,
+  "attrs": {
+    "person": {"ada": 15, "amb": 7, "loy": 7, "pro": 11, "spo": 15, "tem": 7, "con": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 7, "fin": 7, "hea": 8, "lon": 9, "mar": 10, "pas": 11, "pen": 8, "tck": 10, "fir": 9, "tec": 12, "cor": 8, "lth": 7, "fre": 8},
+      "mental": {"otb": 7, "vis": 12, "ant": 9, "dec": 8, "pos": 9, "fla": 11, "tea": 10, "wor": 10, "ldr": 5, "agg": 11, "det": 9, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 11, "str": 8, "sta": 9, "pac": 10, "jum": 10, "bal": 12, "agi": 8, "nat": 13},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 96020194, "p": 2 },
+    { "s": 2024, "c": 96020194, "p": 0 },
+    { "s": 2024, "c": 96030341, "p": 8 },
+    { "s": 2024, "c": 96054875, "p": 2 },
+    { "s": 2025, "c": 54007059, "p": 8 }
+  ]
+}

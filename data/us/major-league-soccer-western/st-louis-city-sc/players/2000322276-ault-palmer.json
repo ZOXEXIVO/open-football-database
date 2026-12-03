@@ -1,0 +1,50 @@
+{
+  "id": 2000322276,
+  "first_name": "Palmer",
+  "last_name": "Ault",
+  "birth_date": "2004-04-19",
+  "country_id": 390,
+  "club_id": 2000153732,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 13, "fin": 12, "hea": 6, "lon": 10, "mar": 5, "pas": 11, "tck": 7, "fir": 12, "tec": 12},
+      "mental": {"ant": 10, "dec": 11},
+      "physical": {"acc": 10, "str": 10, "sta": 12, "pac": 9, "jum": 9, "bal": 11, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 108,
+  "contract": {
+    "salary": 65312,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 981817, "p": 19, "g": 10 },
+    { "s": 2023, "c": 981740, "p": 11, "g": 5 },
+    { "s": 2023, "c": 981817, "p": 15, "g": 5 },
+    { "s": 2024, "c": 981740, "p": 11, "g": 6 },
+    { "s": 2024, "c": 981817, "p": 15, "g": 5 },
+    { "s": 2025, "c": 981817, "p": 19, "g": 16 },
+    { "s": 2026, "c": 2000152202, "p": 15, "g": 7 }
+  ]
+}

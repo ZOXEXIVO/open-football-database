@@ -1,0 +1,43 @@
+{
+  "id": 2000270980,
+  "first_name": "Tobias",
+  "last_name": "Pfeffer",
+  "birth_date": "2004-04-18",
+  "country_id": 755,
+  "club_id": 16046867,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 7, "fin": 5, "hea": 11, "lon": 5, "mar": 11, "pas": 9, "pen": 6, "tck": 12, "fir": 10, "tec": 9, "cor": 4, "lth": 6, "fre": 5},
+      "mental": {"otb": 5, "vis": 8, "ant": 11, "dec": 11, "pos": 12, "fla": 5, "tea": 12, "wor": 12, "ldr": 8, "bra": 12, "agg": 11, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 11, "pac": 11, "jum": 12, "bal": 11, "agi": 9, "nat": 12},
+      "hidden": {"dir": 6, "cns": 12, "imp": 10, "inj": 6, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 107,
+  "contract": {
+    "salary": 23608,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 16002223, "p": 2 },
+    { "s": 2020, "c": 2000023957, "p": 9, "g": 1 },
+    { "s": 2021, "c": 16002223, "p": 21, "g": 1 },
+    { "s": 2022, "c": 16002223, "p": 20, "g": 1 },
+    { "s": 2023, "c": 16002223, "p": 26, "g": 1 },
+    { "s": 2024, "c": 16002223, "p": 21, "g": 2 },
+    { "s": 2025, "c": 16002223, "p": 29, "g": 2 }
+  ]
+}

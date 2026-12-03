@@ -6,8 +6,11 @@
   "country_id": 390,
   "club_id": 980543,
   "attrs": {
+    "person": {"ada": 12, "amb": 11, "loy": 10},
     "player": {
-      "physical": {"str": 7, "jum": 5, "bal": 11}
+      "mental": {"agg": 4, "det": 11},
+      "physical": {"str": 7, "jum": 5, "bal": 11},
+      "hidden": {"dir": 3, "ver": 8}
     }
   },
   "positions": [

@@ -10,8 +10,9 @@
     "player": {
       "technical": {"hea": 12, "pas": 8, "fir": 8, "tec": 6},
       "mental": {"vis": 8, "ant": 8, "dec": 10, "pos": 10, "tea": 10, "wor": 9, "ldr": 7, "bra": 10, "det": 8, "cmp": 7, "cnt": 11},
-      "physical": {"acc": 7, "str": 10, "sta": 11, "pac": 9, "jum": 16, "bal": 7, "agi": 9, "nat": 9},
-      "goalkeeping": {"han": 10, "aer": 15, "cmd": 10, "com": 10, "kic": 7, "thr": 8, "one": 12, "ref": 12}
+      "physical": {"acc": 7, "str": 10, "sta": 11, "pac": 9, "jum": 16, "bal": 7, "agi": 10, "nat": 9},
+      "goalkeeping": {"han": 11, "aer": 15, "cmd": 11, "com": 11, "kic": 7, "thr": 10, "one": 12, "ref": 12, "ecc": 7, "rus": 12, "pun": 11},
+      "hidden": {"inj": 7}
     }
   },
   "positions": [

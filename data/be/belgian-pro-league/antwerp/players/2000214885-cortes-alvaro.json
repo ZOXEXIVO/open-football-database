@@ -1,0 +1,43 @@
+{
+  "id": 2000214885,
+  "first_name": "Álvaro",
+  "last_name": "Cortés",
+  "birth_date": "2005-03-17",
+  "country_id": 796,
+  "club_id": 262,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 10, "pre": 12, "pro": 14, "spo": 12, "tem": 14, "con": 10},
+    "player": {
+      "technical": {"cro": 5, "dri": 7, "fin": 6, "hea": 12, "lon": 6, "mar": 14, "pas": 12, "pen": 6, "tck": 13, "fir": 11, "tec": 11, "cor": 2, "lth": 3, "fre": 5},
+      "mental": {"otb": 8, "vis": 11, "ant": 13, "dec": 11, "pos": 13, "fla": 9, "tea": 12, "wor": 11, "ldr": 12, "bra": 13, "agg": 14, "det": 14, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 12, "str": 15, "sta": 12, "pac": 13, "jum": 15, "bal": 14, "agi": 12, "nat": 14},
+      "hidden": {"dir": 10, "cns": 12, "imp": 12, "inj": 10, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 120,
+  "potential_ability": 156,
+  "contract": {
+    "salary": 468988,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1749, "p": 0 },
+    { "s": 2021, "c": 1708, "p": 0 },
+    { "s": 2023, "c": 1668, "p": 1 },
+    { "s": 2024, "c": 1668, "p": 30 },
+    { "s": 2025, "c": 1668, "p": 27, "g": 3 },
+    { "s": 2025, "c": 1708, "p": 1 }
+  ]
+}

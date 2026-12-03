@@ -5,6 +5,9 @@
   "birth_date": "2004-06-02",
   "country_id": 769,
   "club_id": 350,
+  "attrs": {
+    "person": {"amb": 12, "loy": 11, "pro": 11, "spo": 10}
+  },
   "positions": [
     {
       "code": "AMR",
@@ -23,6 +26,7 @@
   "potential_ability": 100,
   "history": [
     { "s": 2020, "c": 875, "p": 0 },
-    { "s": 2021, "c": 875, "p": 0 }
+    { "s": 2021, "c": 875, "p": 0 },
+    { "s": 2025, "c": 350, "p": 26, "g": 3 }
   ]
 }

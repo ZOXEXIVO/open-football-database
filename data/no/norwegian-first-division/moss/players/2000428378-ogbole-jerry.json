@@ -5,6 +5,14 @@
   "birth_date": "2006-12-24",
   "country_id": 38,
   "club_id": 1355,
+  "attrs": {
+    "person": {"ada": 12, "pro": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 13, "fin": 7, "hea": 4, "lon": 7, "mar": 2, "pas": 8, "fir": 11, "tec": 12, "lth": 1},
+      "mental": {"otb": 9, "fla": 14, "det": 13},
+      "physical": {"acc": 15, "str": 7, "pac": 15, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "AMR",
@@ -23,6 +31,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 1355, "p": 6, "g": 1 }
+    { "s": 2025, "c": 1355, "p": 6, "g": 1 },
+    { "s": 2026, "c": 53088522, "p": 4, "g": 1 }
   ]
 }

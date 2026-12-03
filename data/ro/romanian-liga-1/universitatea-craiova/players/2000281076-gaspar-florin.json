@@ -1,0 +1,46 @@
+{
+  "id": 2000281076,
+  "first_name": "Florin",
+  "last_name": "Gaşpăr",
+  "birth_date": "2007-09-25",
+  "country_id": 790,
+  "club_id": 57111101,
+  "attrs": {
+    "person": {"ada": 5, "amb": 13, "pro": 13},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 7, "hea": 9, "lon": 8, "mar": 8, "pas": 11, "pen": 8, "tck": 11, "fir": 10, "tec": 10, "cor": 8, "lth": 9, "fre": 7},
+      "mental": {"otb": 9, "vis": 9, "ant": 9, "dec": 11, "pos": 8, "fla": 10, "tea": 12, "wor": 13, "ldr": 5, "bra": 13, "agg": 12, "det": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 14, "str": 8, "sta": 10, "pac": 12, "jum": 8, "bal": 8, "agi": 12, "nat": 14},
+      "hidden": {"cns": 9, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 57117617, "p": 19, "g": 2 },
+    { "s": 2024, "c": 57111101, "p": 0 },
+    { "s": 2024, "c": 57131211, "p": 10, "g": 1 },
+    { "s": 2025, "c": 57111101, "p": 1 },
+    { "s": 2025, "c": 57131211, "p": 16, "g": 1 }
+  ]
+}

@@ -7,7 +7,9 @@
   "club_id": 618,
   "attrs": {
     "player": {
-      "mental": {"dec": 8, "tea": 15, "ldr": 12}
+      "technical": {"cro": 5, "dri": 7, "fin": 5, "hea": 11, "lon": 5, "mar": 9, "pas": 10, "tck": 12, "fir": 9, "tec": 9},
+      "mental": {"otb": 6, "vis": 9, "ant": 8, "dec": 8, "pos": 8, "tea": 15, "wor": 11, "ldr": 12, "bra": 11, "agg": 12, "cmp": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 13, "jum": 15, "bal": 8, "agi": 9}
     }
   },
   "positions": [
@@ -30,7 +32,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 618, "p": 0 }
+    { "s": 2024, "c": 618, "p": 0 },
+    { "s": 2025, "c": 618, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1133855"

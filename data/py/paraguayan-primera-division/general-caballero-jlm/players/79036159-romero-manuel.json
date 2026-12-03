@@ -1,0 +1,36 @@
+{
+  "id": 79036159,
+  "first_name": "Manuel",
+  "last_name": "Romero",
+  "birth_date": "1993-03-14",
+  "country_id": 1655,
+  "club_id": 79030602,
+  "attrs": {
+    "person": {"loy": 12, "pre": 12, "tem": 8, "con": 7},
+    "player": {
+      "technical": {"dri": 7, "hea": 13, "mar": 12, "pas": 9, "fir": 9, "tec": 8},
+      "mental": {"otb": 7, "vis": 8, "ant": 12, "dec": 10, "fla": 6, "wor": 15, "ldr": 11, "bra": 15, "agg": 14, "det": 13, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 14, "sta": 12, "pac": 11, "jum": 14, "bal": 13, "agi": 10, "nat": 10},
+      "hidden": {"dir": 13, "cns": 10, "inj": 9, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 114,
+  "history": [
+    { "s": 2022, "c": 79030602, "p": 23, "g": 1 },
+    { "s": 2023, "c": 79030602, "p": 34, "g": 2 },
+    { "s": 2024, "c": 79030602, "p": 38 },
+    { "s": 2025, "c": 5395076, "p": 48, "g": 4 },
+    { "s": 2025, "c": 79030602, "p": 10 }
+  ]
+}

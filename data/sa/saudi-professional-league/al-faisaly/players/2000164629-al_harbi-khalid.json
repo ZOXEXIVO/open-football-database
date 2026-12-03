@@ -1,0 +1,45 @@
+{
+  "id": 2000164629,
+  "first_name": "Khalid",
+  "last_name": "Al-Harbi",
+  "birth_date": "2002-09-01",
+  "country_id": 133,
+  "club_id": 7920362,
+  "attrs": {
+    "person": {"amb": 11, "pre": 11, "pro": 12, "spo": 8, "tem": 8},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 5, "hea": 9, "lon": 5, "mar": 9, "pas": 10, "pen": 5, "tck": 11, "fir": 10, "tec": 10, "cor": 4, "lth": 13, "fre": 4},
+      "mental": {"otb": 9, "vis": 8, "ant": 10, "dec": 9, "pos": 10, "fla": 7, "tea": 14, "wor": 13, "ldr": 8, "bra": 12, "agg": 13, "det": 14, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 15, "str": 7, "sta": 12, "pac": 13, "jum": 6, "bal": 13, "agi": 14, "nat": 12},
+      "hidden": {"dir": 14, "cns": 12, "imp": 13, "inj": 5, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2020, "c": 23405283, "p": 0 },
+    { "s": 2021, "c": 2000152403, "p": 0 },
+    { "s": 2022, "c": 23405283, "p": 0 },
+    { "s": 2023, "c": 23405283, "p": 19 },
+    { "s": 2024, "c": 23405283, "p": 33, "g": 1 },
+    { "s": 2025, "c": 23405283, "p": 32 }
+  ]
+}

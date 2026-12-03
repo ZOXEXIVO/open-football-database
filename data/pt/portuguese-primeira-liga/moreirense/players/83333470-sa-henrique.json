@@ -1,0 +1,44 @@
+{
+  "id": 83333470,
+  "first_name": "Henrique",
+  "last_name": "Sá",
+  "birth_date": "2005-09-18",
+  "country_id": 788,
+  "club_id": 2389,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 7, "hea": 11, "lon": 6, "mar": 10, "pas": 10, "pen": 6, "tck": 11, "fir": 9, "tec": 10, "cor": 6, "lth": 8, "fre": 5},
+      "mental": {"otb": 8, "vis": 8, "ant": 10, "dec": 10, "pos": 11, "fla": 10, "tea": 12, "wor": 11, "ldr": 10, "bra": 9, "agg": 11, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 12, "str": 10, "sta": 13, "pac": 12, "jum": 12, "bal": 11, "agi": 11, "nat": 14},
+      "hidden": {"dir": 8, "cns": 11, "imp": 8, "inj": 7, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 37960,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1487, "p": 0 },
+    { "s": 2020, "c": 1487, "p": 0 },
+    { "s": 2021, "c": 1487, "p": 0 },
+    { "s": 2022, "c": 1487, "p": 0 },
+    { "s": 2022, "c": 1488, "p": 0 },
+    { "s": 2023, "c": 1488, "p": 0 },
+    { "s": 2024, "c": 1488, "p": 0 },
+    { "s": 2025, "c": 2000173154, "p": 9 }
+  ]
+}

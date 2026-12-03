@@ -1,0 +1,44 @@
+{
+  "id": 2000205540,
+  "first_name": "Furkan Emin",
+  "last_name": "Kaçmaz",
+  "birth_date": "2006-06-12",
+  "country_id": 799,
+  "club_id": 130354,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 14, "fin": 10, "hea": 8, "lon": 5, "mar": 5, "pas": 8, "pen": 9, "tck": 6, "fir": 9, "tec": 12, "cor": 6, "lth": 3, "fre": 7},
+      "mental": {"otb": 10, "vis": 9, "ant": 6, "dec": 7, "pos": 4, "fla": 13, "tea": 6, "wor": 7, "ldr": 5, "bra": 8, "agg": 5, "det": 14, "cmp": 7, "cnt": 9},
+      "physical": {"acc": 14, "str": 7, "sta": 9, "pac": 10, "jum": 6, "bal": 10, "agi": 13},
+      "hidden": {"ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 8478376, "p": 0 },
+    { "s": 2023, "c": 8478376, "p": 1 },
+    { "s": 2024, "c": 8478376, "p": 15, "g": 1 },
+    { "s": 2024, "c": 70135946, "p": 0 },
+    { "s": 2025, "c": 8478376, "p": 28, "g": 1 }
+  ]
+}

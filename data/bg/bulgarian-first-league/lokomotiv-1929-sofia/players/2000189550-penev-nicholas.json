@@ -1,0 +1,48 @@
+{
+  "id": 2000189550,
+  "first_name": "Nicholas",
+  "last_name": "Penev",
+  "birth_date": "2005-03-18",
+  "country_id": 760,
+  "club_id": 352,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 8, "fin": 12, "hea": 9, "lon": 9, "mar": 5, "pas": 7, "tck": 6, "fir": 8, "tec": 11, "cor": 12, "lth": 8, "fre": 11},
+      "mental": {"otb": 12, "vis": 10, "ant": 9, "dec": 9, "pos": 6, "fla": 12, "tea": 13, "wor": 11, "ldr": 9, "bra": 7, "agg": 8, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 13, "str": 6, "sta": 9, "pac": 13, "jum": 13, "bal": 8, "agi": 13, "nat": 11},
+      "hidden": {"dir": 7, "cns": 9, "inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 21216,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 7500388, "p": 31, "g": 4 },
+    { "s": 2024, "c": 351, "p": 11 },
+    { "s": 2024, "c": 354, "p": 3 },
+    { "s": 2025, "c": 22069940, "p": 0 }
+  ]
+}

@@ -5,7 +5,13 @@
   "birth_date": "1996-01-01",
   "country_id": 21,
   "attrs": {
-    "person": {"ada": 11, "pre": 12, "pro": 12}
+    "person": {"ada": 11, "pre": 12, "pro": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 7, "hea": 9, "lon": 8, "mar": 4, "pas": 11, "pen": 10, "tck": 4, "fir": 11, "tec": 12, "cor": 11, "lth": 7, "fre": 8},
+      "mental": {"otb": 11, "vis": 11, "ant": 12, "dec": 10, "pos": 5, "fla": 12, "tea": 11, "wor": 9, "ldr": 6, "bra": 9, "agg": 8, "det": 13, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 13, "str": 11, "sta": 10, "pac": 13, "jum": 6, "bal": 11, "agi": 13},
+      "hidden": {"cns": 14, "imp": 6, "inj": 16}
+    }
   },
   "positions": [
     {
@@ -28,6 +34,22 @@
   "current_ability": 92,
   "potential_ability": 120,
   "international": {"apps": 7, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2014, "c": 679, "p": 0 },
+    { "s": 2015, "c": 679, "p": 0 },
+    { "s": 2015, "c": 1009, "p": 14, "g": 1 },
+    { "s": 2016, "c": 1024, "p": 27, "g": 2 },
+    { "s": 2017, "c": 1024, "p": 12 },
+    { "s": 2018, "c": 679, "p": 0 },
+    { "s": 2018, "c": 1575, "p": 9, "g": 1 },
+    { "s": 2019, "c": 679, "p": 0 },
+    { "s": 2019, "c": 539089, "p": 14 },
+    { "s": 2020, "c": 8157175, "p": 0 },
+    { "s": 2021, "c": 8157175, "p": 13 },
+    { "s": 2022, "c": 679, "p": 0 },
+    { "s": 2023, "c": 31000336, "p": 17 },
+    { "s": 2024, "c": 31000336, "p": 24 }
+  ],
   "ids": {
     "transfermarkt.com": "384807"
   }

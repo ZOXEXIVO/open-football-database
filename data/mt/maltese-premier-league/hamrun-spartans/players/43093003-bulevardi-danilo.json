@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 8, "amb": 12, "loy": 12, "pre": 11, "pro": 12, "spo": 11, "tem": 7, "con": 9},
     "player": {
-      "technical": {"cro": 8, "dri": 10, "fin": 8, "hea": 9, "lon": 10, "mar": 10, "pas": 11, "pen": 9, "tck": 12, "fir": 11, "tec": 11, "cor": 9, "lth": 11, "fre": 6},
-      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 11, "pos": 13, "fla": 6, "tea": 11, "wor": 14, "ldr": 11, "bra": 13, "agg": 16, "det": 16, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 13, "str": 12, "sta": 13, "pac": 12, "jum": 9, "bal": 13, "agi": 13, "nat": 13},
-      "hidden": {"dir": 14, "cns": 12, "imp": 11, "inj": 9, "ver": 10}
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 8, "lon": 10, "mar": 10, "pas": 11, "pen": 9, "tck": 12, "fir": 11, "tec": 11, "cor": 9, "lth": 10, "fre": 6},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 10, "pos": 12, "fla": 6, "tea": 11, "wor": 13, "ldr": 11, "bra": 13, "agg": 16, "det": 16, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 11, "jum": 8, "bal": 13, "agi": 12, "nat": 13},
+      "hidden": {"dir": 13, "cns": 12, "imp": 11, "inj": 9, "ver": 10}
     }
   },
   "positions": [
@@ -36,6 +36,8 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2009, "c": 43058684, "p": 0 },
+    { "s": 2010, "c": 43058684, "p": 0 },
     { "s": 2011, "c": 1158, "p": 0 },
     { "s": 2012, "c": 1158, "p": 0 },
     { "s": 2013, "c": 1158, "p": 1 },

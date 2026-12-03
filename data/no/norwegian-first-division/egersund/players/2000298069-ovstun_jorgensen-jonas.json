@@ -1,0 +1,52 @@
+{
+  "id": 2000298069,
+  "first_name": "Jonas",
+  "last_name": "Øvstun Jørgensen",
+  "birth_date": "2006-04-25",
+  "country_id": 786,
+  "club_id": 1301,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 11, "pre": 11, "pro": 12, "spo": 10, "tem": 9, "con": 9},
+    "player": {
+      "technical": {"cro": 5, "dri": 5, "fin": 5, "hea": 9, "lon": 7, "mar": 11, "pas": 8, "pen": 6, "tck": 12, "fir": 8, "tec": 8, "cor": 5, "lth": 11, "fre": 5},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 10, "pos": 10, "fla": 8, "tea": 11, "wor": 11, "ldr": 10, "bra": 11, "agg": 7, "det": 13, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 9, "str": 12, "sta": 11, "pac": 9, "jum": 15, "bal": 13, "agi": 7, "nat": 12},
+      "hidden": {"dir": 12, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 22724,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 53162105, "p": 16 },
+    { "s": 2023, "c": 1301, "p": 2 },
+    { "s": 2023, "c": 53162105, "p": 23 },
+    { "s": 2024, "c": 1301, "p": 0 },
+    { "s": 2025, "c": 1303, "p": 12, "g": 2 },
+    { "s": 2025, "c": 53021876, "p": 15, "g": 1 },
+    { "s": 2026, "c": 53021876, "p": 11 }
+  ]
+}

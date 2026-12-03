@@ -1,0 +1,36 @@
+{
+  "id": 2000567638,
+  "first_name": "Samuel",
+  "last_name": "Alves",
+  "birth_date": "2009-01-10",
+  "country_id": 1651,
+  "club_id": 317,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 10, "hea": 7, "lon": 11, "mar": 8, "pas": 11, "tck": 7, "fir": 10, "tec": 10, "cor": 10, "lth": 7},
+      "mental": {"otb": 11, "vis": 11, "ant": 11, "dec": 7, "pos": 9, "fla": 10, "tea": 11, "ldr": 9, "bra": 9, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 7, "sta": 10, "pac": 11, "jum": 8, "bal": 11, "agi": 12, "nat": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-01-05",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

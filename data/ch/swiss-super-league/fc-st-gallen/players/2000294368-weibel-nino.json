@@ -1,0 +1,41 @@
+{
+  "id": 2000294368,
+  "first_name": "Nino",
+  "last_name": "Weibel",
+  "birth_date": "2007-04-11",
+  "country_id": 798,
+  "club_id": 1853,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 8, "hea": 6, "lon": 7, "mar": 9, "pas": 11, "pen": 8, "tck": 8, "fir": 10, "tec": 12, "cor": 9, "lth": 5, "fre": 7},
+      "mental": {"otb": 14, "vis": 11, "ant": 11, "dec": 11, "pos": 11, "fla": 7, "tea": 14, "wor": 15, "ldr": 6, "bra": 9, "agg": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "sta": 14, "pac": 13, "jum": 8, "bal": 12, "agi": 11, "nat": 13},
+      "hidden": {"dir": 8, "cns": 11, "imp": 8, "inj": 11, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 103,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1853, "p": 14 },
+    { "s": 2025, "c": 98000670, "p": 15, "g": 1 }
+  ]
+}

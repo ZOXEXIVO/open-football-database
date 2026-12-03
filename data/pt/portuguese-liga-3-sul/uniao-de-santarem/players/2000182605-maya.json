@@ -1,0 +1,48 @@
+{
+  "id": 2000182605,
+  "first_name": "Maya",
+  "last_name": "",
+  "birth_date": "2004-08-15",
+  "country_id": 6,
+  "club_id": 2471,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 9, "hea": 5, "lon": 12, "mar": 6, "pas": 11, "tck": 8, "fir": 12, "tec": 12, "cor": 8, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 9, "pos": 5, "fla": 10, "tea": 13, "wor": 13, "ldr": 5, "bra": 12, "agg": 10, "det": 13, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 13, "pac": 12, "jum": 6, "bal": 13, "agi": 12, "nat": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 117,
+  "contract": {
+    "salary": 14508,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 4, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2020, "c": 74, "p": 14 },
+    { "s": 2021, "c": 74, "p": 14, "g": 3 },
+    { "s": 2022, "c": 74, "p": 0 },
+    { "s": 2022, "c": 1481, "p": 0 },
+    { "s": 2023, "c": 74, "p": 8, "g": 1 },
+    { "s": 2023, "c": 1481, "p": 0 },
+    { "s": 2024, "c": 74, "p": 15 },
+    { "s": 2025, "c": 74, "p": 29 }
+  ]
+}

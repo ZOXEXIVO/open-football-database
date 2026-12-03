@@ -1,0 +1,35 @@
+{
+  "id": 2000535583,
+  "first_name": "Artem",
+  "last_name": "Vaschenko",
+  "birth_date": "2008-09-16",
+  "country_id": 758,
+  "club_id": 17040498,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 6, "pas": 8, "fir": 6, "tec": 8},
+      "mental": {"vis": 4, "ant": 8, "dec": 8, "pos": 12, "tea": 4, "wor": 12, "ldr": 8, "bra": 8, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 6, "str": 6, "sta": 6, "pac": 6, "jum": 13, "bal": 6, "agi": 14, "nat": 12},
+      "goalkeeping": {"han": 14, "aer": 8, "cmd": 8, "com": 8, "kic": 12, "thr": 8, "one": 14, "ref": 14, "ecc": 8, "rus": 8, "pun": 8},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 2860,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

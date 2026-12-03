@@ -1,0 +1,28 @@
+{
+  "id": 2000553454,
+  "first_name": "Nikhad",
+  "last_name": "Gasanov",
+  "birth_date": "2005-11-02",
+  "country_id": 791,
+  "club_id": 8068066,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 6, "fir": 5},
+      "mental": {"vis": 5, "pos": 6, "cnt": 9},
+      "physical": {"acc": 7, "str": 11, "pac": 9, "jum": 13, "agi": 7},
+      "goalkeeping": {"aer": 10, "cmd": 6, "thr": 8, "ref": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 30,
+  "potential_ability": 65
+}

@@ -5,6 +5,14 @@
   "birth_date": "2004-12-12",
   "country_id": 22,
   "club_id": 5340073,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 7, "hea": 6, "lon": 9, "mar": 7, "pas": 12, "tck": 10, "fir": 12, "tec": 12, "lth": 4, "fre": 7},
+      "mental": {"otb": 10, "vis": 10, "ant": 12, "dec": 11, "pos": 9, "fla": 11, "tea": 13, "wor": 12, "cmp": 12},
+      "physical": {"acc": 13, "str": 10, "pac": 10, "jum": 8, "bal": 13, "agi": 12},
+      "hidden": {"ver": 11}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -28,6 +36,7 @@
   },
   "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
-    { "s": 2024, "c": 526, "p": 0 }
+    { "s": 2024, "c": 526, "p": 0 },
+    { "s": 2025, "c": 5340073, "p": 24, "g": 1 }
   ]
 }

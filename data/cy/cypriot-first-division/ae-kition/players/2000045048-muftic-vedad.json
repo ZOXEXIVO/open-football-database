@@ -1,0 +1,47 @@
+{
+  "id": 2000045048,
+  "first_name": "Vedad",
+  "last_name": "Muftić",
+  "birth_date": "2001-10-25",
+  "country_id": 759,
+  "club_id": 448,
+  "attrs": {
+    "person": {"ada": 5},
+    "player": {
+      "mental": {"pos": 11, "bra": 12, "cnt": 12},
+      "physical": {"agi": 12},
+      "goalkeeping": {"han": 12, "aer": 12, "cmd": 13, "com": 11, "kic": 11, "thr": 11, "one": 12, "ref": 11, "ecc": 10, "rus": 13, "pun": 13},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 118,
+  "contract": {
+    "expiration": "2028-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 1300156, "p": 0 },
+    { "s": 2016, "c": 1300156, "p": 0 },
+    { "s": 2017, "c": 1300156, "p": 0 },
+    { "s": 2018, "c": 1300156, "p": 0 },
+    { "s": 2019, "c": 1300156, "p": 0 },
+    { "s": 2020, "c": 1300156, "p": 2 },
+    { "s": 2021, "c": 1300156, "p": 2 },
+    { "s": 2022, "c": 1300156, "p": 15 },
+    { "s": 2023, "c": 1300156, "p": 33 },
+    { "s": 2024, "c": 1300156, "p": 31 },
+    { "s": 2025, "c": 1300156, "p": 33 }
+  ]
+}

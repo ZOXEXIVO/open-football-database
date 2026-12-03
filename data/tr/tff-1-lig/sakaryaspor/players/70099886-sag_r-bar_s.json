@@ -1,0 +1,53 @@
+{
+  "id": 70099886,
+  "first_name": "Barış",
+  "last_name": "Sağır",
+  "birth_date": "1994-08-13",
+  "country_id": 799,
+  "club_id": 130346,
+  "attrs": {
+    "person": {"amb": 13, "loy": 8, "pre": 11, "pro": 13, "spo": 11, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 4, "dri": 7, "fin": 5, "hea": 11, "lon": 6, "mar": 12, "pas": 10, "pen": 7, "tck": 11, "fir": 10, "tec": 11, "cor": 3, "lth": 5, "fre": 6},
+      "mental": {"otb": 8, "vis": 11, "ant": 12, "dec": 11, "pos": 13, "fla": 11, "tea": 16, "wor": 13, "ldr": 12, "bra": 12, "agg": 12, "det": 13, "cmp": 11, "cnt": 13},
+      "physical": {"acc": 9, "str": 12, "sta": 12, "pac": 10, "jum": 11, "bal": 12, "agi": 10, "nat": 15},
+      "hidden": {"dir": 11, "cns": 12, "imp": 12, "inj": 2, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 70039748, "p": 21, "g": 2 },
+    { "s": 2016, "c": 70039748, "p": 23, "g": 2 },
+    { "s": 2017, "c": 70039748, "p": 7 },
+    { "s": 2017, "c": 70061796, "p": 15 },
+    { "s": 2018, "c": 1881, "p": 31 },
+    { "s": 2019, "c": 1881, "p": 27, "g": 1 },
+    { "s": 2020, "c": 70061794, "p": 2 },
+    { "s": 2021, "c": 1881, "p": 19, "g": 1 },
+    { "s": 2021, "c": 70054556, "p": 17 },
+    { "s": 2022, "c": 1881, "p": 35, "g": 1 },
+    { "s": 2023, "c": 1301256, "p": 25, "g": 1 },
+    { "s": 2024, "c": 70108691, "p": 30, "g": 2 },
+    { "s": 2025, "c": 70108691, "p": 23, "g": 2 }
+  ]
+}

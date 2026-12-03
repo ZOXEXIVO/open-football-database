@@ -9,8 +9,8 @@
     "player": {
       "technical": {"cro": 4, "dri": 8, "fin": 4, "hea": 12, "lon": 4, "mar": 13, "pas": 9, "pen": 7, "tck": 13, "fir": 8, "tec": 8, "cor": 2, "lth": 5, "fre": 2},
       "mental": {"otb": 6, "vis": 8, "ant": 10, "dec": 10, "pos": 11, "fla": 7, "tea": 12, "wor": 12, "ldr": 7, "bra": 12, "agg": 12, "cmp": 11, "cnt": 10},
-      "physical": {"acc": 12, "str": 13, "sta": 13, "pac": 13, "jum": 14, "bal": 13, "agi": 12, "nat": 16},
-      "hidden": {"dir": 12, "inj": 7}
+      "physical": {"acc": 11, "str": 13, "sta": 13, "pac": 13, "jum": 14, "bal": 13, "agi": 12, "nat": 16},
+      "hidden": {"dir": 12, "inj": 10}
     }
   },
   "positions": [
@@ -41,7 +41,8 @@
     { "s": 2024, "c": 1849, "p": 2 },
     { "s": 2024, "c": 130820, "p": 5, "g": 1 },
     { "s": 2024, "c": 5723683, "p": 11 },
-    { "s": 2025, "c": 1849, "p": 2 }
+    { "s": 2025, "c": 1849, "p": 2 },
+    { "s": 2025, "c": 5723683, "p": 15 }
   ],
   "ids": {
     "transfermarkt.com": "1015823"

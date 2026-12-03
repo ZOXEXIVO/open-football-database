@@ -7,8 +7,9 @@
   "club_id": 1062,
   "attrs": {
     "player": {
-      "technical": {"hea": 10},
-      "physical": {"str": 10, "jum": 11}
+      "technical": {"hea": 10, "mar": 11, "pas": 12, "tck": 11, "tec": 9},
+      "mental": {"otb": 9, "vis": 10, "ant": 10, "dec": 9, "pos": 10, "cnt": 10},
+      "physical": {"acc": 8, "str": 10, "sta": 11, "pac": 10, "jum": 11, "agi": 10}
     }
   },
   "positions": [
@@ -30,6 +31,7 @@
   },
   "history": [
     { "s": 2024, "c": 1062, "p": 0 },
-    { "s": 2025, "c": 1062, "p": 0 }
+    { "s": 2025, "c": 1062, "p": 0 },
+    { "s": 2025, "c": 38041490, "p": 13 }
   ]
 }

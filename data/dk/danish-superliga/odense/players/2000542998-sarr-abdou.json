@@ -1,0 +1,28 @@
+{
+  "id": 2000542998,
+  "first_name": "Abdou",
+  "last_name": "Sarr",
+  "birth_date": "2008-02-18",
+  "country_id": 20,
+  "club_id": 545,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 8, "tec": 8},
+      "mental": {"vis": 8, "dec": 8, "wor": 12, "ldr": 5, "agg": 15, "det": 13, "cnt": 8},
+      "physical": {"acc": 14, "str": 13, "pac": 12},
+      "hidden": {"dir": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -6
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2000129190,
+  "first_name": "Yiğit",
+  "last_name": "Demir",
+  "birth_date": "2003-02-20",
+  "country_id": 799,
+  "club_id": 130289,
+  "attrs": {
+    "person": {"amb": 12, "pre": 8, "pro": 12, "spo": 10, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 5, "hea": 12, "lon": 6, "mar": 12, "pas": 10, "pen": 6, "tck": 12, "fir": 9, "tec": 9, "cor": 3, "lth": 6, "fre": 6},
+      "mental": {"otb": 8, "vis": 11, "ant": 11, "dec": 10, "pos": 11, "fla": 10, "tea": 12, "wor": 12, "ldr": 6, "bra": 11, "agg": 11, "det": 14, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 12, "jum": 13, "bal": 10, "agi": 11, "nat": 11},
+      "hidden": {"dir": 10, "cns": 13, "inj": 8, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 70054569, "p": 18 },
+    { "s": 2022, "c": 70080498, "p": 1 },
+    { "s": 2022, "c": 70080976, "p": 19, "g": 1 },
+    { "s": 2023, "c": 1871, "p": 0 },
+    { "s": 2023, "c": 70135917, "p": 24, "g": 1 },
+    { "s": 2024, "c": 70135917, "p": 30, "g": 2 },
+    { "s": 2025, "c": 70135917, "p": 23 }
+  ]
+}

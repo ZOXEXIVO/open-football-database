@@ -1,0 +1,35 @@
+{
+  "id": 2000572296,
+  "first_name": "Lucas",
+  "last_name": "Alvarado",
+  "birth_date": "2009-11-28",
+  "country_id": 765,
+  "club_id": 691,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 10, "pro": 12, "spo": 11, "tem": 11, "con": 5},
+    "player": {
+      "technical": {"hea": 5, "pas": 10, "fir": 8, "tec": 12},
+      "mental": {"vis": 10, "ant": 8, "dec": 6, "pos": 7, "tea": 8, "wor": 6, "ldr": 5, "bra": 8, "det": 12, "cmp": 13, "cnt": 6},
+      "physical": {"acc": 8, "str": 7, "sta": 8, "pac": 7, "jum": 10, "bal": 9, "agi": 11},
+      "goalkeeping": {"han": 11, "aer": 8, "cmd": 8, "com": 8, "kic": 13, "thr": 8, "one": 9, "ref": 12, "ecc": 6, "rus": 11, "pun": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

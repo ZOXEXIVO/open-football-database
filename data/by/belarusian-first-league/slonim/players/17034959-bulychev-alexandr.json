@@ -1,0 +1,54 @@
+{
+  "id": 17034959,
+  "first_name": "Alexandr",
+  "last_name": "Bulychev",
+  "birth_date": "1999-11-19",
+  "country_id": 758,
+  "club_id": 17026902,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 10, "fin": 10, "hea": 12, "lon": 12, "mar": 6, "pas": 13, "pen": 10, "tck": 6, "fir": 8, "tec": 10, "cor": 4, "lth": 7, "fre": 12},
+      "mental": {"otb": 12, "vis": 13, "ant": 13, "dec": 8, "pos": 6, "fla": 11, "tea": 10, "wor": 8, "ldr": 12, "bra": 10, "agg": 10, "det": 10, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 12, "str": 6, "sta": 6, "pac": 12, "jum": 8, "bal": 8, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 8, "imp": 10, "inj": 4, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": 80,
+  "contract": {
+    "salary": 3848,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1300125, "p": 1 },
+    { "s": 2020, "c": 17004081, "p": 3 },
+    { "s": 2021, "c": 130877, "p": 0 },
+    { "s": 2021, "c": 485662, "p": 12, "g": 1 },
+    { "s": 2022, "c": 477429, "p": 12 },
+    { "s": 2022, "c": 1300113, "p": 13 },
+    { "s": 2023, "c": 1300113, "p": 4 },
+    { "s": 2024, "c": 485671, "p": 33, "g": 5 },
+    { "s": 2025, "c": 130881, "p": 12, "g": 2 },
+    { "s": 2025, "c": 485671, "p": 10, "g": 1 }
+  ]
+}

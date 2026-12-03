@@ -1,0 +1,44 @@
+{
+  "id": 2000013778,
+  "first_name": "Marko",
+  "last_name": "Lazetić",
+  "birth_date": "2004-01-22",
+  "country_id": 802,
+  "club_id": 59127607,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 12, "pre": 9, "pro": 10, "spo": 12, "tem": 12, "con": 11},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 12, "hea": 12, "lon": 9, "mar": 7, "pas": 10, "pen": 12, "tck": 7, "fir": 13, "tec": 13, "cor": 7, "lth": 5, "fre": 8},
+      "mental": {"otb": 14, "vis": 9, "ant": 10, "dec": 10, "pos": 8, "fla": 13, "tea": 12, "wor": 15, "ldr": 7, "bra": 11, "agg": 11, "det": 9, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 15, "sta": 12, "pac": 14, "jum": 14, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 9, "cns": 12, "imp": 8, "inj": 9, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 112,
+  "potential_ability": 128,
+  "international": {"apps": 0, "goals": 0, "u21_apps": 10, "u21_goals": 0},
+  "history": [
+    { "s": 2017, "c": 1955, "p": 0 },
+    { "s": 2018, "c": 1955, "p": 0 },
+    { "s": 2019, "c": 1955, "p": 0 },
+    { "s": 2020, "c": 1955, "p": 1 },
+    { "s": 2020, "c": 5743879, "p": 14, "g": 4 },
+    { "s": 2021, "c": 1099, "p": 0 },
+    { "s": 2021, "c": 1955, "p": 14, "g": 1 },
+    { "s": 2022, "c": 1099, "p": 1 },
+    { "s": 2022, "c": 137973, "p": 10 },
+    { "s": 2023, "c": 1014, "p": 8 },
+    { "s": 2024, "c": 5747642, "p": 32, "g": 1 },
+    { "s": 2025, "c": 1536, "p": 27, "g": 4 }
+  ]
+}

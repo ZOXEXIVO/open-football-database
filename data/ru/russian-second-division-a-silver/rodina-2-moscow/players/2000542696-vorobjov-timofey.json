@@ -1,0 +1,31 @@
+{
+  "id": 2000542696,
+  "first_name": "Timofey",
+  "last_name": "Vorobjov",
+  "birth_date": "2008-06-27",
+  "country_id": 791,
+  "club_id": 2000032541,
+  "attrs": {
+    "player": {
+      "mental": {"pos": 10, "bra": 14},
+      "physical": {"str": 9, "jum": 14},
+      "goalkeeping": {"aer": 12, "ref": 11, "rus": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 56,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 8071666, "p": 11 },
+    { "s": 2025, "c": 58148224, "p": 3 }
+  ]
+}

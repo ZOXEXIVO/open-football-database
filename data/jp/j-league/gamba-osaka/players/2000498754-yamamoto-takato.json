@@ -1,0 +1,42 @@
+{
+  "id": 2000498754,
+  "first_name": "Takato",
+  "last_name": "Yamamoto",
+  "birth_date": "2007-08-24",
+  "country_id": 116,
+  "club_id": 1186,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 12, "pro": 16, "spo": 16, "tem": 16, "con": 2},
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 8, "hea": 6, "lon": 10, "mar": 8, "pas": 14, "pen": 12, "tck": 9, "fir": 14, "tec": 15, "cor": 13, "lth": 6, "fre": 13},
+      "mental": {"otb": 10, "vis": 13, "ant": 10, "dec": 10, "pos": 9, "fla": 13, "tea": 13, "wor": 12, "ldr": 7, "bra": 10, "agg": 8, "det": 15, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 13, "pac": 11, "jum": 8, "bal": 12, "agi": 15, "nat": 12},
+      "hidden": {"dir": 4, "imp": 10, "inj": 8, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 105,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 69472,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2026, "c": 1186, "p": 0 }
+  ]
+}

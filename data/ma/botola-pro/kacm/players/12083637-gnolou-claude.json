@@ -7,7 +7,9 @@
   "club_id": 131258,
   "attrs": {
     "player": {
-      "technical": {"fre": 14}
+      "technical": {"pas": 12, "fre": 14},
+      "mental": {"ant": 11, "tea": 13},
+      "physical": {"acc": 14, "str": 7, "pac": 9, "jum": 6, "bal": 13, "agi": 14, "nat": 6}
     }
   },
   "positions": [
@@ -33,7 +35,7 @@
   },
   "history": [
     { "s": 2023, "c": 12005104, "p": 7 },
-    { "s": 2025, "c": 131258, "p": 26, "g": 2 }
+    { "s": 2025, "c": 131258, "p": 27, "g": 3 }
   ],
   "ids": {
     "transfermarkt.com": "1204104"

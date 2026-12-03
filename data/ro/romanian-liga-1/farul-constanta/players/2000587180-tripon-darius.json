@@ -1,0 +1,38 @@
+{
+  "id": 2000587180,
+  "first_name": "Darius",
+  "last_name": "Tripon",
+  "birth_date": "2009-10-02",
+  "country_id": 790,
+  "club_id": 2000104441,
+  "attrs": {
+    "person": {"ada": 5, "amb": 13, "loy": 13, "pre": 13, "pro": 14, "spo": 12, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 9, "hea": 9, "lon": 8, "mar": 7, "pas": 11, "pen": 7, "tck": 8, "fir": 11, "tec": 11, "cor": 7, "lth": 5, "fre": 8},
+      "mental": {"otb": 10, "vis": 11, "ant": 9, "dec": 8, "pos": 8, "fla": 12, "tea": 11, "wor": 12, "ldr": 7, "bra": 11, "agg": 12, "det": 13, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 7, "sta": 7, "pac": 12, "jum": 10, "bal": 12, "agi": 11, "nat": 14},
+      "hidden": {"dir": 8, "cns": 12, "imp": 12, "inj": 3, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

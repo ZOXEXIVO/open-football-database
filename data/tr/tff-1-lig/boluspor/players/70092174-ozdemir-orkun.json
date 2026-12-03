@@ -1,0 +1,46 @@
+{
+  "id": 70092174,
+  "first_name": "Orkun",
+  "last_name": "Özdemir",
+  "birth_date": "1995-04-23",
+  "country_id": 799,
+  "club_id": 130354,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 10, "pre": 8, "pro": 11, "spo": 12, "tem": 12, "con": 7},
+    "player": {
+      "technical": {"pas": 9, "fir": 11, "tec": 10},
+      "mental": {"vis": 8, "ant": 11, "dec": 9, "pos": 13, "fla": 2, "tea": 11, "wor": 10, "ldr": 5, "bra": 10, "agg": 6, "det": 13, "cmp": 9, "cnt": 12},
+      "physical": {"acc": 8, "str": 10, "sta": 10, "pac": 9, "jum": 10, "bal": 10, "agi": 12, "nat": 10},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 11, "com": 11, "kic": 11, "thr": 12, "one": 10, "ref": 11, "ecc": 1, "rus": 5, "pun": 16},
+      "hidden": {"dir": 4, "cns": 11, "imp": 9, "inj": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 458631, "p": 0 },
+    { "s": 2018, "c": 70081029, "p": 20 },
+    { "s": 2019, "c": 70081029, "p": 20 },
+    { "s": 2020, "c": 453567, "p": 2 },
+    { "s": 2021, "c": 453567, "p": 4 },
+    { "s": 2022, "c": 453567, "p": 20 },
+    { "s": 2023, "c": 1873, "p": 14 },
+    { "s": 2024, "c": 1873, "p": 0 },
+    { "s": 2025, "c": 130354, "p": 12 }
+  ]
+}

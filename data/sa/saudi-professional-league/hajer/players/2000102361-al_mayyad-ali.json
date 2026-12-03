@@ -1,0 +1,35 @@
+{
+  "id": 2000102361,
+  "first_name": "Ali",
+  "last_name": "Al-Mayyad",
+  "birth_date": "1993-11-20",
+  "country_id": 133,
+  "club_id": 7920296,
+  "attrs": {
+    "person": {"ada": 3, "amb": 11, "loy": 7, "pro": 12},
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 11, "hea": 10, "lon": 7, "mar": 7, "pas": 10, "tck": 8, "fir": 10, "tec": 11, "cor": 5, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 10, "pos": 7, "fla": 8, "tea": 11, "wor": 12, "ldr": 7, "bra": 11, "agg": 13, "det": 11, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 10, "jum": 11, "bal": 12, "agi": 12, "nat": 11},
+      "hidden": {"dir": 11, "inj": 6, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2022, "c": 7920360, "p": 22, "g": 1 },
+    { "s": 2023, "c": 23335643, "p": 26, "g": 2 },
+    { "s": 2024, "c": 23002953, "p": 28, "g": 3 },
+    { "s": 2025, "c": 7920364, "p": 17, "g": 3 }
+  ]
+}

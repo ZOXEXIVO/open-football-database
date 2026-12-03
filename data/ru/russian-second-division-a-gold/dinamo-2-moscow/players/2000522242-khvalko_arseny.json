@@ -5,6 +5,11 @@
   "birth_date": "2008-03-10",
   "country_id": 791,
   "club_id": 479504,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -24,6 +29,7 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2025, "c": 479504, "p": 2 },
     { "s": 2025, "c": 2000225057, "p": 5 }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": 19224334,
+  "first_name": "Ian",
+  "last_name": "Prado",
+  "birth_date": "1996-09-25",
+  "country_id": 1651,
+  "club_id": 19072706,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 9, "hea": 9, "lon": 9, "mar": 8, "pas": 10, "tck": 8, "fir": 9, "tec": 11, "lth": 10, "fre": 13},
+      "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 10, "pos": 8, "fla": 11, "tea": 10, "wor": 11, "bra": 10, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 13, "jum": 9, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 87,
+  "potential_ability": 96,
+  "history": [
+    { "s": 2013, "c": 332, "p": 1 },
+    { "s": 2020, "c": 318903, "p": 0 },
+    { "s": 2021, "c": 301212, "p": 8 },
+    { "s": 2022, "c": 19036102, "p": 14, "g": 1 },
+    { "s": 2024, "c": 301321, "p": 8 },
+    { "s": 2025, "c": 301155, "p": 9 },
+    { "s": 2026, "c": 301310, "p": 6 },
+    { "s": 2026, "c": 19072706, "p": 2 }
+  ]
+}

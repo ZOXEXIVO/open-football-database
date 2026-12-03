@@ -7,7 +7,9 @@
   "club_id": 732,
   "attrs": {
     "player": {
-      "technical": {"dri": 13, "fin": 11}
+      "technical": {"dri": 14, "fin": 11},
+      "mental": {"dec": 11, "fla": 15, "tea": 7, "bra": 14, "cnt": 9},
+      "physical": {"acc": 15, "sta": 10, "pac": 13, "jum": 7, "agi": 14}
     }
   },
   "positions": [
@@ -34,6 +36,7 @@
   },
   "history": [
     { "s": 2023, "c": 732, "p": 0 },
-    { "s": 2024, "c": 732, "p": 1 }
+    { "s": 2024, "c": 732, "p": 1 },
+    { "s": 2025, "c": 732, "p": 3 }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": 2000505892,
+  "first_name": "Tinde",
+  "last_name": "Teribé",
+  "birth_date": "2007-06-04",
+  "country_id": 9,
+  "club_id": 102,
+  "attrs": {
+    "person": {"amb": 13, "loy": 10, "pre": 11, "pro": 8, "spo": 8, "tem": 8, "con": 10},
+    "player": {
+      "technical": {"dri": 7, "hea": 13, "mar": 10, "pas": 8, "tck": 11, "fir": 8, "tec": 8, "cor": 4},
+      "mental": {"vis": 7, "ant": 7, "dec": 8, "pos": 9, "fla": 4, "tea": 7, "wor": 7, "agg": 14, "det": 14, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 10, "str": 14, "sta": 12, "pac": 11, "jum": 19, "bal": 14, "agi": 7, "nat": 12},
+      "hidden": {"dir": 12, "cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 1780, "p": 0 },
+    { "s": 2026, "c": 449, "p": 0 }
+  ]
+}

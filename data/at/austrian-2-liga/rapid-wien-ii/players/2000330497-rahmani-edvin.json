@@ -1,0 +1,41 @@
+{
+  "id": 2000330497,
+  "first_name": "Edvin",
+  "last_name": "Rahmani",
+  "birth_date": "2008-07-16",
+  "country_id": 755,
+  "club_id": 5605434,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 8, "hea": 7, "lon": 9, "mar": 8, "pas": 10, "pen": 8, "tck": 9, "fir": 10, "tec": 10, "cor": 8, "lth": 5, "fre": 8},
+      "mental": {"otb": 10, "vis": 11, "ant": 11, "dec": 10, "pos": 6, "fla": 11, "tea": 12, "wor": 12, "ldr": 9, "bra": 9, "agg": 10, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 11, "jum": 8, "bal": 10, "agi": 12, "nat": 12},
+      "hidden": {"dir": 6, "cns": 11, "imp": 12, "inj": 4, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5605434, "p": 3 }
+  ]
+}

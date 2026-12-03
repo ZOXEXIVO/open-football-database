@@ -1,0 +1,37 @@
+{
+  "id": 22082694,
+  "first_name": "Kristiyan",
+  "last_name": "Beshev",
+  "birth_date": "1999-02-21",
+  "country_id": 760,
+  "club_id": 22019542,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 11},
+      "physical": {"str": 12, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2020, "c": 22029000, "p": 2 },
+    { "s": 2021, "c": 22019542, "p": 18 },
+    { "s": 2023, "c": 7500399, "p": 7 },
+    { "s": 2023, "c": 7500915, "p": 17 },
+    { "s": 2024, "c": 7500915, "p": 21 }
+  ]
+}

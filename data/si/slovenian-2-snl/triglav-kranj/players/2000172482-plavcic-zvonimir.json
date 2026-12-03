@@ -1,0 +1,44 @@
+{
+  "id": 2000172482,
+  "first_name": "Zvonimir",
+  "last_name": "Plavčič",
+  "birth_date": "2004-09-01",
+  "country_id": 759,
+  "club_id": 1641,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 4, "fin": 9, "hea": 12, "lon": 10, "mar": 5, "pas": 9, "pen": 12, "tck": 3},
+      "mental": {"pos": 5, "fla": 11, "wor": 8, "ldr": 5, "cmp": 11},
+      "physical": {"acc": 8, "pac": 10, "jum": 13},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": 116,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 16036182, "p": 9 },
+    { "s": 2023, "c": 16161674, "p": 24, "g": 9 },
+    { "s": 2024, "c": 16036182, "p": 7, "g": 2 },
+    { "s": 2024, "c": 16161674, "p": 10, "g": 3 },
+    { "s": 2025, "c": 877202, "p": 19, "g": 2 }
+  ]
+}

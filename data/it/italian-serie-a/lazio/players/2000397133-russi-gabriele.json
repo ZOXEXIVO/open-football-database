@@ -5,6 +5,9 @@
   "birth_date": "2008-04-17",
   "country_id": 776,
   "club_id": 1140,
+  "attrs": {
+    "person": {"loy": 4, "con": 14}
+  },
   "positions": [
     {
       "code": "GK",
@@ -23,6 +26,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1140, "p": 0 }
+    { "s": 2024, "c": 1140, "p": 0 },
+    { "s": 2025, "c": 1140, "p": 0 },
+    { "s": 2026, "c": 7980053, "p": 3 }
   ]
 }

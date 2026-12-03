@@ -1,0 +1,38 @@
+{
+  "id": 2000355702,
+  "first_name": "Habibu",
+  "last_name": "Alakija",
+  "birth_date": "2003-01-20",
+  "country_id": 38,
+  "club_id": 8632213,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 9, "fin": 11, "hea": 10, "lon": 7, "mar": 5, "pas": 8, "pen": 7, "tck": 5, "fir": 11, "tec": 9, "cor": 5, "lth": 5, "fre": 5},
+      "mental": {"otb": 12, "vis": 9, "ant": 10, "dec": 9, "pos": 7, "fla": 8, "tea": 10, "wor": 10, "ldr": 7, "bra": 9, "agg": 9, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 11, "sta": 9, "pac": 12, "jum": 11, "bal": 11, "agi": 10, "nat": 11},
+      "hidden": {"cns": 8, "imp": 7, "ver": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": 93,
+  "contract": {
+    "salary": 988,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 8632213, "p": 7 },
+    { "s": 2025, "c": 8632213, "p": 16, "g": 3 }
+  ]
+}

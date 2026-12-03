@@ -1,0 +1,52 @@
+{
+  "id": 2000259422,
+  "first_name": "Taycan",
+  "last_name": "Etçibaşı",
+  "birth_date": "2007-05-21",
+  "country_id": 771,
+  "club_id": 927,
+  "attrs": {
+    "person": {"amb": 10, "loy": 7, "pro": 8, "spo": 12, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 11, "hea": 8, "lon": 12, "mar": 5, "pas": 11, "pen": 12, "tck": 6, "fir": 13, "tec": 13, "cor": 8, "lth": 6, "fre": 10},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 9, "pos": 5, "fla": 14, "tea": 10, "wor": 13, "ldr": 3, "bra": 11, "agg": 12, "det": 12, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 12, "jum": 10, "bal": 11, "agi": 13, "nat": 7},
+      "hidden": {"dir": 3, "cns": 12, "imp": 11, "inj": 14, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 171340,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 907, "p": 0 },
+    { "s": 2023, "c": 920, "p": 0 },
+    { "s": 2025, "c": 121201, "p": 1 }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 53126608,
+  "first_name": "Adamu",
+  "last_name": "Abubakar",
+  "birth_date": "1997-10-15",
+  "country_id": 38,
+  "club_id": 2000378388,
+  "attrs": {
+    "person": {"ada": 12, "amb": 10, "loy": 12, "pre": 12, "pro": 13, "spo": 12, "tem": 11, "con": 8},
+    "player": {
+      "technical": {"pas": 8, "fir": 8, "tec": 7},
+      "mental": {"otb": 2, "vis": 9, "ant": 10, "dec": 10, "pos": 11, "fla": 8, "tea": 11, "wor": 10, "ldr": 9, "bra": 11, "agg": 9, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 10, "sta": 10, "pac": 11, "jum": 13, "bal": 11, "agi": 9, "nat": 8},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 10, "com": 10, "kic": 8, "thr": 9, "one": 9, "ref": 9, "ecc": 9, "rus": 8, "pun": 9},
+      "hidden": {"dir": 6, "cns": 13, "imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": 97,
+  "contract": {
+    "salary": 1560,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 53087585, "p": 6 },
+    { "s": 2019, "c": 5340763, "p": 3 },
+    { "s": 2020, "c": 5340760, "p": 13 },
+    { "s": 2021, "c": 13188906, "p": 3 },
+    { "s": 2022, "c": 5340752, "p": 1 },
+    { "s": 2023, "c": 5340752, "p": 9 },
+    { "s": 2024, "c": 5410008, "p": 2 }
+  ]
+}

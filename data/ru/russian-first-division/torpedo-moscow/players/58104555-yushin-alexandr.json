@@ -9,8 +9,8 @@
     "person": {"pro": 17, "spo": 17},
     "player": {
       "technical": {"cro": 9, "dri": 12, "fin": 12, "hea": 9, "lon": 12, "mar": 6, "pas": 10, "pen": 10, "tck": 7, "fir": 10, "tec": 12, "cor": 10, "lth": 6, "fre": 10},
-      "mental": {"otb": 10, "vis": 9, "ant": 10, "dec": 9, "pos": 9, "fla": 12, "tea": 9, "wor": 10, "ldr": 8, "bra": 10, "agg": 10, "det": 15, "cmp": 9, "cnt": 10},
-      "physical": {"acc": 13, "str": 8, "sta": 12, "pac": 13, "jum": 9, "bal": 10, "agi": 13, "nat": 13},
+      "mental": {"otb": 10, "vis": 9, "ant": 9, "dec": 9, "pos": 9, "fla": 12, "tea": 9, "wor": 10, "ldr": 8, "bra": 10, "agg": 10, "det": 15, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 13, "str": 8, "sta": 12, "pac": 13, "jum": 12, "bal": 10, "agi": 13, "nat": 13},
       "hidden": {"dir": 7, "cns": 15, "imp": 9, "inj": 7, "ver": 12}
     }
   },
@@ -46,6 +46,7 @@
   "ids": {
     "transfermarkt.com": "285064"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2013, "c": 1529, "p": 0 },
     { "s": 2015, "c": 483917, "p": 6, "g": 1 },

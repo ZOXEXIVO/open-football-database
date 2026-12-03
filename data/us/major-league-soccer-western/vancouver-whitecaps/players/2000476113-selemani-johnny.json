@@ -1,0 +1,43 @@
+{
+  "id": 2000476113,
+  "first_name": "Johnny",
+  "last_name": "Selemani",
+  "birth_date": "2008-03-16",
+  "country_id": 364,
+  "club_id": 4400014,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fir": 11, "tec": 12},
+      "mental": {"dec": 8, "fla": 15},
+      "physical": {"acc": 14, "str": 10, "pac": 13, "jum": 8, "bal": 11, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 65312,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 72043493, "p": 3 },
+    { "s": 2025, "c": 4400014, "p": 1 },
+    { "s": 2025, "c": 72043493, "p": 24, "g": 1 },
+    { "s": 2026, "c": 72043493, "p": 6, "g": 3 }
+  ]
+}

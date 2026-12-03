@@ -6,12 +6,12 @@
   "country_id": 133,
   "club_id": 2000326380,
   "attrs": {
-    "person": {"ada": 3, "amb": 10, "loy": 8, "pro": 13, "spo": 11},
+    "person": {"ada": 3, "amb": 10, "loy": 8, "pro": 13, "spo": 11, "con": 4},
     "player": {
       "technical": {"pas": 9, "tec": 9},
-      "mental": {"otb": 3, "vis": 8, "ant": 11, "dec": 10, "pos": 12, "fla": 3, "tea": 13, "wor": 9, "ldr": 13, "bra": 12, "agg": 8, "det": 11, "cmp": 11, "cnt": 10},
-      "physical": {"acc": 8, "str": 10, "sta": 8, "pac": 7, "jum": 11, "bal": 12, "agi": 14, "nat": 14},
-      "goalkeeping": {"han": 11, "aer": 10, "cmd": 8, "com": 9, "kic": 9, "thr": 11, "one": 11, "ref": 13, "ecc": 11, "rus": 13}
+      "mental": {"otb": 3, "vis": 8, "ant": 11, "dec": 10, "pos": 12, "fla": 3, "tea": 13, "wor": 9, "ldr": 14, "bra": 12, "agg": 8, "det": 11, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 8, "str": 10, "sta": 8, "pac": 7, "jum": 11, "bal": 12, "agi": 13, "nat": 15},
+      "goalkeeping": {"han": 11, "aer": 10, "cmd": 8, "com": 10, "kic": 9, "thr": 12, "one": 11, "ref": 13, "ecc": 11, "rus": 13}
     }
   },
   "positions": [
@@ -47,7 +47,8 @@
     { "s": 2017, "c": 7920365, "p": 14 },
     { "s": 2018, "c": 7920356, "p": 0 },
     { "s": 2022, "c": 5410607, "p": 9 },
-    { "s": 2024, "c": 2000326380, "p": 4 }
+    { "s": 2024, "c": 2000326380, "p": 4 },
+    { "s": 2025, "c": 106780, "p": 23, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "361206"

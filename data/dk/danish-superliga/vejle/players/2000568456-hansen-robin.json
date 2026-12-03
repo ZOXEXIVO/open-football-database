@@ -1,0 +1,36 @@
+{
+  "id": 2000568456,
+  "first_name": "Robin",
+  "last_name": "Hansen",
+  "birth_date": "2009-06-04",
+  "country_id": 764,
+  "club_id": 2142,
+  "attrs": {
+    "person": {"ada": 11, "pro": 11, "con": 5},
+    "player": {
+      "technical": {"fin": 10, "hea": 8, "mar": 4, "pen": 8, "tck": 5, "cor": 7, "lth": 5, "fre": 8},
+      "mental": {"ant": 10, "pos": 8, "tea": 12, "wor": 13, "ldr": 5, "agg": 13},
+      "physical": {"acc": 10, "str": 4, "pac": 11, "jum": 4, "bal": 6, "agi": 11},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 2142, "p": 0 }
+  ]
+}

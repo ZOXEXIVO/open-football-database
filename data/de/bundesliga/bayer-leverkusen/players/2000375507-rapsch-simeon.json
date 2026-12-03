@@ -1,0 +1,36 @@
+{
+  "id": 2000375507,
+  "first_name": "Simeon",
+  "last_name": "Rapsch",
+  "birth_date": "2008-02-09",
+  "country_id": 771,
+  "club_id": 901,
+  "attrs": {
+    "person": {"amb": 13, "loy": 8, "pro": 14, "spo": 12, "tem": 15, "con": 5},
+    "player": {
+      "technical": {"hea": 6, "pas": 10, "fir": 9, "tec": 10},
+      "mental": {"vis": 10, "ant": 8, "dec": 8, "pos": 11, "fla": 6, "tea": 11, "wor": 10, "ldr": 7, "bra": 12, "agg": 8, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 8, "str": 11, "sta": 8, "pac": 8, "jum": 16, "bal": 11, "agi": 12},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 9, "com": 9, "kic": 11, "thr": 12, "one": 12, "ref": 12, "ecc": 12, "rus": 16, "pun": 10},
+      "hidden": {"dir": 3, "imp": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 85644,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

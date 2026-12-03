@@ -7,10 +7,10 @@
   "club_id": 991,
   "attrs": {
     "player": {
-      "technical": {"cro": 7, "dri": 13, "fin": 10, "hea": 7, "lon": 9, "mar": 9, "pas": 11, "tck": 10, "fir": 12, "tec": 12, "cor": 7, "fre": 7},
-      "mental": {"otb": 12, "vis": 12, "ant": 11, "dec": 10, "pos": 10, "fla": 13, "tea": 12, "wor": 13, "ldr": 7, "bra": 12, "agg": 12, "det": 15, "cmp": 11, "cnt": 12},
-      "physical": {"acc": 13, "str": 9, "sta": 10, "pac": 13, "jum": 8, "bal": 12, "agi": 12, "nat": 13},
-      "hidden": {"dir": 11, "cns": 10}
+      "technical": {"cro": 7, "dri": 13, "fin": 12, "hea": 8, "lon": 11, "mar": 9, "pas": 11, "tck": 10, "fir": 12, "tec": 12, "cor": 7, "fre": 7},
+      "mental": {"otb": 13, "vis": 12, "ant": 11, "dec": 11, "pos": 10, "fla": 13, "tea": 12, "wor": 13, "ldr": 7, "bra": 12, "agg": 12, "det": 15, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 13, "str": 11, "sta": 10, "pac": 13, "jum": 12, "bal": 13, "agi": 12, "nat": 13},
+      "hidden": {"dir": 11, "cns": 12}
     }
   },
   "positions": [
@@ -39,6 +39,7 @@
   },
   "history": [
     { "s": 2024, "c": 37060576, "p": 1, "g": 1 },
-    { "s": 2025, "c": 991, "p": 31, "g": 3 }
+    { "s": 2025, "c": 991, "p": 31, "g": 3 },
+    { "s": 2025, "c": 37060576, "p": 13, "g": 1 }
   ]
 }

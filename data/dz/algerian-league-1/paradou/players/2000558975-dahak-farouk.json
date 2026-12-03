@@ -1,0 +1,41 @@
+{
+  "id": 2000558975,
+  "first_name": "Farouk",
+  "last_name": "Dahak",
+  "birth_date": "2006-10-05",
+  "country_id": 5,
+  "club_id": 8628594,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "hea": 6, "lon": 8, "pas": 11, "tck": 6, "fir": 12, "tec": 13, "cor": 7, "lth": 3, "fre": 7},
+      "mental": {"vis": 12, "fla": 13, "bra": 5},
+      "physical": {"str": 6, "sta": 8, "agi": 13},
+      "hidden": {"dir": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

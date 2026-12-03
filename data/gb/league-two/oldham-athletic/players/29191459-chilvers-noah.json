@@ -1,0 +1,51 @@
+{
+  "id": 29191459,
+  "first_name": "Noah",
+  "last_name": "Chilvers",
+  "birth_date": "2001-02-22",
+  "country_id": 765,
+  "club_id": 694,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "pro": 14, "spo": 12, "tem": 8, "con": 2},
+    "player": {
+      "technical": {"cro": 8, "dri": 13, "fin": 10, "hea": 5, "lon": 11, "mar": 6, "pas": 13, "pen": 10, "tck": 7, "fir": 12, "tec": 13, "cor": 9, "lth": 2, "fre": 10},
+      "mental": {"otb": 10, "vis": 13, "ant": 9, "dec": 11, "pos": 7, "fla": 12, "tea": 10, "wor": 11, "ldr": 7, "bra": 7, "agg": 6, "det": 14, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 12, "str": 6, "sta": 14, "pac": 10, "jum": 7, "bal": 12, "agi": 13, "nat": 15},
+      "hidden": {"dir": 5, "cns": 8, "inj": 10, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 99,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 130000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 636, "p": 0 },
+    { "s": 2018, "c": 636, "p": 2 },
+    { "s": 2019, "c": 608, "p": 21, "g": 2 },
+    { "s": 2019, "c": 636, "p": 0 },
+    { "s": 2020, "c": 636, "p": 44, "g": 2 },
+    { "s": 2021, "c": 636, "p": 38, "g": 8 },
+    { "s": 2022, "c": 636, "p": 42, "g": 9 },
+    { "s": 2023, "c": 636, "p": 46, "g": 4 },
+    { "s": 2024, "c": 1593, "p": 30, "g": 3 },
+    { "s": 2025, "c": 1593, "p": 5, "g": 1 }
+  ]
+}

@@ -5,6 +5,14 @@
   "birth_date": "2007-11-12",
   "country_id": 387,
   "club_id": 1043,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "hea": 10, "lon": 7, "mar": 11, "pas": 10, "tck": 12, "fir": 11, "tec": 11, "lth": 10},
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 11, "pos": 11, "wor": 10, "bra": 13, "agg": 14, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 11, "jum": 10, "bal": 12, "agi": 12},
+      "hidden": {"dir": 12, "cns": 8}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -25,5 +33,8 @@
     "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1043, "p": 8 }
+  ]
 }

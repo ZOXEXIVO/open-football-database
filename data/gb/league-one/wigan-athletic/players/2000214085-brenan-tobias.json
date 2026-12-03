@@ -7,9 +7,9 @@
   "club_id": 737,
   "attrs": {
     "player": {
-      "technical": {"cro": 6, "dri": 9, "fin": 6, "hea": 8, "lon": 7, "mar": 10, "pas": 11, "pen": 6, "tck": 10, "fir": 10, "tec": 11, "cor": 5, "lth": 3, "fre": 5},
+      "technical": {"cro": 6, "dri": 10, "fin": 9, "hea": 7, "lon": 8, "mar": 8, "pas": 11, "pen": 6, "tck": 8, "fir": 11, "tec": 12, "cor": 5, "lth": 3, "fre": 5},
       "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 11, "pos": 10, "fla": 7, "tea": 12, "wor": 12, "ldr": 6, "bra": 12, "agg": 11, "det": 13, "cmp": 11, "cnt": 9},
-      "physical": {"acc": 11, "str": 9, "sta": 13, "pac": 11, "jum": 12, "bal": 11, "agi": 10, "nat": 12},
+      "physical": {"acc": 11, "str": 9, "sta": 13, "pac": 11, "jum": 13, "bal": 11, "agi": 10, "nat": 12},
       "hidden": {"dir": 7, "cns": 11, "imp": 8, "inj": 4, "ver": 7}
     }
   },
@@ -39,6 +39,9 @@
     { "s": 2022, "c": 695, "p": 0 },
     { "s": 2023, "c": 695, "p": 0 },
     { "s": 2023, "c": 5103681, "p": 12, "g": 1 },
-    { "s": 2024, "c": 737, "p": 0 }
+    { "s": 2024, "c": 737, "p": 0 },
+    { "s": 2025, "c": 737, "p": 5 },
+    { "s": 2025, "c": 5100047, "p": 16, "g": 3 },
+    { "s": 2026, "c": 737, "p": 1 }
   ]
 }

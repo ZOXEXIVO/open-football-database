@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 12, "amb": 14, "loy": 9, "pre": 10, "pro": 11, "spo": 7, "tem": 7, "con": 9},
     "player": {
-      "technical": {"cro": 10, "dri": 12, "fin": 10, "hea": 7, "lon": 12, "mar": 6, "pas": 12, "pen": 12, "tck": 9, "fir": 12, "tec": 12, "cor": 11, "lth": 5, "fre": 9},
-      "mental": {"otb": 13, "vis": 12, "ant": 12, "dec": 9, "pos": 9, "fla": 14, "tea": 11, "wor": 12, "ldr": 10, "bra": 10, "agg": 12, "det": 13, "cmp": 12, "cnt": 10},
-      "physical": {"acc": 10, "str": 9, "sta": 11, "pac": 9, "jum": 9, "bal": 12, "agi": 10, "nat": 12},
-      "hidden": {"dir": 12, "cns": 10, "imp": 9, "inj": 14, "ver": 10}
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 7, "lon": 12, "mar": 6, "pas": 12, "pen": 12, "tck": 9, "fir": 13, "tec": 13, "cor": 11, "lth": 5, "fre": 9},
+      "mental": {"otb": 13, "vis": 13, "ant": 12, "dec": 9, "pos": 8, "fla": 14, "tea": 11, "wor": 12, "ldr": 10, "bra": 10, "agg": 12, "det": 13, "cmp": 13, "cnt": 10},
+      "physical": {"acc": 8, "str": 8, "sta": 10, "pac": 7, "jum": 9, "bal": 11, "agi": 9, "nat": 12},
+      "hidden": {"dir": 12, "cns": 10, "imp": 9, "inj": 13, "ver": 10}
     }
   },
   "positions": [
@@ -56,6 +56,7 @@
     { "s": 2021, "c": 1573, "p": 4, "g": 1 },
     { "s": 2022, "c": 616, "p": 24, "g": 4 },
     { "s": 2023, "c": 616, "p": 30, "g": 8 },
-    { "s": 2024, "c": 616, "p": 35, "g": 1 }
+    { "s": 2024, "c": 616, "p": 35, "g": 1 },
+    { "s": 2025, "c": 658, "p": 40, "g": 4 }
   ]
 }

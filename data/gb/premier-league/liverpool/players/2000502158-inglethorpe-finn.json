@@ -5,6 +5,12 @@
   "birth_date": "2008-10-01",
   "country_id": 765,
   "club_id": 676,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 13},
+      "mental": {"otb": 13, "wor": 14}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -23,5 +29,8 @@
     "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 676, "p": 0 }
+  ]
 }

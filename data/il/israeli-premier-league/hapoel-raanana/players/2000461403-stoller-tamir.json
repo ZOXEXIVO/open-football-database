@@ -1,0 +1,40 @@
+{
+  "id": 2000461403,
+  "first_name": "Tamir",
+  "last_name": "Stoller",
+  "birth_date": "2004-08-06",
+  "country_id": 775,
+  "club_id": 7860424,
+  "attrs": {
+    "person": {"spo": 10},
+    "player": {
+      "technical": {"pas": 10, "tec": 10},
+      "mental": {"pos": 10, "agg": 13, "cnt": 10},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 10, "kic": 11, "thr": 11, "ref": 12, "rus": 12, "pun": 11},
+      "hidden": {"dir": 10, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 70,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 1094, "p": 0 },
+    { "s": 2019, "c": 7861701, "p": 0 },
+    { "s": 2020, "c": 7861701, "p": 0 },
+    { "s": 2021, "c": 7861701, "p": 2 },
+    { "s": 2022, "c": 7861702, "p": 2 },
+    { "s": 2023, "c": 7861702, "p": 13 },
+    { "s": 2024, "c": 7861702, "p": 9 },
+    { "s": 2025, "c": 42021605, "p": 16 }
+  ]
+}

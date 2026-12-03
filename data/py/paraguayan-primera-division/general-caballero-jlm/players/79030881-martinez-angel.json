@@ -1,0 +1,38 @@
+{
+  "id": 79030881,
+  "first_name": "Ángel",
+  "last_name": "Martínez",
+  "birth_date": "1996-06-26",
+  "country_id": 1655,
+  "club_id": 79030602,
+  "attrs": {
+    "person": {"pre": 12, "pro": 8, "spo": 8, "tem": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 11, "hea": 8, "lon": 11, "mar": 9, "pas": 12, "tck": 8, "fir": 11, "tec": 11},
+      "mental": {"otb": 12, "vis": 9, "ant": 10, "dec": 12, "pos": 8, "fla": 12, "tea": 10, "wor": 13, "ldr": 7, "bra": 10, "agg": 13, "det": 12, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 12, "jum": 9, "bal": 9, "agi": 12, "nat": 9},
+      "hidden": {"dir": 13, "cns": 9, "inj": 15, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 107,
+  "history": [
+    { "s": 2017, "c": 102924, "p": 1 },
+    { "s": 2018, "c": 102924, "p": 0 },
+    { "s": 2022, "c": 79030602, "p": 14 }
+  ]
+}

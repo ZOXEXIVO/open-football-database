@@ -7,8 +7,10 @@
   "club_id": 105180,
   "attrs": {
     "player": {
-      "technical": {"cro": 10, "hea": 8, "pas": 9, "tck": 9},
-      "physical": {"acc": 14, "pac": 13, "jum": 9, "bal": 9, "agi": 11}
+      "technical": {"cro": 10, "dri": 10, "fin": 5, "hea": 8, "lon": 5, "mar": 10, "pas": 9, "tck": 10, "fir": 10, "tec": 10},
+      "mental": {"otb": 11, "vis": 9, "dec": 9, "pos": 9, "fla": 7, "tea": 10, "wor": 10, "agg": 7},
+      "physical": {"acc": 14, "str": 10, "sta": 11, "pac": 13, "jum": 9, "bal": 10, "agi": 11},
+      "hidden": {"dir": 5, "ver": 13}
     }
   },
   "positions": [
@@ -34,7 +36,9 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 6, "u21_goals": 1},
   "history": [
-    { "s": 2025, "c": 2000152066, "p": 23 }
+    { "s": 2025, "c": 2000152066, "p": 23 },
+    { "s": 2026, "c": 2000152066, "p": 1 }
   ]
 }

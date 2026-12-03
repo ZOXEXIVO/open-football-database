@@ -1,0 +1,52 @@
+{
+  "id": 2000051264,
+  "first_name": "Mika",
+  "last_name": "Mettler",
+  "birth_date": "2001-02-07",
+  "country_id": 798,
+  "club_id": 6002479,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12, "loy": 11, "pre": 11, "pro": 13, "spo": 11, "tem": 12, "con": 3},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 5, "hea": 8, "lon": 6, "mar": 10, "pas": 9, "pen": 5, "tck": 12, "fir": 10, "tec": 10, "cor": 6, "lth": 6, "fre": 5},
+      "mental": {"otb": 10, "vis": 8, "ant": 11, "dec": 10, "pos": 11, "fla": 8, "tea": 12, "wor": 13, "ldr": 7, "bra": 10, "agg": 11, "det": 13, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 13, "str": 8, "sta": 13, "pac": 11, "jum": 8, "bal": 9, "agi": 12, "nat": 12},
+      "hidden": {"dir": 5, "cns": 10, "imp": 10, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 94,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 98003428, "p": 21, "g": 1 },
+    { "s": 2019, "c": 98003428, "p": 13 },
+    { "s": 2020, "c": 130820, "p": 6 },
+    { "s": 2020, "c": 98003428, "p": 3 },
+    { "s": 2021, "c": 1210, "p": 12 },
+    { "s": 2021, "c": 98003428, "p": 10, "g": 1 },
+    { "s": 2022, "c": 1210, "p": 14 },
+    { "s": 2022, "c": 137918, "p": 12 },
+    { "s": 2023, "c": 5727277, "p": 24 },
+    { "s": 2024, "c": 5727277, "p": 29, "g": 2 },
+    { "s": 2025, "c": 5727277, "p": 23 }
+  ]
+}

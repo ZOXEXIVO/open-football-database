@@ -1,0 +1,34 @@
+{
+  "id": 2000534995,
+  "first_name": "Andrés",
+  "last_name": "Moreno",
+  "birth_date": "2006-06-23",
+  "country_id": 1658,
+  "club_id": 109189,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 12},
+      "goalkeeping": {"aer": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 109189, "p": 0 }
+  ]
+}

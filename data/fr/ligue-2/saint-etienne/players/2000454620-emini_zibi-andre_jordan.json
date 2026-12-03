@@ -1,0 +1,36 @@
+{
+  "id": 2000454620,
+  "first_name": "Andre Jordan",
+  "last_name": "Emini Zibi",
+  "birth_date": "2008-04-06",
+  "country_id": 11,
+  "club_id": 828,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "mar": 3, "pas": 8, "tck": 3, "fir": 12, "tec": 11},
+      "mental": {"dec": 11, "pos": 3, "fla": 12, "wor": 11, "ldr": 6, "cmp": 7, "cnt": 8},
+      "physical": {"bal": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

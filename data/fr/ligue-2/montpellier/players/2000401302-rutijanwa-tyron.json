@@ -5,6 +5,11 @@
   "birth_date": "2008-02-12",
   "country_id": 769,
   "club_id": 859,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 9}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -23,6 +28,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 859, "p": 0 }
+    { "s": 2024, "c": 859, "p": 0 },
+    { "s": 2025, "c": 859, "p": 0 },
+    { "s": 2025, "c": 860, "p": 0 }
   ]
 }

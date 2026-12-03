@@ -1,0 +1,30 @@
+{
+  "id": 2000583535,
+  "first_name": "Jakob",
+  "last_name": "Strand",
+  "birth_date": "2009-10-11",
+  "country_id": 786,
+  "club_id": 1293,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 7, "str": 13, "pac": 10, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 2000544882, "p": 5 },
+    { "s": 2025, "c": 53036925, "p": 10, "g": 1 },
+    { "s": 2025, "c": 2000544882, "p": 5, "g": 4 }
+  ]
+}

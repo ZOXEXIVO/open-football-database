@@ -5,6 +5,15 @@
   "birth_date": "2007-03-31",
   "country_id": 788,
   "club_id": 736258,
+  "attrs": {
+    "person": {"pre": 6},
+    "player": {
+      "technical": {"cro": 4, "dri": 11, "fin": 10, "hea": 7, "lon": 6, "mar": 3, "pas": 5, "pen": 10, "tck": 4, "fir": 10, "tec": 11, "cor": 4, "lth": 4, "fre": 3},
+      "mental": {"otb": 10, "vis": 8, "ant": 7, "dec": 7, "pos": 4, "fla": 8, "tea": 13, "wor": 10, "bra": 8, "agg": 7, "det": 10, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 9, "str": 7, "sta": 11, "pac": 12, "jum": 16, "bal": 5, "agi": 8, "nat": 13},
+      "hidden": {"ver": 2}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -29,5 +38,10 @@
     "expiration": "2027-06-30",
     "salary": 17940,
     "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2023, "c": 2424, "p": 0 },
+    { "s": 2024, "c": 736258, "p": 0 },
+    { "s": 2025, "c": 526, "p": 0 }
+  ]
 }

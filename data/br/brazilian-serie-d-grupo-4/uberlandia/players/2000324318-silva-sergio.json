@@ -5,6 +5,13 @@
   "birth_date": "2003-05-12",
   "country_id": 1651,
   "club_id": 301200,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "pas": 11},
+      "mental": {"vis": 11, "dec": 10, "pos": 10, "cnt": 10},
+      "physical": {"acc": 8, "pac": 9, "agi": 10}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -22,6 +29,7 @@
   "current_ability": 76,
   "potential_ability": 87,
   "history": [
-    { "s": 2025, "c": 301200, "p": 8, "g": 2 }
+    { "s": 2025, "c": 301200, "p": 8, "g": 2 },
+    { "s": 2026, "c": 301200, "p": 1 }
   ]
 }

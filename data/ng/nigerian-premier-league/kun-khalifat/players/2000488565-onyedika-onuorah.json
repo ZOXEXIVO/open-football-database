@@ -7,10 +7,10 @@
   "club_id": 2000199402,
   "attrs": {
     "player": {
-      "technical": {"cro": 9, "dri": 9, "fin": 8, "hea": 7, "lon": 8, "mar": 6, "pas": 9, "pen": 6, "tck": 7, "fir": 8, "tec": 9, "cor": 6, "lth": 8, "fre": 6},
-      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 9, "pos": 5, "fla": 8, "tea": 11, "wor": 11, "ldr": 7, "bra": 12, "agg": 9, "cmp": 9, "cnt": 9},
-      "physical": {"acc": 12, "str": 12, "sta": 11, "pac": 12, "jum": 11, "bal": 12, "agi": 10, "nat": 12},
-      "hidden": {"cns": 7, "imp": 7, "ver": 4}
+      "technical": {"cro": 8, "dri": 8, "fin": 7, "hea": 7, "lon": 8, "mar": 6, "pas": 8, "pen": 5, "tck": 7, "fir": 7, "tec": 8, "cor": 5, "lth": 7, "fre": 5},
+      "mental": {"otb": 10, "vis": 8, "ant": 9, "dec": 9, "pos": 5, "fla": 8, "tea": 10, "wor": 12, "ldr": 8, "bra": 10, "agg": 9, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 11, "sta": 10, "pac": 12, "jum": 11, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"cns": 9, "imp": 7, "ver": 4}
     }
   },
   "positions": [
@@ -51,5 +51,8 @@
     "expiration": "2026-01-27",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 2000199402, "p": 21, "g": 1 }
+  ]
 }

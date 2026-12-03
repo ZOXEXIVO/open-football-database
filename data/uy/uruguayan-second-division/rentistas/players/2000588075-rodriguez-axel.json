@@ -1,0 +1,35 @@
+{
+  "id": 2000588075,
+  "first_name": "Axel",
+  "last_name": "Rodríguez",
+  "birth_date": "2009-06-13",
+  "country_id": 1657,
+  "club_id": 115039,
+  "attrs": {
+    "player": {
+      "mental": {"fla": 13},
+      "physical": {"jum": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 1925, "p": 0 },
+    { "s": 2024, "c": 115039, "p": 0 },
+    { "s": 2025, "c": 115039, "p": 0 }
+  ]
+}

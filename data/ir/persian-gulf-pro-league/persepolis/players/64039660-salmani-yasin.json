@@ -1,0 +1,53 @@
+{
+  "id": 64039660,
+  "first_name": "Yasin",
+  "last_name": "Salmani",
+  "birth_date": "2002-02-27",
+  "country_id": 114,
+  "club_id": 102860,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 13},
+      "mental": {"fla": 13, "wor": 13},
+      "physical": {"acc": 13, "sta": 14, "pac": 13},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 85
+  },
+  "current_ability": 105,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 7, "u21_goals": 1},
+  "history": [
+    { "s": 2017, "c": 5512191, "p": 0 },
+    { "s": 2018, "c": 5512191, "p": 0 },
+    { "s": 2019, "c": 5512191, "p": 1 },
+    { "s": 2020, "c": 5512191, "p": 16, "g": 4 },
+    { "s": 2021, "c": 5512191, "p": 13, "g": 1 },
+    { "s": 2022, "c": 5512191, "p": 18, "g": 2 },
+    { "s": 2023, "c": 102860, "p": 3, "g": 1 },
+    { "s": 2024, "c": 102860, "p": 10 },
+    { "s": 2025, "c": 102860, "p": 3 }
+  ]
+}

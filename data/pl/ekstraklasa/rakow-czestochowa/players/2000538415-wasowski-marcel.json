@@ -1,0 +1,40 @@
+{
+  "id": 2000538415,
+  "first_name": "Marcel",
+  "last_name": "Wąsowski",
+  "birth_date": "2009-02-25",
+  "country_id": 787,
+  "club_id": 722115,
+  "attrs": {
+    "person": {"ada": 14, "amb": 15, "pre": 15, "pro": 14},
+    "player": {
+      "technical": {"fin": 13, "fir": 11},
+      "mental": {"dec": 13, "fla": 13, "det": 14, "cmp": 13},
+      "hidden": {"cns": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 64,
+  "potential_ability": -55
+}

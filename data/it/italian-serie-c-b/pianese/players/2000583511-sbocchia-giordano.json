@@ -1,0 +1,37 @@
+{
+  "id": 2000583511,
+  "first_name": "Giordano",
+  "last_name": "Sbocchia",
+  "birth_date": "2009-07-17",
+  "country_id": 776,
+  "club_id": 43076616,
+  "attrs": {
+    "person": {"con": 9},
+    "player": {
+      "mental": {"det": 11},
+      "physical": {"jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 50,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 43092860, "p": 0 },
+    { "s": 2024, "c": 2227, "p": 0 },
+    { "s": 2025, "c": 43076616, "p": 0 }
+  ]
+}

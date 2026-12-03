@@ -1,0 +1,43 @@
+{
+  "id": 2000566930,
+  "first_name": "Egnar",
+  "last_name": "Realpe",
+  "birth_date": "2008-05-24",
+  "country_id": 1654,
+  "club_id": 5261737,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000457728, "p": 0 },
+    { "s": 2025, "c": 420, "p": 0 },
+    { "s": 2026, "c": 420, "p": 0 }
+  ]
+}

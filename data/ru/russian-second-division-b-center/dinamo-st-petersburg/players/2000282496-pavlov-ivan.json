@@ -1,0 +1,37 @@
+{
+  "id": 2000282496,
+  "first_name": "Ivan",
+  "last_name": "Pavlov",
+  "birth_date": "2006-02-05",
+  "country_id": 791,
+  "club_id": 476489,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 6, "dec": 8, "pos": 6, "bra": 12, "cmp": 7, "cnt": 7},
+      "physical": {"str": 13, "jum": 17, "agi": 8},
+      "goalkeeping": {"han": 8, "aer": 15, "cmd": 6, "com": 6, "kic": 13, "thr": 12, "one": 13, "ref": 10, "ecc": 10, "rus": 5, "pun": 9},
+      "hidden": {"cns": 7, "imp": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2022, "c": 8066975, "p": 9 },
+    { "s": 2023, "c": 8066975, "p": 3 },
+    { "s": 2024, "c": 130525, "p": 0 },
+    { "s": 2024, "c": 476302, "p": 0 },
+    { "s": 2024, "c": 8066975, "p": 2 },
+    { "s": 2025, "c": 8066991, "p": 2 },
+    { "s": 2026, "c": 2000538225, "p": 1 }
+  ]
+}

@@ -5,6 +5,11 @@
   "birth_date": "2008-08-19",
   "country_id": 769,
   "club_id": 876,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "AML",
@@ -20,5 +25,8 @@
     }
   ],
   "current_ability": 63,
-  "potential_ability": -55
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 876, "p": 0 }
+  ]
 }

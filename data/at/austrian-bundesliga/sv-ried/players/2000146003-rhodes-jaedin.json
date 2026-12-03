@@ -1,0 +1,54 @@
+{
+  "id": 2000146003,
+  "first_name": "Jaedin",
+  "last_name": "Rhodes",
+  "birth_date": "2003-04-11",
+  "country_id": 45,
+  "club_id": 159,
+  "attrs": {
+    "person": {"amb": 13, "loy": 9, "pre": 8, "pro": 11, "spo": 8, "tem": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 14, "fin": 8, "hea": 4, "lon": 11, "mar": 6, "pas": 12, "pen": 10, "tck": 6, "tec": 15, "cor": 10, "lth": 4, "fre": 13},
+      "mental": {"otb": 14, "vis": 11, "ant": 6, "dec": 6, "pos": 9, "fla": 13, "tea": 8, "wor": 8, "ldr": 6, "bra": 6, "agg": 14, "det": 12, "cmp": 12, "cnt": 13},
+      "physical": {"acc": 17, "str": 5, "sta": 12, "pac": 14, "jum": 5, "bal": 10, "agi": 14, "nat": 11},
+      "hidden": {"dir": 8, "cns": 9, "imp": 10, "inj": 3, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 125,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2021, "c": 65035889, "p": 6 },
+    { "s": 2022, "c": 65035889, "p": 17 },
+    { "s": 2023, "c": 65035889, "p": 29, "g": 6 },
+    { "s": 2024, "c": 65035889, "p": 24, "g": 1 },
+    { "s": 2025, "c": 65035889, "p": 29, "g": 9 }
+  ]
+}

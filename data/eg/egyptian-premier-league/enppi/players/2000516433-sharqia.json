@@ -8,7 +8,7 @@
   "attrs": {
     "person": {"amb": 14},
     "player": {
-      "mental": {"det": 13}
+      "mental": {"det": 15}
     }
   },
   "positions": [
@@ -27,5 +27,8 @@
   "contract": {    "expiration": "2030-07-31",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 8101334, "p": 5 }
+  ]
 }

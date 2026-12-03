@@ -5,12 +5,12 @@
   "birth_date": "2000-01-01",
   "country_id": 786,
   "attrs": {
-    "person": {"ada": 15, "amb": 11, "loy": 12, "pre": 12, "pro": 14, "spo": 14, "tem": 13, "con": 7},
+    "person": {"ada": 15, "amb": 7, "loy": 12, "pre": 12, "pro": 10, "spo": 14, "tem": 13, "con": 7},
     "player": {
       "technical": {"cro": 11, "dri": 9, "fin": 6, "hea": 7, "lon": 8, "mar": 11, "pas": 9, "pen": 6, "tck": 11, "fir": 10, "tec": 8, "cor": 10, "lth": 12, "fre": 7},
-      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 10, "pos": 11, "fla": 12, "tea": 11, "wor": 14, "ldr": 7, "bra": 12, "agg": 8, "det": 10, "cmp": 10, "cnt": 9},
-      "physical": {"acc": 12, "str": 9, "sta": 14, "pac": 13, "jum": 8, "bal": 9, "agi": 11, "nat": 9},
-      "hidden": {"dir": 7, "cns": 10}
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 10, "pos": 11, "fla": 12, "tea": 11, "wor": 11, "ldr": 7, "bra": 8, "agg": 8, "det": 8, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 12, "pac": 13, "jum": 8, "bal": 9, "agi": 11, "nat": 9},
+      "hidden": {"dir": 7, "cns": 8}
     }
   },
   "positions": [
@@ -29,6 +29,20 @@
   },
   "current_ability": 88,
   "potential_ability": 96,
+  "history": [
+    { "s": 2015, "c": 53037079, "p": 3 },
+    { "s": 2016, "c": 53037079, "p": 8, "g": 1 },
+    { "s": 2017, "c": 53037079, "p": 22, "g": 2 },
+    { "s": 2018, "c": 53037079, "p": 23 },
+    { "s": 2019, "c": 53037079, "p": 26 },
+    { "s": 2020, "c": 1294, "p": 15 },
+    { "s": 2021, "c": 1294, "p": 16 },
+    { "s": 2022, "c": 1294, "p": 23, "g": 2 },
+    { "s": 2023, "c": 1294, "p": 22, "g": 2 },
+    { "s": 2024, "c": 1294, "p": 26, "g": 1 },
+    { "s": 2025, "c": 1294, "p": 5 },
+    { "s": 2025, "c": 53037079, "p": 6 }
+  ],
   "ids": {
     "transfermarkt.com": "519888"
   }

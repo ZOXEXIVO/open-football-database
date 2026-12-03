@@ -1,0 +1,32 @@
+{
+  "id": 2000580009,
+  "first_name": "Jai",
+  "last_name": "Nwosu",
+  "birth_date": "2010-03-03",
+  "country_id": 765,
+  "club_id": 617,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10},
+      "physical": {"acc": 13, "pac": 15, "jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

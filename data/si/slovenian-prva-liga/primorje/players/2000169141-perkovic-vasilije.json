@@ -1,0 +1,45 @@
+{
+  "id": 2000169141,
+  "first_name": "Vasilije",
+  "last_name": "Perković",
+  "birth_date": "2002-08-21",
+  "country_id": 771,
+  "club_id": 1636,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 8, "fin": 8, "hea": 9, "lon": 9, "mar": 10, "pas": 11, "pen": 10, "tck": 12, "fir": 11, "tec": 10, "cor": 10, "lth": 11, "fre": 8},
+      "mental": {"otb": 10, "vis": 12, "ant": 10, "dec": 10, "pos": 12, "fla": 10, "tea": 11, "wor": 13, "ldr": 11, "bra": 11, "agg": 11, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 10, "str": 11, "sta": 11, "pac": 10, "jum": 9, "bal": 10, "agi": 12},
+      "hidden": {"cns": 11, "imp": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 8403792, "p": 22, "g": 1 },
+    { "s": 2022, "c": 5780640, "p": 3 },
+    { "s": 2022, "c": 8403792, "p": 16 },
+    { "s": 2023, "c": 5780640, "p": 20 },
+    { "s": 2024, "c": 5780640, "p": 8 },
+    { "s": 2025, "c": 5780640, "p": 10 }
+  ]
+}

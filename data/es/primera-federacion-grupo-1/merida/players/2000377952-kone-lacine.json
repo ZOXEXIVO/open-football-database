@@ -1,0 +1,41 @@
+{
+  "id": 2000377952,
+  "first_name": "Lacine",
+  "last_name": "Koné",
+  "birth_date": "2002-11-01",
+  "country_id": 24,
+  "club_id": 4212284,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 13, "hea": 13, "lon": 10, "mar": 7, "pas": 8, "pen": 13, "tck": 7, "fir": 11, "tec": 10, "cor": 6, "lth": 6, "fre": 6},
+      "mental": {"otb": 10, "vis": 8, "ant": 11, "dec": 11, "pos": 7, "fla": 7, "tea": 12, "wor": 11, "ldr": 8, "bra": 13, "agg": 12, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 14, "sta": 11, "pac": 13, "jum": 16, "bal": 9, "agi": 8, "nat": 11},
+      "hidden": {"dir": 9, "cns": 12, "imp": 12, "inj": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 101,
+  "potential_ability": 108,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 4212265, "p": 2 },
+    { "s": 2022, "c": 4212265, "p": 26, "g": 2 },
+    { "s": 2023, "c": 4212265, "p": 35, "g": 22 },
+    { "s": 2024, "c": 1750, "p": 29, "g": 3 },
+    { "s": 2025, "c": 1954, "p": 11 },
+    { "s": 2025, "c": 4212165, "p": 16, "g": 10 }
+  ]
+}

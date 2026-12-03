@@ -1,0 +1,43 @@
+{
+  "id": 2000022270,
+  "first_name": "Shohjahon",
+  "last_name": "Sultonmurodov",
+  "birth_date": "2001-03-19",
+  "country_id": 144,
+  "club_id": 484434,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 3, "dri": 11, "fin": 4, "hea": 12, "mar": 12, "pas": 11, "tck": 14, "fir": 11, "tec": 11, "cor": 2},
+      "mental": {"otb": 5, "vis": 12, "ant": 11, "dec": 12, "pos": 11, "fla": 6, "tea": 15, "wor": 15, "ldr": 11, "bra": 13, "agg": 13, "cmp": 8, "cnt": 12},
+      "physical": {"acc": 10, "str": 11, "sta": 12, "pac": 9, "jum": 10, "bal": 10, "agi": 8},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 475411, "p": 0 },
+    { "s": 2021, "c": 2000091387, "p": 15 },
+    { "s": 2022, "c": 485461, "p": 12 },
+    { "s": 2023, "c": 484436, "p": 16 },
+    { "s": 2024, "c": 484436, "p": 2 },
+    { "s": 2024, "c": 485456, "p": 3 },
+    { "s": 2025, "c": 7900602, "p": 21 },
+    { "s": 2026, "c": 485461, "p": 0 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2000586405,
+  "first_name": "Rafael",
+  "last_name": "Brisola",
+  "birth_date": "2008-03-29",
+  "country_id": 1651,
+  "club_id": 900678,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 8, "hea": 6, "lon": 7, "mar": 7, "pas": 10, "pen": 8, "tck": 8, "fir": 9, "tec": 11, "cor": 9, "lth": 6, "fre": 9},
+      "mental": {"otb": 11, "vis": 9, "ant": 8, "dec": 8, "pos": 7, "fla": 10, "tea": 10, "wor": 12, "bra": 13, "agg": 12, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 8, "pac": 11, "jum": 9, "bal": 10, "agi": 11},
+      "hidden": {"dir": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 66,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-01-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

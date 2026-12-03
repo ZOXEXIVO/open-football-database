@@ -1,0 +1,43 @@
+{
+  "id": 19084897,
+  "first_name": "Dieguinho",
+  "last_name": "",
+  "birth_date": "1990-04-16",
+  "country_id": 1651,
+  "club_id": 107234,
+  "attrs": {
+    "person": {"amb": 10},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 11, "hea": 6, "lon": 6, "mar": 8, "pas": 12, "tck": 5, "fir": 11, "tec": 13, "cor": 10, "lth": 1, "fre": 9},
+      "mental": {"otb": 11, "vis": 12, "ant": 10, "dec": 11, "pos": 5, "fla": 12, "tea": 8, "wor": 11, "ldr": 8, "bra": 10, "agg": 10, "det": 10, "cmp": 12, "cnt": 8},
+      "physical": {"acc": 11, "str": 7, "sta": 10, "pac": 10, "jum": 5, "bal": 12, "agi": 11, "nat": 11},
+      "hidden": {"dir": 10, "cns": 10, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2008, "c": 311107, "p": 0 },
+    { "s": 2009, "c": 322, "p": 0 },
+    { "s": 2010, "c": 322, "p": 0 },
+    { "s": 2018, "c": 311107, "p": 4 },
+    { "s": 2022, "c": 19273578, "p": 19, "g": 4 },
+    { "s": 2024, "c": 19273578, "p": 9, "g": 1 },
+    { "s": 2025, "c": 19273578, "p": 16, "g": 2 },
+    { "s": 2026, "c": 107234, "p": 9, "g": 1 }
+  ]
+}

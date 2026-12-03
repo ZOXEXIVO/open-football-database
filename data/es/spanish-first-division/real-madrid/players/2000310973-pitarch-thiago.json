@@ -1,0 +1,44 @@
+{
+  "id": 2000310973,
+  "first_name": "Thiago",
+  "last_name": "Pitarch",
+  "birth_date": "2007-08-03",
+  "country_id": 796,
+  "club_id": 1736,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 13, "dri": 12, "fin": 10, "hea": 8, "lon": 14, "mar": 10, "pas": 13, "pen": 12, "tck": 11, "fir": 15, "tec": 14, "cor": 13, "lth": 9, "fre": 14},
+      "mental": {"otb": 12, "vis": 15, "ant": 14, "dec": 13, "pos": 13, "fla": 16, "tea": 14, "wor": 14, "ldr": 12, "bra": 14, "agg": 12, "det": 14, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 13, "jum": 10, "bal": 11, "agi": 14, "nat": 12},
+      "hidden": {"cns": 12, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 125,
+  "potential_ability": -9,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1678, "p": 0 },
+    { "s": 2023, "c": 1736, "p": 0 },
+    { "s": 2024, "c": 1736, "p": 0 },
+    { "s": 2025, "c": 1736, "p": 10 },
+    { "s": 2025, "c": 1737, "p": 14 }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 2000584461,
+  "first_name": "Aminu",
+  "last_name": "Yusuf",
+  "birth_date": "2004-07-10",
+  "country_id": 38,
+  "club_id": 5410014,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 6, "fir": 5, "tec": 6},
+      "mental": {"otb": 1, "vis": 6, "ant": 9, "dec": 9, "pos": 10, "fla": 4, "tea": 9, "wor": 8, "ldr": 6, "bra": 10, "agg": 7, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 11, "sta": 10, "pac": 9, "jum": 13, "bal": 10, "agi": 9, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 10, "com": 10, "kic": 9, "thr": 9, "one": 10, "ref": 12, "ecc": 3, "rus": 10, "pun": 7},
+      "hidden": {"dir": 5, "cns": 10, "imp": 10, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": 97,
+  "contract": {
+    "salary": 988,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

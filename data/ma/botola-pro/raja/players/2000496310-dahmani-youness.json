@@ -1,0 +1,40 @@
+{
+  "id": 2000496310,
+  "first_name": "Youness",
+  "last_name": "Dahmani",
+  "birth_date": "2000-12-18",
+  "country_id": 34,
+  "club_id": 1201011,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 13, "fin": 12, "hea": 6, "tec": 13},
+      "physical": {"jum": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 107,
+  "contract": {
+    "salary": 197912,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 8630098, "p": 12, "g": 2 },
+    { "s": 2025, "c": 8630098, "p": 29, "g": 13 }
+  ]
+}

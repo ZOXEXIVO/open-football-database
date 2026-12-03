@@ -5,6 +5,15 @@
   "birth_date": "2005-06-20",
   "country_id": 799,
   "club_id": 298,
+  "attrs": {
+    "person": {"amb": 11, "pro": 15, "spo": 8, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 10, "hea": 6, "lon": 11, "mar": 5, "pas": 13, "pen": 10, "tck": 6, "fir": 13, "tec": 14, "cor": 11, "lth": 4, "fre": 10},
+      "mental": {"otb": 11, "vis": 12, "ant": 12, "dec": 12, "pos": 7, "fla": 15, "tea": 11, "wor": 10, "ldr": 8, "bra": 10, "agg": 5, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 8, "sta": 10, "pac": 10, "jum": 7, "bal": 9, "agi": 12},
+      "hidden": {"ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -31,6 +40,7 @@
     { "s": 2021, "c": 1865, "p": 0 },
     { "s": 2022, "c": 1865, "p": 0 },
     { "s": 2023, "c": 1865, "p": 10 },
-    { "s": 2024, "c": 1865, "p": 5 }
+    { "s": 2024, "c": 1865, "p": 5 },
+    { "s": 2025, "c": 298, "p": 3 }
   ]
 }

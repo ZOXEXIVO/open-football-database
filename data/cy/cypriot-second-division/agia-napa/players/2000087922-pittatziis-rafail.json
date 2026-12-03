@@ -1,0 +1,51 @@
+{
+  "id": 2000087922,
+  "first_name": "Rafail",
+  "last_name": "Pittatziis",
+  "birth_date": "2000-07-25",
+  "country_id": 762,
+  "club_id": 149278,
+  "attrs": {
+    "person": {"amb": 11, "loy": 7, "pre": 12, "pro": 11, "spo": 13, "tem": 14, "con": 4},
+    "player": {
+      "technical": {"hea": 4, "pas": 7, "fir": 7, "tec": 6},
+      "mental": {"otb": 3, "vis": 5, "ant": 8, "dec": 8, "pos": 9, "fla": 3, "tea": 12, "wor": 5, "ldr": 5, "bra": 9, "agg": 6, "det": 9, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 9, "str": 9, "sta": 10, "pac": 10, "jum": 9, "bal": 12, "agi": 12, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 8, "cmd": 7, "com": 8, "kic": 12, "thr": 9, "one": 11, "ref": 12, "ecc": 5, "rus": 8, "pun": 9},
+      "hidden": {"dir": 5, "cns": 8, "imp": 5, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": 66,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 461, "p": 0 },
+    { "s": 2017, "c": 461, "p": 0 },
+    { "s": 2018, "c": 461, "p": 0 },
+    { "s": 2019, "c": 149278, "p": 0 },
+    { "s": 2019, "c": 26016908, "p": 1 },
+    { "s": 2020, "c": 461, "p": 0 },
+    { "s": 2020, "c": 677885, "p": 9 },
+    { "s": 2021, "c": 149278, "p": 3 },
+    { "s": 2022, "c": 677885, "p": 5 },
+    { "s": 2023, "c": 1300565, "p": 0 },
+    { "s": 2023, "c": 36031188, "p": 5 },
+    { "s": 2024, "c": 2000188262, "p": 14 },
+    { "s": 2025, "c": 694452, "p": 9 },
+    { "s": 2025, "c": 2000188262, "p": 10 }
+  ]
+}

@@ -6,10 +6,10 @@
   "country_id": 38,
   "attrs": {
     "player": {
-      "technical": {"pas": 12, "tec": 11},
-      "mental": {"vis": 11},
-      "physical": {"str": 13},
-      "hidden": {"cns": 12}
+      "technical": {"cro": 6, "dri": 10, "fin": 6, "hea": 11, "lon": 8, "mar": 11, "pas": 12, "tck": 12, "fir": 11, "tec": 11, "cor": 7, "lth": 12, "fre": 6},
+      "mental": {"otb": 9, "vis": 11, "ant": 10, "dec": 11, "pos": 11, "wor": 12, "ldr": 11, "bra": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 14, "sta": 11, "pac": 13, "jum": 13, "bal": 13, "agi": 10},
+      "hidden": {"cns": 11}
     }
   },
   "positions": [
@@ -31,5 +31,14 @@
     "right": 100
   },
   "current_ability": 102,
-  "potential_ability": 106
+  "potential_ability": 106,
+  "history": [
+    { "s": 2017, "c": 23017476, "p": 17, "g": 1 },
+    { "s": 2018, "c": 23017476, "p": 22, "g": 3 },
+    { "s": 2019, "c": 23017476, "p": 43, "g": 2 },
+    { "s": 2020, "c": 5340760, "p": 16 },
+    { "s": 2021, "c": 23017476, "p": 16 },
+    { "s": 2022, "c": 23017476, "p": 0 },
+    { "s": 2025, "c": 5341596, "p": 9 }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": 2000554314,
+  "first_name": "Joel",
+  "last_name": "Ewusi",
+  "birth_date": "2010-03-04",
+  "country_id": 765,
+  "club_id": 641,
+  "attrs": {
+    "person": {"amb": 15, "pro": 16},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 11, "hea": 9, "lon": 6, "mar": 5, "pas": 10, "tck": 5, "fir": 8, "tec": 11, "cor": 5, "fre": 6},
+      "mental": {"otb": 13, "vis": 7, "ant": 7, "dec": 8, "pos": 6, "wor": 7, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 11, "str": 6, "sta": 8, "pac": 12, "bal": 8, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

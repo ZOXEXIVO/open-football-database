@@ -1,0 +1,41 @@
+{
+  "id": 2000247888,
+  "first_name": "Suraju",
+  "last_name": "Ibrahim",
+  "birth_date": "2003-10-10",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 7, "hea": 6, "lon": 7, "mar": 5, "pas": 11, "pen": 7, "tck": 7, "fir": 11, "tec": 11, "cor": 6, "lth": 4, "fre": 6},
+      "mental": {"otb": 10, "vis": 10, "ant": 12, "dec": 11, "pos": 7, "fla": 9, "tea": 12, "wor": 11, "ldr": 6, "bra": 11, "agg": 10, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 11, "jum": 6, "bal": 10, "agi": 10, "nat": 11},
+      "hidden": {"dir": 6, "cns": 10, "imp": 10, "inj": 6, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": 102,
+  "contract": {
+    "salary": 3276,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 5410016, "p": 0 },
+    { "s": 2022, "c": 5410016, "p": 2 },
+    { "s": 2023, "c": 5410016, "p": 9 },
+    { "s": 2024, "c": 5410016, "p": 15 },
+    { "s": 2025, "c": 5410016, "p": 12 }
+  ]
+}

@@ -4,6 +4,14 @@
   "last_name": "Ayessa",
   "birth_date": "2000-01-01",
   "country_id": 769,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 6, "hea": 13, "lon": 8, "mar": 12, "pas": 11, "pen": 10, "tck": 12, "fir": 9, "tec": 9, "cor": 5, "lth": 10, "fre": 7},
+      "mental": {"otb": 8, "vis": 7, "ant": 11, "dec": 8, "pos": 12, "fla": 7, "tea": 11, "wor": 13, "ldr": 9, "bra": 15, "agg": 13, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 10, "str": 15, "sta": 14, "pac": 12, "jum": 14, "bal": 13, "agi": 10, "nat": 14},
+      "hidden": {"dir": 10, "cns": 12, "imp": 11, "inj": 7, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -16,6 +24,17 @@
   },
   "current_ability": 100,
   "potential_ability": 110,
+  "history": [
+    { "s": 2017, "c": 854, "p": 0 },
+    { "s": 2018, "c": 854, "p": 0 },
+    { "s": 2019, "c": 2009, "p": 0 },
+    { "s": 2020, "c": 842, "p": 1 },
+    { "s": 2021, "c": 842, "p": 0 },
+    { "s": 2022, "c": 2049, "p": 10 },
+    { "s": 2023, "c": 85060443, "p": 21 },
+    { "s": 2024, "c": 400362, "p": 25 },
+    { "s": 2026, "c": 477907, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "935843"
   }

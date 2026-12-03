@@ -5,6 +5,12 @@
   "birth_date": "2008-07-23",
   "country_id": 786,
   "club_id": 1422,
+  "attrs": {
+    "player": {
+      "mental": {"otb": 11, "ant": 11, "cmp": 11},
+      "physical": {"acc": 9, "str": 10, "pac": 12, "jum": 10, "agi": 8}
+    }
+  },
   "positions": [
     {
       "code": "MR",
@@ -39,6 +45,7 @@
     "contract_type": "Amateur"
   },
   "history": [
-    { "s": 2024, "c": 1422, "p": 0 }
+    { "s": 2024, "c": 1422, "p": 0 },
+    { "s": 2025, "c": 103282, "p": 8, "g": 2 }
   ]
 }

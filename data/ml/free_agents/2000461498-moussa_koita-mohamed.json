@@ -4,6 +4,13 @@
   "last_name": "Moussa Koïta",
   "birth_date": "2006-01-01",
   "country_id": 31,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "hea": 12, "mar": 11, "pas": 11, "tck": 12, "fir": 9, "tec": 10, "cor": 3, "fre": 5},
+      "mental": {"otb": 7, "vis": 8, "ant": 12, "dec": 9, "pos": 10, "fla": 5, "wor": 10, "bra": 12, "cmp": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 9, "pac": 13, "jum": 14, "agi": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -15,5 +22,9 @@
     "right": 100
   },
   "current_ability": 90,
-  "potential_ability": -7
+  "potential_ability": -7,
+  "history": [
+    { "s": 2024, "c": 13170097, "p": 11, "g": 1 },
+    { "s": 2025, "c": 1300042, "p": 1 }
+  ]
 }

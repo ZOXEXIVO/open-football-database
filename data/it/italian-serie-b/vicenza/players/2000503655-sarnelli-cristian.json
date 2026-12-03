@@ -5,6 +5,14 @@
   "birth_date": "2009-07-06",
   "country_id": 776,
   "club_id": 1181,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 1, "dri": 10, "fin": 13, "hea": 7, "lon": 5, "mar": 2, "pas": 5, "pen": 3, "tck": 1, "fir": 13, "tec": 9, "cor": 4, "lth": 1, "fre": 4},
+      "mental": {"otb": 13, "vis": 2, "ant": 6, "dec": 6, "pos": 2, "fla": 8, "tea": 4, "wor": 5, "ldr": 3, "bra": 6, "agg": 5, "cmp": 7, "cnt": 5},
+      "physical": {"acc": 9, "str": 3, "sta": 8, "pac": 11, "jum": 3, "bal": 5, "agi": 13, "nat": 12},
+      "hidden": {"cns": 5}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -23,6 +31,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 2000476587, "p": 0 }
+    { "s": 2024, "c": 2000476587, "p": 0 },
+    { "s": 2025, "c": 1181, "p": 0 }
   ]
 }

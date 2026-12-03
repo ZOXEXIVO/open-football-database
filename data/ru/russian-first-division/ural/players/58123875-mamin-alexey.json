@@ -8,9 +8,9 @@
   "attrs": {
     "player": {
       "technical": {"pas": 10, "fir": 7, "tec": 7},
-      "mental": {"ant": 13, "cmp": 12, "cnt": 10},
-      "physical": {"acc": 9, "str": 11, "pac": 10, "jum": 13, "agi": 9},
-      "goalkeeping": {"han": 9, "aer": 11, "kic": 12, "ref": 14, "ecc": 13},
+      "mental": {"ant": 12, "dec": 11, "pos": 11, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 9, "str": 12, "pac": 10, "jum": 13, "bal": 12, "agi": 10},
+      "goalkeeping": {"han": 9, "aer": 11, "cmd": 8, "com": 8, "kic": 12, "thr": 14, "one": 8, "ref": 14, "ecc": 13},
       "hidden": {"cns": 11}
     }
   },
@@ -45,7 +45,8 @@
     { "s": 2022, "c": 1522, "p": 32 },
     { "s": 2023, "c": 1533, "p": 2 },
     { "s": 2024, "c": 1533, "p": 19 },
-    { "s": 2025, "c": 1533, "p": 2 }
+    { "s": 2025, "c": 1533, "p": 2 },
+    { "s": 2026, "c": 58126843, "p": 8 }
   ],
   "loan": {
     "to_club_id": 130515,

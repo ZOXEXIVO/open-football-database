@@ -7,9 +7,9 @@
   "club_id": 1300301,
   "attrs": {
     "player": {
-      "technical": {"cro": 11, "dri": 13, "fin": 12, "hea": 6, "lon": 9, "mar": 9, "pas": 10, "pen": 8, "tck": 8, "fir": 11, "tec": 12, "cor": 7, "lth": 5, "fre": 8},
+      "technical": {"cro": 11, "dri": 13, "fin": 12, "hea": 6, "lon": 9, "mar": 9, "pas": 10, "pen": 8, "tck": 8, "fir": 11, "tec": 11, "cor": 7, "lth": 5, "fre": 8},
       "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 12, "pos": 9, "fla": 12, "tea": 7, "wor": 11, "ldr": 6, "bra": 8, "agg": 10, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 14, "str": 11, "sta": 13, "pac": 14, "jum": 9, "bal": 11, "agi": 14, "nat": 12},
+      "physical": {"acc": 14, "str": 11, "sta": 12, "pac": 14, "jum": 9, "bal": 11, "agi": 13, "nat": 12},
       "hidden": {"dir": 6, "cns": 9, "imp": 12, "inj": 8, "ver": 12}
     }
   },
@@ -61,7 +61,9 @@
     { "s": 2024, "c": 136178, "p": 1 },
     { "s": 2024, "c": 880293, "p": 20, "g": 1 },
     { "s": 2024, "c": 1300301, "p": 10, "g": 2 },
-    { "s": 2025, "c": 1300301, "p": 17 }
+    { "s": 2025, "c": 136178, "p": 2 },
+    { "s": 2025, "c": 1300301, "p": 21 },
+    { "s": 2026, "c": 136178, "p": 3 }
   ],
   "ids": {
     "transfermarkt.com": "518471"

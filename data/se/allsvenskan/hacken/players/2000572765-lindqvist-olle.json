@@ -1,0 +1,35 @@
+{
+  "id": 2000572765,
+  "first_name": "Olle",
+  "last_name": "Lindqvist",
+  "birth_date": "2008-06-13",
+  "country_id": 797,
+  "club_id": 1783,
+  "attrs": {
+    "person": {"amb": 10, "loy": 8, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 9, "hea": 8, "lon": 8, "mar": 6, "pas": 8, "pen": 11, "tck": 6, "fir": 10, "tec": 10, "cor": 5, "lth": 5, "fre": 6},
+      "mental": {"otb": 10, "vis": 8, "ant": 8, "dec": 8, "pos": 7, "fla": 7, "tea": 8, "wor": 8, "ldr": 5, "bra": 8, "agg": 7, "det": 12, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 12, "bal": 9, "agi": 10, "nat": 13},
+      "hidden": {"dir": 5, "cns": 9, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2023, "c": 1843, "p": 0 },
+    { "s": 2024, "c": 1843, "p": 0 },
+    { "s": 2025, "c": 1783, "p": 0 },
+    { "s": 2025, "c": 1843, "p": 0 }
+  ]
+}

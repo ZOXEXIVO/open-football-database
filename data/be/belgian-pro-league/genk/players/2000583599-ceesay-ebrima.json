@@ -1,0 +1,41 @@
+{
+  "id": 2000583599,
+  "first_name": "Ebrima",
+  "last_name": "Ceesay",
+  "birth_date": "2010-03-11",
+  "country_id": 757,
+  "club_id": 258,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"tec": 12},
+      "physical": {"str": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 74,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 186, "p": 0 },
+    { "s": 2024, "c": 186, "p": 0 },
+    { "s": 2025, "c": 258, "p": 0 }
+  ]
+}

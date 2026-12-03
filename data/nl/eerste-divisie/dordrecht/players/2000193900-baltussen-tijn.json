@@ -5,6 +5,13 @@
   "birth_date": "2005-03-20",
   "country_id": 784,
   "club_id": 1001,
+  "attrs": {
+    "player": {
+      "mental": {"bra": 13},
+      "physical": {"jum": 18},
+      "goalkeeping": {"aer": 18, "cmd": 12, "ref": 12}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -25,6 +32,7 @@
   },
   "history": [
     { "s": 2023, "c": 1001, "p": 0 },
-    { "s": 2024, "c": 1001, "p": 0 }
+    { "s": 2024, "c": 1001, "p": 0 },
+    { "s": 2025, "c": 1001, "p": 0 }
   ]
 }

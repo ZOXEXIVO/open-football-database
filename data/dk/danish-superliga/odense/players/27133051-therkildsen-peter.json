@@ -1,0 +1,55 @@
+{
+  "id": 27133051,
+  "first_name": "Peter",
+  "last_name": "Therkildsen",
+  "birth_date": "1998-06-13",
+  "country_id": 764,
+  "club_id": 545,
+  "attrs": {
+    "person": {"ada": 10, "amb": 13, "loy": 9, "pre": 5, "pro": 12, "spo": 10, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 6, "hea": 11, "lon": 7, "mar": 12, "pas": 11, "pen": 7, "tck": 11, "fir": 11, "tec": 11, "cor": 6, "lth": 8, "fre": 11},
+      "mental": {"otb": 10, "vis": 11, "ant": 11, "dec": 9, "pos": 11, "fla": 6, "tea": 13, "wor": 13, "ldr": 8, "bra": 12, "agg": 13, "det": 11, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 14, "sta": 12, "pac": 13, "jum": 15, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 10, "inj": 5, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 102,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 149344,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 27035536, "p": 0 },
+    { "s": 2016, "c": 27035536, "p": 0 },
+    { "s": 2017, "c": 542, "p": 16 },
+    { "s": 2017, "c": 27035536, "p": 0 },
+    { "s": 2018, "c": 542, "p": 32 },
+    { "s": 2019, "c": 481, "p": 29, "g": 3 },
+    { "s": 2020, "c": 481, "p": 1 },
+    { "s": 2020, "c": 1326, "p": 8, "g": 2 },
+    { "s": 2021, "c": 1326, "p": 30, "g": 2 },
+    { "s": 2022, "c": 1326, "p": 29, "g": 2 },
+    { "s": 2023, "c": 1326, "p": 29, "g": 3 },
+    { "s": 2024, "c": 1468, "p": 11 },
+    { "s": 2024, "c": 1787, "p": 13 },
+    { "s": 2025, "c": 1468, "p": 8, "g": 1 }
+  ]
+}

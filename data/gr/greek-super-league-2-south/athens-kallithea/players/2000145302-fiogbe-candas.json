@@ -1,0 +1,51 @@
+{
+  "id": 2000145302,
+  "first_name": "Candas",
+  "last_name": "Fiogbé",
+  "birth_date": "2005-01-18",
+  "country_id": 7,
+  "club_id": 129661,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 9, "hea": 10, "lon": 8, "mar": 5, "pas": 10, "pen": 7, "tck": 6, "fir": 10, "tec": 10, "cor": 5, "lth": 6, "fre": 6},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 10, "pos": 6, "fla": 8, "tea": 9, "wor": 11, "ldr": 6, "bra": 9, "agg": 9, "det": 11, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 14, "jum": 12, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"dir": 9, "cns": 9, "imp": 8, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 109,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2020, "c": 1106, "p": 0 },
+    { "s": 2021, "c": 1106, "p": 0 },
+    { "s": 2022, "c": 1106, "p": 0 },
+    { "s": 2023, "c": 1106, "p": 0 },
+    { "s": 2024, "c": 2000277208, "p": 3 },
+    { "s": 2025, "c": 129667, "p": 7, "g": 3 },
+    { "s": 2025, "c": 2000277208, "p": 1 }
+  ]
+}

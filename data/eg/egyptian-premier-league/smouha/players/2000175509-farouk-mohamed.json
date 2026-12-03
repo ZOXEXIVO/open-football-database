@@ -1,0 +1,42 @@
+{
+  "id": 2000175509,
+  "first_name": "Mohamed",
+  "last_name": "Farouk",
+  "birth_date": "1998-11-25",
+  "country_id": 16,
+  "club_id": 12037923,
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 60
+  },
+  "current_ability": 85,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 2000073667, "p": 16, "g": 2 },
+    { "s": 2024, "c": 2000400932, "p": 26, "g": 4 },
+    { "s": 2025, "c": 13153608, "p": 22 }
+  ]
+}

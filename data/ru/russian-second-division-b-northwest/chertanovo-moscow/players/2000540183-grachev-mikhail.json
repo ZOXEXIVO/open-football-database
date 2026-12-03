@@ -1,0 +1,35 @@
+{
+  "id": 2000540183,
+  "first_name": "Mikhail",
+  "last_name": "Grachev",
+  "birth_date": "2009-01-08",
+  "country_id": 791,
+  "club_id": 477560,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 9, "lon": 7, "tck": 4, "fir": 10, "lth": 5},
+      "mental": {"vis": 7, "ant": 5, "dec": 6, "fla": 11, "cmp": 6},
+      "physical": {"acc": 11, "str": 7, "sta": 6, "jum": 9, "bal": 11, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 47,
+  "potential_ability": -55
+}

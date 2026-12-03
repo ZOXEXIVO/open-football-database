@@ -6,7 +6,7 @@
   "country_id": 757,
   "attrs": {
     "player": {
-      "technical": {"cro": 12, "dri": 11, "fin": 9, "hea": 5, "lon": 9, "mar": 8, "pas": 12, "tck": 6, "fir": 11, "tec": 11, "cor": 14, "lth": 5, "fre": 7},
+      "technical": {"cro": 12, "dri": 11, "fin": 9, "hea": 5, "lon": 9, "mar": 8, "pas": 12, "pen": 13, "tck": 6, "fir": 11, "tec": 11, "cor": 14, "lth": 5, "fre": 7},
       "mental": {"otb": 11, "vis": 11, "ant": 11, "dec": 10, "pos": 8, "fla": 12, "tea": 12, "wor": 13, "ldr": 10, "bra": 9, "cmp": 11, "cnt": 10},
       "physical": {"acc": 11, "str": 8, "sta": 12, "pac": 12, "jum": 7, "bal": 11, "agi": 10, "nat": 11},
       "hidden": {"cns": 10, "inj": 11, "ver": 13}
@@ -40,6 +40,19 @@
   },
   "current_ability": 90,
   "potential_ability": 108,
+  "history": [
+    { "s": 2016, "c": 256, "p": 0 },
+    { "s": 2017, "c": 232, "p": 0 },
+    { "s": 2018, "c": 232, "p": 0 },
+    { "s": 2019, "c": 202, "p": 6, "g": 1 },
+    { "s": 2019, "c": 232, "p": 0 },
+    { "s": 2020, "c": 232, "p": 0 },
+    { "s": 2020, "c": 1017, "p": 35, "g": 10 },
+    { "s": 2021, "c": 1017, "p": 28, "g": 3 },
+    { "s": 2022, "c": 1017, "p": 34, "g": 5 },
+    { "s": 2024, "c": 188, "p": 26, "g": 1 },
+    { "s": 2025, "c": 188, "p": 21, "g": 7 }
+  ],
   "ids": {
     "transfermarkt.com": "381974"
   }

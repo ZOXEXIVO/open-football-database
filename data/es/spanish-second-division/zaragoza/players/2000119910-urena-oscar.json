@@ -1,0 +1,52 @@
+{
+  "id": 2000119910,
+  "first_name": "Óscar",
+  "last_name": "Ureña",
+  "birth_date": "2003-05-31",
+  "country_id": 142527,
+  "club_id": 1749,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 10, "pre": 12, "pro": 12, "spo": 14, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 11, "dri": 14, "fin": 11, "hea": 7, "lon": 11, "mar": 6, "pas": 11, "pen": 10, "tck": 8, "fir": 13, "tec": 13, "cor": 10, "lth": 8, "fre": 10},
+      "mental": {"otb": 12, "vis": 10, "ant": 9, "dec": 11, "pos": 7, "fla": 15, "tea": 9, "wor": 10, "ldr": 8, "bra": 12, "agg": 8, "det": 12, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 14, "str": 9, "sta": 10, "pac": 12, "jum": 4, "bal": 11, "agi": 14, "nat": 14},
+      "hidden": {"dir": 8, "cns": 12, "imp": 12, "inj": 12, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 130,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 814089, "p": 0 },
+    { "s": 2021, "c": 814089, "p": 9 },
+    { "s": 2021, "c": 67148325, "p": 7, "g": 1 },
+    { "s": 2022, "c": 814089, "p": 3 },
+    { "s": 2022, "c": 4203003, "p": 10 },
+    { "s": 2023, "c": 1678, "p": 17 },
+    { "s": 2024, "c": 1668, "p": 8, "g": 2 },
+    { "s": 2025, "c": 1668, "p": 24, "g": 8 }
+  ]
+}

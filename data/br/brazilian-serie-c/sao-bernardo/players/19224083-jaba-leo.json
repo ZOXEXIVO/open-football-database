@@ -1,0 +1,63 @@
+{
+  "id": 19224083,
+  "first_name": "Léo",
+  "last_name": "Jabá",
+  "birth_date": "1998-08-09",
+  "country_id": 1651,
+  "club_id": 2106553,
+  "attrs": {
+    "person": {"ada": 6, "amb": 7, "loy": 4, "pre": 3, "pro": 7, "spo": 6, "tem": 10, "con": 19},
+    "player": {
+      "technical": {"cro": 11, "dri": 15, "fin": 9, "hea": 7, "lon": 12, "mar": 6, "pas": 10, "pen": 13, "tck": 8, "fir": 14, "tec": 15, "cor": 12, "lth": 5, "fre": 8},
+      "mental": {"otb": 13, "vis": 12, "ant": 11, "dec": 8, "pos": 6, "fla": 16, "tea": 8, "wor": 10, "ldr": 6, "bra": 7, "agg": 10, "det": 3, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 14, "str": 12, "sta": 11, "pac": 14, "jum": 10, "bal": 11, "agi": 14, "nat": 12},
+      "hidden": {"dir": 4, "cns": 8, "inj": 11, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 115,
+  "potential_ability": 128,
+  "contract": {
+    "expiration": "2028-05-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2012, "c": 319, "p": 0 },
+    { "s": 2013, "c": 319, "p": 0 },
+    { "s": 2014, "c": 319, "p": 0 },
+    { "s": 2015, "c": 319, "p": 0 },
+    { "s": 2016, "c": 319, "p": 2 },
+    { "s": 2017, "c": 319, "p": 1 },
+    { "s": 2017, "c": 58137861, "p": 24, "g": 3 },
+    { "s": 2018, "c": 982, "p": 24, "g": 3 },
+    { "s": 2019, "c": 982, "p": 6 },
+    { "s": 2020, "c": 982, "p": 1 },
+    { "s": 2021, "c": 339, "p": 27, "g": 3 },
+    { "s": 2021, "c": 982, "p": 12, "g": 2 },
+    { "s": 2022, "c": 982, "p": 0 },
+    { "s": 2023, "c": 2106553, "p": 5, "g": 2 },
+    { "s": 2023, "c": 2000030636, "p": 31, "g": 5 }
+  ]
+}

@@ -7,7 +7,11 @@
   "club_id": 5410010,
   "attrs": {
     "player": {
-      "hidden": {"cns": 8}
+      "technical": {"cro": 6, "dri": 11, "fin": 10, "hea": 5, "lon": 6, "mar": 2, "pas": 8, "pen": 8, "tck": 3, "fir": 10, "tec": 10, "cor": 4, "lth": 3, "fre": 5},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 9, "pos": 3, "fla": 11, "tea": 10, "wor": 11, "ldr": 4, "bra": 9, "agg": 7, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 14, "str": 6, "sta": 10, "pac": 12, "jum": 5, "bal": 8, "agi": 14, "nat": 11},
+      "goalkeeping": {"aer": 9},
+      "hidden": {"dir": 4, "cns": 8, "imp": 9, "inj": 6, "ver": 7}
     }
   },
   "positions": [
@@ -28,5 +32,8 @@
     "expiration": "2026-08-31",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 5410010, "p": 2 }
+  ]
 }

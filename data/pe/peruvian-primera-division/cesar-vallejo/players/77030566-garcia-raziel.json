@@ -1,0 +1,69 @@
+{
+  "id": 77030566,
+  "first_name": "Raziel",
+  "last_name": "García",
+  "birth_date": "1994-02-15",
+  "country_id": 1656,
+  "club_id": 5290566,
+  "attrs": {
+    "person": {"ada": 12, "amb": 11, "loy": 12, "pre": 8, "pro": 12, "spo": 8, "tem": 8, "con": 5},
+    "player": {
+      "technical": {"cro": 15, "dri": 14, "fin": 5, "hea": 9, "lon": 13, "mar": 9, "pas": 15, "pen": 15, "tck": 8, "fir": 14, "tec": 15, "cor": 16, "lth": 8, "fre": 14},
+      "mental": {"otb": 13, "vis": 15, "ant": 12, "dec": 10, "pos": 11, "fla": 13, "tea": 9, "wor": 9, "ldr": 5, "bra": 9, "agg": 8, "det": 9, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 12, "str": 12, "sta": 10, "pac": 12, "jum": 8, "bal": 10, "agi": 10, "nat": 9},
+      "hidden": {"dir": 7, "cns": 10, "imp": 10, "inj": 7, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 113,
+  "potential_ability": 121,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 10, "goals": 0, "u21_apps": 6, "u21_goals": 0},
+  "history": [
+    { "s": 2010, "c": 8832487, "p": 0 },
+    { "s": 2011, "c": 8832487, "p": 0 },
+    { "s": 2012, "c": 8832487, "p": 12, "g": 1 },
+    { "s": 2013, "c": 8832487, "p": 6 },
+    { "s": 2014, "c": 8832487, "p": 24, "g": 2 },
+    { "s": 2015, "c": 8832487, "p": 2 },
+    { "s": 2016, "c": 8832487, "p": 1 },
+    { "s": 2017, "c": 5290523, "p": 25, "g": 5 },
+    { "s": 2018, "c": 5290566, "p": 27, "g": 4 },
+    { "s": 2019, "c": 5290566, "p": 32, "g": 3 },
+    { "s": 2020, "c": 5290566, "p": 18 },
+    { "s": 2021, "c": 308107, "p": 20, "g": 3 },
+    { "s": 2022, "c": 429, "p": 21, "g": 1 },
+    { "s": 2023, "c": 5290629, "p": 21, "g": 1 },
+    { "s": 2024, "c": 8832487, "p": 4 },
+    { "s": 2025, "c": 8832487, "p": 0 }
+  ]
+}

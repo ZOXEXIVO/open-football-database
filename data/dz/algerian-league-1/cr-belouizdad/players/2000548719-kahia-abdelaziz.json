@@ -1,0 +1,39 @@
+{
+  "id": 2000548719,
+  "first_name": "Abdelaziz",
+  "last_name": "Kahia",
+  "birth_date": "2006-04-09",
+  "country_id": 5,
+  "club_id": 5340078,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 7, "hea": 6, "lon": 8, "pas": 11, "pen": 7, "fir": 12, "tec": 12, "lth": 3},
+      "mental": {"vis": 10, "dec": 9, "fla": 11, "tea": 12, "wor": 11, "ldr": 6, "bra": 7, "cmp": 11},
+      "physical": {"acc": 11, "str": 7, "sta": 9, "pac": 11, "jum": 7, "bal": 12, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5340078, "p": 2 }
+  ]
+}

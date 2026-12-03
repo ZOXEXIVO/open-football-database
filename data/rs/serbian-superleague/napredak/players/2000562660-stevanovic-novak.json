@@ -1,0 +1,40 @@
+{
+  "id": 2000562660,
+  "first_name": "Novak",
+  "last_name": "Stevanović",
+  "birth_date": "2009-07-14",
+  "country_id": 802,
+  "club_id": 1950,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 10, "tec": 12},
+      "mental": {"otb": 14, "vis": 10, "ant": 10, "dec": 10, "fla": 12, "cmp": 10},
+      "physical": {"acc": 11, "str": 8, "sta": 9, "pac": 11, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1950, "p": 0 },
+    { "s": 2025, "c": 1950, "p": 9 }
+  ]
+}

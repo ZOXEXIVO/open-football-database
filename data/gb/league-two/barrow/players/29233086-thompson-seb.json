@@ -1,0 +1,65 @@
+{
+  "id": 29233086,
+  "first_name": "Seb",
+  "last_name": "Thompson",
+  "birth_date": "2002-10-09",
+  "country_id": 765,
+  "club_id": 607,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 11, "pre": 10, "pro": 12, "spo": 13, "tem": 14, "con": 8},
+    "player": {
+      "technical": {"cro": 12, "dri": 10, "fin": 8, "hea": 7, "lon": 4, "mar": 6, "pas": 9, "pen": 4, "tck": 7, "fir": 9, "tec": 11, "cor": 6, "lth": 4, "fre": 7},
+      "mental": {"otb": 8, "vis": 11, "ant": 6, "dec": 6, "pos": 4, "fla": 12, "tea": 8, "wor": 9, "ldr": 4, "bra": 6, "agg": 7, "det": 9, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 10, "str": 5, "sta": 8, "pac": 14, "jum": 6, "bal": 10, "agi": 11, "nat": 13},
+      "hidden": {"dir": 11, "cns": 7, "imp": 7, "inj": 11, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 46800,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 676, "p": 0 },
+    { "s": 2019, "c": 645, "p": 0 },
+    { "s": 2020, "c": 645, "p": 0 },
+    { "s": 2021, "c": 645, "p": 0 },
+    { "s": 2022, "c": 622, "p": 0 },
+    { "s": 2023, "c": 669, "p": 1 },
+    { "s": 2023, "c": 2000095665, "p": 0 },
+    { "s": 2024, "c": 669, "p": 15, "g": 1 },
+    { "s": 2024, "c": 5103719, "p": 7, "g": 2 },
+    { "s": 2025, "c": 669, "p": 23, "g": 4 },
+    { "s": 2025, "c": 5108729, "p": 10, "g": 4 },
+    { "s": 2026, "c": 669, "p": 3 }
+  ]
+}

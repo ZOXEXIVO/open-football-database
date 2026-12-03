@@ -1,0 +1,46 @@
+{
+  "id": 2000545385,
+  "first_name": "Ayden",
+  "last_name": "Minto-St Aimie",
+  "birth_date": "2010-06-30",
+  "country_id": 765,
+  "club_id": 628,
+  "attrs": {
+    "person": {"tem": 7},
+    "player": {
+      "technical": {"dri": 7, "hea": 9, "pas": 10, "tck": 12, "fir": 10, "tec": 10},
+      "mental": {"vis": 10, "ant": 8, "dec": 8, "pos": 8, "fla": 7, "tea": 12, "wor": 10, "bra": 11, "agg": 10, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 11, "str": 8, "sta": 9, "pac": 11, "jum": 10, "bal": 10, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

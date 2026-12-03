@@ -1,0 +1,35 @@
+{
+  "id": 2000092800,
+  "first_name": "Gustavo",
+  "last_name": "Verón",
+  "birth_date": "2001-12-05",
+  "country_id": 1655,
+  "club_id": 5280414,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 8, "lon": 10, "mar": 6, "tck": 5, "fir": 12, "tec": 10},
+      "physical": {"acc": 14, "str": 6, "sta": 8, "pac": 12, "jum": 5, "bal": 7, "agi": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": 116,
+  "history": [
+    { "s": 2021, "c": 120939, "p": 1 },
+    { "s": 2022, "c": 120939, "p": 2 },
+    { "s": 2024, "c": 79024244, "p": 14, "g": 1 }
+  ]
+}

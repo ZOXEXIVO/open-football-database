@@ -4,6 +4,14 @@
   "last_name": "",
   "birth_date": "1989-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 6, "fin": 7, "hea": 14, "lon": 6, "mar": 12, "pas": 7, "pen": 8, "tck": 12, "fir": 8, "tec": 8, "cor": 3, "lth": 5, "fre": 5},
+      "mental": {"vis": 6, "ant": 10, "dec": 7, "pos": 12, "tea": 14, "wor": 14, "bra": 13, "agg": 17},
+      "physical": {"acc": 11, "str": 15, "sta": 12, "pac": 10, "jum": 14, "bal": 6, "agi": 10, "nat": 12},
+      "hidden": {"dir": 16}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -19,5 +27,18 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": 116
+  "potential_ability": 116,
+  "history": [
+    { "s": 2010, "c": 107203, "p": 2 },
+    { "s": 2010, "c": 310642, "p": 9 },
+    { "s": 2011, "c": 310642, "p": 7 },
+    { "s": 2012, "c": 301151, "p": 10 },
+    { "s": 2013, "c": 8832317, "p": 16 },
+    { "s": 2014, "c": 8832317, "p": 30 },
+    { "s": 2015, "c": 104749, "p": 13 },
+    { "s": 2016, "c": 318915, "p": 9 },
+    { "s": 2017, "c": 318915, "p": 17 },
+    { "s": 2018, "c": 19145268, "p": 8 },
+    { "s": 2024, "c": 314594, "p": 2 }
+  ]
 }

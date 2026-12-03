@@ -1,0 +1,27 @@
+{
+  "id": 2000553507,
+  "first_name": "Semyon",
+  "last_name": "Romanyukov",
+  "birth_date": "2005-01-23",
+  "country_id": 791,
+  "club_id": 2000533930,
+  "attrs": {
+    "player": {
+      "mental": {"pos": 10},
+      "physical": {"acc": 8, "str": 12},
+      "goalkeeping": {"thr": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -5
+}

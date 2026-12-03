@@ -5,6 +5,14 @@
   "birth_date": "2009-01-11",
   "country_id": 776,
   "club_id": 1181,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 5, "pen": 2, "fir": 1, "tec": 3, "fre": 3},
+      "mental": {"otb": 1, "vis": 3, "ant": 5, "dec": 12, "pos": 4, "fla": 2, "tea": 4, "wor": 3, "ldr": 1, "bra": 4, "agg": 5, "cmp": 4, "cnt": 12},
+      "physical": {"acc": 5, "str": 5, "sta": 1, "pac": 5, "jum": 13, "bal": 4, "agi": 12, "nat": 13},
+      "goalkeeping": {"han": 9, "aer": 13, "cmd": 7, "com": 5, "kic": 12, "thr": 8, "one": 4, "ref": 12, "ecc": 9, "rus": 9, "pun": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -23,7 +31,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 1181, "p": 0 }
+    { "s": 2024, "c": 1181, "p": 0 },
+    { "s": 2025, "c": 1181, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1404708"

@@ -4,6 +4,12 @@
   "last_name": "Hiriart",
   "birth_date": "2005-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "hea": 12, "lon": 8, "mar": 12, "pas": 1},
+      "physical": {"str": 12, "sta": 12, "jum": 12, "bal": 12}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -23,5 +29,9 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": -6
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 952697, "p": 25 },
+    { "s": 2026, "c": 14057741, "p": 6, "g": 1 }
+  ]
 }

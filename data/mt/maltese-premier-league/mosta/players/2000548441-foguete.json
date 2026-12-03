@@ -1,0 +1,48 @@
+{
+  "id": 2000548441,
+  "first_name": "Foguete",
+  "last_name": "",
+  "birth_date": "1995-03-28",
+  "country_id": 1651,
+  "club_id": 133179,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 12, "pac": 13, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 313350, "p": 11 },
+    { "s": 2024, "c": 313350, "p": 12, "g": 1 },
+    { "s": 2025, "c": 313350, "p": 12, "g": 1 },
+    { "s": 2026, "c": 313350, "p": 13, "g": 3 }
+  ]
+}

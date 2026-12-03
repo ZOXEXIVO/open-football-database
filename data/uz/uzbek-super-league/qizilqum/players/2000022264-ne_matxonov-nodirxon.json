@@ -1,0 +1,48 @@
+{
+  "id": 2000022264,
+  "first_name": "Nodirxon",
+  "last_name": "Ne'matxonov",
+  "birth_date": "2001-06-14",
+  "country_id": 144,
+  "club_id": 485457,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 9, "fin": 4, "hea": 10, "mar": 12, "pas": 8, "tck": 10, "fir": 10, "tec": 8, "cor": 4},
+      "mental": {"otb": 5, "vis": 8, "ant": 10, "dec": 12, "pos": 12, "fla": 6, "tea": 14, "wor": 12, "ldr": 9, "bra": 16, "agg": 17, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 13, "sta": 11, "pac": 10, "jum": 12, "bal": 11, "agi": 8},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 475411, "p": 0 },
+    { "s": 2021, "c": 59016347, "p": 0 },
+    { "s": 2022, "c": 483003, "p": 10 },
+    { "s": 2022, "c": 7900602, "p": 5 },
+    { "s": 2023, "c": 483003, "p": 0 },
+    { "s": 2024, "c": 484436, "p": 20 },
+    { "s": 2025, "c": 484436, "p": 24 },
+    { "s": 2026, "c": 484435, "p": 0 },
+    { "s": 2026, "c": 484436, "p": 8 }
+  ]
+}

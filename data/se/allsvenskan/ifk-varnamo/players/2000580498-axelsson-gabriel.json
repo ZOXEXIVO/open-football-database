@@ -1,0 +1,42 @@
+{
+  "id": 2000580498,
+  "first_name": "Gabriel",
+  "last_name": "Axelsson",
+  "birth_date": "2009-11-05",
+  "country_id": 797,
+  "club_id": 2588,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 9, "hea": 8, "lon": 9, "mar": 4, "pas": 8, "pen": 9, "tck": 5, "fir": 9, "tec": 9, "cor": 8, "lth": 6, "fre": 7},
+      "mental": {"otb": 9, "vis": 9, "ant": 8, "dec": 8, "pos": 5, "fla": 12, "tea": 9, "wor": 9, "ldr": 6, "bra": 9, "agg": 9, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 7, "sta": 9, "pac": 12, "bal": 9, "agi": 11},
+      "hidden": {"cns": 9, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 1976,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

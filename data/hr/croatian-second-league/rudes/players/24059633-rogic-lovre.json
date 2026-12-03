@@ -6,7 +6,14 @@
   "country_id": 761,
   "club_id": 658353,
   "attrs": {
-    "person": {"amb": 12, "loy": 13, "pre": 13, "pro": 12, "spo": 10, "tem": 12, "con": 4}
+    "person": {"amb": 12, "loy": 13, "pre": 13, "pro": 12, "spo": 10, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"hea": 6, "pas": 8, "fir": 6, "tec": 6},
+      "mental": {"vis": 7, "ant": 10, "dec": 9, "pos": 14, "fla": 8, "tea": 11, "wor": 9, "ldr": 12, "bra": 14, "agg": 7, "det": 12, "cmp": 13, "cnt": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 8, "pac": 8, "jum": 14, "bal": 13, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 13, "aer": 11, "cmd": 13, "com": 12, "kic": 12, "thr": 16, "one": 14, "ref": 14, "ecc": 7, "rus": 8, "pun": 12},
+      "hidden": {"dir": 6, "cns": 13, "imp": 11, "inj": 7}
+    }
   },
   "positions": [
     {

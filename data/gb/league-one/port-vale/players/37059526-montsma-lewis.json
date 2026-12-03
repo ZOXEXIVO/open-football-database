@@ -1,0 +1,47 @@
+{
+  "id": 37059526,
+  "first_name": "Lewis",
+  "last_name": "Montsma",
+  "birth_date": "1998-04-25",
+  "country_id": 784,
+  "club_id": 698,
+  "attrs": {
+    "person": {"ada": 15, "amb": 12, "loy": 10, "pre": 11, "pro": 14, "spo": 10, "tem": 9, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 8, "hea": 13, "lon": 9, "mar": 11, "pas": 13, "pen": 7, "tck": 12, "fir": 13, "tec": 14, "cor": 4, "lth": 8, "fre": 5},
+      "mental": {"otb": 9, "vis": 13, "ant": 11, "dec": 10, "pos": 10, "fla": 12, "tea": 12, "wor": 14, "ldr": 10, "bra": 12, "agg": 10, "det": 16, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 13, "pac": 11, "jum": 13, "bal": 11, "agi": 9, "nat": 18},
+      "hidden": {"dir": 4, "cns": 11, "imp": 11, "inj": 13, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 130,
+  "contract": {
+    "salary": 88400,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 1001, "p": 0 },
+    { "s": 2018, "c": 1001, "p": 23, "g": 1 },
+    { "s": 2019, "c": 1001, "p": 23 },
+    { "s": 2020, "c": 675, "p": 40, "g": 6 },
+    { "s": 2021, "c": 675, "p": 19, "g": 1 },
+    { "s": 2022, "c": 675, "p": 8 },
+    { "s": 2023, "c": 675, "p": 0 },
+    { "s": 2024, "c": 675, "p": 16, "g": 1 },
+    { "s": 2025, "c": 675, "p": 0 },
+    { "s": 2025, "c": 1555, "p": 0 }
+  ]
+}

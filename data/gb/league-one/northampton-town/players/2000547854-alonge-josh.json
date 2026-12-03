@@ -1,0 +1,28 @@
+{
+  "id": 2000547854,
+  "first_name": "Josh",
+  "last_name": "Alonge",
+  "birth_date": "2010-04-01",
+  "country_id": 765,
+  "club_id": 689,
+  "attrs": {
+    "person": {"loy": 10},
+    "player": {
+      "mental": {"det": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "current_ability": 45,
+  "potential_ability": -35,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

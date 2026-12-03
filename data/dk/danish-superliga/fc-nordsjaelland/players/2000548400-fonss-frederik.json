@@ -1,0 +1,36 @@
+{
+  "id": 2000548400,
+  "first_name": "Frederik",
+  "last_name": "Fønss",
+  "birth_date": "2010-02-11",
+  "country_id": 764,
+  "club_id": 932443,
+  "attrs": {
+    "player": {
+      "technical": {"fir": 4, "tec": 4},
+      "mental": {"vis": 4, "ant": 11, "dec": 4, "pos": 11, "tea": 11, "wor": 11, "bra": 10, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 8, "str": 4, "sta": 4, "pac": 8, "jum": 12, "bal": 9, "agi": 8, "nat": 14},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 9, "com": 9, "kic": 9, "thr": 9, "one": 10, "ref": 11, "ecc": 4, "rus": 4, "pun": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 50,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 932443, "p": 0 }
+  ]
+}

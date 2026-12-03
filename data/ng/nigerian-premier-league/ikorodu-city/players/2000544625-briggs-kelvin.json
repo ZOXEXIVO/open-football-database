@@ -1,0 +1,37 @@
+{
+  "id": 2000544625,
+  "first_name": "Kelvin",
+  "last_name": "Briggs",
+  "birth_date": "2008-08-27",
+  "country_id": 38,
+  "club_id": 13174363,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 7, "hea": 5, "lon": 7, "mar": 3, "pas": 9, "pen": 8, "tck": 4, "fir": 10, "tec": 10, "cor": 8, "lth": 4, "fre": 7},
+      "mental": {"otb": 10, "vis": 9, "ant": 9, "dec": 9, "pos": 5, "fla": 10, "tea": 9, "wor": 10, "ldr": 6, "bra": 8, "agg": 7, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 12, "jum": 5, "bal": 9, "agi": 11, "nat": 11},
+      "hidden": {"dir": 6, "cns": 10, "imp": 9, "inj": 5, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 988,
+    "expiration": "2027-07-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 13174363, "p": 2 }
+  ]
+}

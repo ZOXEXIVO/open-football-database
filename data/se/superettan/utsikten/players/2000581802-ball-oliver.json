@@ -1,0 +1,37 @@
+{
+  "id": 2000581802,
+  "first_name": "Oliver",
+  "last_name": "Ball",
+  "birth_date": "2007-10-29",
+  "country_id": 797,
+  "club_id": 619076,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 6, "fin": 9, "hea": 9, "lon": 6, "mar": 2, "pas": 4, "pen": 10, "tck": 4, "fir": 9, "tec": 7, "cor": 5, "lth": 5, "fre": 5},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 10, "pos": 4, "fla": 8, "tea": 6, "wor": 9, "ldr": 6, "bra": 11, "agg": 12, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 7, "str": 11, "sta": 11, "pac": 10, "jum": 13, "bal": 10, "agi": 7, "nat": 10},
+      "hidden": {"dir": 9, "cns": 10, "inj": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 884,
+    "expiration": "2026-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 619076, "p": 1 }
+  ]
+}

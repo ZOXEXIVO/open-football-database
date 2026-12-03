@@ -1,0 +1,38 @@
+{
+  "id": 2000063210,
+  "first_name": "Bruno",
+  "last_name": "Boca",
+  "birth_date": "1999-06-21",
+  "country_id": 1651,
+  "club_id": 301316,
+  "attrs": {
+    "player": {
+      "mental": {"agg": 12},
+      "physical": {"str": 12, "sta": 14, "jum": 11},
+      "hidden": {"dir": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 85,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2018, "c": 104775, "p": 0 },
+    { "s": 2020, "c": 104775, "p": 0 },
+    { "s": 2020, "c": 313365, "p": 0 },
+    { "s": 2025, "c": 107242, "p": 13 },
+    { "s": 2026, "c": 301316, "p": 12, "g": 1 }
+  ]
+}

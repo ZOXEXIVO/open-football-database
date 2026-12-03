@@ -5,6 +5,14 @@
   "birth_date": "2007-11-02",
   "country_id": 776,
   "club_id": 43124315,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 10, "hea": 10, "lon": 9, "mar": 6, "pas": 7, "pen": 9, "tck": 7, "fir": 8, "tec": 8, "cor": 4, "lth": 4, "fre": 3},
+      "mental": {"otb": 9, "vis": 6, "ant": 7, "dec": 7, "pos": 7, "fla": 7, "tea": 5, "wor": 10, "ldr": 7, "bra": 14, "agg": 12, "det": 9, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 10, "str": 11, "sta": 9, "pac": 11, "jum": 12, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"imp": 12}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -23,8 +31,10 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2022, "c": 1125, "p": 0 },
     { "s": 2023, "c": 1125, "p": 0 },
-    { "s": 2024, "c": 43124315, "p": 0 }
+    { "s": 2024, "c": 43124315, "p": 0 },
+    { "s": 2025, "c": 43124315, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1168432"

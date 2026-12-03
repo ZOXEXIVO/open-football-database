@@ -1,0 +1,45 @@
+{
+  "id": 2000046329,
+  "first_name": "Álvaro",
+  "last_name": "",
+  "birth_date": "2001-05-27",
+  "country_id": 143,
+  "club_id": 1881,
+  "attrs": {
+    "person": {"ada": 9, "amb": 12, "loy": 10, "pre": 11, "pro": 11, "spo": 10, "tem": 7},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 12, "hea": 11, "lon": 9, "mar": 8, "pas": 9, "pen": 11, "tck": 6, "fir": 9, "tec": 12, "cor": 8, "lth": 8, "fre": 9},
+      "mental": {"otb": 12, "vis": 10, "ant": 10, "dec": 9, "pos": 8, "fla": 12, "tea": 11, "wor": 11, "ldr": 8, "bra": 12, "agg": 13, "det": 13, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 13, "str": 11, "sta": 12, "pac": 11, "jum": 8, "bal": 15, "agi": 12, "nat": 10},
+      "hidden": {"dir": 12, "cns": 10, "imp": 10, "inj": 11, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2019, "c": 23418694, "p": 0 },
+    { "s": 2020, "c": 135432, "p": 11, "g": 1 },
+    { "s": 2021, "c": 7880052, "p": 15, "g": 4 },
+    { "s": 2022, "c": 7880052, "p": 24, "g": 5 },
+    { "s": 2022, "c": 23418694, "p": 0 },
+    { "s": 2023, "c": 23243246, "p": 22, "g": 7 },
+    { "s": 2024, "c": 23243246, "p": 22, "g": 4 },
+    { "s": 2025, "c": 23243246, "p": 20, "g": 5 }
+  ]
+}

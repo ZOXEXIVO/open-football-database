@@ -1,0 +1,33 @@
+{
+  "id": 2000545773,
+  "first_name": "Hampus",
+  "last_name": "Thorsson",
+  "birth_date": "2009-11-11",
+  "country_id": 797,
+  "club_id": 1797,
+  "attrs": {
+    "person": {"amb": 10, "loy": 12, "pre": 11, "pro": 12, "spo": 14, "tem": 14, "con": 2},
+    "player": {
+      "technical": {"cro": 6, "dri": 6, "fin": 6, "hea": 9, "lon": 6, "mar": 9, "pas": 10, "pen": 6, "tck": 9, "fir": 8, "tec": 8, "cor": 4, "lth": 6, "fre": 5},
+      "mental": {"otb": 6, "vis": 7, "ant": 9, "dec": 8, "pos": 10, "fla": 4, "tea": 9, "wor": 9, "ldr": 5, "bra": 11, "agg": 8, "det": 12, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 11, "pac": 12, "bal": 11, "agi": 10, "nat": 12},
+      "hidden": {"dir": 6, "cns": 11, "inj": 4, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 1797, "p": 0 },
+    { "s": 2025, "c": 1797, "p": 0 }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2000212238,
+  "first_name": "Leandro",
+  "last_name": "Schödler",
+  "birth_date": "2006-05-27",
+  "country_id": 798,
+  "club_id": 1854,
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 98000664, "p": 1 },
+    { "s": 2025, "c": 98000664, "p": 16, "g": 2 }
+  ]
+}

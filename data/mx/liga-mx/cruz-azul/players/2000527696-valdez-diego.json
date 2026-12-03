@@ -5,6 +5,15 @@
   "birth_date": "2006-01-08",
   "country_id": 379,
   "club_id": 1254,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 12},
+    "player": {
+      "technical": {"dri": 10, "fin": 10, "hea": 9, "lon": 9, "pas": 10, "fir": 8, "tec": 9},
+      "mental": {"otb": 10, "agg": 6, "det": 12},
+      "physical": {"str": 7, "jum": 8},
+      "hidden": {"dir": 7, "cns": 10, "ver": 6}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -23,7 +32,8 @@
   },
   "history": [
     { "s": 2024, "c": 1254, "p": 0 },
-    { "s": 2024, "c": 51014408, "p": 10, "g": 6 }
+    { "s": 2024, "c": 51014408, "p": 10, "g": 6 },
+    { "s": 2025, "c": 1254, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1374230"

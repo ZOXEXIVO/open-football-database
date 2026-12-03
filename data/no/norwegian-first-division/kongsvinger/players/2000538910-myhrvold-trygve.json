@@ -1,0 +1,40 @@
+{
+  "id": 2000538910,
+  "first_name": "Trygve",
+  "last_name": "Myhrvold",
+  "birth_date": "2008-03-01",
+  "country_id": 786,
+  "club_id": 1336,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 8, "pre": 8, "pro": 13, "spo": 12, "tem": 12, "con": 10},
+    "player": {
+      "technical": {"cro": 7, "dri": 5, "fin": 7, "hea": 12, "lon": 6, "mar": 9, "pas": 9, "pen": 6, "tck": 11, "fir": 9, "tec": 9, "cor": 4, "lth": 9, "fre": 6},
+      "mental": {"otb": 6, "vis": 8, "ant": 10, "dec": 8, "pos": 11, "fla": 4, "tea": 11, "wor": 9, "ldr": 8, "bra": 7, "agg": 5, "det": 13, "cmp": 11, "cnt": 5},
+      "physical": {"acc": 6, "str": 11, "sta": 9, "pac": 7, "jum": 15, "bal": 13, "agi": 4, "nat": 11},
+      "hidden": {"dir": 8, "cns": 13, "inj": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 54,
+  "potential_ability": -45,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1336, "p": 0 },
+    { "s": 2024, "c": 800140, "p": 0 },
+    { "s": 2025, "c": 1336, "p": 0 },
+    { "s": 2026, "c": 6500025, "p": 5 }
+  ]
+}

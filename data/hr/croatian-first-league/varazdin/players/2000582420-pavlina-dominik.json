@@ -1,0 +1,39 @@
+{
+  "id": 2000582420,
+  "first_name": "Dominik",
+  "last_name": "Pavlina",
+  "birth_date": "2009-02-03",
+  "country_id": 761,
+  "club_id": 447,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 12, "fre": 10},
+      "physical": {"str": 6, "jum": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 447, "p": 0 },
+    { "s": 2025, "c": 447, "p": 0 }
+  ]
+}

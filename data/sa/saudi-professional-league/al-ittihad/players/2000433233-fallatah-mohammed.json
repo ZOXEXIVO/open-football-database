@@ -7,7 +7,9 @@
   "club_id": 106063,
   "attrs": {
     "player": {
-      "mental": {"dec": 9}
+      "mental": {"ant": 9, "dec": 9, "tea": 11, "agg": 12},
+      "physical": {"acc": 11, "pac": 13},
+      "hidden": {"dir": 12}
     }
   },
   "positions": [

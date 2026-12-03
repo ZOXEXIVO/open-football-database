@@ -1,0 +1,35 @@
+{
+  "id": 2000566894,
+  "first_name": "Sahad",
+  "last_name": "Salih",
+  "birth_date": "2009-01-07",
+  "country_id": 786,
+  "club_id": 1293,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fir": 10, "tec": 10},
+      "physical": {"acc": 11, "str": 6, "pac": 10, "jum": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 53088763, "p": 7 },
+    { "s": 2025, "c": 53088763, "p": 8, "g": 1 },
+    { "s": 2026, "c": 53088763, "p": 8 }
+  ]
+}

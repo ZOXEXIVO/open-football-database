@@ -1,0 +1,44 @@
+{
+  "id": 2000490473,
+  "first_name": "Maksat",
+  "last_name": "Abraev",
+  "birth_date": "2008-02-13",
+  "country_id": 119,
+  "club_id": 59041139,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 14, "fin": 11, "hea": 7, "lon": 10, "mar": 7, "pas": 12, "pen": 11, "tck": 8, "fir": 12, "tec": 13, "cor": 10, "lth": 6, "fre": 11},
+      "mental": {"otb": 11, "vis": 12, "ant": 11, "dec": 10, "pos": 4, "fla": 13, "tea": 12, "wor": 11, "ldr": 8, "bra": 6, "agg": 8, "det": 16, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 14, "str": 6, "sta": 9, "pac": 12, "jum": 6, "bal": 11, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2025, "c": 59130200, "p": 15, "g": 9 }
+  ]
+}

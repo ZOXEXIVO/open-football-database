@@ -1,0 +1,49 @@
+{
+  "id": 2000393064,
+  "first_name": "Isiah",
+  "last_name": "Noel-Williams",
+  "birth_date": "2003-01-06",
+  "country_id": 765,
+  "club_id": 605,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 11, "fin": 9, "hea": 8, "lon": 8, "mar": 7, "pas": 10, "pen": 8, "tck": 6, "fir": 9, "tec": 10, "cor": 5, "lth": 4, "fre": 6},
+      "mental": {"otb": 10, "vis": 10, "ant": 8, "dec": 7, "pos": 8, "fla": 10, "tea": 11, "wor": 11, "ldr": 6, "bra": 9, "agg": 8, "det": 11, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 12, "sta": 13, "pac": 14, "jum": 11, "bal": 11, "agi": 10, "nat": 16},
+      "hidden": {"dir": 8, "cns": 9, "imp": 6, "inj": 10, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 105,
+  "contract": {
+    "salary": 72800,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 5100159, "p": 29, "g": 2 },
+    { "s": 2023, "c": 5103647, "p": 20, "g": 1 },
+    { "s": 2024, "c": 668, "p": 29, "g": 9 },
+    { "s": 2024, "c": 5100053, "p": 7, "g": 1 },
+    { "s": 2025, "c": 5100225, "p": 35, "g": 8 }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 2000044938,
+  "first_name": "Moises",
+  "last_name": "Tablante",
+  "birth_date": "2001-07-04",
+  "country_id": 1658,
+  "club_id": 2404,
+  "attrs": {
+    "player": {
+      "physical": {"str": 8, "sta": 14, "jum": 6, "bal": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 92,
+  "potential_ability": 117,
+  "contract": {
+    "salary": 42432,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 20041349, "p": 13, "g": 2 },
+    { "s": 2020, "c": 20041349, "p": 14 },
+    { "s": 2021, "c": 20041349, "p": 0 },
+    { "s": 2022, "c": 20041349, "p": 21, "g": 6 },
+    { "s": 2023, "c": 20041349, "p": 23, "g": 4 },
+    { "s": 2024, "c": 2000152207, "p": 20, "g": 3 },
+    { "s": 2025, "c": 20046402, "p": 27, "g": 5 },
+    { "s": 2026, "c": 20046402, "p": 15 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2000560978,
+  "first_name": "Noah",
+  "last_name": "White",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 722,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 13},
+      "mental": {"vis": 12, "fla": 14},
+      "physical": {"acc": 14, "pac": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

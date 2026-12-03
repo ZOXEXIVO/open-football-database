@@ -1,0 +1,46 @@
+{
+  "id": 2000078019,
+  "first_name": "Andrés",
+  "last_name": "Córdoba",
+  "birth_date": "1997-10-01",
+  "country_id": 1653,
+  "club_id": 8825223,
+  "attrs": {
+    "person": {"ada": 10, "amb": 11, "loy": 12, "pre": 13, "pro": 10, "spo": 13, "tem": 10, "con": 5},
+    "player": {
+      "technical": {"cro": 11, "dri": 13, "fin": 8, "lon": 10, "mar": 4, "pas": 11, "tck": 5, "fir": 12, "tec": 13},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 10, "pos": 6, "fla": 13, "tea": 12, "wor": 10, "bra": 9, "agg": 8, "det": 8, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 11, "sta": 11, "pac": 11, "jum": 6, "bal": 11, "agi": 13, "nat": 11},
+      "hidden": {"dir": 8, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 98,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 309348, "p": 19, "g": 1 },
+    { "s": 2022, "c": 309348, "p": 23 },
+    { "s": 2023, "c": 86005823, "p": 13, "g": 2 },
+    { "s": 2024, "c": 5290187, "p": 7, "g": 2 },
+    { "s": 2025, "c": 86076284, "p": 14, "g": 2 },
+    { "s": 2026, "c": 2000134819, "p": 8, "g": 2 }
+  ]
+}

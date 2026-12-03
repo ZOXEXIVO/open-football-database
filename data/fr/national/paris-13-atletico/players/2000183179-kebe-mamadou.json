@@ -1,0 +1,47 @@
+{
+  "id": 2000183179,
+  "first_name": "Mamadou",
+  "last_name": "Kebé",
+  "birth_date": "2003-11-13",
+  "country_id": 769,
+  "club_id": 2000020415,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12, "loy": 10},
+    "player": {
+      "technical": {"fin": 12},
+      "mental": {"det": 14},
+      "physical": {"str": 11, "jum": 11},
+      "hidden": {"cns": 11, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 87,
+  "potential_ability": 103,
+  "history": [
+    { "s": 2021, "c": 85047443, "p": 0 },
+    { "s": 2022, "c": 886, "p": 0 },
+    { "s": 2022, "c": 48038853, "p": 12, "g": 2 },
+    { "s": 2023, "c": 886, "p": 0 },
+    { "s": 2023, "c": 48038853, "p": 19 },
+    { "s": 2024, "c": 839, "p": 0 },
+    { "s": 2024, "c": 48038862, "p": 14, "g": 3 },
+    { "s": 2025, "c": 2000469079, "p": 25, "g": 12 }
+  ]
+}

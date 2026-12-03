@@ -5,6 +5,16 @@
   "birth_date": "2006-02-14",
   "country_id": 771,
   "club_id": 911,
+  "attrs": {
+    "person": {"amb": 12, "loy": 14, "pre": 11, "pro": 16, "spo": 12, "tem": 14, "con": 3},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 6, "hea": 12, "lon": 7, "mar": 12, "pas": 11, "pen": 8, "tck": 12, "fir": 11, "tec": 11, "cor": 8, "lth": 8, "fre": 8},
+      "mental": {"otb": 8, "vis": 10, "ant": 11, "dec": 11, "pos": 13, "fla": 8, "tea": 15, "wor": 15, "ldr": 8, "bra": 14, "agg": 13, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 15, "sta": 13, "pac": 12, "jum": 13, "bal": 13, "agi": 10, "nat": 12},
+      "goalkeeping": {"kic": 13},
+      "hidden": {"dir": 8, "cns": 13, "imp": 10, "inj": 8, "ver": 16}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -38,6 +48,8 @@
   "history": [
     { "s": 2021, "c": 911, "p": 0 },
     { "s": 2023, "c": 911, "p": 0 },
-    { "s": 2024, "c": 911, "p": 0 }
+    { "s": 2024, "c": 911, "p": 0 },
+    { "s": 2025, "c": 911, "p": 13 },
+    { "s": 2025, "c": 879685, "p": 12, "g": 1 }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": 2000196147,
+  "first_name": "Tristan",
+  "last_name": "Wagner",
+  "birth_date": "2005-07-06",
+  "country_id": 771,
+  "club_id": 2237,
+  "attrs": {
+    "person": {"ada": 5, "amb": 12, "loy": 7, "pre": 10, "pro": 16, "spo": 13, "tem": 15, "con": 2},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 7, "hea": 11, "lon": 12, "mar": 10, "pas": 11, "pen": 8, "tck": 11, "fir": 10, "tec": 10, "cor": 8, "lth": 14, "fre": 8},
+      "mental": {"otb": 11, "vis": 10, "ant": 9, "dec": 9, "pos": 10, "fla": 10, "tea": 16, "wor": 12, "ldr": 10, "bra": 12, "agg": 11, "det": 12, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 10, "sta": 13, "pac": 12, "jum": 11, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 5, "cns": 13, "imp": 10, "inj": 8, "ver": 18}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 125,
+  "contract": {
+    "salary": 85644,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 3608562, "p": 1 },
+    { "s": 2023, "c": 928, "p": 0 },
+    { "s": 2023, "c": 3608562, "p": 12 },
+    { "s": 2024, "c": 3608562, "p": 25, "g": 4 },
+    { "s": 2025, "c": 6002556, "p": 33, "g": 3 }
+  ]
+}

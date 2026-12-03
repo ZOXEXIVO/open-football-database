@@ -4,6 +4,12 @@
   "last_name": "Mosqueda",
   "birth_date": "2003-01-01",
   "country_id": 1655,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "hea": 6, "mar": 10, "pas": 12, "tck": 8, "tec": 12},
+      "physical": {"acc": 13, "pac": 12, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -20,6 +26,9 @@
   },
   "current_ability": 92,
   "potential_ability": -65,
+  "history": [
+    { "s": 2023, "c": 95, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "1380684"
   }

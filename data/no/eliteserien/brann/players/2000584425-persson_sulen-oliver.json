@@ -1,0 +1,43 @@
+{
+  "id": 2000584425,
+  "first_name": "Oliver",
+  "last_name": "Persson-Sulen",
+  "birth_date": "2008-05-24",
+  "country_id": 786,
+  "club_id": 1378,
+  "attrs": {
+    "player": {
+      "technical": {"lon": 10},
+      "mental": {"ant": 10, "agg": 13},
+      "physical": {"str": 10, "jum": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 70,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 53072646, "p": 0 },
+    { "s": 2025, "c": 53072646, "p": 0 }
+  ]
+}

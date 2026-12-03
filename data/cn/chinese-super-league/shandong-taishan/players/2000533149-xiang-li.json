@@ -1,0 +1,41 @@
+{
+  "id": 2000533149,
+  "first_name": "Li",
+  "last_name": "Xiang",
+  "birth_date": "2008-01-13",
+  "country_id": 110,
+  "club_id": 116403,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10},
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "hea": 6, "lon": 6, "mar": 5, "pas": 8, "tck": 5, "fir": 7, "tec": 8, "cor": 7, "lth": 6, "fre": 6},
+      "mental": {"otb": 7, "vis": 8, "ant": 8, "dec": 5, "pos": 6, "tea": 10, "wor": 10, "bra": 10, "det": 10, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 8, "sta": 6, "pac": 14, "jum": 7, "bal": 9, "agi": 10, "nat": 10},
+      "hidden": {"cns": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -4
+}

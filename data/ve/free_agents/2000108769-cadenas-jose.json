@@ -4,6 +4,13 @@
   "last_name": "Cadenas",
   "birth_date": "2003-01-01",
   "country_id": 1658,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "hea": 8, "pas": 8, "fir": 11, "tec": 11},
+      "mental": {"otb": 10, "vis": 10, "ant": 10, "agg": 13},
+      "physical": {"acc": 14, "str": 6, "pac": 12, "jum": 5, "bal": 12, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -16,6 +23,12 @@
   },
   "current_ability": 90,
   "potential_ability": 110,
+  "history": [
+    { "s": 2021, "c": 76003517, "p": 7 },
+    { "s": 2022, "c": 76003517, "p": 0 },
+    { "s": 2023, "c": 76003517, "p": 16 },
+    { "s": 2024, "c": 76003517, "p": 8 }
+  ],
   "ids": {
     "transfermarkt.com": "886274"
   }

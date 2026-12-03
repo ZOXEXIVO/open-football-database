@@ -1,0 +1,47 @@
+{
+  "id": 23450868,
+  "first_name": "Sun",
+  "last_name": "Xipeng",
+  "birth_date": "1999-07-01",
+  "country_id": 110,
+  "club_id": 131135,
+  "attrs": {
+    "person": {"ada": 12, "amb": 11, "loy": 7, "pre": 10, "pro": 9, "spo": 12, "tem": 11},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 8, "hea": 10, "lon": 7, "mar": 7, "pas": 7, "pen": 8, "tck": 5, "fir": 7, "tec": 7, "lth": 5, "fre": 6},
+      "mental": {"otb": 8, "vis": 6, "ant": 9, "dec": 7, "pos": 7, "fla": 7, "tea": 10, "wor": 10, "ldr": 5, "bra": 11, "agg": 8, "det": 9, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 8, "pac": 11, "jum": 17, "bal": 12, "agi": 8, "nat": 11},
+      "hidden": {"dir": 7, "cns": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": 76,
+  "history": [
+    { "s": 2018, "c": 414, "p": 0 },
+    { "s": 2019, "c": 23176734, "p": 22, "g": 4 },
+    { "s": 2020, "c": 1019157, "p": 7, "g": 1 },
+    { "s": 2021, "c": 414, "p": 0 },
+    { "s": 2021, "c": 2000240689, "p": 9 },
+    { "s": 2022, "c": 412, "p": 0 },
+    { "s": 2022, "c": 115940, "p": 0 },
+    { "s": 2022, "c": 2000128311, "p": 10, "g": 3 },
+    { "s": 2023, "c": 412, "p": 5 },
+    { "s": 2023, "c": 23359269, "p": 10, "g": 1 },
+    { "s": 2024, "c": 2000208932, "p": 28, "g": 1 },
+    { "s": 2025, "c": 23359269, "p": 26, "g": 1 }
+  ]
+}

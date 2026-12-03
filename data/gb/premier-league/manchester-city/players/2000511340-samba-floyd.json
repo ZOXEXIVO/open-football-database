@@ -7,9 +7,9 @@
   "club_id": 679,
   "attrs": {
     "player": {
-      "technical": {"pas": 12},
+      "technical": {"pas": 12, "tec": 14, "fre": 13},
       "mental": {"wor": 13},
-      "physical": {"str": 12, "sta": 13}
+      "physical": {"acc": 11, "str": 12, "sta": 13, "pac": 13, "bal": 13}
     }
   },
   "positions": [
@@ -34,5 +34,8 @@
     "expiration": "2029-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 679, "p": 0 }
+  ]
 }

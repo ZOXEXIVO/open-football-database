@@ -1,0 +1,37 @@
+{
+  "id": 2000087992,
+  "first_name": "Lucas",
+  "last_name": "Esmoris",
+  "birth_date": "2000-02-25",
+  "country_id": 1657,
+  "club_id": 78041593,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 10, "hea": 8, "lon": 9, "mar": 6, "pas": 8, "tck": 5, "fir": 11, "tec": 10},
+      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 11, "pos": 8, "fla": 11, "tea": 11, "wor": 10, "ldr": 7, "bra": 11, "agg": 6, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 8, "sta": 9, "pac": 11, "jum": 10, "bal": 10, "agi": 9, "nat": 11},
+      "hidden": {"dir": 9, "cns": 10, "imp": 12, "inj": 7, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 74,
+  "history": [
+    { "s": 2016, "c": 1917, "p": 0 },
+    { "s": 2017, "c": 1917, "p": 0 },
+    { "s": 2018, "c": 78012164, "p": 0 },
+    { "s": 2019, "c": 78012164, "p": 0 },
+    { "s": 2020, "c": 78004207, "p": 0 },
+    { "s": 2021, "c": 78046974, "p": 5, "g": 1 },
+    { "s": 2026, "c": 78041593, "p": 6, "g": 2 }
+  ]
+}

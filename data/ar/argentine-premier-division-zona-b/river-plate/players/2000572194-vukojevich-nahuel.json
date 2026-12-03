@@ -1,0 +1,46 @@
+{
+  "id": 2000572194,
+  "first_name": "Nahuel",
+  "last_name": "Vukojevich",
+  "birth_date": "2009-04-10",
+  "country_id": 1649,
+  "club_id": 94,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 10},
+      "physical": {"acc": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 80,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 81, "p": 0 },
+    { "s": 2025, "c": 94, "p": 0 }
+  ]
+}

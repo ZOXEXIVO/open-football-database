@@ -1,0 +1,42 @@
+{
+  "id": 2000276894,
+  "first_name": "Danila",
+  "last_name": "Garbuz",
+  "birth_date": "2004-05-09",
+  "country_id": 758,
+  "club_id": 17026902,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": 75,
+  "contract": {
+    "salary": 1924,
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000355530, "p": 22, "g": 4 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2000562009,
+  "first_name": "Kurtis",
+  "last_name": "Ntock",
+  "birth_date": "2010-08-06",
+  "country_id": 757,
+  "club_id": 262,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"dri": 13, "fin": 12, "hea": 11, "mar": 7, "pas": 11, "tck": 6, "fir": 9, "lth": 5, "fre": 8},
+      "mental": {"otb": 10, "vis": 8, "ant": 9, "dec": 8, "pos": 7, "fla": 11, "ldr": 7, "det": 12, "cnt": 9},
+      "physical": {"acc": 13, "str": 9, "sta": 8, "pac": 12, "jum": 11, "bal": 8, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": -75,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 262, "p": 0 },
+    { "s": 2023, "c": 262, "p": 0 },
+    { "s": 2024, "c": 262, "p": 0 },
+    { "s": 2025, "c": 262, "p": 0 }
+  ]
+}

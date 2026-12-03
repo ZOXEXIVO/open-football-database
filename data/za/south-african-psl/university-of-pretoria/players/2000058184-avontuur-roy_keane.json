@@ -1,0 +1,41 @@
+{
+  "id": 2000058184,
+  "first_name": "Roy-Keane",
+  "last_name": "Avontuur",
+  "birth_date": "2003-08-21",
+  "country_id": 45,
+  "club_id": 5688086,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 10},
+      "physical": {"acc": 15, "str": 7, "sta": 7, "pac": 14, "bal": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 105,
+  "history": [
+    { "s": 2020, "c": 65036389, "p": 5 },
+    { "s": 2021, "c": 65036389, "p": 0 },
+    { "s": 2022, "c": 65036389, "p": 0 },
+    { "s": 2023, "c": 65036389, "p": 0 },
+    { "s": 2023, "c": 65045816, "p": 10 }
+  ]
+}

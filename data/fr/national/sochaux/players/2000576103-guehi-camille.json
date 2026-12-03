@@ -1,0 +1,29 @@
+{
+  "id": 2000576103,
+  "first_name": "Camille",
+  "last_name": "Guéhi",
+  "birth_date": "2009-01-12",
+  "country_id": 769,
+  "club_id": 2009,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "loy": 10, "pre": 10, "pro": 12, "spo": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 5, "dri": 5, "fin": 5, "hea": 14, "lon": 5, "mar": 10, "pas": 7, "pen": 5, "tck": 10, "fir": 7, "tec": 7, "cor": 5, "lth": 5, "fre": 5},
+      "mental": {"otb": 5, "vis": 8, "ant": 10, "dec": 8, "pos": 10, "fla": 8, "tea": 11, "wor": 11, "ldr": 7, "bra": 13, "agg": 13, "det": 10, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 8, "str": 12, "sta": 8, "pac": 8, "jum": 14, "bal": 12, "agi": 8, "nat": 13},
+      "hidden": {"dir": 7, "inj": 7, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55
+}

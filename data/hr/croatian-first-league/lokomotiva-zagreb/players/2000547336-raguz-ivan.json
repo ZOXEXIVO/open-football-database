@@ -1,0 +1,37 @@
+{
+  "id": 2000547336,
+  "first_name": "Ivan",
+  "last_name": "Raguž",
+  "birth_date": "2008-10-22",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 10},
+      "mental": {"otb": 10},
+      "physical": {"str": 7, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "current_ability": 68,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 653229, "p": 3 },
+    { "s": 2025, "c": 653229, "p": 13 },
+    { "s": 2026, "c": 129859, "p": 0 }
+  ]
+}

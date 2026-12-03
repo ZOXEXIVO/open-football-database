@@ -5,6 +5,12 @@
   "birth_date": "2004-06-09",
   "country_id": 791,
   "club_id": 130524,
+  "attrs": {
+    "player": {
+      "mental": {"otb": 11},
+      "physical": {"acc": 12, "str": 4, "pac": 11}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -24,6 +30,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 58126751, "p": 13 }
+    { "s": 2025, "c": 58126751, "p": 13 },
+    { "s": 2026, "c": 130524, "p": 18, "g": 1 }
   ]
 }

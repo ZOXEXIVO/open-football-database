@@ -8,8 +8,9 @@
   "attrs": {
     "player": {
       "technical": {"pas": 10, "fir": 8},
-      "mental": {"dec": 8, "cmp": 9},
-      "goalkeeping": {"han": 10, "cmd": 11, "kic": 11, "ref": 12}
+      "mental": {"dec": 7, "pos": 8, "cmp": 10},
+      "physical": {"acc": 11, "str": 10, "pac": 8, "jum": 12, "agi": 11},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 11, "kic": 12, "one": 10, "ref": 12}
     }
   },
   "positions": [
@@ -35,6 +36,7 @@
     { "s": 2023, "c": 679, "p": 0 },
     { "s": 2024, "c": 679, "p": 0 },
     { "s": 2024, "c": 5100031, "p": 39 },
-    { "s": 2025, "c": 679, "p": 0 }
+    { "s": 2025, "c": 679, "p": 0 },
+    { "s": 2025, "c": 721, "p": 0 }
   ]
 }

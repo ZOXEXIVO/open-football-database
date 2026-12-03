@@ -1,0 +1,47 @@
+{
+  "id": 2000386367,
+  "first_name": "Cian",
+  "last_name": "Doyle",
+  "birth_date": "2005-01-07",
+  "country_id": 789,
+  "club_id": 658,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 12, "pre": 11, "pro": 14, "spo": 6, "tem": 9, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 7, "hea": 10, "lon": 10, "mar": 10, "pas": 11, "pen": 7, "tck": 11, "fir": 10, "tec": 10, "cor": 8, "lth": 5, "fre": 6},
+      "mental": {"otb": 8, "vis": 10, "ant": 12, "dec": 10, "pos": 11, "fla": 8, "tea": 12, "wor": 13, "ldr": 7, "bra": 12, "agg": 15, "det": 15, "cmp": 9, "cnt": 12},
+      "physical": {"acc": 11, "str": 9, "sta": 13, "pac": 12, "jum": 9, "bal": 10, "agi": 11, "nat": 13},
+      "hidden": {"dir": 16, "cns": 10, "imp": 10, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 62400,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 1300916, "p": 0 },
+    { "s": 2022, "c": 597, "p": 0 },
+    { "s": 2023, "c": 597, "p": 0 },
+    { "s": 2024, "c": 597, "p": 0 },
+    { "s": 2025, "c": 1300916, "p": 32, "g": 3 },
+    { "s": 2026, "c": 1300916, "p": 21, "g": 2 }
+  ]
+}

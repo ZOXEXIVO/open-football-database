@@ -5,6 +5,13 @@
   "birth_date": "2006-01-03",
   "country_id": 773,
   "club_id": 7521266,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 8, "hea": 5, "mar": 10, "pas": 8, "tck": 9, "fir": 9, "tec": 8},
+      "mental": {"otb": 12, "ant": 9, "dec": 6, "fla": 10, "tea": 10, "wor": 10, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 15, "str": 5, "sta": 7, "pac": 9, "jum": 7, "bal": 9, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -36,6 +43,8 @@
   },
   "history": [
     { "s": 2022, "c": 38041490, "p": 2 },
-    { "s": 2024, "c": 38041490, "p": 26, "g": 1 }
+    { "s": 2024, "c": 38041490, "p": 26, "g": 1 },
+    { "s": 2025, "c": 7521266, "p": 7 },
+    { "s": 2025, "c": 7521277, "p": 8 }
   ]
 }

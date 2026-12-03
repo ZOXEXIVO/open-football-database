@@ -1,0 +1,40 @@
+{
+  "id": 2000362714,
+  "first_name": "Sean",
+  "last_name": "Costelloe",
+  "birth_date": "2007-08-21",
+  "country_id": 789,
+  "club_id": 5103834,
+  "attrs": {
+    "player": {
+      "mental": {"det": 12},
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 58,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 31200,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000082862, "p": 8 },
+    { "s": 2025, "c": 2000082862, "p": 0 }
+  ]
+}

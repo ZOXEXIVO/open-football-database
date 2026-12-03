@@ -1,0 +1,42 @@
+{
+  "id": 2000111335,
+  "first_name": "Enrique",
+  "last_name": "Herrero",
+  "birth_date": "2005-01-28",
+  "country_id": 796,
+  "club_id": 4203033,
+  "attrs": {
+    "person": {"amb": 15, "pro": 16},
+    "player": {
+      "technical": {"dri": 12, "fin": 10, "pas": 12, "fir": 13, "tec": 14},
+      "mental": {"otb": 12, "dec": 10},
+      "physical": {"acc": 13, "str": 8, "pac": 14, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 119,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1777, "p": 0 },
+    { "s": 2021, "c": 912, "p": 0 },
+    { "s": 2022, "c": 1737, "p": 0 },
+    { "s": 2023, "c": 1738, "p": 0 },
+    { "s": 2024, "c": 814350, "p": 31, "g": 7 },
+    { "s": 2025, "c": 1738, "p": 4 },
+    { "s": 2025, "c": 814092, "p": 11, "g": 2 }
+  ]
+}

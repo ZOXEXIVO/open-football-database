@@ -1,0 +1,31 @@
+{
+  "id": 2000581211,
+  "first_name": "Sven",
+  "last_name": "Kramer",
+  "birth_date": "2010-07-01",
+  "country_id": 784,
+  "club_id": 1036,
+  "attrs": {
+    "player": {
+      "technical": {"mar": 12, "tck": 12},
+      "mental": {"pos": 12, "ldr": 8},
+      "physical": {"sta": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 75,
+  "potential_ability": -7
+}

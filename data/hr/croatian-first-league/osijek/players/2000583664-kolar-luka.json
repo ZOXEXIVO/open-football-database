@@ -1,0 +1,31 @@
+{
+  "id": 2000583664,
+  "first_name": "Luka",
+  "last_name": "Kolar",
+  "birth_date": "2010-02-02",
+  "country_id": 761,
+  "club_id": 440,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 13},
+      "physical": {"acc": 8, "str": 9, "pac": 10, "jum": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

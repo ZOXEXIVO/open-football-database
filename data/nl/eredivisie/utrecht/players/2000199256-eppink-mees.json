@@ -9,7 +9,8 @@
     "player": {
       "technical": {"pas": 11},
       "mental": {"pos": 13},
-      "goalkeeping": {"cmd": 14}
+      "physical": {"jum": 15},
+      "goalkeeping": {"aer": 13, "cmd": 14}
     }
   },
   "positions": [
@@ -33,7 +34,8 @@
   },
   "history": [
     { "s": 2023, "c": 37060575, "p": 0 },
-    { "s": 2024, "c": 37060575, "p": 1 }
+    { "s": 2024, "c": 37060575, "p": 1 },
+    { "s": 2025, "c": 37060575, "p": 15 }
   ],
   "ids": {
     "transfermarkt.com": "933914"

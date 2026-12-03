@@ -1,0 +1,33 @@
+{
+  "id": 2000573219,
+  "first_name": "Mattias",
+  "last_name": "Johansson",
+  "birth_date": "2008-01-30",
+  "country_id": 797,
+  "club_id": 1786,
+  "attrs": {
+    "person": {"amb": 10, "loy": 10, "pre": 10, "pro": 10, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 6, "hea": 6, "lon": 7, "mar": 7, "pas": 9, "pen": 6, "tck": 6, "fir": 10, "tec": 10, "cor": 6, "lth": 5, "fre": 6},
+      "mental": {"otb": 9, "vis": 8, "ant": 8, "dec": 7, "pos": 8, "fla": 7, "tea": 9, "wor": 9, "ldr": 6, "bra": 9, "agg": 7, "det": 11, "cmp": 7, "cnt": 9},
+      "physical": {"acc": 13, "str": 6, "sta": 12, "pac": 12, "bal": 8, "agi": 13, "nat": 13},
+      "hidden": {"dir": 6, "cns": 9, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 1786, "p": 0 },
+    { "s": 2025, "c": 1786, "p": 0 }
+  ]
+}

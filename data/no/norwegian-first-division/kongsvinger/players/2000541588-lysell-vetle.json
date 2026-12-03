@@ -1,0 +1,46 @@
+{
+  "id": 2000541588,
+  "first_name": "Vetle",
+  "last_name": "Lysell",
+  "birth_date": "2010-03-11",
+  "country_id": 786,
+  "club_id": 1336,
+  "attrs": {
+    "person": {"amb": 14, "pre": 12, "pro": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 9, "pas": 9, "fir": 11, "tec": 11},
+      "mental": {"otb": 9, "ant": 11, "dec": 11, "pos": 8, "det": 13, "cmp": 9},
+      "physical": {"acc": 9, "str": 10, "pac": 10, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 20644,
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5000207, "p": 0 },
+    { "s": 2025, "c": 53087568, "p": 8, "g": 2 }
+  ]
+}

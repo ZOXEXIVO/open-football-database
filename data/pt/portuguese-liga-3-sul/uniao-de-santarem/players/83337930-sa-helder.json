@@ -1,0 +1,54 @@
+{
+  "id": 83337930,
+  "first_name": "Hélder",
+  "last_name": "Sá",
+  "birth_date": "2002-11-10",
+  "country_id": 788,
+  "club_id": 2471,
+  "attrs": {
+    "person": {"amb": 11, "loy": 18, "pre": 12, "pro": 15, "spo": 13, "tem": 14, "con": 3},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 8, "hea": 8, "lon": 7, "mar": 9, "pas": 13, "tck": 13, "fir": 12, "tec": 13, "cor": 8, "lth": 12, "fre": 7},
+      "mental": {"otb": 10, "vis": 12, "ant": 7, "dec": 11, "pos": 8, "fla": 9, "tea": 12, "wor": 12, "ldr": 9, "bra": 14, "agg": 8, "det": 13, "cmp": 12, "cnt": 13},
+      "physical": {"acc": 11, "str": 13, "sta": 12, "pac": 12, "jum": 10, "bal": 11, "agi": 11, "nat": 10},
+      "hidden": {"dir": 10, "cns": 11, "imp": 11, "inj": 12, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 97,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 17836,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 1494, "p": 0 },
+    { "s": 2019, "c": 1494, "p": 0 },
+    { "s": 2020, "c": 1494, "p": 2 },
+    { "s": 2020, "c": 55056925, "p": 2 },
+    { "s": 2021, "c": 1494, "p": 9 },
+    { "s": 2021, "c": 55056925, "p": 13, "g": 1 },
+    { "s": 2022, "c": 1494, "p": 10 },
+    { "s": 2022, "c": 55056925, "p": 4 },
+    { "s": 2023, "c": 2383, "p": 4 },
+    { "s": 2023, "c": 2000008768, "p": 1, "g": 1 },
+    { "s": 2024, "c": 2383, "p": 0 },
+    { "s": 2024, "c": 2387, "p": 11 },
+    { "s": 2025, "c": 2383, "p": 0 }
+  ]
+}

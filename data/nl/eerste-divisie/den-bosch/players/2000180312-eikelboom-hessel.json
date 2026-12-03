@@ -1,0 +1,42 @@
+{
+  "id": 2000180312,
+  "first_name": "Hessel",
+  "last_name": "Eikelboom",
+  "birth_date": "2003-02-22",
+  "country_id": 784,
+  "club_id": 1005,
+  "attrs": {
+    "player": {
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 92,
+  "potential_ability": 99,
+  "contract": {
+    "salary": 39052,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 857222, "p": 31, "g": 1 }
+  ]
+}

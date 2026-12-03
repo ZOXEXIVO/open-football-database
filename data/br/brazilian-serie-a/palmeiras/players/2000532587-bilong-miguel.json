@@ -1,0 +1,43 @@
+{
+  "id": 2000532587,
+  "first_name": "Miguel",
+  "last_name": "Bilong",
+  "birth_date": "2008-01-20",
+  "country_id": 11,
+  "club_id": 329,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 10, "fir": 13, "tec": 13},
+      "physical": {"jum": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-01-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

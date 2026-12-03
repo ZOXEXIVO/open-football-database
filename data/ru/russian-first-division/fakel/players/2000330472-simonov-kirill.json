@@ -7,7 +7,9 @@
   "club_id": 130496,
   "attrs": {
     "player": {
-      "technical": {"fre": 12}
+      "technical": {"dri": 8, "lon": 13, "fre": 12},
+      "physical": {"str": 6, "sta": 12, "jum": 6, "bal": 8},
+      "hidden": {"cns": 12}
     }
   },
   "positions": [

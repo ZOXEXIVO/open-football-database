@@ -1,0 +1,37 @@
+{
+  "id": 2000567326,
+  "first_name": "Gustavo",
+  "last_name": "Xisto",
+  "birth_date": "2009-05-28",
+  "country_id": 1651,
+  "club_id": 316,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 8, "hea": 9, "lon": 8, "mar": 9, "pas": 10, "tck": 8, "fir": 11, "tec": 11},
+      "mental": {"otb": 14, "vis": 8, "ant": 12, "dec": 8, "pos": 7, "fla": 14, "tea": 9, "ldr": 7, "bra": 9, "agg": 9, "det": 12, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 12, "str": 5, "sta": 10, "pac": 12, "jum": 7, "bal": 8, "agi": 14, "nat": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 77,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-11-05",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

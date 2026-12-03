@@ -1,0 +1,44 @@
+{
+  "id": 2000584866,
+  "first_name": "Arthur",
+  "last_name": "Vaz",
+  "birth_date": "2010-03-11",
+  "country_id": 769,
+  "club_id": 2009,
+  "attrs": {
+    "person": {"ada": 10, "amb": 13, "loy": 12, "pre": 12, "pro": 12, "spo": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 8, "hea": 6, "lon": 10, "mar": 5, "pas": 10, "pen": 10, "tck": 8, "fir": 10, "tec": 10, "cor": 10, "lth": 5, "fre": 10},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 10, "pos": 8, "fla": 12, "tea": 12, "wor": 12, "ldr": 5, "bra": 12, "agg": 10, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 6, "sta": 10, "pac": 10, "jum": 7, "bal": 6, "agi": 10, "nat": 13},
+      "hidden": {"dir": 7, "cns": 10, "imp": 10, "inj": 7, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 85052735, "p": 0 }
+  ]
+}

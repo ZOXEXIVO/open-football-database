@@ -1,0 +1,38 @@
+{
+  "id": 2000543017,
+  "first_name": "Filip",
+  "last_name": "Jørpeland",
+  "birth_date": "2010-06-21",
+  "country_id": 786,
+  "club_id": 763464,
+  "attrs": {
+    "person": {"ada": 13, "amb": 15, "loy": 9, "pre": 11, "pro": 13, "spo": 12, "tem": 11, "con": 6},
+    "player": {
+      "technical": {"hea": 8, "pas": 9, "fir": 8, "tec": 7},
+      "mental": {"vis": 7, "ant": 9, "dec": 7, "pos": 9, "fla": 12, "tea": 12, "wor": 11, "ldr": 8, "bra": 8, "agg": 8, "det": 13, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 7, "str": 11, "sta": 9, "pac": 7, "jum": 14, "bal": 12, "agi": 9, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 11, "com": 8, "kic": 9, "thr": 10, "one": 11, "ref": 12, "ecc": 11, "rus": 12, "pun": 7},
+      "hidden": {"dir": 8, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 10,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2026, "c": 1398, "p": 0 }
+  ]
+}

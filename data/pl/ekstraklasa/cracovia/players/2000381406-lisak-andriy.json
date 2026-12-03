@@ -1,0 +1,36 @@
+{
+  "id": 2000381406,
+  "first_name": "Andriy",
+  "last_name": "Lisak",
+  "birth_date": "2005-10-09",
+  "country_id": 800,
+  "club_id": 129583,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 12, "lon": 9, "mar": 8, "pen": 11, "tec": 10},
+      "mental": {"otb": 11, "vis": 7, "ant": 11, "pos": 8, "fla": 10, "ldr": 7, "bra": 10, "agg": 10, "cmp": 7},
+      "physical": {"str": 9, "sta": 10, "bal": 11, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 74,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000273450, "p": 15, "g": 1 },
+    { "s": 2025, "c": 96067046, "p": 36, "g": 20 }
+  ]
+}

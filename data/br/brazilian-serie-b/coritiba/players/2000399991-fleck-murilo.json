@@ -1,0 +1,32 @@
+{
+  "id": 2000399991,
+  "first_name": "Murilo",
+  "last_name": "Fleck",
+  "birth_date": "2007-02-11",
+  "country_id": 1651,
+  "club_id": 104776,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 7, "fir": 7, "tec": 7},
+      "mental": {"bra": 12, "cnt": 10},
+      "physical": {"acc": 10, "str": 11, "pac": 12, "jum": 13, "agi": 11},
+      "goalkeeping": {"one": 11, "ref": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2026, "c": 323, "p": 0 },
+    { "s": 2026, "c": 309743, "p": 0 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2000583292,
+  "first_name": "Tariro",
+  "last_name": "Darikwa",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 675,
+  "attrs": {
+    "person": {"amb": 10, "loy": 10, "pre": 10, "pro": 10, "spo": 10, "tem": 8, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "tck": 9},
+      "mental": {"otb": 8, "vis": 6, "pos": 7, "tea": 10, "wor": 11, "det": 10},
+      "physical": {"acc": 10, "str": 7, "sta": 10, "pac": 11, "jum": 8, "bal": 8, "agi": 10, "nat": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 47,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

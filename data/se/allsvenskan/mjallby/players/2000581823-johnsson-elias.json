@@ -1,0 +1,33 @@
+{
+  "id": 2000581823,
+  "first_name": "Elias",
+  "last_name": "Johnsson",
+  "birth_date": "2008-04-18",
+  "country_id": 797,
+  "club_id": 1817,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 10, "pro": 10, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 5, "dri": 7, "fin": 9, "hea": 9, "lon": 8, "mar": 5, "pas": 8, "pen": 8, "tck": 10, "fir": 10, "tec": 8, "cor": 4, "lth": 5, "fre": 5},
+      "mental": {"otb": 10, "vis": 7, "ant": 8, "dec": 8, "pos": 9, "fla": 5, "tea": 9, "wor": 9, "ldr": 5, "bra": 10, "agg": 9, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 11, "str": 11, "sta": 11, "pac": 13, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 6, "cns": 10, "inj": 5, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 1817, "p": 0 },
+    { "s": 2025, "c": 1817, "p": 0 }
+  ]
+}

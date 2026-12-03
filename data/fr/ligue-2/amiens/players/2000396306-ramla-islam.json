@@ -1,0 +1,35 @@
+{
+  "id": 2000396306,
+  "first_name": "Islam",
+  "last_name": "Ramla",
+  "birth_date": "2005-12-16",
+  "country_id": 5,
+  "club_id": 831,
+  "attrs": {
+    "person": {"ada": 15, "amb": 10, "loy": 10, "pre": 6, "pro": 7, "spo": 5, "tem": 8, "con": 14},
+    "player": {
+      "mental": {"fla": 13, "det": 6},
+      "hidden": {"dir": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 67,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1151, "p": 1 }
+  ]
+}

@@ -6,7 +6,13 @@
   "country_id": 1651,
   "club_id": 1193,
   "attrs": {
-    "person": {"amb": 7, "loy": 10, "pre": 12, "pro": 13, "spo": 5, "tem": 6, "con": 11}
+    "person": {"amb": 7, "loy": 10, "pre": 12, "pro": 13, "spo": 5, "tem": 6, "con": 11},
+    "player": {
+      "technical": {"cro": 12, "dri": 15, "fin": 12, "hea": 6, "lon": 14, "mar": 3, "pas": 13, "tck": 5, "fir": 13, "tec": 14, "cor": 9, "fre": 14},
+      "mental": {"otb": 14, "vis": 14, "ant": 13, "dec": 12, "pos": 7, "fla": 16, "tea": 12, "wor": 11, "ldr": 8, "bra": 12, "agg": 12, "det": 7, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 11, "jum": 4, "bal": 11, "agi": 14, "nat": 9},
+      "hidden": {"cns": 10, "imp": 9, "ver": 11}
+    }
   },
   "positions": [
     {
@@ -30,6 +36,7 @@
     "expiration": "2026-01-31",
     "started": "2025-01-08"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 3, "u21_goals": 1},
   "history": [
     { "s": 2010, "c": 323, "p": 0 },
     { "s": 2011, "c": 323, "p": 0 },

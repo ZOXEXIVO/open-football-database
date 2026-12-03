@@ -1,0 +1,47 @@
+{
+  "id": 16184774,
+  "first_name": "Marcel",
+  "last_name": "Köstenbauer",
+  "birth_date": "2001-08-26",
+  "country_id": 755,
+  "club_id": 137962,
+  "attrs": {
+    "person": {"ada": 13, "amb": 11, "loy": 11, "pre": 13, "pro": 12, "spo": 10, "tem": 13, "con": 7},
+    "player": {
+      "technical": {"pas": 7, "fir": 8, "tec": 5},
+      "mental": {"otb": 1, "vis": 10, "ant": 8, "dec": 9, "pos": 14, "fla": 6, "tea": 12, "wor": 13, "ldr": 7, "bra": 12, "agg": 9, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 14, "sta": 13, "pac": 11, "jum": 15, "bal": 14, "agi": 12, "nat": 13},
+      "goalkeeping": {"han": 10, "aer": 14, "cmd": 9, "com": 9, "kic": 9, "thr": 14, "one": 11, "ref": 9, "ecc": 8, "rus": 10, "pun": 12},
+      "hidden": {"dir": 5, "cns": 9, "imp": 6, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 117,
+  "contract": {
+    "salary": 31252,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 16015111, "p": 21 },
+    { "s": 2019, "c": 16015111, "p": 11 },
+    { "s": 2020, "c": 16015111, "p": 1 },
+    { "s": 2021, "c": 16114548, "p": 16 },
+    { "s": 2022, "c": 101149, "p": 14 },
+    { "s": 2022, "c": 16057026, "p": 0 },
+    { "s": 2023, "c": 16057026, "p": 0 },
+    { "s": 2024, "c": 470, "p": 0 },
+    { "s": 2025, "c": 16238407, "p": 5 }
+  ]
+}

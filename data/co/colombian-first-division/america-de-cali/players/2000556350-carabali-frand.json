@@ -1,0 +1,42 @@
+{
+  "id": 2000556350,
+  "first_name": "Frand",
+  "last_name": "Carabalí",
+  "birth_date": "2008-10-13",
+  "country_id": 1653,
+  "club_id": 417,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000040594, "p": 0 },
+    { "s": 2025, "c": 417, "p": 0 }
+  ]
+}

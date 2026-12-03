@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 13, "loy": 13, "spo": 13},
     "player": {
-      "technical": {"cro": 7, "dri": 10, "fin": 13, "hea": 12, "lon": 11, "mar": 3, "pas": 9, "pen": 12, "tck": 3, "fir": 9, "tec": 9, "cor": 5, "fre": 12},
-      "mental": {"otb": 14, "vis": 9, "ant": 11, "dec": 9, "pos": 4, "fla": 12, "tea": 12, "wor": 12, "ldr": 11, "bra": 12, "agg": 12, "det": 12, "cmp": 10, "cnt": 9},
-      "physical": {"acc": 14, "str": 14, "sta": 12, "pac": 12, "jum": 14, "bal": 11, "agi": 10},
+      "technical": {"cro": 7, "dri": 10, "fin": 11, "hea": 11, "lon": 10, "mar": 3, "pas": 9, "pen": 10, "tck": 3, "fir": 9, "tec": 9, "cor": 5, "fre": 11},
+      "mental": {"otb": 13, "vis": 9, "ant": 10, "dec": 9, "pos": 4, "fla": 12, "tea": 11, "wor": 11, "ldr": 11, "bra": 11, "agg": 12, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 14, "sta": 12, "pac": 13, "jum": 14, "bal": 11, "agi": 9},
       "hidden": {"cns": 11, "imp": 9, "ver": 13}
     }
   },
@@ -36,7 +36,8 @@
   "international": {"apps": 13, "goals": 8, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 5340910, "p": 17, "g": 15 },
-    { "s": 2025, "c": 16034828, "p": 1 }
+    { "s": 2025, "c": 16034828, "p": 1 },
+    { "s": 2025, "c": 16116685, "p": 9, "g": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1384394"

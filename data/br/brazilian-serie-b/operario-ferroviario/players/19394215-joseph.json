@@ -1,0 +1,41 @@
+{
+  "id": 19394215,
+  "first_name": "Joseph",
+  "last_name": "",
+  "birth_date": "1994-12-30",
+  "country_id": 1651,
+  "club_id": 311086,
+  "attrs": {
+    "person": {"ada": 10, "amb": 9, "loy": 7, "pre": 10, "pro": 13, "tem": 10},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 9, "hea": 14, "lon": 8, "mar": 12, "pas": 12, "tck": 13, "fir": 9, "tec": 10, "cor": 5, "lth": 9, "fre": 7},
+      "mental": {"otb": 9, "vis": 10, "ant": 12, "dec": 10, "pos": 12, "fla": 5, "tea": 13, "wor": 14, "bra": 14, "agg": 13, "det": 13, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 13, "sta": 12, "pac": 13, "jum": 12, "bal": 12, "agi": 11, "nat": 13},
+      "hidden": {"dir": 10, "cns": 11, "imp": 11, "inj": 5, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 115,
+  "history": [
+    { "s": 2020, "c": 107201, "p": 6 },
+    { "s": 2021, "c": 321, "p": 6 },
+    { "s": 2022, "c": 318860, "p": 23 },
+    { "s": 2024, "c": 311086, "p": 21 },
+    { "s": 2025, "c": 145742, "p": 33 },
+    { "s": 2025, "c": 311086, "p": 19 }
+  ]
+}

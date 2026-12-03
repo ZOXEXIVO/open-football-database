@@ -8,7 +8,7 @@
   "attrs": {
     "player": {
       "physical": {"acc": 11, "str": 11, "sta": 9, "pac": 10, "jum": 12, "bal": 10, "agi": 12},
-      "goalkeeping": {"aer": 10}
+      "goalkeeping": {"aer": 10, "kic": 9}
     }
   },
   "positions": [
@@ -31,7 +31,8 @@
   },
   "history": [
     { "s": 2024, "c": 108510, "p": 0 },
-    { "s": 2025, "c": 108510, "p": 0 }
+    { "s": 2025, "c": 108510, "p": 0 },
+    { "s": 2026, "c": 14004603, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1285353"

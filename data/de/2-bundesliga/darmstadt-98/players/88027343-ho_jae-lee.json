@@ -1,0 +1,47 @@
+{
+  "id": 88027343,
+  "first_name": "Lee",
+  "last_name": "Ho-Jae",
+  "birth_date": "2000-10-14",
+  "country_id": 135,
+  "club_id": 108997,
+  "attrs": {
+    "person": {"ada": 10, "amb": 9, "loy": 9, "pre": 8, "pro": 12, "spo": 16, "tem": 13, "con": 13},
+    "player": {
+      "technical": {"cro": 8, "dri": 11, "fin": 14, "hea": 15, "lon": 14, "mar": 7, "pas": 11, "pen": 18, "tck": 7, "fir": 10, "tec": 12, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 12, "vis": 12, "ant": 13, "dec": 12, "pos": 8, "fla": 8, "tea": 12, "wor": 14, "ldr": 9, "bra": 15, "agg": 13, "det": 12, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 10, "str": 16, "sta": 15, "pac": 12, "jum": 16, "bal": 14, "agi": 11, "nat": 12},
+      "hidden": {"dir": 8, "cns": 12, "imp": 11, "inj": 10, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 120,
+  "potential_ability": 130,
+  "contract": {
+    "salary": 342628,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 3, "goals": 1, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2016, "c": 5709008, "p": 0 },
+    { "s": 2017, "c": 5709008, "p": 0 },
+    { "s": 2018, "c": 5709008, "p": 0 },
+    { "s": 2021, "c": 106818, "p": 15, "g": 2 },
+    { "s": 2022, "c": 106818, "p": 16, "g": 1 },
+    { "s": 2023, "c": 106818, "p": 47, "g": 12 },
+    { "s": 2024, "c": 106818, "p": 31, "g": 10 },
+    { "s": 2025, "c": 106818, "p": 37, "g": 18 },
+    { "s": 2026, "c": 106818, "p": 20, "g": 8 }
+  ]
+}

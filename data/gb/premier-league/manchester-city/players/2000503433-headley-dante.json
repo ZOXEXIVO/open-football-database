@@ -7,8 +7,10 @@
   "club_id": 679,
   "attrs": {
     "player": {
-      "technical": {"dri": 13, "tck": 12},
-      "physical": {"acc": 13, "pac": 15}
+      "technical": {"dri": 13, "tck": 13},
+      "mental": {"bra": 13},
+      "physical": {"acc": 13, "pac": 15},
+      "hidden": {"dir": 8}
     }
   },
   "positions": [
@@ -37,5 +39,8 @@
     "expiration": "2028-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 679, "p": 0 }
+  ]
 }

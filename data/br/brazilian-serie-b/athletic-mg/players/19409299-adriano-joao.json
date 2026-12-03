@@ -5,6 +5,14 @@
   "birth_date": "2003-03-09",
   "country_id": 1651,
   "club_id": 19342677,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 13, "fin": 9, "hea": 8, "lon": 8, "mar": 7, "pas": 11, "tck": 5, "fir": 12, "tec": 12, "cor": 9, "lth": 5},
+      "mental": {"otb": 12, "vis": 9, "ant": 10, "dec": 9, "pos": 7, "fla": 13, "tea": 11, "ldr": 7, "bra": 10, "agg": 8, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 12, "jum": 7, "bal": 11, "agi": 14, "nat": 11},
+      "hidden": {"dir": 8}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -32,6 +40,8 @@
   "history": [
     { "s": 2020, "c": 337, "p": 0 },
     { "s": 2021, "c": 337, "p": 0 },
-    { "s": 2022, "c": 337, "p": 0 }
+    { "s": 2022, "c": 337, "p": 0 },
+    { "s": 2025, "c": 2416, "p": 23 },
+    { "s": 2026, "c": 19342677, "p": 0 }
   ]
 }

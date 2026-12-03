@@ -5,6 +5,12 @@
   "birth_date": "2003-06-23",
   "country_id": 43,
   "club_id": 1301381,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 10, "pos": 10, "cnt": 10},
+      "physical": {"str": 12, "jum": 14, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -25,5 +31,9 @@
   },
   "current_ability": 81,
   "potential_ability": 105,
-  "international": {"apps": 5, "goals": 0, "u21_apps": 0, "u21_goals": 0}
+  "international": {"apps": 5, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2024, "c": 1301381, "p": 1 },
+    { "s": 2025, "c": 1301381, "p": 0 }
+  ]
 }

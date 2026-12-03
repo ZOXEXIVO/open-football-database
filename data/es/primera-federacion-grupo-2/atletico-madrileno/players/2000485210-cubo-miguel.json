@@ -1,0 +1,40 @@
+{
+  "id": 2000485210,
+  "first_name": "Miguel",
+  "last_name": "Cubo",
+  "birth_date": "2008-02-08",
+  "country_id": 796,
+  "club_id": 1666,
+  "attrs": {
+    "person": {"amb": 11, "pro": 12, "spo": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 13, "hea": 13, "lon": 13, "mar": 6, "pas": 8, "pen": 12, "tck": 8, "fir": 14, "tec": 10, "cor": 4, "lth": 10, "fre": 4},
+      "mental": {"otb": 11, "vis": 9, "ant": 10, "dec": 11, "pos": 5, "fla": 10, "tea": 9, "wor": 9, "ldr": 12, "bra": 10, "agg": 2, "det": 15, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 15, "jum": 12, "bal": 11, "agi": 11, "nat": 10},
+      "hidden": {"dir": 5, "cns": 12, "imp": 13, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 85,
+    "right": 100
+  },
+  "current_ability": 112,
+  "potential_ability": -85,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 1687, "p": 0 },
+    { "s": 2024, "c": 1687, "p": 0 },
+    { "s": 2025, "c": 1666, "p": 33, "g": 5 },
+    { "s": 2025, "c": 1687, "p": 2, "g": 1 }
+  ]
+}

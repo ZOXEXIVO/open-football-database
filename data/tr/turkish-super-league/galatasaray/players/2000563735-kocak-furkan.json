@@ -1,0 +1,37 @@
+{
+  "id": 2000563735,
+  "first_name": "Furkan",
+  "last_name": "Koçak",
+  "birth_date": "2008-03-02",
+  "country_id": 799,
+  "club_id": 1871,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 9, "hea": 7, "lon": 10, "mar": 3, "pas": 11, "pen": 10, "tck": 4, "fir": 13, "tec": 14, "cor": 10, "lth": 5, "fre": 10},
+      "mental": {"otb": 10, "vis": 13, "ant": 7, "dec": 8, "pos": 6, "fla": 15, "tea": 11, "wor": 9, "ldr": 8, "bra": 7, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 12, "str": 6, "sta": 7, "pac": 10, "jum": 8, "bal": 10, "agi": 12},
+      "hidden": {"ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 70,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

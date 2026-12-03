@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"ada": 12, "amb": 15, "loy": 15, "pre": 10, "pro": 17, "spo": 14, "tem": 18, "con": 5},
     "player": {
-      "technical": {"dri": 7, "pas": 9, "fir": 8, "tec": 8},
-      "mental": {"vis": 10, "dec": 11, "wor": 12, "ldr": 13, "det": 15},
-      "physical": {"acc": 9, "str": 6, "sta": 9, "pac": 9, "bal": 7, "agi": 9},
+      "technical": {"dri": 7, "lon": 8, "pas": 9, "fir": 8, "tec": 8},
+      "mental": {"otb": 9, "vis": 10, "ant": 9, "dec": 11, "pos": 9, "tea": 12, "wor": 12, "ldr": 13, "det": 15},
+      "physical": {"acc": 9, "str": 6, "sta": 10, "pac": 10, "bal": 7, "agi": 9},
       "hidden": {"ver": 15}
     }
   },
@@ -41,6 +41,7 @@
   },
   "history": [
     { "s": 2024, "c": 1376, "p": 0 },
-    { "s": 2025, "c": 103279, "p": 1 }
+    { "s": 2025, "c": 103279, "p": 1 },
+    { "s": 2026, "c": 103279, "p": 6 }
   ]
 }

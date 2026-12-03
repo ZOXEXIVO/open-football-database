@@ -1,0 +1,56 @@
+{
+  "id": 2000407530,
+  "first_name": "Alex",
+  "last_name": "Marciniak",
+  "birth_date": "2008-01-18",
+  "country_id": 801,
+  "club_id": 129583,
+  "attrs": {
+    "person": {"amb": 13, "pro": 12},
+    "player": {
+      "technical": {"fir": 12, "tec": 12},
+      "mental": {"wor": 12, "det": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 602, "p": 0 },
+    { "s": 2025, "c": 602, "p": 0 }
+  ]
+}

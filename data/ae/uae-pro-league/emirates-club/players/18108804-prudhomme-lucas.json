@@ -1,0 +1,50 @@
+{
+  "id": 18108804,
+  "first_name": "Lucas",
+  "last_name": "Prudhomme",
+  "birth_date": "1999-05-31",
+  "country_id": 780,
+  "club_id": 135435,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 9, "fin": 6, "hea": 10, "mar": 8, "pas": 11, "tck": 9, "fir": 11, "tec": 12, "cor": 7, "fre": 12},
+      "mental": {"vis": 12, "dec": 12, "tea": 12, "wor": 13, "agg": 14, "det": 14},
+      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 13, "bal": 7},
+      "hidden": {"dir": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 85,
+  "potential_ability": 86,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 10, "u21_goals": 0},
+  "history": [
+    { "s": 2017, "c": 292, "p": 17, "g": 2 },
+    { "s": 2018, "c": 292, "p": 20, "g": 4 },
+    { "s": 2019, "c": 292, "p": 0 },
+    { "s": 2020, "c": 1228, "p": 12, "g": 3 },
+    { "s": 2020, "c": 4203006, "p": 1 },
+    { "s": 2021, "c": 254, "p": 20 },
+    { "s": 2022, "c": 254, "p": 31, "g": 1 },
+    { "s": 2023, "c": 539814, "p": 28, "g": 13 },
+    { "s": 2024, "c": 539814, "p": 25, "g": 8 },
+    { "s": 2025, "c": 7880049, "p": 18, "g": 9 }
+  ]
+}

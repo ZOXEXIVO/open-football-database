@@ -1,0 +1,31 @@
+{
+  "id": 2000553227,
+  "first_name": "Dmitry",
+  "last_name": "Bezborodov",
+  "birth_date": "2007-04-27",
+  "country_id": 791,
+  "club_id": 130507,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 5, "fir": 5},
+      "mental": {"vis": 6, "pos": 8},
+      "physical": {"acc": 8, "str": 14, "jum": 15, "agi": 8},
+      "goalkeeping": {"han": 8, "aer": 11, "cmd": 7, "com": 5, "ref": 7, "rus": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 40,
+  "potential_ability": 80,
+  "history": [
+    { "s": 2024, "c": 58058016, "p": 0 }
+  ]
+}

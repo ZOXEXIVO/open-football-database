@@ -1,0 +1,37 @@
+{
+  "id": 2000548902,
+  "first_name": "Pavle",
+  "last_name": "Koprivica",
+  "birth_date": "2007-07-11",
+  "country_id": 759,
+  "club_id": 5741309,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "pro": 11, "spo": 10, "tem": 11},
+    "player": {
+      "technical": {"cro": 10, "cor": 10},
+      "mental": {"ant": 10, "dec": 9, "pos": 12, "bra": 8, "det": 11, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 10, "sta": 10, "pac": 11, "bal": 10, "agi": 10},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 62014877, "p": 0 },
+    { "s": 2025, "c": 62014877, "p": 18, "g": 1 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 2000368324,
+  "first_name": "Jakob",
+  "last_name": "Werner",
+  "birth_date": "2008-03-14",
+  "country_id": 755,
+  "club_id": 16123919,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 8, "hea": 6, "lon": 8, "mar": 4, "pas": 11, "pen": 8, "tck": 4, "fir": 11, "tec": 11, "cor": 7, "lth": 4, "fre": 8},
+      "mental": {"otb": 10, "vis": 12, "ant": 10, "dec": 9, "pos": 6, "fla": 13, "tea": 11, "wor": 12, "ldr": 8, "bra": 8, "agg": 7, "cmp": 7, "cnt": 9},
+      "physical": {"acc": 14, "str": 8, "sta": 12, "pac": 12, "jum": 6, "bal": 8, "agi": 12, "nat": 11},
+      "hidden": {"dir": 5, "cns": 9, "imp": 10, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 83,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 12324,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -9,7 +9,8 @@
     "player": {
       "technical": {"dri": 11, "mar": 12, "pas": 11, "tck": 9},
       "mental": {"tea": 13, "wor": 13},
-      "physical": {"acc": 14, "str": 6, "sta": 12, "pac": 14}
+      "physical": {"acc": 14, "str": 6, "sta": 12, "pac": 14},
+      "hidden": {"cns": 10}
     }
   },
   "positions": [
@@ -29,6 +30,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2019, "c": 65034031, "p": 0 },
     { "s": 2020, "c": 65034031, "p": 25, "g": 1 },

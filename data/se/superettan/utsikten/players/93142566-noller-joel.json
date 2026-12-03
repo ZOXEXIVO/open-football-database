@@ -1,0 +1,49 @@
+{
+  "id": 93142566,
+  "first_name": "Joel",
+  "last_name": "Nöller",
+  "birth_date": "2003-07-09",
+  "country_id": 797,
+  "club_id": 619076,
+  "attrs": {
+    "person": {"amb": 7, "loy": 7},
+    "player": {
+      "technical": {"pas": 7, "fir": 7, "tec": 7},
+      "mental": {"vis": 7, "ant": 8, "dec": 7, "pos": 7, "ldr": 9, "bra": 11, "agg": 12, "det": 8, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 11, "str": 10, "sta": 8, "pac": 8, "jum": 12, "bal": 11, "agi": 11},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 10, "com": 11, "kic": 11, "thr": 9, "one": 9, "ref": 12, "ecc": 10, "rus": 14, "pun": 15},
+      "hidden": {"cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": 70,
+  "contract": {
+    "salary": 884,
+    "expiration": "2026-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 1803, "p": 0 },
+    { "s": 2019, "c": 1803, "p": 0 },
+    { "s": 2020, "c": 1803, "p": 0 },
+    { "s": 2021, "c": 1803, "p": 0 },
+    { "s": 2022, "c": 2153, "p": 0 },
+    { "s": 2022, "c": 2000206307, "p": 17 },
+    { "s": 2023, "c": 2000206307, "p": 30 },
+    { "s": 2024, "c": 1101151, "p": 5 },
+    { "s": 2025, "c": 1101151, "p": 20 },
+    { "s": 2026, "c": 1840, "p": 0 },
+    { "s": 2026, "c": 8113017, "p": 0 }
+  ]
+}

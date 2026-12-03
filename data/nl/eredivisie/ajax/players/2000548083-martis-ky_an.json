@@ -1,0 +1,36 @@
+{
+  "id": 2000548083,
+  "first_name": "Ky-an",
+  "last_name": "Martis",
+  "birth_date": "2010-05-04",
+  "country_id": 784,
+  "club_id": 992,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10},
+      "physical": {"acc": 9, "str": 12, "sta": 11, "jum": 12, "bal": 10, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 40196,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

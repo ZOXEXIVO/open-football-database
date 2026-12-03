@@ -5,6 +5,13 @@
   "birth_date": "2005-05-28",
   "country_id": 45,
   "club_id": 1643,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "pas": 8},
+      "mental": {"otb": 11, "fla": 11, "det": 13},
+      "physical": {"acc": 15, "pac": 14}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -27,6 +34,7 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 4, "u21_goals": 2},
   "history": [
-    { "s": 2024, "c": 1643, "p": 0 }
+    { "s": 2024, "c": 1643, "p": 0 },
+    { "s": 2025, "c": 1643, "p": 2 }
   ]
 }

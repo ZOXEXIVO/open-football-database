@@ -1,0 +1,35 @@
+{
+  "id": 2000553366,
+  "first_name": "Pavel",
+  "last_name": "Gustinovich",
+  "birth_date": "2008-03-06",
+  "country_id": 791,
+  "club_id": 2000095019,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "hea": 7, "mar": 6, "pas": 8, "tck": 7, "fir": 8, "tec": 8},
+      "mental": {"otb": 8, "vis": 8, "ant": 7, "dec": 7, "pos": 7, "fla": 10, "tea": 8, "wor": 8, "bra": 7, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 11, "jum": 9, "bal": 10, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -55
+}

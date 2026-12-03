@@ -7,7 +7,7 @@
   "club_id": 482,
   "attrs": {
     "player": {
-      "technical": {"fir": 12, "tec": 12},
+      "technical": {"dri": 12, "fir": 12, "tec": 14},
       "mental": {"otb": 10, "vis": 11},
       "physical": {"str": 7, "agi": 13}
     }
@@ -30,6 +30,7 @@
     "contract_type": "PartTime"
   },
   "history": [
-    { "s": 2024, "c": 482, "p": 0 }
+    { "s": 2024, "c": 482, "p": 0 },
+    { "s": 2025, "c": 482, "p": 0 }
   ]
 }

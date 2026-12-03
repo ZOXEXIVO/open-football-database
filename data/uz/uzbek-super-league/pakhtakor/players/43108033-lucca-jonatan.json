@@ -6,7 +6,13 @@
   "country_id": 1651,
   "club_id": 475411,
   "attrs": {
-    "person": {"ada": 13, "amb": 13, "loy": 12, "pre": 13, "pro": 11, "spo": 11, "tem": 7, "con": 6}
+    "person": {"ada": 13, "amb": 13, "loy": 12, "pre": 13, "pro": 11, "spo": 11, "tem": 7, "con": 6},
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 8, "hea": 12, "lon": 12, "mar": 12, "pas": 12, "pen": 8, "tck": 10, "fir": 11, "tec": 12, "cor": 13, "lth": 3, "fre": 13},
+      "mental": {"otb": 11, "vis": 13, "ant": 12, "dec": 12, "pos": 13, "fla": 8, "tea": 13, "wor": 14, "ldr": 11, "bra": 16, "agg": 16, "det": 15, "cmp": 9, "cnt": 13},
+      "physical": {"acc": 8, "str": 13, "sta": 12, "pac": 10, "jum": 12, "bal": 13, "agi": 11, "nat": 13},
+      "hidden": {"dir": 15, "cns": 11, "imp": 12, "inj": 5, "ver": 9}
+    }
   },
   "positions": [
     {
@@ -29,6 +35,7 @@
     { "s": 2010, "c": 301282, "p": 0 },
     { "s": 2011, "c": 326, "p": 0 },
     { "s": 2012, "c": 1100, "p": 0 },
+    { "s": 2015, "c": 314774, "p": 3 },
     { "s": 2015, "c": 40026606, "p": 16, "g": 3 },
     { "s": 2016, "c": 135371, "p": 8 },
     { "s": 2016, "c": 40026587, "p": 14 },

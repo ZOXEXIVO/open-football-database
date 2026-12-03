@@ -7,9 +7,9 @@
   "club_id": 426430,
   "attrs": {
     "player": {
-      "technical": {"pas": 10},
-      "mental": {"otb": 12},
-      "physical": {"acc": 13, "str": 12, "pac": 12}
+      "technical": {"cro": 9, "dri": 9, "fin": 11, "hea": 7, "pas": 10, "tck": 7, "fir": 11, "tec": 8},
+      "mental": {"otb": 12, "vis": 8, "ant": 11, "dec": 9, "pos": 6, "tea": 11, "wor": 11},
+      "physical": {"acc": 13, "str": 12, "sta": 11, "pac": 13, "agi": 14}
     }
   },
   "positions": [
@@ -38,7 +38,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 688, "p": 25, "g": 6 }
+    { "s": 2025, "c": 688, "p": 25, "g": 6 },
+    { "s": 2025, "c": 426430, "p": 27, "g": 7 }
   ],
   "ids": {
     "transfermarkt.com": "1432451"

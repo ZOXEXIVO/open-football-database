@@ -1,0 +1,40 @@
+{
+  "id": 2000579359,
+  "first_name": "Leon",
+  "last_name": "Talić",
+  "birth_date": "2010-04-07",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 8, "mar": 7, "pas": 12, "pen": 10, "tck": 8, "fir": 10, "tec": 10, "lth": 9},
+      "mental": {"otb": 9, "vis": 11, "pos": 8, "fla": 10, "bra": 9, "agg": 8},
+      "physical": {"acc": 11, "str": 7, "sta": 9, "pac": 10, "jum": 8, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 66,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

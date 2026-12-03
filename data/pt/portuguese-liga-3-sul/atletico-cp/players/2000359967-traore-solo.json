@@ -1,0 +1,53 @@
+{
+  "id": 2000359967,
+  "first_name": "Solo",
+  "last_name": "Traoré",
+  "birth_date": "2005-11-24",
+  "country_id": 796,
+  "club_id": 2440,
+  "attrs": {
+    "person": {"ada": 8, "amb": 10, "loy": 10, "pre": 12, "pro": 10, "spo": 8, "tem": 10, "con": 14},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 11, "hea": 8, "lon": 10, "mar": 5, "pas": 9, "pen": 8, "tck": 7, "fir": 10, "tec": 10, "cor": 5, "lth": 5, "fre": 7},
+      "mental": {"otb": 9, "vis": 7, "ant": 9, "dec": 8, "pos": 2, "fla": 14, "tea": 7, "wor": 7, "ldr": 8, "bra": 8, "agg": 11, "det": 12, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 9, "pac": 12, "jum": 8, "bal": 10, "agi": 11, "nat": 14},
+      "hidden": {"dir": 12, "cns": 10, "imp": 10, "inj": 6, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 17836,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 2000284710, "p": 0 },
+    { "s": 2022, "c": 814089, "p": 0 },
+    { "s": 2022, "c": 2000284710, "p": 0 },
+    { "s": 2023, "c": 814089, "p": 0 },
+    { "s": 2023, "c": 1512262, "p": 1 },
+    { "s": 2024, "c": 129565, "p": 9 },
+    { "s": 2024, "c": 96136112, "p": 14, "g": 5 },
+    { "s": 2025, "c": 129565, "p": 13, "g": 1 }
+  ]
+}

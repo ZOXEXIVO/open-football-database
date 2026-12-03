@@ -5,6 +5,12 @@
   "birth_date": "1999-04-27",
   "country_id": 16,
   "club_id": 616875,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 11, "pas": 13},
+      "mental": {"fla": 13, "det": 1}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -31,7 +37,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2021, "c": 12037923, "p": 5 }
+    { "s": 2021, "c": 12037923, "p": 5 },
+    { "s": 2025, "c": 616875, "p": 17 }
   ],
   "ids": {
     "transfermarkt.com": "951946"

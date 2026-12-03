@@ -1,0 +1,34 @@
+{
+  "id": 2000542108,
+  "first_name": "Alfie",
+  "last_name": "Mulvenna",
+  "birth_date": "2010-03-05",
+  "country_id": 785,
+  "club_id": 642,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 11, "tck": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 52000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1283, "p": 0 }
+  ]
+}

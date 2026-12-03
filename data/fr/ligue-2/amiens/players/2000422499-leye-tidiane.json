@@ -5,6 +5,14 @@
   "birth_date": "2008-04-18",
   "country_id": 757,
   "club_id": 831,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fin": 12, "hea": 12, "tck": 7, "lth": 6},
+      "mental": {"ldr": 8},
+      "physical": {"str": 13, "jum": 16, "nat": 14},
+      "hidden": {"cns": 9}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -19,6 +27,7 @@
   "potential_ability": -6,
   "history": [
     { "s": 2024, "c": 216, "p": 1 },
-    { "s": 2024, "c": 2000181450, "p": 7, "g": 1 }
+    { "s": 2024, "c": 2000181450, "p": 7, "g": 1 },
+    { "s": 2025, "c": 831, "p": 0 }
   ]
 }

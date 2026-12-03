@@ -1,0 +1,45 @@
+{
+  "id": 2000254629,
+  "first_name": "Chike",
+  "last_name": "Van De Ven",
+  "birth_date": "2007-05-28",
+  "country_id": 757,
+  "club_id": 280,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 11, "hea": 10, "lon": 8, "mar": 5, "pas": 11, "tck": 7, "fir": 9, "tec": 10, "cor": 7, "lth": 6, "fre": 7},
+      "mental": {"otb": 11, "vis": 9, "ant": 10, "dec": 9, "pos": 9, "fla": 10, "tea": 8, "wor": 9, "ldr": 7, "bra": 11, "agg": 10, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 13, "str": 10, "sta": 9, "pac": 12, "jum": 10, "bal": 11, "agi": 9, "nat": 11},
+      "hidden": {"inj": 13, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 55796,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 258, "p": 0 },
+    { "s": 2019, "c": 256, "p": 0 },
+    { "s": 2020, "c": 256, "p": 0 },
+    { "s": 2021, "c": 256, "p": 0 },
+    { "s": 2022, "c": 256, "p": 0 },
+    { "s": 2023, "c": 2000181444, "p": 17, "g": 5 },
+    { "s": 2024, "c": 2000181444, "p": 16, "g": 5 },
+    { "s": 2025, "c": 280, "p": 0 },
+    { "s": 2025, "c": 2000181444, "p": 12, "g": 5 }
+  ]
+}

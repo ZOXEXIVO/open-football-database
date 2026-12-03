@@ -1,0 +1,44 @@
+{
+  "id": 2000544951,
+  "first_name": "Hiago",
+  "last_name": "",
+  "birth_date": "2006-01-21",
+  "country_id": 1651,
+  "club_id": 340,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "lon": 10},
+      "mental": {"otb": 12},
+      "physical": {"str": 8, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

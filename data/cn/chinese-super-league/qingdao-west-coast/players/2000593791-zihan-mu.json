@@ -1,0 +1,41 @@
+{
+  "id": 2000593791,
+  "first_name": "Mu",
+  "last_name": "Zihan",
+  "birth_date": "2006-03-21",
+  "country_id": 110,
+  "club_id": 34039025,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 7, "lon": 8, "mar": 6, "pas": 10, "pen": 10, "tck": 5, "fir": 8, "tec": 9, "cor": 11, "fre": 10},
+      "mental": {"otb": 8, "vis": 9, "ant": 9, "dec": 7, "pos": 6, "fla": 8, "tea": 12, "wor": 11, "bra": 10, "agg": 8, "det": 11, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 11, "str": 8, "sta": 6, "pac": 12, "jum": 10, "bal": 9, "agi": 11},
+      "hidden": {"dir": 9, "cns": 10, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -4,
+  "history": [
+    { "s": 2024, "c": 23447397, "p": 0 },
+    { "s": 2026, "c": 34039025, "p": 0 }
+  ]
+}

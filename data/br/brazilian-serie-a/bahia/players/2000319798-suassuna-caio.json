@@ -7,9 +7,9 @@
   "club_id": 315,
   "attrs": {
     "player": {
-      "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 10, "lon": 9, "mar": 8, "pas": 10, "tck": 7, "fir": 10, "tec": 10},
-      "mental": {"otb": 13, "vis": 10, "ant": 10, "dec": 10, "pos": 10, "cmp": 10},
-      "physical": {"acc": 12, "str": 7, "sta": 10, "pac": 12, "jum": 7, "bal": 10, "agi": 12, "nat": 10},
+      "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 10, "lon": 10, "mar": 8, "pas": 10, "pen": 11, "tck": 7, "fir": 10, "tec": 11, "lth": 7},
+      "mental": {"otb": 13, "vis": 10, "ant": 11, "dec": 10, "pos": 10, "fla": 9, "tea": 9, "wor": 12, "ldr": 8, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 12, "jum": 12, "bal": 11, "agi": 12, "nat": 10},
       "hidden": {"ver": 12}
     }
   },
@@ -30,9 +30,11 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2022, "c": 928471, "p": 10 },
     { "s": 2023, "c": 928471, "p": 11 },
-    { "s": 2024, "c": 928471, "p": 19 }
+    { "s": 2024, "c": 928471, "p": 19 },
+    { "s": 2026, "c": 315, "p": 1 }
   ]
 }

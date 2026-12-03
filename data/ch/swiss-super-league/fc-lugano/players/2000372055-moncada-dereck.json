@@ -1,0 +1,51 @@
+{
+  "id": 2000372055,
+  "first_name": "Dereck",
+  "last_name": "Moncada",
+  "birth_date": "2007-11-30",
+  "country_id": 376,
+  "club_id": 1850,
+  "attrs": {
+    "person": {"ada": 12, "amb": 15, "loy": 10, "pre": 13, "pro": 14, "spo": 9, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 14, "fin": 10, "hea": 13, "lon": 13, "mar": 7, "pas": 11, "tck": 7, "fir": 13, "tec": 14, "lth": 5},
+      "mental": {"otb": 11, "ant": 10, "dec": 9, "pos": 7, "fla": 13, "tea": 12, "wor": 12, "ldr": 7, "bra": 11, "agg": 12, "det": 14, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 14, "str": 10, "sta": 11, "pac": 15, "jum": 12, "bal": 11, "agi": 13, "nat": 15},
+      "hidden": {"dir": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 116,
+  "potential_ability": -85,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 5, "u21_goals": 1},
+  "history": [
+    { "s": 2022, "c": 102369, "p": 0 },
+    { "s": 2023, "c": 102369, "p": 4 },
+    { "s": 2024, "c": 102369, "p": 10, "g": 1 },
+    { "s": 2025, "c": 1258, "p": 0 },
+    { "s": 2025, "c": 102369, "p": 22, "g": 6 },
+    { "s": 2026, "c": 2000521375, "p": 15, "g": 5 }
+  ]
+}

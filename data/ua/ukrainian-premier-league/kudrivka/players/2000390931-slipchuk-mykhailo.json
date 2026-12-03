@@ -1,0 +1,39 @@
+{
+  "id": 2000390931,
+  "first_name": "Mykhailo",
+  "last_name": "Slipchuk",
+  "birth_date": "2007-02-13",
+  "country_id": 800,
+  "club_id": 71046355,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 12, "fir": 11, "tec": 12},
+      "mental": {"vis": 13, "ant": 10, "dec": 12, "cmp": 11, "cnt": 10},
+      "physical": {"jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 1895, "p": 0 },
+    { "s": 2025, "c": 2000391950, "p": 5 }
+  ]
+}

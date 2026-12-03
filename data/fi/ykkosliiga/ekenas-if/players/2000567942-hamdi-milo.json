@@ -1,0 +1,34 @@
+{
+  "id": 2000567942,
+  "first_name": "Milo",
+  "last_name": "Hamdi",
+  "birth_date": "2008-02-08",
+  "country_id": 768,
+  "club_id": 514046,
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2028-11-15",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 1102188, "p": 1 },
+    { "s": 2022, "c": 1102188, "p": 10 },
+    { "s": 2023, "c": 1102188, "p": 9, "g": 4 },
+    { "s": 2024, "c": 1102188, "p": 11, "g": 2 },
+    { "s": 2025, "c": 514046, "p": 0 },
+    { "s": 2025, "c": 33033965, "p": 19, "g": 8 },
+    { "s": 2026, "c": 33033965, "p": 12, "g": 9 }
+  ]
+}

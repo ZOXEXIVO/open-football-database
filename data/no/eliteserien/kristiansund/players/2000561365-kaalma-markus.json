@@ -1,0 +1,39 @@
+{
+  "id": 2000561365,
+  "first_name": "Markus",
+  "last_name": "Kaalma",
+  "birth_date": "2010-03-31",
+  "country_id": 766,
+  "club_id": 763464,
+  "attrs": {
+    "person": {"ada": 14, "amb": 16, "loy": 8, "pre": 11, "pro": 15, "spo": 11, "tem": 9, "con": 9},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 9, "hea": 7, "lon": 9, "mar": 8, "pas": 8, "pen": 8, "tck": 7, "fir": 11, "tec": 11, "cor": 10, "lth": 8, "fre": 10},
+      "mental": {"otb": 10, "vis": 9, "ant": 9, "dec": 7, "pos": 7, "fla": 13, "tea": 11, "wor": 12, "ldr": 8, "bra": 11, "agg": 13, "det": 14, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 12, "str": 6, "sta": 11, "pac": 12, "jum": 7, "bal": 7, "agi": 9},
+      "hidden": {"dir": 8, "cns": 14, "inj": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 10296,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

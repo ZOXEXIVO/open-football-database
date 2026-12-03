@@ -8,9 +8,10 @@
   "attrs": {
     "person": {"ada": 3, "amb": 8, "loy": 12, "pro": 10, "spo": 8},
     "player": {
-      "technical": {"dri": 12, "mar": 6, "pas": 12, "tck": 7, "fir": 12, "tec": 12},
-      "mental": {"otb": 10, "ant": 10, "pos": 6, "ldr": 5},
-      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 12, "jum": 7, "bal": 14, "agi": 14, "nat": 10}
+      "technical": {"cro": 10, "dri": 12, "fin": 9, "hea": 8, "lon": 9, "mar": 6, "pas": 12, "tck": 7, "fir": 11, "tec": 12, "cor": 6, "lth": 4, "fre": 7},
+      "mental": {"otb": 10, "vis": 9, "ant": 10, "dec": 9, "pos": 6, "fla": 11, "ldr": 5, "bra": 10, "agg": 10, "det": 10, "cmp": 11},
+      "physical": {"acc": 14, "str": 9, "sta": 12, "pac": 12, "jum": 7, "bal": 14, "agi": 14, "nat": 10},
+      "hidden": {"ver": 7}
     }
   },
   "positions": [

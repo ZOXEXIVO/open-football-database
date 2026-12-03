@@ -1,0 +1,41 @@
+{
+  "id": 2000282477,
+  "first_name": "Filippo",
+  "last_name": "Generali",
+  "birth_date": "2007-08-22",
+  "country_id": 776,
+  "club_id": 1142,
+  "attrs": {
+    "person": {"ada": 5},
+    "player": {
+      "technical": {"hea": 5, "pas": 9, "fir": 6, "tec": 7},
+      "mental": {"otb": 3, "vis": 7, "ant": 6, "dec": 9, "pos": 12, "fla": 5, "tea": 7, "wor": 6, "ldr": 5, "bra": 7, "agg": 7, "det": 9, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 10, "str": 9, "sta": 8, "pac": 9, "jum": 12, "bal": 12, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 10, "aer": 10, "cmd": 10, "com": 10, "kic": 12, "thr": 11, "one": 11, "ref": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 2000239986, "p": 0 },
+    { "s": 2022, "c": 108983, "p": 0 },
+    { "s": 2023, "c": 1164, "p": 0 },
+    { "s": 2024, "c": 2219, "p": 0 },
+    { "s": 2025, "c": 43607733, "p": 33 }
+  ]
+}

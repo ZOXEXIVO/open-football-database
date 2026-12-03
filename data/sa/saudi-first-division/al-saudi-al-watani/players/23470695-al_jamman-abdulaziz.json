@@ -1,0 +1,51 @@
+{
+  "id": 23470695,
+  "first_name": "Abdulaziz",
+  "last_name": "Al-Jamman",
+  "birth_date": "1996-02-01",
+  "country_id": 133,
+  "club_id": 7920493,
+  "attrs": {
+    "person": {"ada": 5, "amb": 12, "loy": 8},
+    "player": {
+      "technical": {"tck": 11, "lth": 13},
+      "mental": {"otb": 10, "ant": 9, "dec": 10, "tea": 12, "bra": 10, "agg": 12},
+      "physical": {"acc": 13, "str": 9, "sta": 11, "pac": 12, "jum": 8, "agi": 14},
+      "hidden": {"dir": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2016, "c": 102852, "p": 0 },
+    { "s": 2017, "c": 135424, "p": 8 },
+    { "s": 2018, "c": 102852, "p": 0 },
+    { "s": 2019, "c": 7920353, "p": 3 },
+    { "s": 2020, "c": 7920353, "p": 0 },
+    { "s": 2022, "c": 7920361, "p": 24 },
+    { "s": 2023, "c": 7920362, "p": 4 },
+    { "s": 2025, "c": 7920361, "p": 29, "g": 1 }
+  ]
+}

@@ -9,9 +9,10 @@
     "person": {"ada": 12, "amb": 13, "loy": 12, "pre": 14, "pro": 13, "spo": 13, "tem": 14, "con": 8},
     "player": {
       "technical": {"hea": 2, "pas": 13, "fir": 6, "tec": 12},
-      "mental": {"vis": 12, "ant": 13, "dec": 13, "pos": 13, "tea": 13, "wor": 12, "ldr": 6, "bra": 13, "det": 15, "cmp": 13, "cnt": 12},
-      "physical": {"acc": 13, "str": 10, "pac": 13, "jum": 12, "bal": 12, "agi": 13},
-      "goalkeeping": {"han": 13, "aer": 11, "cmd": 13, "com": 13, "kic": 13, "thr": 12, "one": 13, "ref": 13, "ecc": 14, "rus": 14, "pun": 12}
+      "mental": {"vis": 12, "ant": 12, "dec": 13, "pos": 13, "fla": 8, "tea": 13, "wor": 12, "ldr": 6, "bra": 12, "det": 15, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 11, "str": 9, "sta": 7, "pac": 12, "jum": 12, "bal": 12, "agi": 13},
+      "goalkeeping": {"han": 13, "aer": 10, "cmd": 12, "com": 12, "kic": 12, "thr": 12, "one": 13, "ref": 13, "ecc": 14, "rus": 14, "pun": 12},
+      "hidden": {"ver": 1}
     }
   },
   "positions": [
@@ -32,6 +33,7 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2025, "c": 37060576, "p": 0 },
     { "s": 2025, "c": 2000209703, "p": 7 },
     { "s": 2025, "c": 2000407735, "p": 7 }
   ],

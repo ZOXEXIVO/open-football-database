@@ -1,0 +1,39 @@
+{
+  "id": 2000451343,
+  "first_name": "Nico",
+  "last_name": "Zellhofer",
+  "birth_date": "2007-12-12",
+  "country_id": 755,
+  "club_id": 5601448,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 15, "pre": 10, "pro": 12, "spo": 11, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 9, "fin": 10, "hea": 7, "lon": 8, "mar": 6, "pas": 9, "pen": 7, "tck": 7, "fir": 10, "tec": 10, "cor": 7, "lth": 5, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 10, "pos": 7, "fla": 11, "tea": 12, "wor": 13, "ldr": 7, "bra": 11, "agg": 10, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 13, "str": 9, "sta": 11, "pac": 13, "jum": 8, "bal": 11, "agi": 12, "nat": 13},
+      "hidden": {"dir": 5, "cns": 9, "imp": 10, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 6656,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5601448, "p": 1 },
+    { "s": 2025, "c": 16078253, "p": 14, "g": 8 }
+  ]
+}

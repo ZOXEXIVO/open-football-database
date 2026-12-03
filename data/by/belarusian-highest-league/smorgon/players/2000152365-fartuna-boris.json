@@ -1,0 +1,50 @@
+{
+  "id": 2000152365,
+  "first_name": "Boris",
+  "last_name": "Fartuna",
+  "birth_date": "2001-01-19",
+  "country_id": 791,
+  "club_id": 485674,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 4, "dri": 12, "fin": 10, "hea": 10, "lon": 4, "mar": 4, "pas": 12, "tck": 4, "fir": 12, "tec": 12},
+      "mental": {"otb": 8, "vis": 10, "ant": 9, "dec": 9, "pos": 4, "fla": 7, "tea": 12, "wor": 12, "ldr": 11, "bra": 7, "agg": 8, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 4, "sta": 12, "pac": 12, "jum": 9, "bal": 10, "agi": 10, "nat": 12},
+      "hidden": {"dir": 8, "cns": 13, "imp": 8, "inj": 8, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": 80,
+  "contract": {
+    "salary": 3848,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 130511, "p": 8 },
+    { "s": 2021, "c": 58060764, "p": 9, "g": 5 },
+    { "s": 2022, "c": 8050409, "p": 5, "g": 1 },
+    { "s": 2023, "c": 1522, "p": 32, "g": 2 },
+    { "s": 2024, "c": 1522, "p": 14, "g": 2 },
+    { "s": 2026, "c": 2000205970, "p": 1 }
+  ]
+}

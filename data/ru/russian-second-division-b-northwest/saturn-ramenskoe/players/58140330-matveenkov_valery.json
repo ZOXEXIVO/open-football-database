@@ -6,7 +6,12 @@
   "country_id": 791,
   "club_id": 130497,
   "attrs": {
+    "person": {"loy": 17, "con": 3},
     "player": {
+      "technical": {"pas": 8, "fir": 7, "tec": 6},
+      "mental": {"ant": 10, "pos": 11, "ldr": 6, "cmp": 6},
+      "physical": {"acc": 7, "str": 13, "pac": 10, "jum": 13, "bal": 14, "agi": 9},
+      "goalkeeping": {"han": 8, "aer": 9, "cmd": 8, "com": 10, "thr": 6, "one": 9, "ref": 11, "ecc": 13, "pun": 13},
       "hidden": {"cns": 11}
     }
   },

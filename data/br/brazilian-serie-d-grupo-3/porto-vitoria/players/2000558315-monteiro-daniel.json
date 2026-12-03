@@ -1,0 +1,32 @@
+{
+  "id": 2000558315,
+  "first_name": "Daniel",
+  "last_name": "Monteiro",
+  "birth_date": "2008-04-24",
+  "country_id": 1651,
+  "club_id": 2000060543,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 9},
+      "physical": {"str": 14, "jum": 15, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 2000060543, "p": 0 },
+    { "s": 2025, "c": 322, "p": 0 },
+    { "s": 2025, "c": 2000060543, "p": 0 },
+    { "s": 2026, "c": 2000060543, "p": 1 }
+  ]
+}

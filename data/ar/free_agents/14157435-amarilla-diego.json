@@ -4,6 +4,13 @@
   "last_name": "Amarilla",
   "birth_date": "1998-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "tec": 13, "fre": 12},
+      "mental": {"otb": 10, "pos": 6, "tea": 9, "wor": 12, "bra": 13, "agg": 13},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 10, "jum": 8, "bal": 11, "agi": 12}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -20,6 +27,12 @@
   },
   "current_ability": 88,
   "potential_ability": 106,
+  "history": [
+    { "s": 2018, "c": 130780, "p": 0 },
+    { "s": 2019, "c": 952691, "p": 1 },
+    { "s": 2020, "c": 952691, "p": 0 },
+    { "s": 2024, "c": 82076126, "p": 1 }
+  ],
   "ids": {
     "transfermarkt.com": "916185"
   }

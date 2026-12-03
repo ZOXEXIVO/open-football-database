@@ -1,0 +1,41 @@
+{
+  "id": 2000245990,
+  "first_name": "Lukas",
+  "last_name": "Limbeck",
+  "birth_date": "2007-03-22",
+  "country_id": 755,
+  "club_id": 16030340,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 13, "pre": 11, "pro": 12, "spo": 11, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"pas": 8, "fir": 5, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 10, "dec": 10, "pos": 10, "fla": 2, "tea": 10, "wor": 10, "ldr": 7, "bra": 11, "agg": 8, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 9, "str": 10, "sta": 10, "pac": 9, "jum": 11, "bal": 9, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 10, "com": 10, "kic": 10, "thr": 10, "one": 10, "ref": 12, "ecc": 2, "rus": 10, "pun": 5},
+      "hidden": {"dir": 5, "cns": 10, "imp": 10, "inj": 5, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 20072,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 16009437, "p": 0 },
+    { "s": 2024, "c": 16033101, "p": 4 },
+    { "s": 2025, "c": 16033101, "p": 20 }
+  ]
+}

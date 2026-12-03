@@ -1,0 +1,38 @@
+{
+  "id": 2000586494,
+  "first_name": "Gabriel",
+  "last_name": "Occéan",
+  "birth_date": "2009-09-30",
+  "country_id": 786,
+  "club_id": 1365,
+  "attrs": {
+    "person": {"ada": 14, "amb": 16, "loy": 13, "pre": 12, "pro": 14, "spo": 12, "tem": 12, "con": 7},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 11, "hea": 11, "lon": 11, "mar": 7, "pas": 10, "pen": 11, "tck": 6, "fir": 10, "tec": 10, "cor": 5, "lth": 5, "fre": 10},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 8, "pos": 6, "fla": 10, "tea": 12, "wor": 10, "ldr": 10, "bra": 9, "agg": 10, "det": 15, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 12, "str": 11, "sta": 11, "pac": 12, "jum": 13, "bal": 12, "agi": 11, "nat": 14},
+      "hidden": {"dir": 8, "cns": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 20644,
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 750770, "p": 3, "g": 2 }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 2000583166,
+  "first_name": "Lovro",
+  "last_name": "Benko",
+  "birth_date": "2010-03-01",
+  "country_id": 761,
+  "club_id": 129859,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 9, "fir": 10, "tec": 10, "cor": 10},
+      "mental": {"otb": 11, "fla": 10},
+      "physical": {"acc": 11, "str": 8, "sta": 9, "pac": 12, "jum": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-01-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 129859, "p": 0 },
+    { "s": 2025, "c": 129859, "p": 0 }
+  ]
+}

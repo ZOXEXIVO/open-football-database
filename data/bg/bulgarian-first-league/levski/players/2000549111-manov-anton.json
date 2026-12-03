@@ -1,0 +1,38 @@
+{
+  "id": 2000549111,
+  "first_name": "Anton",
+  "last_name": "Manov",
+  "birth_date": "2008-08-28",
+  "country_id": 760,
+  "club_id": 349,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 10, "str": 4, "sta": 9, "pac": 8, "jum": 6, "bal": 9, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 349, "p": 0 },
+    { "s": 2024, "c": 2000180819, "p": 1, "g": 2 },
+    { "s": 2025, "c": 2000180819, "p": 33 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2000565572,
+  "first_name": "Nikos",
+  "last_name": "Ztoupis",
+  "birth_date": "2009-04-24",
+  "country_id": 772,
+  "club_id": 978,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "fir": 11},
+      "mental": {"otb": 11, "ant": 11, "ldr": 11},
+      "physical": {"str": 5, "jum": 5, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -55
+}

@@ -7,8 +7,8 @@
   "club_id": 82,
   "attrs": {
     "player": {
-      "technical": {"cro": 12, "dri": 14, "fin": 11, "mar": 9, "pas": 13, "tck": 8, "fir": 13, "tec": 14, "cor": 13},
-      "mental": {"vis": 13, "ant": 11, "dec": 11, "pos": 10, "fla": 14, "tea": 12, "wor": 12, "cnt": 12},
+      "technical": {"cro": 12, "dri": 14, "fin": 11, "mar": 9, "pas": 13, "tck": 8, "fir": 12, "tec": 13, "cor": 13},
+      "mental": {"otb": 12, "vis": 13, "ant": 11, "dec": 10, "pos": 10, "fla": 14, "tea": 12, "wor": 12, "cnt": 12},
       "physical": {"acc": 13, "str": 8, "sta": 11, "pac": 13, "bal": 13, "agi": 14}
     }
   },
@@ -49,6 +49,7 @@
     { "s": 2022, "c": 82, "p": 2 },
     { "s": 2023, "c": 82, "p": 0 },
     { "s": 2024, "c": 102467, "p": 23, "g": 1 },
+    { "s": 2025, "c": 82, "p": 0 },
     { "s": 2025, "c": 3100018, "p": 8 }
   ],
   "ids": {

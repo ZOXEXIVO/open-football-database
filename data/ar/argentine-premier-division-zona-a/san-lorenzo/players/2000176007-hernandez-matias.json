@@ -5,6 +5,12 @@
   "birth_date": "2005-06-06",
   "country_id": 1649,
   "club_id": 96,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 12, "pas": 11},
+      "physical": {"jum": 11, "agi": 10}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -28,7 +34,8 @@
     { "s": 2022, "c": 96, "p": 1 },
     { "s": 2023, "c": 96, "p": 0 },
     { "s": 2024, "c": 96, "p": 1 },
-    { "s": 2025, "c": 96, "p": 2 }
+    { "s": 2025, "c": 96, "p": 2 },
+    { "s": 2026, "c": 96, "p": 2 }
   ],
   "ids": {
     "transfermarkt.com": "1029496"

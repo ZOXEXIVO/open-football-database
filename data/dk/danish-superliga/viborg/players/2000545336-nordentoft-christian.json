@@ -1,0 +1,40 @@
+{
+  "id": 2000545336,
+  "first_name": "Christian",
+  "last_name": "Nordentoft",
+  "birth_date": "2010-02-18",
+  "country_id": 764,
+  "club_id": 569,
+  "attrs": {
+    "player": {
+      "technical": {"pen": 9, "tec": 11},
+      "mental": {"otb": 10, "ant": 10},
+      "physical": {"str": 6, "sta": 9},
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 46,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 569, "p": 0 }
+  ]
+}

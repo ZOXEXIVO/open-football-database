@@ -1,0 +1,63 @@
+{
+  "id": 17033352,
+  "first_name": "Vitaliy",
+  "last_name": "Lisakovich",
+  "birth_date": "1998-02-08",
+  "country_id": 758,
+  "club_id": 484610,
+  "attrs": {
+    "person": {"ada": 12, "amb": 18, "loy": 10, "pre": 12, "pro": 5, "spo": 5, "tem": 18, "con": 7},
+    "player": {
+      "technical": {"cro": 4, "dri": 12, "fin": 11, "hea": 11, "lon": 10, "mar": 8, "pas": 12, "pen": 14, "tck": 7, "fir": 10, "tec": 12, "cor": 10, "lth": 6, "fre": 12},
+      "mental": {"otb": 13, "vis": 12, "ant": 12, "dec": 11, "pos": 7, "fla": 14, "tea": 10, "wor": 8, "ldr": 7, "bra": 13, "agg": 13, "det": 12, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 13, "str": 7, "sta": 10, "pac": 13, "jum": 9, "bal": 12, "agi": 12, "nat": 14},
+      "hidden": {"dir": 8, "cns": 10, "imp": 11, "inj": 13, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 105,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 57876,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 28, "goals": 7, "u21_apps": 6, "u21_goals": 1},
+  "history": [
+    { "s": 2016, "c": 1300125, "p": 11, "g": 1 },
+    { "s": 2017, "c": 1300125, "p": 16, "g": 6 },
+    { "s": 2017, "c": 24045851, "p": 11, "g": 1 },
+    { "s": 2018, "c": 1300125, "p": 2 },
+    { "s": 2019, "c": 447, "p": 11, "g": 1 },
+    { "s": 2019, "c": 658353, "p": 14, "g": 4 },
+    { "s": 2020, "c": 1525, "p": 26, "g": 2 },
+    { "s": 2020, "c": 1300125, "p": 18, "g": 9 },
+    { "s": 2021, "c": 1525, "p": 15, "g": 2 },
+    { "s": 2021, "c": 130509, "p": 10, "g": 4 },
+    { "s": 2022, "c": 130509, "p": 29, "g": 10 },
+    { "s": 2023, "c": 130509, "p": 3 },
+    { "s": 2023, "c": 1301106, "p": 12, "g": 4 },
+    { "s": 2024, "c": 130509, "p": 0 },
+    { "s": 2024, "c": 1301106, "p": 18, "g": 6 },
+    { "s": 2025, "c": 1637, "p": 9 },
+    { "s": 2026, "c": 485665, "p": 8, "g": 3 }
+  ]
+}

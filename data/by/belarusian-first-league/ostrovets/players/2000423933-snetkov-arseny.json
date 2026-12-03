@@ -1,0 +1,48 @@
+{
+  "id": 2000423933,
+  "first_name": "Arseny",
+  "last_name": "Snetkov",
+  "birth_date": "2006-02-16",
+  "country_id": 791,
+  "club_id": 2000015950,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 10},
+      "mental": {"otb": 9, "pos": 4, "tea": 7, "wor": 6},
+      "physical": {"acc": 10, "str": 9, "sta": 3, "pac": 10, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 60
+  },
+  "current_ability": 65,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 9620,
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 130526, "p": 1 },
+    { "s": 2024, "c": 58102962, "p": 8, "g": 4 },
+    { "s": 2025, "c": 477394, "p": 5 },
+    { "s": 2025, "c": 2000321792, "p": 13, "g": 1 },
+    { "s": 2026, "c": 485674, "p": 5 }
+  ]
+}

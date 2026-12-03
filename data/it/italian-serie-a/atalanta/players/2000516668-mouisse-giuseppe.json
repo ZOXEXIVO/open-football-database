@@ -1,0 +1,40 @@
+{
+  "id": 2000516668,
+  "first_name": "Giuseppe",
+  "last_name": "Mouisse",
+  "birth_date": "2008-02-22",
+  "country_id": 776,
+  "club_id": 1106,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12, "loy": 8, "pre": 8, "pro": 7, "spo": 9, "tem": 8, "con": 10},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 10, "hea": 14, "lon": 7, "mar": 3, "pas": 8, "pen": 7, "tck": 6, "fir": 7, "tec": 6, "cor": 5, "lth": 6, "fre": 4},
+      "mental": {"otb": 12, "vis": 10, "ant": 12, "dec": 7, "pos": 5, "fla": 9, "tea": 6, "wor": 6, "ldr": 6, "bra": 10, "agg": 8, "det": 11, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 10, "str": 9, "sta": 8, "pac": 11, "jum": 13, "bal": 12, "agi": 9, "nat": 9},
+      "hidden": {"ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 56,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 43321080, "p": 0 },
+    { "s": 2023, "c": 43321080, "p": 0 },
+    { "s": 2024, "c": 43156720, "p": 0 },
+    { "s": 2025, "c": 43156720, "p": 5 }
+  ]
+}

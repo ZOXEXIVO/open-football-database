@@ -1,0 +1,40 @@
+{
+  "id": 2000583449,
+  "first_name": "Jan",
+  "last_name": "Gluhak",
+  "birth_date": "2009-12-09",
+  "country_id": 761,
+  "club_id": 106749,
+  "attrs": {
+    "player": {
+      "technical": {"cor": 10},
+      "mental": {"otb": 11},
+      "physical": {"str": 8, "jum": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 126426, "p": 0 },
+    { "s": 2025, "c": 106749, "p": 0 },
+    { "s": 2025, "c": 126426, "p": 0 }
+  ]
+}

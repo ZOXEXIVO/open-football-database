@@ -1,0 +1,37 @@
+{
+  "id": 2000214090,
+  "first_name": "Hugo",
+  "last_name": "Redón",
+  "birth_date": "2003-04-19",
+  "country_id": 796,
+  "club_id": 814935,
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1717, "p": 0 },
+    { "s": 2021, "c": 1717, "p": 0 },
+    { "s": 2022, "c": 814092, "p": 25 },
+    { "s": 2023, "c": 814092, "p": 29 },
+    { "s": 2024, "c": 814092, "p": 31, "g": 3 },
+    { "s": 2025, "c": 814935, "p": 34, "g": 1 }
+  ]
+}

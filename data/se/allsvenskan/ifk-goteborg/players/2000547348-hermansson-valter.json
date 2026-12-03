@@ -1,0 +1,43 @@
+{
+  "id": 2000547348,
+  "first_name": "Valter",
+  "last_name": "Hermansson",
+  "birth_date": "2008-11-20",
+  "country_id": 797,
+  "club_id": 1803,
+  "attrs": {
+    "person": {"amb": 10, "loy": 9, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 4, "dri": 9, "fin": 9, "hea": 10, "lon": 10, "mar": 6, "pas": 7, "pen": 6, "tck": 11, "fir": 10, "tec": 10, "cor": 4, "lth": 5, "fre": 5},
+      "mental": {"otb": 12, "vis": 7, "ant": 9, "dec": 8, "pos": 8, "fla": 4, "tea": 12, "wor": 12, "ldr": 5, "bra": 14, "agg": 12, "det": 12, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 13, "str": 12, "sta": 12, "pac": 12, "bal": 13, "agi": 9, "nat": 13},
+      "hidden": {"dir": 9, "cns": 11, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 23972,
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 2668, "p": 11 },
+    { "s": 2025, "c": 8100104, "p": 11, "g": 7 }
+  ]
+}

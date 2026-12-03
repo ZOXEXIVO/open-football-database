@@ -4,6 +4,14 @@
   "last_name": "Mendoza",
   "birth_date": "2004-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "mar": 11},
+      "mental": {"vis": 12, "agg": 11},
+      "physical": {"jum": 6, "bal": 12},
+      "hidden": {"ver": 13}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -28,6 +36,9 @@
   },
   "current_ability": 88,
   "potential_ability": 100,
+  "history": [
+    { "s": 2025, "c": 8825221, "p": 10, "g": 1 }
+  ],
   "ids": {
     "transfermarkt.com": "1296323"
   }

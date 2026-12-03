@@ -1,0 +1,45 @@
+{
+  "id": 2000097419,
+  "first_name": "Samuel",
+  "last_name": "Ganda",
+  "birth_date": "1994-08-17",
+  "country_id": 38,
+  "club_id": 5340750,
+  "attrs": {
+    "person": {"amb": 16, "pre": 14, "pro": 14, "spo": 12},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 7, "hea": 8, "lon": 9, "mar": 10, "pas": 9, "pen": 6, "tck": 9, "fir": 10, "tec": 9, "cor": 6, "lth": 9, "fre": 6},
+      "mental": {"otb": 7, "vis": 11, "ant": 13, "dec": 10, "pos": 13, "fla": 6, "tea": 12, "wor": 14, "ldr": 11, "bra": 12, "agg": 9, "det": 13, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 13, "str": 9, "sta": 12, "pac": 11, "jum": 10, "bal": 11, "agi": 11, "nat": 12},
+      "hidden": {"dir": 6, "cns": 11, "imp": 9, "inj": 8, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 104,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 5410014, "p": 1 },
+    { "s": 2018, "c": 13185587, "p": 6 },
+    { "s": 2019, "c": 5340752, "p": 14 },
+    { "s": 2019, "c": 5410008, "p": 11 },
+    { "s": 2020, "c": 5410008, "p": 4 },
+    { "s": 2021, "c": 5340758, "p": 25, "g": 1 },
+    { "s": 2022, "c": 5340750, "p": 3 },
+    { "s": 2022, "c": 8632634, "p": 2 },
+    { "s": 2023, "c": 23017476, "p": 21 }
+  ]
+}

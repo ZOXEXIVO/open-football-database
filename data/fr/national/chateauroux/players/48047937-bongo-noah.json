@@ -1,0 +1,46 @@
+{
+  "id": 48047937,
+  "first_name": "Noah",
+  "last_name": "Bongo",
+  "birth_date": "1999-02-18",
+  "country_id": 19,
+  "club_id": 855,
+  "attrs": {
+    "person": {"ada": 12, "amb": 12, "loy": 13, "pre": 12, "pro": 12, "spo": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 6, "dri": 10, "fin": 11, "hea": 13, "lon": 11, "mar": 5, "pas": 10, "pen": 10, "tck": 5, "fir": 10, "tec": 10, "cor": 6, "lth": 5, "fre": 6},
+      "mental": {"otb": 11, "vis": 10, "ant": 10, "dec": 10, "pos": 6, "fla": 10, "tea": 12, "wor": 12, "ldr": 6, "bra": 13, "agg": 13, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 8, "str": 14, "sta": 11, "pac": 8, "jum": 19, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 8, "cns": 12, "imp": 10, "inj": 12, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 103,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 875, "p": 0 },
+    { "s": 2017, "c": 2002, "p": 0 },
+    { "s": 2018, "c": 2002, "p": 1 },
+    { "s": 2019, "c": 2002, "p": 0 },
+    { "s": 2020, "c": 2002, "p": 6, "g": 1 },
+    { "s": 2021, "c": 2011, "p": 12, "g": 2 },
+    { "s": 2022, "c": 85038848, "p": 12, "g": 3 },
+    { "s": 2023, "c": 85038848, "p": 22, "g": 4 },
+    { "s": 2024, "c": 8426573, "p": 16, "g": 4 },
+    { "s": 2025, "c": 34003166, "p": 26, "g": 8 }
+  ]
+}

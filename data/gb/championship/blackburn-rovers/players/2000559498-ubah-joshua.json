@@ -1,0 +1,39 @@
+{
+  "id": 2000559498,
+  "first_name": "Joshua",
+  "last_name": "Ubah",
+  "birth_date": "2010-06-24",
+  "country_id": 765,
+  "club_id": 612,
+  "attrs": {
+    "person": {"ada": 11, "amb": 10, "loy": 11, "pre": 11, "pro": 12, "spo": 10, "tem": 11, "con": 5},
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 6, "hea": 7, "lon": 6, "mar": 6, "pas": 10, "pen": 7, "tck": 7, "fir": 10, "tec": 10, "cor": 7, "lth": 7, "fre": 7},
+      "mental": {"otb": 8, "vis": 8, "ant": 7, "dec": 6, "pos": 9, "fla": 8, "tea": 11, "wor": 11, "ldr": 3, "bra": 10, "agg": 10, "det": 11, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 11, "str": 8, "sta": 10, "pac": 11, "jum": 8, "bal": 11, "agi": 11, "nat": 14},
+      "hidden": {"dir": 10, "cns": 7, "inj": 4, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 53,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

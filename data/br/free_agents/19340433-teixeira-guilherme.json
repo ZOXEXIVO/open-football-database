@@ -4,6 +4,14 @@
   "last_name": "Teixeira",
   "birth_date": "1998-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 9, "fin": 9, "hea": 5, "lon": 10, "mar": 8, "pas": 12, "tck": 6, "fir": 12, "tec": 12, "cor": 10, "lth": 2, "fre": 11},
+      "mental": {"otb": 12, "vis": 12, "ant": 11, "pos": 5, "fla": 11, "tea": 12, "wor": 12, "ldr": 4, "bra": 11, "agg": 9},
+      "physical": {"acc": 12, "str": 7, "pac": 13, "jum": 4, "bal": 10, "agi": 14},
+      "hidden": {"cns": 8, "ver": 14}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -15,5 +23,10 @@
     "right": 100
   },
   "current_ability": 90,
-  "potential_ability": 104
+  "potential_ability": 104,
+  "history": [
+    { "s": 2019, "c": 301306, "p": 3 },
+    { "s": 2020, "c": 301306, "p": 16, "g": 1 },
+    { "s": 2021, "c": 107230, "p": 2 }
+  ]
 }

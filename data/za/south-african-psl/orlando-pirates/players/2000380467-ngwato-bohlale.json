@@ -1,0 +1,41 @@
+{
+  "id": 2000380467,
+  "first_name": "Bohlale",
+  "last_name": "Ngwato",
+  "birth_date": "2006-07-17",
+  "country_id": 45,
+  "club_id": 1645,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 11, "pre": 10, "pro": 11, "spo": 11, "tem": 11, "con": 5},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 6, "hea": 5, "lon": 9, "mar": 9, "pas": 11, "pen": 9, "tck": 8, "fir": 11, "tec": 12, "cor": 10, "lth": 6, "fre": 9},
+      "mental": {"otb": 13, "vis": 9, "ant": 11, "dec": 10, "pos": 6, "fla": 11, "tea": 9, "wor": 11, "ldr": 9, "bra": 7, "agg": 8, "det": 12, "cmp": 12, "cnt": 6},
+      "physical": {"acc": 14, "str": 6, "sta": 12, "pac": 12, "jum": 6, "bal": 11, "agi": 6, "nat": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 10, "inj": 6, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 125,
+  "history": [
+    { "s": 2024, "c": 1646, "p": 0 },
+    { "s": 2025, "c": 2000472395, "p": 11, "g": 1 }
+  ]
+}

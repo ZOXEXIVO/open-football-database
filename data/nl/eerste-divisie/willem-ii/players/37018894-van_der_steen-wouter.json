@@ -9,10 +9,10 @@
     "person": {"amb": 4, "loy": 15, "pre": 10, "pro": 13, "spo": 12, "tem": 14, "con": 7},
     "player": {
       "technical": {"hea": 3, "pas": 12, "fir": 5, "tec": 8},
-      "mental": {"vis": 12, "ant": 10, "dec": 10, "pos": 12, "fla": 7, "tea": 14, "wor": 14, "ldr": 14, "bra": 9, "det": 13, "cmp": 10, "cnt": 11},
-      "physical": {"acc": 13, "str": 7, "sta": 8, "pac": 10, "jum": 14, "bal": 12, "agi": 14, "nat": 3},
-      "goalkeeping": {"han": 12, "aer": 12, "cmd": 10, "com": 8, "kic": 10, "thr": 12, "one": 14, "ref": 14, "ecc": 4, "rus": 12, "pun": 8},
-      "hidden": {"cns": 12, "inj": 20}
+      "mental": {"vis": 12, "ant": 10, "dec": 10, "pos": 12, "fla": 7, "tea": 13, "wor": 13, "ldr": 14, "bra": 9, "det": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 11, "str": 7, "sta": 8, "pac": 10, "jum": 14, "bal": 12, "agi": 14, "nat": 5},
+      "goalkeeping": {"han": 12, "aer": 12, "cmd": 10, "com": 8, "kic": 10, "thr": 12, "one": 13, "ref": 13, "ecc": 4, "rus": 12, "pun": 8},
+      "hidden": {"cns": 12, "inj": 15}
     }
   },
   "positions": [
@@ -54,6 +54,7 @@
     { "s": 2021, "c": 1005, "p": 38 },
     { "s": 2022, "c": 1005, "p": 36 },
     { "s": 2023, "c": 1017, "p": 37 },
-    { "s": 2024, "c": 1017, "p": 32 }
+    { "s": 2024, "c": 1017, "p": 32 },
+    { "s": 2025, "c": 1047, "p": 0 }
   ]
 }

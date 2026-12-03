@@ -1,0 +1,38 @@
+{
+  "id": 2000563884,
+  "first_name": "Jean-Daniel",
+  "last_name": "Boum V Ibongo",
+  "birth_date": "2009-11-04",
+  "country_id": 769,
+  "club_id": 1971,
+  "attrs": {
+    "person": {"ada": 11, "amb": 9, "loy": 10, "pre": 9, "pro": 10, "spo": 11, "tem": 9, "con": 9},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 6, "hea": 6, "lon": 7, "mar": 9, "pas": 10, "pen": 7, "tck": 9, "fir": 10, "tec": 9, "cor": 7, "lth": 6, "fre": 7},
+      "mental": {"otb": 7, "vis": 9, "ant": 10, "dec": 9, "pos": 9, "fla": 8, "tea": 10, "wor": 10, "ldr": 8, "bra": 10, "agg": 9, "det": 10, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 11, "str": 9, "sta": 11, "pac": 10, "jum": 7, "bal": 9, "agi": 9, "nat": 11},
+      "hidden": {"dir": 10, "cns": 8, "imp": 8, "inj": 7, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

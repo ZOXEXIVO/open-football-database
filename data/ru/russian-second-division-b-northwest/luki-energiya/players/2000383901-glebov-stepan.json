@@ -8,7 +8,7 @@
   "attrs": {
     "player": {
       "technical": {"pas": 8, "tck": 8, "tec": 5, "lth": 6},
-      "mental": {"vis": 8, "ant": 11, "dec": 10, "pos": 10, "tea": 11, "bra": 10},
+      "mental": {"otb": 7, "vis": 8, "ant": 11, "dec": 10, "pos": 10, "tea": 11, "bra": 10},
       "physical": {"acc": 9, "str": 6, "sta": 6, "pac": 9, "bal": 12},
       "hidden": {"cns": 11}
     }
@@ -38,6 +38,7 @@
   },
   "history": [
     { "s": 2024, "c": 58011250, "p": 6 },
-    { "s": 2025, "c": 58011250, "p": 10 }
+    { "s": 2025, "c": 58011250, "p": 10 },
+    { "s": 2026, "c": 58011250, "p": 0 }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": 80027437,
+  "first_name": "Julio",
+  "last_name": "Cascante",
+  "birth_date": "1993-10-03",
+  "country_id": 366,
+  "club_id": 15051934,
+  "attrs": {
+    "person": {"ada": 12, "amb": 10, "loy": 12, "pre": 11, "pro": 12, "spo": 9, "tem": 7, "con": 11},
+    "player": {
+      "technical": {"cro": 5, "dri": 8, "fin": 7, "hea": 13, "mar": 12, "pas": 10, "tck": 13, "fir": 10, "tec": 10, "lth": 6},
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 11, "pos": 11, "fla": 4, "tea": 12, "wor": 12, "ldr": 10, "bra": 12, "agg": 16, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 12, "str": 12, "sta": 14, "pac": 13, "jum": 14, "bal": 11, "agi": 11},
+      "hidden": {"dir": 13, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 112,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 9, "goals": 1, "u21_apps": 3, "u21_goals": 0},
+  "history": [
+    { "s": 2013, "c": 80000610, "p": 7 },
+    { "s": 2014, "c": 80000610, "p": 34 },
+    { "s": 2015, "c": 80000610, "p": 1 },
+    { "s": 2016, "c": 102367, "p": 34, "g": 3 },
+    { "s": 2017, "c": 102367, "p": 20, "g": 6 },
+    { "s": 2018, "c": 975489, "p": 21 },
+    { "s": 2019, "c": 975489, "p": 22 },
+    { "s": 2020, "c": 975489, "p": 5, "g": 1 },
+    { "s": 2021, "c": 72053036, "p": 31, "g": 2 },
+    { "s": 2022, "c": 72053036, "p": 32, "g": 3 },
+    { "s": 2023, "c": 72053036, "p": 24, "g": 2 },
+    { "s": 2024, "c": 72053036, "p": 25, "g": 2 },
+    { "s": 2025, "c": 72053036, "p": 13 }
+  ]
+}

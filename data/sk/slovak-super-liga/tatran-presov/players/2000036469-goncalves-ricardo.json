@@ -1,0 +1,36 @@
+{
+  "id": 2000036469,
+  "first_name": "Ricardo",
+  "last_name": "Gonçalves",
+  "birth_date": "2003-11-10",
+  "country_id": 787,
+  "club_id": 1624,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2020, "c": 96069360, "p": 11, "g": 3 },
+    { "s": 2022, "c": 2000008645, "p": 30, "g": 3 },
+    { "s": 2023, "c": 2000008645, "p": 28 },
+    { "s": 2024, "c": 2000008645, "p": 4 },
+    { "s": 2025, "c": 1300891, "p": 27, "g": 1 }
+  ]
+}

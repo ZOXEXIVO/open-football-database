@@ -1,0 +1,42 @@
+{
+  "id": 2000542604,
+  "first_name": "Musa",
+  "last_name": "Njie",
+  "birth_date": "2007-06-10",
+  "country_id": 20,
+  "club_id": 1844,
+  "attrs": {
+    "person": {"ada": 11, "amb": 11, "loy": 8, "pre": 10, "pro": 12, "spo": 12, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"cro": 6, "dri": 11, "fin": 7, "hea": 3, "lon": 5, "mar": 5, "pas": 8, "pen": 7, "tck": 4, "fir": 11, "tec": 11, "cor": 4, "lth": 4, "fre": 5},
+      "mental": {"otb": 10, "vis": 8, "ant": 8, "dec": 8, "pos": 6, "fla": 9, "tea": 7, "wor": 7, "ldr": 4, "bra": 10, "agg": 7, "det": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 13, "str": 4, "sta": 13, "pac": 12, "bal": 6, "agi": 13, "nat": 13},
+      "hidden": {"dir": 5, "cns": 9, "inj": 5, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 19968,
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1844, "p": 0 }
+  ]
+}

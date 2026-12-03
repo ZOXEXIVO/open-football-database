@@ -5,6 +5,12 @@
   "birth_date": "2008-04-03",
   "country_id": 769,
   "club_id": 859,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 13},
+      "physical": {"jum": 8}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -27,6 +33,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 859, "p": 0 }
+    { "s": 2024, "c": 859, "p": 0 },
+    { "s": 2025, "c": 859, "p": 0 },
+    { "s": 2025, "c": 48038843, "p": 3 }
   ]
 }

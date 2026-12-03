@@ -1,0 +1,45 @@
+{
+  "id": 50084442,
+  "first_name": "Anthony",
+  "last_name": "Bal",
+  "birth_date": "1991-05-22",
+  "country_id": 769,
+  "club_id": 1980,
+  "attrs": {
+    "person": {"amb": 10, "loy": 13, "pre": 12, "pro": 12, "spo": 12, "tem": 11, "con": 7},
+    "player": {
+      "technical": {"hea": 7, "pas": 7, "fir": 7, "tec": 7},
+      "mental": {"ant": 10, "pos": 10, "tea": 8, "wor": 8, "ldr": 7, "bra": 11, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 10, "sta": 8, "pac": 10, "jum": 7, "bal": 10, "agi": 10, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 7, "cmd": 10, "com": 10, "kic": 10, "thr": 10, "one": 11, "ref": 11, "ecc": 6, "rus": 12, "pun": 7},
+      "hidden": {"imp": 11, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": 78,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 914551, "p": 0 },
+    { "s": 2017, "c": 914551, "p": 0 },
+    { "s": 2018, "c": 914551, "p": 0 },
+    { "s": 2019, "c": 914551, "p": 0 },
+    { "s": 2020, "c": 914551, "p": 0 },
+    { "s": 2021, "c": 914551, "p": 4 },
+    { "s": 2022, "c": 914551, "p": 4 },
+    { "s": 2023, "c": 1980, "p": 1 }
+  ]
+}

@@ -6,11 +6,12 @@
   "country_id": 765,
   "club_id": 679,
   "attrs": {
+    "person": {"pre": 14, "tem": 14},
     "player": {
       "technical": {"hea": 7, "pas": 12, "fir": 12, "tec": 12},
-      "mental": {"otb": 10, "vis": 10, "ant": 8, "dec": 9, "pos": 10, "fla": 8, "tea": 10, "wor": 11, "ldr": 6, "bra": 10, "agg": 10, "cmp": 12, "cnt": 7},
-      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 10, "jum": 11, "bal": 11, "agi": 11},
-      "goalkeeping": {"han": 10, "aer": 12, "cmd": 8, "com": 7, "kic": 14, "thr": 11, "one": 11, "ref": 12, "ecc": 9, "rus": 12}
+      "mental": {"otb": 10, "vis": 10, "ant": 9, "dec": 9, "pos": 11, "fla": 8, "tea": 10, "wor": 11, "ldr": 6, "bra": 11, "agg": 10, "cmp": 13, "cnt": 9},
+      "physical": {"acc": 11, "str": 10, "sta": 9, "pac": 10, "jum": 14, "bal": 11, "agi": 13},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 10, "com": 10, "kic": 14, "thr": 11, "one": 11, "ref": 12, "ecc": 9, "rus": 12}
     }
   },
   "positions": [
@@ -39,6 +40,8 @@
     "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2024, "c": 679, "p": 0 }
+    { "s": 2024, "c": 679, "p": 0 },
+    { "s": 2025, "c": 679, "p": 0 },
+    { "s": 2025, "c": 703, "p": 39 }
   ]
 }

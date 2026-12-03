@@ -1,0 +1,38 @@
+{
+  "id": 2000320410,
+  "first_name": "Charles",
+  "last_name": "Egbe",
+  "birth_date": "2008-04-06",
+  "country_id": 38,
+  "club_id": 5340749,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 9, "hea": 6, "lon": 8, "mar": 2, "pas": 9, "pen": 9, "tck": 3, "fir": 10, "tec": 11, "cor": 7, "lth": 4, "fre": 8},
+      "mental": {"otb": 11, "vis": 9, "ant": 10, "dec": 9, "pos": 3, "fla": 11, "tea": 10, "wor": 10, "ldr": 4, "bra": 9, "agg": 8, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 9, "pac": 11, "jum": 6, "bal": 9, "agi": 11, "nat": 12},
+      "hidden": {"dir": 4, "cns": 10, "imp": 11, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 2288,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

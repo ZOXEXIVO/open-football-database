@@ -1,0 +1,41 @@
+{
+  "id": 2000546510,
+  "first_name": "Teó",
+  "last_name": "Balázs",
+  "birth_date": "2008-07-09",
+  "country_id": 773,
+  "club_id": 1059,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "hea": 10, "mar": 10, "pas": 10, "tck": 11, "fir": 8},
+      "mental": {"ant": 10, "dec": 8, "pos": 10, "bra": 11},
+      "physical": {"acc": 10, "str": 9, "sta": 10, "pac": 11, "jum": 11, "bal": 9, "agi": 10},
+      "hidden": {"ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1059, "p": 1 },
+    { "s": 2025, "c": 38013513, "p": 17, "g": 1 }
+  ]
+}

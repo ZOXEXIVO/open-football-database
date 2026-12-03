@@ -1,0 +1,30 @@
+{
+  "id": 2000558692,
+  "first_name": "Issam Yasser",
+  "last_name": "Bayoud",
+  "birth_date": "2006-10-02",
+  "country_id": 5,
+  "club_id": 5340080,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 11},
+      "physical": {"str": 11, "sta": 10, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2024, "c": 5340080, "p": 0 },
+    { "s": 2025, "c": 5340080, "p": 2, "g": 1 }
+  ]
+}

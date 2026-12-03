@@ -1,0 +1,33 @@
+{
+  "id": 2000582961,
+  "first_name": "Marko",
+  "last_name": "Rezek",
+  "birth_date": "2009-03-10",
+  "country_id": 761,
+  "club_id": 24013516,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10},
+      "physical": {"str": 9, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 24013516, "p": 0 }
+  ]
+}

@@ -9,8 +9,8 @@
     "person": {"amb": 8, "loy": 9, "pre": 13, "pro": 12, "spo": 13, "tem": 10, "con": 3},
     "player": {
       "technical": {"cro": 8, "dri": 8, "fin": 6, "hea": 8, "lon": 6, "mar": 11, "pas": 8, "pen": 8, "tck": 12, "fir": 9, "tec": 9, "cor": 7, "lth": 8, "fre": 5},
-      "mental": {"otb": 5, "vis": 6, "ant": 11, "dec": 10, "pos": 11, "fla": 8, "tea": 13, "wor": 8, "ldr": 14, "bra": 9, "agg": 12, "det": 13, "cmp": 10, "cnt": 10},
-      "physical": {"acc": 11, "str": 12, "sta": 12, "pac": 12, "jum": 8, "bal": 13, "agi": 11, "nat": 9},
+      "mental": {"otb": 5, "vis": 6, "ant": 11, "dec": 10, "pos": 11, "fla": 8, "tea": 13, "wor": 8, "ldr": 15, "bra": 9, "agg": 12, "det": 13, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 11, "jum": 8, "bal": 15, "agi": 11, "nat": 9},
       "hidden": {"dir": 8, "cns": 9, "imp": 7, "inj": 7, "ver": 6}
     }
   },
@@ -48,7 +48,8 @@
     { "s": 2021, "c": 26030981, "p": 22 },
     { "s": 2022, "c": 26001619, "p": 26 },
     { "s": 2023, "c": 26036788, "p": 29 },
-    { "s": 2024, "c": 26001619, "p": 21 }
+    { "s": 2024, "c": 26001619, "p": 21 },
+    { "s": 2025, "c": 138181, "p": 21, "g": 1 }
   ],
   "ids": {
     "transfermarkt.com": "181840"

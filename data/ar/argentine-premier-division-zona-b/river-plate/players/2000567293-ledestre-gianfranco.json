@@ -1,0 +1,47 @@
+{
+  "id": 2000567293,
+  "first_name": "Gianfranco",
+  "last_name": "Ledestre",
+  "birth_date": "2010-01-05",
+  "country_id": 1649,
+  "club_id": 94,
+  "attrs": {
+    "player": {
+      "mental": {"otb": 12, "fla": 13},
+      "physical": {"acc": 13, "bal": 6, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 94, "p": 0 },
+    { "s": 2025, "c": 94, "p": 0 }
+  ]
+}

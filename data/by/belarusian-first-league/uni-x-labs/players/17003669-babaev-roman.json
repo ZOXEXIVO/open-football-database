@@ -9,9 +9,9 @@
     "person": {"ada": 7, "amb": 8, "loy": 6, "pre": 7, "pro": 12, "spo": 10, "tem": 10, "con": 7},
     "player": {
       "technical": {"hea": 6, "pas": 6, "fir": 10, "tec": 8},
-      "mental": {"vis": 8, "ant": 8, "dec": 10, "pos": 8, "tea": 8, "wor": 8, "ldr": 10, "bra": 7, "det": 6, "cmp": 8, "cnt": 9},
-      "physical": {"acc": 7, "str": 8, "sta": 10, "pac": 8, "jum": 14, "bal": 12, "agi": 13, "nat": 12},
-      "goalkeeping": {"han": 12, "aer": 9, "cmd": 7, "com": 8, "kic": 12, "thr": 9, "one": 14, "ref": 13, "ecc": 11, "rus": 10, "pun": 12},
+      "mental": {"vis": 8, "ant": 8, "dec": 10, "pos": 8, "tea": 8, "wor": 8, "ldr": 10, "bra": 10, "det": 6, "cmp": 8, "cnt": 6},
+      "physical": {"acc": 7, "str": 9, "sta": 10, "pac": 8, "jum": 14, "bal": 8, "agi": 14, "nat": 12},
+      "goalkeeping": {"han": 12, "aer": 8, "cmd": 8, "com": 12, "kic": 10, "thr": 10, "one": 10, "ref": 10, "ecc": 11, "rus": 10, "pun": 12},
       "hidden": {"cns": 10, "inj": 2}
     }
   },
@@ -43,7 +43,8 @@
     { "s": 2016, "c": 485662, "p": 10 },
     { "s": 2017, "c": 17027934, "p": 14 },
     { "s": 2018, "c": 485682, "p": 26 },
-    { "s": 2019, "c": 17038135, "p": 9 }
+    { "s": 2019, "c": 17038135, "p": 9 },
+    { "s": 2025, "c": 2000431962, "p": 16 }
   ],
   "ids": {
     "transfermarkt.com": "603279"

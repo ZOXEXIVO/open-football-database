@@ -1,0 +1,41 @@
+{
+  "id": 2000449000,
+  "first_name": "Julen",
+  "last_name": "Martínez",
+  "birth_date": "2005-04-20",
+  "country_id": 796,
+  "club_id": 4212197,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 12, "hea": 12, "lon": 10, "mar": 8, "pas": 11, "pen": 13, "tck": 9, "fir": 11, "tec": 12, "cor": 8, "lth": 7, "fre": 10},
+      "mental": {"otb": 12, "vis": 10, "ant": 12, "dec": 10, "pos": 10, "tea": 11, "wor": 13, "ldr": 8, "bra": 9, "det": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 12, "sta": 9, "pac": 11, "jum": 9, "bal": 12, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": 113,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1688, "p": 0 },
+    { "s": 2021, "c": 1688, "p": 0 },
+    { "s": 2022, "c": 1688, "p": 0 },
+    { "s": 2023, "c": 1688, "p": 0 },
+    { "s": 2024, "c": 7448009, "p": 24, "g": 1 },
+    { "s": 2025, "c": 4212197, "p": 5 },
+    { "s": 2025, "c": 67203919, "p": 6, "g": 2 }
+  ]
+}

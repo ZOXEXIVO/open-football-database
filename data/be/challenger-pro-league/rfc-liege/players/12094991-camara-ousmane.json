@@ -1,0 +1,46 @@
+{
+  "id": 12094991,
+  "first_name": "Ousmane",
+  "last_name": "Camara",
+  "birth_date": "2006-01-01",
+  "country_id": 9,
+  "club_id": 254,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 10, "hea": 13, "lon": 10, "mar": 7, "pas": 9, "pen": 9, "tck": 7, "fir": 12, "tec": 12, "cor": 10, "lth": 7, "fre": 8},
+      "mental": {"otb": 12, "vis": 11, "ant": 9, "dec": 11, "pos": 6, "fla": 12, "tea": 9, "wor": 9, "ldr": 8, "bra": 12, "agg": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 10, "str": 10, "sta": 10, "pac": 12, "jum": 14, "bal": 11, "agi": 10, "nat": 10},
+      "hidden": {"dir": 11, "cns": 8, "imp": 12, "inj": 8, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 65
+  },
+  "current_ability": 90,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 5, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2022, "c": 13186809, "p": 7 },
+    { "s": 2023, "c": 13186809, "p": 1 },
+    { "s": 2024, "c": 485686, "p": 25, "g": 3 },
+    { "s": 2024, "c": 47053664, "p": 0 },
+    { "s": 2025, "c": 485686, "p": 15, "g": 2 },
+    { "s": 2026, "c": 485686, "p": 5 }
+  ]
+}

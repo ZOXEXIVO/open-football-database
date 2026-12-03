@@ -5,6 +5,12 @@
   "birth_date": "2008-10-21",
   "country_id": 765,
   "club_id": 618,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10},
+      "physical": {"str": 8}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -28,6 +34,9 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "history": [
+    { "s": 2025, "c": 618, "p": 0 }
+  ],
   "ids": {
     "transfermarkt.com": "1423429"
   }

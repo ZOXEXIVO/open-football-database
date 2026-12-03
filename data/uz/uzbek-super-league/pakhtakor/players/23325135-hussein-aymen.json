@@ -1,0 +1,46 @@
+{
+  "id": 23325135,
+  "first_name": "Aymen",
+  "last_name": "Hussein",
+  "birth_date": "1996-03-22",
+  "country_id": 115,
+  "club_id": 475411,
+  "attrs": {
+    "person": {"ada": 10, "amb": 15, "loy": 2, "pre": 10, "pro": 13, "spo": 12, "tem": 10, "con": 15},
+    "player": {
+      "technical": {"cro": 6, "dri": 11, "fin": 14, "hea": 16, "lon": 10, "mar": 6, "pas": 8, "pen": 13, "tck": 6, "fir": 10, "tec": 11, "cor": 4, "lth": 6, "fre": 6},
+      "mental": {"otb": 14, "vis": 8, "ant": 12, "dec": 12, "pos": 6, "fla": 11, "tea": 10, "wor": 9, "ldr": 13, "bra": 13, "agg": 10, "det": 15, "cmp": 14, "cnt": 11},
+      "physical": {"acc": 12, "str": 15, "sta": 13, "pac": 14, "jum": 15, "bal": 11, "agi": 10, "nat": 9},
+      "hidden": {"dir": 2, "cns": 10, "imp": 11, "inj": 4, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 115,
+  "potential_ability": 120,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 96, "goals": 34, "u21_apps": 3, "u21_goals": 1},
+  "history": [
+    { "s": 2018, "c": 106857, "p": 6 },
+    { "s": 2021, "c": 1032763, "p": 22, "g": 11 },
+    { "s": 2022, "c": 135450, "p": 10, "g": 1 },
+    { "s": 2022, "c": 1032764, "p": 10, "g": 6 },
+    { "s": 2023, "c": 135214, "p": 33, "g": 27 },
+    { "s": 2023, "c": 1201011, "p": 5 },
+    { "s": 2024, "c": 135411, "p": 8, "g": 1 },
+    { "s": 2024, "c": 5627593, "p": 11 },
+    { "s": 2025, "c": 2000217512, "p": 18, "g": 9 }
+  ]
+}

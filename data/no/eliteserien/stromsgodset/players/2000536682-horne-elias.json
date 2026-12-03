@@ -1,0 +1,39 @@
+{
+  "id": 2000536682,
+  "first_name": "Elias",
+  "last_name": "Horne",
+  "birth_date": "2009-03-22",
+  "country_id": 786,
+  "club_id": 1404,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 15, "pre": 12, "pro": 14, "spo": 14, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 8, "dri": 6, "fin": 5, "hea": 9, "lon": 6, "mar": 10, "pas": 10, "pen": 6, "tck": 11, "fir": 10, "tec": 8, "cor": 6, "lth": 10, "fre": 6},
+      "mental": {"otb": 6, "vis": 8, "ant": 12, "dec": 10, "pos": 11, "fla": 6, "tea": 11, "wor": 9, "ldr": 10, "bra": 7, "agg": 10, "det": 13, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 9, "str": 11, "sta": 12, "pac": 9, "jum": 12, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 7, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 14456,
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

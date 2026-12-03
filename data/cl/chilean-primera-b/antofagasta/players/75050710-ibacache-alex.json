@@ -1,0 +1,61 @@
+{
+  "id": 75050710,
+  "first_name": "Álex",
+  "last_name": "Ibacache",
+  "birth_date": "1999-01-11",
+  "country_id": 1652,
+  "club_id": 130790,
+  "attrs": {
+    "person": {"ada": 8, "amb": 12, "pre": 8, "pro": 8, "spo": 9, "tem": 8, "con": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 13, "fin": 8, "hea": 9, "lon": 9, "mar": 11, "pas": 12, "pen": 5, "tck": 11, "fir": 13, "tec": 12, "cor": 11, "lth": 10, "fre": 9},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 11, "pos": 11, "fla": 12, "tea": 13, "wor": 12, "ldr": 9, "bra": 14, "agg": 16, "det": 12, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 14, "str": 12, "sta": 11, "pac": 14, "jum": 8, "bal": 13, "agi": 14, "nat": 10},
+      "hidden": {"dir": 12, "cns": 9, "imp": 12, "inj": 10, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 115,
+  "potential_ability": 125,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2018, "c": 130782, "p": 8 },
+    { "s": 2019, "c": 104359, "p": 4, "g": 1 },
+    { "s": 2019, "c": 130782, "p": 12, "g": 11 },
+    { "s": 2020, "c": 5250445, "p": 23, "g": 1 },
+    { "s": 2021, "c": 130782, "p": 21 },
+    { "s": 2022, "c": 130782, "p": 19 },
+    { "s": 2023, "c": 81, "p": 27 },
+    { "s": 2023, "c": 96, "p": 0 },
+    { "s": 2023, "c": 130782, "p": 0 },
+    { "s": 2024, "c": 81, "p": 8 },
+    { "s": 2024, "c": 130782, "p": 10, "g": 1 },
+    { "s": 2025, "c": 130782, "p": 22 }
+  ]
+}

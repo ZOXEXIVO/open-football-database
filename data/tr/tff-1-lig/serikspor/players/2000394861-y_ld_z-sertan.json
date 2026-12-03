@@ -5,6 +5,12 @@
   "birth_date": "2007-02-22",
   "country_id": 799,
   "club_id": 70081029,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 5, "ldr": 6},
+      "physical": {"str": 4, "jum": 7}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -31,6 +37,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 70081029, "p": 5 }
+    { "s": 2024, "c": 70081029, "p": 5 },
+    { "s": 2025, "c": 450542, "p": 18 }
   ]
 }

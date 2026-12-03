@@ -1,0 +1,50 @@
+{
+  "id": 2000006114,
+  "first_name": "Khetag",
+  "last_name": "Badoev",
+  "birth_date": "2000-06-02",
+  "country_id": 791,
+  "club_id": 17040498,
+  "attrs": {
+    "person": {"spo": 12},
+    "player": {
+      "technical": {"cro": 4, "dri": 6, "fin": 4, "hea": 9, "lon": 4, "mar": 10, "pas": 10, "tck": 10, "fir": 10, "tec": 8},
+      "mental": {"otb": 8, "vis": 10, "ant": 12, "dec": 11, "pos": 10, "tea": 11, "wor": 9, "ldr": 11, "bra": 10, "agg": 12, "det": 12, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 10, "str": 10, "sta": 8, "pac": 11, "jum": 9, "bal": 12, "agi": 12, "nat": 11},
+      "hidden": {"cns": 15, "imp": 13, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 75,
+  "contract": {
+    "salary": 9620,
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 58128142, "p": 13 },
+    { "s": 2020, "c": 478893, "p": 5 },
+    { "s": 2020, "c": 2000023735, "p": 15 },
+    { "s": 2021, "c": 8066975, "p": 16 },
+    { "s": 2022, "c": 58126756, "p": 25 },
+    { "s": 2023, "c": 58035168, "p": 6 },
+    { "s": 2023, "c": 58126756, "p": 0 },
+    { "s": 2024, "c": 1300134, "p": 29 },
+    { "s": 2025, "c": 2000101878, "p": 3 }
+  ]
+}

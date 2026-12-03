@@ -9,7 +9,7 @@
     "person": {"pro": 12},
     "player": {
       "technical": {"cro": 8, "dri": 11, "fin": 12, "hea": 10, "mar": 5, "pas": 10, "tck": 5, "fir": 11, "tec": 11, "cor": 5, "lth": 5},
-      "mental": {"otb": 9, "vis": 8, "ant": 11, "dec": 9, "pos": 8, "fla": 9, "tea": 10, "wor": 11, "bra": 12, "agg": 9, "det": 12, "cmp": 9, "cnt": 9},
+      "mental": {"otb": 9, "vis": 8, "ant": 11, "dec": 9, "pos": 8, "fla": 9, "tea": 10, "wor": 10, "bra": 12, "agg": 9, "det": 11, "cmp": 9, "cnt": 9},
       "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 11, "jum": 14, "bal": 11, "agi": 11, "nat": 12},
       "hidden": {"dir": 8, "cns": 9}
     }
@@ -37,6 +37,7 @@
   },
   "history": [
     { "s": 2025, "c": 104749, "p": 0 },
-    { "s": 2025, "c": 301212, "p": 0 }
+    { "s": 2025, "c": 301212, "p": 0 },
+    { "s": 2026, "c": 319165, "p": 2 }
   ]
 }

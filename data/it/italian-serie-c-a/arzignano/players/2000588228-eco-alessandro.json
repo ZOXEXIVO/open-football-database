@@ -1,0 +1,47 @@
+{
+  "id": 2000588228,
+  "first_name": "Alessandro",
+  "last_name": "Eco",
+  "birth_date": "2008-10-15",
+  "country_id": 776,
+  "club_id": 43156731,
+  "attrs": {
+    "person": {"ada": 14},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 7, "hea": 5, "lon": 7, "mar": 3, "pas": 12, "pen": 7, "tck": 4, "fir": 10, "tec": 10, "cor": 8, "lth": 2, "fre": 6},
+      "mental": {"otb": 9, "vis": 9, "ant": 8, "dec": 7, "pos": 5, "fla": 9, "tea": 10, "wor": 7, "ldr": 7, "bra": 6, "agg": 5, "det": 9, "cmp": 5, "cnt": 7},
+      "physical": {"acc": 12, "str": 6, "sta": 7, "pac": 10, "jum": 6, "bal": 13, "agi": 14, "nat": 9},
+      "hidden": {"ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 20,
+    "right": 100
+  },
+  "current_ability": 57,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 2219, "p": 0 },
+    { "s": 2024, "c": 2219, "p": 0 },
+    { "s": 2025, "c": 7983740, "p": 28, "g": 3 }
+  ]
+}

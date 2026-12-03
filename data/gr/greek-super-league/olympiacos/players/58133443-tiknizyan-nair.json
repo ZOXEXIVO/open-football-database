@@ -6,12 +6,12 @@
   "country_id": 754,
   "club_id": 981,
   "attrs": {
-    "person": {"loy": 15, "pre": 11, "pro": 12, "spo": 13, "tem": 14},
+    "person": {"ada": 12, "amb": 12, "loy": 13, "pre": 11, "pro": 12, "spo": 13, "tem": 14},
     "player": {
-      "technical": {"cro": 12, "dri": 11, "fin": 12, "hea": 12, "lon": 9, "mar": 9, "pas": 9, "pen": 8, "tck": 10, "fir": 11, "tec": 12, "cor": 11, "lth": 6, "fre": 9},
-      "mental": {"otb": 8, "vis": 9, "ant": 11, "dec": 11, "pos": 10, "fla": 12, "tea": 13, "wor": 15, "ldr": 12, "bra": 9, "agg": 12, "det": 12, "cmp": 13, "cnt": 10},
-      "physical": {"acc": 13, "str": 12, "sta": 15, "pac": 15, "jum": 11, "bal": 15, "agi": 15, "nat": 17},
-      "hidden": {"dir": 5, "cns": 10, "imp": 9, "inj": 7, "ver": 14}
+      "technical": {"cro": 11, "dri": 10, "fin": 11, "hea": 12, "lon": 9, "mar": 10, "pas": 11, "pen": 8, "tck": 11, "fir": 11, "tec": 12, "cor": 11, "lth": 6, "fre": 9},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 12, "pos": 9, "fla": 12, "tea": 15, "wor": 17, "ldr": 12, "bra": 13, "agg": 15, "det": 13, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 13, "str": 12, "sta": 15, "pac": 15, "jum": 12, "bal": 12, "agi": 13, "nat": 17},
+      "hidden": {"dir": 10, "cns": 11, "imp": 9, "inj": 7, "ver": 14}
     }
   },
   "positions": [
@@ -42,6 +42,9 @@
   },
   "international": {"apps": 31, "goals": 1, "u21_apps": 0, "u21_goals": 0},
   "history": [
+    { "s": 2013, "c": 130505, "p": 0 },
+    { "s": 2014, "c": 1518, "p": 0 },
+    { "s": 2015, "c": 1518, "p": 0 },
     { "s": 2016, "c": 1518, "p": 0 },
     { "s": 2017, "c": 1518, "p": 0 },
     { "s": 2018, "c": 1518, "p": 0 },
@@ -53,6 +56,8 @@
     { "s": 2022, "c": 1525, "p": 29, "g": 5 },
     { "s": 2023, "c": 1525, "p": 22, "g": 6 },
     { "s": 2024, "c": 1525, "p": 23, "g": 2 },
-    { "s": 2025, "c": 873, "p": 20 }
+    { "s": 2025, "c": 873, "p": 20 },
+    { "s": 2025, "c": 1955, "p": 26 },
+    { "s": 2026, "c": 1955, "p": 3 }
   ]
 }

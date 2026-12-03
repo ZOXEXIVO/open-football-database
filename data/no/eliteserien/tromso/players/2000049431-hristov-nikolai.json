@@ -1,0 +1,57 @@
+{
+  "id": 2000049431,
+  "first_name": "Nikolai",
+  "last_name": "Hristov",
+  "birth_date": "2000-05-24",
+  "country_id": 786,
+  "club_id": 1410,
+  "attrs": {
+    "person": {"ada": 10, "amb": 13, "loy": 9, "pre": 12, "pro": 11, "spo": 9, "tem": 8, "con": 11},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 12, "lon": 11, "mar": 6, "pas": 8, "pen": 11, "tck": 11, "fir": 10, "tec": 11, "cor": 7, "lth": 7, "fre": 9},
+      "mental": {"otb": 13, "vis": 7, "ant": 11, "dec": 10, "pos": 6, "fla": 10, "tea": 11, "wor": 12, "ldr": 9, "bra": 10, "agg": 11, "det": 6, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 13, "str": 12, "sta": 12, "pac": 12, "jum": 12, "bal": 13, "agi": 12, "nat": 13},
+      "hidden": {"dir": 11, "cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 102,
+  "potential_ability": 109,
+  "contract": {
+    "salary": 47632,
+    "expiration": "2029-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 1318, "p": 0 },
+    { "s": 2018, "c": 1318, "p": 0 },
+    { "s": 2018, "c": 801552, "p": 5 },
+    { "s": 2019, "c": 1318, "p": 6, "g": 1 },
+    { "s": 2020, "c": 1318, "p": 23, "g": 4 },
+    { "s": 2021, "c": 1318, "p": 28, "g": 3 },
+    { "s": 2022, "c": 1318, "p": 29, "g": 7 },
+    { "s": 2023, "c": 356, "p": 6 },
+    { "s": 2023, "c": 1318, "p": 20, "g": 8 },
+    { "s": 2024, "c": 750633, "p": 7 },
+    { "s": 2025, "c": 1403, "p": 26, "g": 20 },
+    { "s": 2026, "c": 1403, "p": 20, "g": 13 }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": 2000579694,
+  "first_name": "Toni",
+  "last_name": "Vučemilo",
+  "birth_date": "2010-05-30",
+  "country_id": 761,
+  "club_id": 441,
+  "attrs": {
+    "player": {
+      "physical": {"str": 8, "jum": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 57,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 441, "p": 0 },
+    { "s": 2025, "c": 441, "p": 0 }
+  ]
+}

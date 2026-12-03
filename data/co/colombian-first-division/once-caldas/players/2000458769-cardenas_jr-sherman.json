@@ -5,6 +5,12 @@
   "birth_date": "2009-05-04",
   "country_id": 1653,
   "club_id": 420,
+  "attrs": {
+    "player": {
+      "mental": {"vis": 12, "fla": 12},
+      "physical": {"jum": 7, "agi": 12}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -23,6 +29,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 420, "p": 0 }
+    { "s": 2025, "c": 420, "p": 0 },
+    { "s": 2026, "c": 420, "p": 0 }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": 2000584301,
+  "first_name": "Oscar",
+  "last_name": "Johnson",
+  "birth_date": "2010-06-09",
+  "country_id": 765,
+  "club_id": 603,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 15, "str": 9, "pac": 13, "jum": 9, "bal": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

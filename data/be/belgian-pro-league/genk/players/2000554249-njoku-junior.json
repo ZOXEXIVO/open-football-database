@@ -1,0 +1,43 @@
+{
+  "id": 2000554249,
+  "first_name": "Junior",
+  "last_name": "Njoku",
+  "birth_date": "2010-07-09",
+  "country_id": 757,
+  "club_id": 258,
+  "attrs": {
+    "player": {
+      "mental": {"otb": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2019, "c": 8156381, "p": 0 },
+    { "s": 2020, "c": 262, "p": 0 },
+    { "s": 2021, "c": 262, "p": 0 },
+    { "s": 2022, "c": 8156381, "p": 0 },
+    { "s": 2023, "c": 288, "p": 0 },
+    { "s": 2024, "c": 258, "p": 0 },
+    { "s": 2025, "c": 258, "p": 0 }
+  ]
+}

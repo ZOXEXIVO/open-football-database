@@ -1,0 +1,54 @@
+{
+  "id": 8835695,
+  "first_name": "Jackson",
+  "last_name": "Martínez",
+  "birth_date": "1986-10-03",
+  "country_id": 1653,
+  "club_id": 425,
+  "attrs": {
+    "person": {"ada": 14, "amb": 16, "loy": 13, "pre": 17, "pro": 15, "spo": 14, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 14, "hea": 15, "lon": 11, "mar": 5, "pas": 12, "pen": 15, "tck": 5, "fir": 14, "tec": 13, "cor": 7, "lth": 5, "fre": 6},
+      "mental": {"otb": 13, "vis": 12, "ant": 13, "dec": 12, "pos": 10, "fla": 14, "tea": 12, "wor": 15, "ldr": 15, "bra": 14, "agg": 13, "det": 14, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 4, "str": 13, "sta": 5, "pac": 6, "jum": 14, "bal": 13, "agi": 4, "nat": 1},
+      "hidden": {"dir": 7, "cns": 15, "imp": 14, "inj": 20, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 138,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 40, "goals": 8, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2005, "c": 425, "p": 7, "g": 2 },
+    { "s": 2006, "c": 425, "p": 20, "g": 4 },
+    { "s": 2007, "c": 425, "p": 18, "g": 2 },
+    { "s": 2008, "c": 425, "p": 30, "g": 7 },
+    { "s": 2009, "c": 425, "p": 21, "g": 17 },
+    { "s": 2009, "c": 104388, "p": 13, "g": 9 },
+    { "s": 2010, "c": 104388, "p": 16, "g": 4 },
+    { "s": 2011, "c": 104388, "p": 35, "g": 20 },
+    { "s": 2012, "c": 1478, "p": 30, "g": 26 },
+    { "s": 2013, "c": 1478, "p": 30, "g": 20 },
+    { "s": 2014, "c": 1478, "p": 30, "g": 21 },
+    { "s": 2015, "c": 1687, "p": 15, "g": 2 },
+    { "s": 2016, "c": 409, "p": 10, "g": 4 },
+    { "s": 2017, "c": 409, "p": 0 },
+    { "s": 2018, "c": 409, "p": 0 },
+    { "s": 2018, "c": 2438, "p": 27, "g": 9 },
+    { "s": 2019, "c": 2438, "p": 24, "g": 1 }
+  ]
+}

@@ -7,9 +7,10 @@
   "club_id": 1921,
   "attrs": {
     "player": {
-      "technical": {"tec": 14, "cor": 14},
-      "mental": {"fla": 13},
-      "physical": {"jum": 8}
+      "technical": {"dri": 13, "fir": 14, "tec": 14, "cor": 14},
+      "mental": {"dec": 7, "fla": 14, "cnt": 5},
+      "physical": {"jum": 8, "agi": 14},
+      "hidden": {"cns": 6}
     }
   },
   "positions": [

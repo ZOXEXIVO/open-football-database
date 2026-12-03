@@ -1,0 +1,36 @@
+{
+  "id": 2000588097,
+  "first_name": "Daan",
+  "last_name": "Waterschoot",
+  "birth_date": "2008-07-03",
+  "country_id": 757,
+  "club_id": 289,
+  "attrs": {
+    "person": {"ada": 12},
+    "player": {
+      "technical": {"tec": 11},
+      "physical": {"jum": 16},
+      "goalkeeping": {"aer": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 8152873, "p": 0 }
+  ]
+}

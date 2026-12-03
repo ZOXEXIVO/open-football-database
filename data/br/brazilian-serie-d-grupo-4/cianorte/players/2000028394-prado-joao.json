@@ -5,6 +5,13 @@
   "birth_date": "2003-03-16",
   "country_id": 1651,
   "club_id": 314600,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10},
+      "physical": {"str": 11},
+      "hidden": {"ver": 13}
+    }
+  },
   "positions": [
     {
       "code": "MR",
@@ -22,6 +29,7 @@
   "current_ability": 84,
   "potential_ability": 98,
   "history": [
-    { "s": 2025, "c": 314600, "p": 11, "g": 1 }
+    { "s": 2025, "c": 314600, "p": 11, "g": 1 },
+    { "s": 2026, "c": 301302, "p": 5 }
   ]
 }

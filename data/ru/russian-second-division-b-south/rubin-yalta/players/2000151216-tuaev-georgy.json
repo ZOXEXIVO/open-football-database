@@ -8,9 +8,9 @@
   "attrs": {
     "player": {
       "technical": {"pas": 4},
-      "mental": {"cnt": 11},
-      "physical": {"agi": 12},
-      "goalkeeping": {"han": 12, "cmd": 4, "com": 5, "kic": 5, "ref": 12},
+      "mental": {"pos": 7, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 9, "str": 14, "pac": 11, "jum": 14, "agi": 12},
+      "goalkeeping": {"han": 12, "aer": 11, "cmd": 4, "com": 5, "kic": 6, "thr": 6, "one": 9, "ref": 12},
       "hidden": {"cns": 12}
     }
   },

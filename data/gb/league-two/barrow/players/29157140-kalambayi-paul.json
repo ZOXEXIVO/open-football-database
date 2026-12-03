@@ -1,0 +1,51 @@
+{
+  "id": 29157140,
+  "first_name": "Paul",
+  "last_name": "Kalambayi",
+  "birth_date": "1999-07-09",
+  "country_id": 765,
+  "club_id": 607,
+  "attrs": {
+    "person": {"ada": 6, "amb": 10, "loy": 9, "pre": 12, "pro": 10, "spo": 12, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 5, "dri": 7, "fin": 5, "hea": 10, "lon": 5, "mar": 11, "pas": 9, "pen": 6, "tck": 11, "fir": 9, "tec": 9, "cor": 2, "lth": 4, "fre": 4},
+      "mental": {"otb": 6, "vis": 8, "ant": 7, "dec": 9, "pos": 11, "fla": 5, "tea": 8, "wor": 12, "ldr": 11, "bra": 11, "agg": 12, "det": 14, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 9, "str": 13, "sta": 10, "pac": 11, "jum": 15, "bal": 10, "agi": 10, "nat": 10},
+      "hidden": {"dir": 11, "cns": 10, "imp": 8, "inj": 9, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 100,
+  "contract": {
+    "salary": 62400,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 617, "p": 0 },
+    { "s": 2015, "c": 5110769, "p": 0 },
+    { "s": 2016, "c": 5110769, "p": 0 },
+    { "s": 2017, "c": 5100139, "p": 4 },
+    { "s": 2017, "c": 5110769, "p": 0 },
+    { "s": 2018, "c": 5110769, "p": 17 },
+    { "s": 2019, "c": 5110769, "p": 16 },
+    { "s": 2020, "c": 5110769, "p": 14 },
+    { "s": 2021, "c": 5110769, "p": 13 },
+    { "s": 2022, "c": 5110769, "p": 26, "g": 1 },
+    { "s": 2023, "c": 5110769, "p": 2 },
+    { "s": 2024, "c": 643, "p": 40 },
+    { "s": 2025, "c": 643, "p": 16, "g": 1 },
+    { "s": 2025, "c": 669, "p": 22 }
+  ]
+}

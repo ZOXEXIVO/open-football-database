@@ -1,0 +1,39 @@
+{
+  "id": 2000321659,
+  "first_name": "Felix",
+  "last_name": "Mark",
+  "birth_date": "2008-02-03",
+  "country_id": 771,
+  "club_id": 880295,
+  "attrs": {
+    "person": {"amb": 10, "loy": 10, "pro": 12, "spo": 14, "tem": 16, "con": 3},
+    "player": {
+      "technical": {"hea": 5, "pas": 7, "fir": 6, "tec": 7},
+      "mental": {"otb": 3, "vis": 7, "ant": 10, "dec": 9, "pos": 12, "fla": 3, "tea": 12, "wor": 12, "ldr": 8, "bra": 12, "agg": 6, "det": 11, "cmp": 8, "cnt": 10},
+      "physical": {"acc": 7, "str": 11, "sta": 8, "pac": 8, "jum": 14, "bal": 11, "agi": 13, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 8, "cmd": 8, "com": 10, "kic": 10, "thr": 12, "one": 13, "ref": 13, "ecc": 6, "rus": 6, "pun": 12},
+      "hidden": {"dir": 2, "cns": 10, "inj": 3}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 68484,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 880295, "p": 0 }
+  ]
+}

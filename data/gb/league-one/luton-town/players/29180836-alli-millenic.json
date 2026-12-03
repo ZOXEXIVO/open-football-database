@@ -8,10 +8,10 @@
   "attrs": {
     "person": {"ada": 10, "amb": 14, "loy": 7, "pre": 12, "pro": 8, "spo": 13, "tem": 12, "con": 10},
     "player": {
-      "technical": {"cro": 11, "dri": 13, "fin": 11, "hea": 10, "lon": 12, "mar": 6, "pas": 10, "pen": 8, "tck": 6, "fir": 10, "tec": 13, "cor": 8, "lth": 2, "fre": 8},
-      "mental": {"otb": 11, "vis": 9, "ant": 10, "dec": 8, "pos": 6, "fla": 17, "tea": 10, "wor": 12, "ldr": 5, "bra": 12, "agg": 9, "det": 11, "cmp": 9, "cnt": 8},
+      "technical": {"cro": 11, "dri": 12, "fin": 12, "hea": 10, "lon": 12, "mar": 6, "pas": 10, "pen": 8, "tck": 6, "fir": 10, "tec": 13, "cor": 8, "lth": 2, "fre": 8},
+      "mental": {"otb": 12, "vis": 10, "ant": 11, "dec": 10, "pos": 6, "fla": 17, "tea": 10, "wor": 12, "ldr": 5, "bra": 12, "agg": 9, "det": 11, "cmp": 10, "cnt": 8},
       "physical": {"acc": 14, "str": 13, "sta": 13, "pac": 13, "jum": 9, "bal": 13, "agi": 13, "nat": 11},
-      "hidden": {"dir": 8, "cns": 6, "imp": 7, "inj": 5, "ver": 9}
+      "hidden": {"dir": 8, "cns": 10, "imp": 7, "inj": 5, "ver": 11}
     }
   },
   "positions": [
@@ -36,6 +36,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2016, "c": 623, "p": 0 },
     { "s": 2017, "c": 623, "p": 0 },
@@ -49,6 +50,7 @@
     { "s": 2023, "c": 90002300, "p": 21, "g": 7 },
     { "s": 2024, "c": 651, "p": 25, "g": 9 },
     { "s": 2024, "c": 677, "p": 16, "g": 4 },
-    { "s": 2025, "c": 677, "p": 16, "g": 1 }
+    { "s": 2025, "c": 677, "p": 16, "g": 1 },
+    { "s": 2025, "c": 699, "p": 21, "g": 1 }
   ]
 }

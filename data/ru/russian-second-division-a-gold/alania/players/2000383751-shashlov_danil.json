@@ -5,6 +5,13 @@
   "birth_date": "2005-04-04",
   "country_id": 791,
   "club_id": 1530,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 9, "fir": 8},
+      "physical": {"str": 12, "jum": 18, "agi": 11},
+      "goalkeeping": {"han": 5, "aer": 14, "cmd": 6, "com": 6, "thr": 7, "one": 6, "ref": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -26,8 +33,9 @@
   "history": [
     { "s": 2024, "c": 1530, "p": 0 },
     { "s": 2024, "c": 8066912, "p": 13 },
-    { "s": 2025, "c": 1530, "p": 1 },
-    { "s": 2025, "c": 2000255428, "p": 8 }
+    { "s": 2025, "c": 1530, "p": 2 },
+    { "s": 2025, "c": 2000255428, "p": 8 },
+    { "s": 2026, "c": 1530, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1257775"

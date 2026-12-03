@@ -6,12 +6,12 @@
   "country_id": 769,
   "club_id": 839,
   "attrs": {
-    "person": {"amb": 12, "pro": 13},
+    "person": {"amb": 12, "pre": 12, "pro": 13, "spo": 13},
     "player": {
-      "technical": {"cro": 11, "dri": 12, "fin": 12, "hea": 8, "lon": 12, "mar": 10, "pas": 10, "pen": 10, "tck": 9, "fir": 10, "tec": 12, "cor": 10, "lth": 9, "fre": 10},
-      "mental": {"otb": 12, "vis": 13, "ant": 10, "dec": 11, "pos": 12, "fla": 12, "tea": 10, "wor": 11, "ldr": 8, "bra": 8, "det": 10, "cmp": 12, "cnt": 10},
-      "physical": {"acc": 12, "str": 12, "sta": 13, "pac": 11, "jum": 11, "bal": 13, "agi": 12, "nat": 12},
-      "hidden": {"dir": 11, "cns": 13, "imp": 10, "ver": 10}
+      "technical": {"cro": 11, "dri": 12, "fin": 14, "hea": 8, "lon": 12, "mar": 10, "pas": 10, "pen": 13, "tck": 9, "fir": 11, "tec": 13, "cor": 10, "lth": 9, "fre": 10},
+      "mental": {"otb": 12, "vis": 13, "ant": 10, "dec": 12, "pos": 12, "fla": 12, "tea": 10, "wor": 11, "ldr": 8, "bra": 8, "det": 10, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 11, "str": 12, "sta": 13, "pac": 12, "jum": 11, "bal": 13, "agi": 12, "nat": 12},
+      "hidden": {"dir": 11, "cns": 11, "imp": 10, "ver": 10}
     }
   },
   "positions": [

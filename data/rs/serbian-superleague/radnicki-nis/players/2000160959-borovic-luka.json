@@ -1,0 +1,40 @@
+{
+  "id": 2000160959,
+  "first_name": "Luka",
+  "last_name": "Borović",
+  "birth_date": "2005-07-16",
+  "country_id": 802,
+  "club_id": 1954,
+  "attrs": {
+    "player": {
+      "technical": {"mar": 9, "pas": 11, "tec": 10, "lth": 11},
+      "mental": {"ant": 11, "dec": 12, "pos": 11, "tea": 11, "cnt": 10},
+      "physical": {"bal": 10, "nat": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 109,
+  "history": [
+    { "s": 2018, "c": 5742987, "p": 0 },
+    { "s": 2019, "c": 5742987, "p": 0 },
+    { "s": 2020, "c": 1952, "p": 0 },
+    { "s": 2021, "c": 1952, "p": 0 },
+    { "s": 2022, "c": 5742987, "p": 0 },
+    { "s": 2023, "c": 5743879, "p": 0 },
+    { "s": 2024, "c": 2000015603, "p": 18 }
+  ]
+}

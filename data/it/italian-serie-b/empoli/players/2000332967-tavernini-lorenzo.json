@@ -1,0 +1,39 @@
+{
+  "id": 2000332967,
+  "first_name": "Lorenzo",
+  "last_name": "Tavernini",
+  "birth_date": "2007-05-02",
+  "country_id": 776,
+  "club_id": 1126,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 5, "fin": 6, "hea": 9, "lon": 6, "mar": 9, "pas": 9, "pen": 6, "tck": 8, "fir": 11, "tec": 7, "cor": 3, "lth": 12, "fre": 5},
+      "mental": {"otb": 10, "vis": 7, "ant": 10, "dec": 7, "pos": 10, "fla": 7, "tea": 11, "wor": 12, "ldr": 7, "bra": 10, "agg": 9, "det": 8, "cmp": 7, "cnt": 12},
+      "physical": {"acc": 11, "str": 7, "sta": 11, "pac": 12, "jum": 9, "bal": 11, "agi": 10, "nat": 9},
+      "hidden": {"imp": 9, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -4,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1126, "p": 0 },
+    { "s": 2023, "c": 1126, "p": 0 },
+    { "s": 2024, "c": 1126, "p": 0 },
+    { "s": 2025, "c": 702490, "p": 30 }
+  ]
+}

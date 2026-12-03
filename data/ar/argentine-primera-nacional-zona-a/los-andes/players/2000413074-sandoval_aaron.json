@@ -7,8 +7,8 @@
   "club_id": 102495,
   "attrs": {
     "player": {
-      "technical": {"mar": 12, "fir": 11},
-      "physical": {"acc": 11}
+      "technical": {"mar": 12, "fir": 11, "lth": 12},
+      "physical": {"acc": 11, "pac": 12, "jum": 6, "agi": 12}
     }
   },
   "positions": [
@@ -36,7 +36,7 @@
   },
   "history": [
     { "s": 2024, "c": 102495, "p": 4 },
-    { "s": 2025, "c": 102495, "p": 14 }
+    { "s": 2025, "c": 102495, "p": 13 }
   ],
   "ids": {
     "transfermarkt.com": "1341943"

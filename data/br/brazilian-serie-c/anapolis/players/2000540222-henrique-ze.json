@@ -1,0 +1,38 @@
+{
+  "id": 2000540222,
+  "first_name": "Zé",
+  "last_name": "Henrique",
+  "birth_date": "2007-02-07",
+  "country_id": 1651,
+  "club_id": 301148,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 10, "fir": 11},
+      "physical": {"str": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2026, "c": 301148, "p": 1 }
+  ]
+}

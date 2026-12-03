@@ -1,0 +1,38 @@
+{
+  "id": 2000580454,
+  "first_name": "Hugo",
+  "last_name": "Blomster",
+  "birth_date": "2006-09-11",
+  "country_id": 797,
+  "club_id": 2164,
+  "attrs": {
+    "person": {"amb": 10, "loy": 12, "pre": 11, "pro": 11, "spo": 14, "tem": 14, "con": 2},
+    "player": {
+      "technical": {"cro": 11, "dri": 7, "fin": 7, "hea": 9, "lon": 10, "mar": 8, "pas": 10, "pen": 7, "tck": 7, "fir": 11, "tec": 11, "cor": 13, "lth": 6, "fre": 9},
+      "mental": {"otb": 8, "vis": 11, "ant": 8, "dec": 8, "pos": 9, "fla": 6, "tea": 9, "wor": 9, "ldr": 7, "bra": 8, "agg": 7, "det": 11, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 12, "pac": 11, "bal": 9, "agi": 11, "nat": 13},
+      "hidden": {"dir": 5, "cns": 10, "inj": 5, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 67,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2023, "c": 2164, "p": 0 },
+    { "s": 2024, "c": 2164, "p": 0 },
+    { "s": 2025, "c": 2164, "p": 0 }
+  ]
+}

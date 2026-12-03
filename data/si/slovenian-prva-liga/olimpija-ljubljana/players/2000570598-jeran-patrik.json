@@ -1,0 +1,35 @@
+{
+  "id": 2000570598,
+  "first_name": "Patrik",
+  "last_name": "Jeran",
+  "birth_date": "2010-01-22",
+  "country_id": 795,
+  "club_id": 1639,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 12, "pos": 12, "bra": 12},
+      "physical": {"str": 12, "agi": 12},
+      "goalkeeping": {"han": 6, "aer": 12, "cmd": 8, "com": 6, "kic": 8, "thr": 6, "one": 8, "ref": 7, "rus": 5, "pun": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 10,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1639, "p": 0 }
+  ]
+}

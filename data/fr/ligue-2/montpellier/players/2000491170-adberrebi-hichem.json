@@ -5,6 +5,15 @@
   "birth_date": "2008-05-06",
   "country_id": 769,
   "club_id": 859,
+  "attrs": {
+    "person": {"amb": 15, "pro": 15, "spo": 9, "tem": 9},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 8, "hea": 8, "lon": 8, "mar": 10, "pas": 12, "tck": 13, "fir": 11, "tec": 12},
+      "mental": {"otb": 8, "vis": 12, "ant": 11, "dec": 10, "pos": 12, "tea": 15, "wor": 15, "bra": 15, "agg": 15, "det": 16, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 11, "jum": 8, "bal": 8, "agi": 10},
+      "hidden": {"cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -12,5 +21,8 @@
     }
   ],
   "current_ability": 65,
-  "potential_ability": -65
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 859, "p": 0 }
+  ]
 }

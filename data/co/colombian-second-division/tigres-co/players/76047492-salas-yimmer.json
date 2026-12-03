@@ -1,0 +1,50 @@
+{
+  "id": 76047492,
+  "first_name": "Yimmer",
+  "last_name": "Salas",
+  "birth_date": "1996-08-06",
+  "country_id": 1653,
+  "club_id": 5261737,
+  "attrs": {
+    "person": {"ada": 9, "amb": 10, "loy": 13, "pre": 10, "pro": 12, "spo": 13, "tem": 10, "con": 9},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 8, "mar": 11, "pas": 12, "tck": 11, "fir": 12, "tec": 12},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 11, "pos": 12, "tea": 12, "wor": 12, "ldr": 10, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 12, "jum": 8, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 101,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 130802, "p": 0 },
+    { "s": 2015, "c": 130802, "p": 0 },
+    { "s": 2016, "c": 130802, "p": 0 },
+    { "s": 2019, "c": 76003535, "p": 16, "g": 2 },
+    { "s": 2020, "c": 76003535, "p": 13 },
+    { "s": 2021, "c": 76003535, "p": 18, "g": 1 },
+    { "s": 2022, "c": 76003535, "p": 22 },
+    { "s": 2023, "c": 5261740, "p": 25 },
+    { "s": 2024, "c": 77034134, "p": 14 },
+    { "s": 2025, "c": 76034968, "p": 7 }
+  ]
+}

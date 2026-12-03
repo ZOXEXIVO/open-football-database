@@ -1,0 +1,41 @@
+{
+  "id": 2000587681,
+  "first_name": "Matteas",
+  "last_name": "Caruana",
+  "birth_date": "2008-11-01",
+  "country_id": 782,
+  "club_id": 1248,
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 19,
+  "potential_ability": -3,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1248, "p": 0 },
+    { "s": 2025, "c": 83000121, "p": 9 }
+  ]
+}

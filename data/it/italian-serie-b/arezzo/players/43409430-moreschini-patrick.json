@@ -1,0 +1,53 @@
+{
+  "id": 43409430,
+  "first_name": "Patrick",
+  "last_name": "Moreschini",
+  "birth_date": "2001-12-31",
+  "country_id": 776,
+  "club_id": 2185,
+  "attrs": {
+    "person": {"ada": 17, "amb": 14, "loy": 2, "pre": 7, "pro": 4, "spo": 10, "tem": 10, "con": 12},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 8, "hea": 8, "lon": 10, "mar": 5, "pas": 10, "pen": 10, "tck": 7, "fir": 9, "tec": 9, "cor": 10, "lth": 3, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 10, "dec": 8, "pos": 10, "fla": 8, "tea": 10, "wor": 7, "ldr": 7, "bra": 10, "agg": 9, "det": 10, "cmp": 7, "cnt": 5},
+      "physical": {"acc": 10, "str": 9, "sta": 9, "pac": 12, "jum": 11, "bal": 7, "agi": 10, "nat": 9},
+      "hidden": {"dir": 10, "cns": 11, "imp": 7, "inj": 8, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 56,
+  "potential_ability": 64,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 2183, "p": 0 },
+    { "s": 2017, "c": 2227, "p": 0 },
+    { "s": 2018, "c": 1108, "p": 0 },
+    { "s": 2018, "c": 43058693, "p": 0 },
+    { "s": 2019, "c": 1152, "p": 0 },
+    { "s": 2019, "c": 43058680, "p": 1 },
+    { "s": 2020, "c": 1131, "p": 3 },
+    { "s": 2021, "c": 831343, "p": 0 },
+    { "s": 2022, "c": 1138, "p": 0 },
+    { "s": 2022, "c": 43156704, "p": 0 },
+    { "s": 2023, "c": 1138, "p": 0 },
+    { "s": 2024, "c": 43269769, "p": 1 },
+    { "s": 2025, "c": 43460330, "p": 16 }
+  ]
+}

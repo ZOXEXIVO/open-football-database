@@ -1,0 +1,58 @@
+{
+  "id": 16200503,
+  "first_name": "Mohamed",
+  "last_name": "Khalil",
+  "birth_date": "2000-11-08",
+  "country_id": 799,
+  "club_id": 455675,
+  "attrs": {
+    "person": {"ada": 16, "amb": 12, "pre": 8, "pro": 11, "spo": 8, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 10, "hea": 5, "lon": 10, "mar": 4, "pas": 11, "pen": 8, "tck": 5, "fir": 12, "tec": 12, "cor": 7, "lth": 3, "fre": 9},
+      "mental": {"otb": 11, "vis": 12, "ant": 12, "dec": 8, "pos": 6, "fla": 12, "tea": 12, "wor": 11, "ldr": 6, "bra": 7, "agg": 8, "det": 14, "cmp": 10, "cnt": 7},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 10, "jum": 6, "bal": 11, "agi": 13, "nat": 12},
+      "hidden": {"cns": 10, "inj": 5, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 95,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 16008951, "p": 30, "g": 6 },
+    { "s": 2016, "c": 16114274, "p": 3, "g": 1 },
+    { "s": 2017, "c": 16008951, "p": 21, "g": 1 },
+    { "s": 2017, "c": 16114274, "p": 9, "g": 3 },
+    { "s": 2018, "c": 16008951, "p": 29, "g": 9 },
+    { "s": 2019, "c": 16008951, "p": 14, "g": 2 },
+    { "s": 2020, "c": 5606516, "p": 7, "g": 2 },
+    { "s": 2021, "c": 5606516, "p": 14, "g": 5 },
+    { "s": 2021, "c": 16008951, "p": 12, "g": 3 },
+    { "s": 2022, "c": 16008951, "p": 31, "g": 7 },
+    { "s": 2023, "c": 16008951, "p": 30, "g": 16 },
+    { "s": 2024, "c": 70054576, "p": 33, "g": 6 },
+    { "s": 2025, "c": 70054576, "p": 19, "g": 6 },
+    { "s": 2025, "c": 70081704, "p": 14, "g": 10 }
+  ]
+}

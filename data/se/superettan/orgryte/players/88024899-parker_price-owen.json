@@ -5,6 +5,15 @@
   "birth_date": "1998-12-10",
   "country_id": 1438,
   "club_id": 1843,
+  "attrs": {
+    "person": {"ada": 16, "amb": 9, "loy": 14, "pre": 12, "pro": 12, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 5, "lon": 11, "mar": 6, "pas": 12, "pen": 11, "tck": 6, "fir": 12, "tec": 12, "cor": 9, "lth": 5, "fre": 10},
+      "mental": {"otb": 11, "vis": 13, "ant": 12, "dec": 10, "pos": 10, "fla": 15, "tea": 12, "wor": 12, "ldr": 10, "bra": 8, "agg": 14, "det": 10, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 11, "jum": 7, "bal": 7, "agi": 12, "nat": 12},
+      "hidden": {"dir": 7, "cns": 14, "imp": 12, "inj": 10, "ver": 16}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -27,6 +36,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 3, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2016, "c": 1301559, "p": 0 },
     { "s": 2017, "c": 1301557, "p": 5 },

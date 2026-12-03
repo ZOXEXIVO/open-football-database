@@ -5,6 +5,14 @@
   "birth_date": "1999-04-03",
   "country_id": 1651,
   "club_id": 19200887,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 6, "dri": 12, "fin": 13, "hea": 13, "lon": 5, "mar": 3, "pas": 8, "pen": 8, "tck": 4, "fir": 13, "tec": 9, "cor": 6, "lth": 5, "fre": 6},
+      "mental": {"otb": 13, "vis": 8, "ant": 13, "dec": 10, "pos": 7, "fla": 13, "tea": 6, "wor": 8, "ldr": 10, "bra": 4, "agg": 13, "cmp": 7, "cnt": 6},
+      "physical": {"acc": 12, "str": 14, "sta": 13, "pac": 13, "jum": 10, "bal": 7, "agi": 13, "nat": 9},
+      "hidden": {"dir": 6, "cns": 15, "imp": 7, "inj": 7, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -23,8 +31,10 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2018, "c": 104749, "p": 0 },
     { "s": 2021, "c": 104749, "p": 1 },
     { "s": 2021, "c": 301323, "p": 4, "g": 1 },
+    { "s": 2022, "c": 301284, "p": 8, "g": 6 },
     { "s": 2022, "c": 786372, "p": 11, "g": 3 },
     { "s": 2023, "c": 786372, "p": 6, "g": 2 },
     { "s": 2024, "c": 107240, "p": 9, "g": 1 },

@@ -1,0 +1,30 @@
+{
+  "id": 2000589512,
+  "first_name": "Dexter",
+  "last_name": "Oliver",
+  "birth_date": "2008-12-02",
+  "country_id": 765,
+  "club_id": 679,
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 260000,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

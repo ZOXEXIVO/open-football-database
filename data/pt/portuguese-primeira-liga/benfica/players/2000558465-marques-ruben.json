@@ -1,0 +1,42 @@
+{
+  "id": 2000558465,
+  "first_name": "Rúben",
+  "last_name": "Marques",
+  "birth_date": "2010-06-10",
+  "country_id": 788,
+  "club_id": 1487,
+  "attrs": {
+    "person": {"ada": 14, "amb": 16, "loy": 12, "pre": 14, "pro": 16, "spo": 14, "tem": 16, "con": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 8, "hea": 5, "lon": 8, "mar": 6, "pas": 10, "pen": 9, "tck": 5, "fir": 11, "tec": 11, "cor": 9, "lth": 6, "fre": 8},
+      "mental": {"otb": 9, "vis": 12, "ant": 9, "dec": 12, "pos": 8, "fla": 13, "tea": 9, "wor": 10, "ldr": 6, "bra": 8, "agg": 8, "det": 14, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 10, "str": 6, "sta": 8, "pac": 10, "jum": 6, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"dir": 8, "cns": 12, "imp": 10, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1487, "p": 0 }
+  ]
+}

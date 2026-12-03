@@ -1,0 +1,47 @@
+{
+  "id": 2000297412,
+  "first_name": "Leonard",
+  "last_name": "Saca",
+  "birth_date": "2007-01-03",
+  "country_id": 783,
+  "club_id": 7540205,
+  "attrs": {
+    "person": {"ada": 14, "amb": 12, "loy": 10, "pre": 12, "pro": 14, "spo": 12, "tem": 10, "con": 6},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 11, "lon": 7, "mar": 11, "pas": 10, "pen": 7, "tck": 12, "fir": 10, "tec": 10, "cor": 5, "lth": 9, "fre": 5},
+      "mental": {"otb": 8, "vis": 10, "ant": 10, "dec": 11, "pos": 11, "fla": 7, "tea": 11, "wor": 10, "ldr": 7, "bra": 11, "agg": 12, "det": 14, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 13, "jum": 12, "bal": 10, "agi": 11, "nat": 14},
+      "hidden": {"dir": 12, "cns": 12, "imp": 12, "inj": 6, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 86,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 1, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2022, "c": 1708, "p": 0 },
+    { "s": 2023, "c": 1708, "p": 0 },
+    { "s": 2024, "c": 1708, "p": 0 },
+    { "s": 2025, "c": 1668, "p": 1 },
+    { "s": 2025, "c": 1708, "p": 0 }
+  ]
+}

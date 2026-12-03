@@ -1,0 +1,33 @@
+{
+  "id": 2000549140,
+  "first_name": "Felix",
+  "last_name": "Gertell Bjernvall",
+  "birth_date": "2010-02-21",
+  "country_id": 797,
+  "club_id": 1797,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 11, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 6, "fin": 8, "hea": 9, "lon": 10, "mar": 4, "fir": 10, "tec": 10, "cor": 5, "fre": 10},
+      "mental": {"otb": 9, "ant": 7, "dec": 8, "bra": 12, "det": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 13, "str": 9, "sta": 11, "pac": 12, "bal": 10, "agi": 12, "nat": 13},
+      "hidden": {"cns": 9, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 25
+  },
+  "current_ability": 69,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2024, "c": 1797, "p": 0 },
+    { "s": 2025, "c": 1797, "p": 0 }
+  ]
+}

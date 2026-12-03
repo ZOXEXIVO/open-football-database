@@ -1,0 +1,38 @@
+{
+  "id": 2000584128,
+  "first_name": "Rafa",
+  "last_name": "Gabriel",
+  "birth_date": "2007-06-11",
+  "country_id": 1651,
+  "club_id": 104750,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "fin": 11, "hea": 11},
+      "mental": {"otb": 12, "vis": 9, "ant": 12},
+      "physical": {"acc": 10, "str": 11, "pac": 11, "agi": 10, "nat": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "history": [
+    { "s": 2026, "c": 301142, "p": 10, "g": 1 }
+  ]
+}

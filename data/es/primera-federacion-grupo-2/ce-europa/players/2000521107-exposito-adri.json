@@ -1,0 +1,40 @@
+{
+  "id": 2000521107,
+  "first_name": "Adri",
+  "last_name": "Expósito",
+  "birth_date": "1997-06-17",
+  "country_id": 796,
+  "club_id": 4212395,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 11, "hea": 10, "lon": 11, "mar": 5, "pas": 11, "pen": 12, "tck": 6, "fir": 12, "tec": 12, "cor": 6, "lth": 5, "fre": 9},
+      "mental": {"otb": 12, "vis": 11, "ant": 10, "dec": 11, "pos": 6, "fla": 12, "tea": 12, "wor": 10, "ldr": 5, "bra": 9, "agg": 11, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 11, "str": 11, "sta": 10, "pac": 11, "jum": 11, "bal": 8, "agi": 11, "nat": 11},
+      "hidden": {"cns": 9, "inj": 10, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 95,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 2000280925, "p": 28, "g": 14 }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2000389862,
+  "first_name": "Oleksii",
+  "last_name": "Skaraiev",
+  "birth_date": "2006-04-12",
+  "country_id": 800,
+  "club_id": 1884,
+  "attrs": {
+    "player": {
+      "mental": {"ldr": 3},
+      "physical": {"acc": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 1884, "p": 0 },
+    { "s": 2025, "c": 5313344, "p": 23, "g": 1 }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 49062304,
+  "first_name": "Momo",
+  "last_name": "Cissé",
+  "birth_date": "2002-10-17",
+  "country_id": 22,
+  "club_id": 33064668,
+  "attrs": {
+    "person": {"ada": 5, "amb": 7, "loy": 8, "pre": 6, "pro": 5, "spo": 10, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 8, "hea": 6, "lon": 8, "mar": 4, "pas": 10, "pen": 7, "tck": 4, "fir": 11, "tec": 12, "cor": 6, "lth": 6, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 8, "pos": 4, "fla": 13, "tea": 8, "wor": 8, "ldr": 3, "bra": 7, "agg": 8, "det": 7, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 15, "str": 7, "sta": 9, "pac": 14, "jum": 8, "bal": 7, "agi": 14, "nat": 9},
+      "hidden": {"dir": 4, "cns": 8, "inj": 12, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 128,
+  "contract": {
+    "expiration": "2026-11-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 48038865, "p": 14 },
+    { "s": 2019, "c": 48038865, "p": 8 },
+    { "s": 2020, "c": 960, "p": 5 },
+    { "s": 2021, "c": 960, "p": 0 },
+    { "s": 2021, "c": 1300881, "p": 8 },
+    { "s": 2022, "c": 1300881, "p": 14 },
+    { "s": 2023, "c": 960, "p": 0 }
+  ]
+}

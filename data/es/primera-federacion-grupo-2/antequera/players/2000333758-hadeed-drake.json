@@ -5,6 +5,11 @@
   "birth_date": "2007-11-21",
   "country_id": 359,
   "club_id": 814590,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 7}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -28,6 +33,7 @@
   "international": {"apps": 2, "goals": 0, "u21_apps": 0, "u21_goals": 0},
   "history": [
     { "s": 2024, "c": 2000235756, "p": 5 },
+    { "s": 2025, "c": 814590, "p": 0 },
     { "s": 2025, "c": 2000235756, "p": 11, "g": 1 }
   ]
 }

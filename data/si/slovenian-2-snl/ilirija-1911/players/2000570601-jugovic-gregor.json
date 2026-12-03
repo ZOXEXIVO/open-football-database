@@ -1,0 +1,34 @@
+{
+  "id": 2000570601,
+  "first_name": "Gregor",
+  "last_name": "Jugović",
+  "birth_date": "2010-06-22",
+  "country_id": 795,
+  "club_id": 5777059,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 12, "hea": 9, "fir": 10, "tec": 13},
+      "mental": {"otb": 10, "cmp": 8},
+      "physical": {"acc": 10, "str": 7, "sta": 10, "pac": 13, "jum": 13, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2025, "c": 1639, "p": 0 }
+  ]
+}

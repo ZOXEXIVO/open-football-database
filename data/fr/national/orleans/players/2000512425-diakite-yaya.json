@@ -5,6 +5,11 @@
   "birth_date": "2006-12-29",
   "country_id": 769,
   "club_id": 2075,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 10}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -14,6 +19,8 @@
   "current_ability": 65,
   "potential_ability": -5,
   "history": [
-    { "s": 2024, "c": 2075, "p": 0 }
+    { "s": 2024, "c": 2075, "p": 0 },
+    { "s": 2025, "c": 2075, "p": 0 },
+    { "s": 2025, "c": 49034757, "p": 22, "g": 1 }
   ]
 }

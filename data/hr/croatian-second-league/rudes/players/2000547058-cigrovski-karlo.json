@@ -1,0 +1,42 @@
+{
+  "id": 2000547058,
+  "first_name": "Karlo",
+  "last_name": "Cigrovski",
+  "birth_date": "2009-07-14",
+  "country_id": 761,
+  "club_id": 658353,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11},
+      "physical": {"str": 6, "jum": 7, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 64,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 658353, "p": 0 },
+    { "s": 2025, "c": 658353, "p": 1 }
+  ]
+}

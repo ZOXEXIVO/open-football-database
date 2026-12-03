@@ -8,11 +8,11 @@
   "attrs": {
     "person": {"amb": 12, "loy": 10, "pre": 12, "pro": 12, "spo": 14, "tem": 14, "con": 2},
     "player": {
-      "technical": {"dri": 3, "pas": 6, "fir": 6, "tec": 6},
-      "mental": {"vis": 6, "ant": 9, "pos": 8, "ldr": 5, "det": 13, "cmp": 7, "cnt": 9},
-      "physical": {"acc": 8, "pac": 8, "agi": 11},
-      "goalkeeping": {"han": 10, "aer": 13, "cmd": 10, "ref": 12},
-      "hidden": {"dir": 5, "cns": 8, "inj": 5}
+      "technical": {"pas": 9, "fir": 9, "tec": 9},
+      "mental": {"vis": 9, "ant": 10, "dec": 9, "pos": 9, "ldr": 5, "bra": 12, "det": 13, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 9, "str": 10, "sta": 8, "pac": 9, "bal": 10, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 11, "com": 10, "kic": 12, "thr": 10, "one": 12, "ref": 13, "pun": 9},
+      "hidden": {"dir": 5, "cns": 10, "inj": 5}
     }
   },
   "positions": [

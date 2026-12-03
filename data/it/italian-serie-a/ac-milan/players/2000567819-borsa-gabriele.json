@@ -1,0 +1,36 @@
+{
+  "id": 2000567819,
+  "first_name": "Gabriele",
+  "last_name": "Borsa",
+  "birth_date": "2010-01-18",
+  "country_id": 776,
+  "club_id": 1099,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 12, "hea": 6, "lon": 6, "mar": 3, "pas": 7, "pen": 11, "tck": 3, "fir": 10, "tec": 8, "cor": 3, "lth": 2, "fre": 5},
+      "mental": {"otb": 11, "vis": 6, "ant": 8, "dec": 10, "pos": 3, "fla": 10, "tea": 8, "wor": 8, "ldr": 8, "bra": 9, "agg": 9, "cmp": 12, "cnt": 8},
+      "physical": {"acc": 10, "str": 7, "sta": 9, "pac": 10, "jum": 10, "bal": 7, "agi": 13, "nat": 14},
+      "hidden": {"dir": 5, "cns": 13, "inj": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1099, "p": 0 }
+  ]
+}

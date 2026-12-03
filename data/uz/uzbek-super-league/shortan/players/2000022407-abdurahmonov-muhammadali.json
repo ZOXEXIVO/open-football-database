@@ -1,0 +1,36 @@
+{
+  "id": 2000022407,
+  "first_name": "Muhammadali",
+  "last_name": "Abdurahmonov",
+  "birth_date": "2000-10-05",
+  "country_id": 144,
+  "club_id": 7900602,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 3, "dri": 10, "fin": 11, "hea": 12, "mar": 8, "pas": 11, "tck": 7, "fir": 11, "tec": 11, "cor": 4},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 12, "pos": 8, "fla": 9, "tea": 13, "wor": 13, "ldr": 8, "bra": 13, "agg": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 11, "sta": 12, "pac": 11, "jum": 13, "bal": 11, "agi": 10},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2020, "c": 484436, "p": 7 },
+    { "s": 2021, "c": 484436, "p": 11, "g": 1 },
+    { "s": 2022, "c": 484436, "p": 11, "g": 1 },
+    { "s": 2023, "c": 484436, "p": 7 },
+    { "s": 2024, "c": 484436, "p": 22, "g": 5 },
+    { "s": 2025, "c": 484436, "p": 28, "g": 4 }
+  ]
+}

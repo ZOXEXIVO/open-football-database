@@ -1,0 +1,30 @@
+{
+  "id": 2000583471,
+  "first_name": "Petar",
+  "last_name": "Novak",
+  "birth_date": "2010-06-09",
+  "country_id": 761,
+  "club_id": 106749,
+  "attrs": {
+    "player": {
+      "physical": {"str": 9, "jum": 13, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2024, "c": 106749, "p": 0 },
+    { "s": 2025, "c": 106749, "p": 0 }
+  ]
+}

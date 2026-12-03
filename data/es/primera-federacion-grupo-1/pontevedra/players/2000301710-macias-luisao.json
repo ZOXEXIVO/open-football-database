@@ -1,0 +1,50 @@
+{
+  "id": 2000301710,
+  "first_name": "Luisao",
+  "last_name": "Macías",
+  "birth_date": "2004-12-28",
+  "country_id": 796,
+  "club_id": 1723,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 12, "fin": 9, "hea": 6, "lon": 8, "mar": 7, "pas": 10, "pen": 8, "tck": 8, "fir": 11, "tec": 12, "cor": 9, "lth": 8, "fre": 9},
+      "mental": {"otb": 10, "vis": 10, "ant": 8, "dec": 9, "pos": 7, "fla": 13, "tea": 10, "wor": 9, "ldr": 6, "bra": 9, "agg": 11, "det": 12, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 12, "str": 6, "sta": 10, "pac": 12, "jum": 7, "bal": 8, "agi": 13, "nat": 12},
+      "hidden": {"dir": 10, "cns": 12, "imp": 12, "inj": 6, "ver": 20}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 814086, "p": 0 },
+    { "s": 2021, "c": 814086, "p": 0 },
+    { "s": 2022, "c": 814086, "p": 1 },
+    { "s": 2023, "c": 814086, "p": 24 },
+    { "s": 2024, "c": 2094, "p": 20, "g": 2 },
+    { "s": 2025, "c": 1723, "p": 37, "g": 2 },
+    { "s": 2026, "c": 2094, "p": 1 }
+  ]
+}

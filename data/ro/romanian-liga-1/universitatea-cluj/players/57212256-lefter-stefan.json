@@ -5,6 +5,16 @@
   "birth_date": "2004-11-18",
   "country_id": 790,
   "club_id": 1515,
+  "attrs": {
+    "person": {"ada": 5, "amb": 11, "loy": 13, "pre": 11, "pro": 12, "spo": 12, "tem": 13, "con": 3},
+    "player": {
+      "technical": {"hea": 8, "pas": 8, "fir": 8, "tec": 8},
+      "mental": {"otb": 8, "vis": 8, "ant": 11, "dec": 11, "pos": 11, "fla": 7, "tea": 12, "wor": 12, "ldr": 4, "bra": 13, "agg": 11, "det": 12, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 10, "str": 11, "sta": 8, "pac": 10, "jum": 13, "bal": 11, "agi": 13, "nat": 13},
+      "goalkeeping": {"han": 12, "aer": 13, "cmd": 11, "com": 11, "kic": 11, "thr": 8, "one": 13, "ref": 13, "ecc": 9, "rus": 9, "pun": 10},
+      "hidden": {"dir": 7, "cns": 12, "inj": 5}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -30,6 +40,7 @@
     { "s": 2022, "c": 57153289, "p": 17 },
     { "s": 2023, "c": 57153289, "p": 19 },
     { "s": 2024, "c": 1515, "p": 5 },
-    { "s": 2024, "c": 57153289, "p": 15 }
+    { "s": 2024, "c": 57153289, "p": 15 },
+    { "s": 2025, "c": 1515, "p": 13 }
   ]
 }

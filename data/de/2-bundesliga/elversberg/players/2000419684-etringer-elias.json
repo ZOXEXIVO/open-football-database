@@ -1,0 +1,36 @@
+{
+  "id": 2000419684,
+  "first_name": "Elias",
+  "last_name": "Etringer",
+  "birth_date": "2007-11-24",
+  "country_id": 771,
+  "club_id": 121200,
+  "attrs": {
+    "person": {"amb": 8, "loy": 10, "pro": 12, "spo": 14, "tem": 18, "con": 6},
+    "player": {
+      "technical": {"hea": 4, "pas": 7, "fir": 6, "tec": 7},
+      "mental": {"otb": 3, "vis": 7, "ant": 9, "dec": 9, "pos": 11, "fla": 3, "tea": 10, "wor": 9, "ldr": 6, "bra": 12, "agg": 4, "det": 10, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 7, "str": 12, "sta": 8, "pac": 8, "jum": 16, "bal": 12, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 10, "com": 10, "kic": 10, "thr": 12, "one": 12, "ref": 12, "ecc": 4, "rus": 10, "pun": 12},
+      "hidden": {"dir": 2, "cns": 10, "inj": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 42796,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

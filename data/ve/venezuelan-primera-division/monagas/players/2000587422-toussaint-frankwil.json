@@ -1,0 +1,35 @@
+{
+  "id": 2000587422,
+  "first_name": "Frankwil",
+  "last_name": "Toussaint",
+  "birth_date": "2007-04-24",
+  "country_id": 1658,
+  "club_id": 5300223,
+  "attrs": {
+    "player": {
+      "physical": {"nat": 12},
+      "hidden": {"inj": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "current_ability": 70,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5300223, "p": 0 },
+    { "s": 2025, "c": 86029611, "p": 0 }
+  ]
+}

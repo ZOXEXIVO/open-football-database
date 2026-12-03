@@ -1,0 +1,33 @@
+{
+  "id": 2000540562,
+  "first_name": "Juan",
+  "last_name": "Rocha",
+  "birth_date": "2004-09-05",
+  "country_id": 1651,
+  "club_id": 318860,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 113,
+  "history": [
+    { "s": 2024, "c": 301138, "p": 1 },
+    { "s": 2026, "c": 318860, "p": 11, "g": 2 }
+  ]
+}

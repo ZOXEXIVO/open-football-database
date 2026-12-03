@@ -1,0 +1,30 @@
+{
+  "id": 2000383999,
+  "first_name": "Timur",
+  "last_name": "Tyukaev",
+  "birth_date": "2006-10-05",
+  "country_id": 791,
+  "club_id": 2000191500,
+  "attrs": {
+    "player": {
+      "mental": {"ant": 7, "dec": 7, "pos": 8},
+      "physical": {"acc": 9, "str": 11, "sta": 11, "pac": 11, "jum": 14, "bal": 8, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 15,
+    "right": 100
+  },
+  "current_ability": 61,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 2000095019, "p": 3 },
+    { "s": 2024, "c": 2000191500, "p": 6 }
+  ]
+}

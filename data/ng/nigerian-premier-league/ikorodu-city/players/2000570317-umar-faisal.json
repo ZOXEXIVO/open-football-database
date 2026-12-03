@@ -1,0 +1,35 @@
+{
+  "id": 2000570317,
+  "first_name": "Faisal",
+  "last_name": "Umar",
+  "birth_date": "2005-11-05",
+  "country_id": 38,
+  "club_id": 13174363,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 6, "tec": 6},
+      "mental": {"otb": 1, "vis": 8, "ant": 10, "dec": 9, "pos": 10, "fla": 4, "tea": 10, "wor": 9, "ldr": 8, "bra": 11, "agg": 10, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 8, "str": 11, "sta": 9, "pac": 9, "jum": 14, "bal": 12, "agi": 9, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 11, "com": 10, "kic": 10, "thr": 11, "one": 11, "ref": 11, "ecc": 3, "rus": 10, "pun": 7},
+      "hidden": {"dir": 6, "cns": 10, "imp": 10, "inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "salary": 1300,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

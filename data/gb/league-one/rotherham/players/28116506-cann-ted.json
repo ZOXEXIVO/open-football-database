@@ -6,12 +6,12 @@
   "country_id": 765,
   "club_id": 704,
   "attrs": {
-    "person": {"pre": 12, "pro": 15},
+    "person": {"amb": 11, "pre": 12, "pro": 15, "spo": 12, "tem": 11},
     "player": {
-      "technical": {"pas": 9, "fir": 9, "tec": 9},
-      "mental": {"vis": 8, "ant": 10, "dec": 8, "pos": 8, "tea": 10, "wor": 10, "ldr": 8, "bra": 10, "cmp": 10, "cnt": 8},
-      "physical": {"acc": 7, "str": 13, "sta": 10, "pac": 6, "jum": 18, "bal": 8, "agi": 9, "nat": 8},
-      "goalkeeping": {"han": 11, "aer": 18, "cmd": 13, "com": 11, "kic": 10, "thr": 9, "one": 10, "ref": 11, "ecc": 5, "rus": 6, "pun": 8},
+      "technical": {"pas": 9, "fir": 9, "tec": 8},
+      "mental": {"vis": 8, "ant": 10, "dec": 11, "pos": 10, "tea": 10, "wor": 10, "ldr": 8, "bra": 10, "det": 12, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 6, "str": 13, "sta": 10, "pac": 6, "jum": 18, "bal": 8, "agi": 9, "nat": 14},
+      "goalkeeping": {"han": 13, "aer": 17, "cmd": 11, "com": 11, "kic": 8, "thr": 9, "one": 11, "ref": 12, "ecc": 6, "rus": 6, "pun": 9},
       "hidden": {"imp": 10, "inj": 2}
     }
   },

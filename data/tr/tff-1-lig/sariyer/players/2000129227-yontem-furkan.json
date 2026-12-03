@@ -1,0 +1,44 @@
+{
+  "id": 2000129227,
+  "first_name": "Furkan",
+  "last_name": "Yöntem",
+  "birth_date": "2005-05-11",
+  "country_id": 799,
+  "club_id": 1301254,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 6, "hea": 7, "lon": 8, "mar": 9, "pas": 12, "tck": 10, "fir": 12, "tec": 13, "cor": 13, "lth": 6, "fre": 10},
+      "mental": {"otb": 8, "vis": 13, "ant": 9, "dec": 8, "pos": 10, "fla": 12, "tea": 13, "wor": 12, "ldr": 9, "bra": 7, "agg": 8, "det": 15, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 8, "str": 9, "sta": 7, "pac": 9, "jum": 8, "bal": 10, "agi": 13, "nat": 13},
+      "hidden": {"dir": 7, "cns": 12, "inj": 15, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 8478376, "p": 0 },
+    { "s": 2022, "c": 8478376, "p": 2 },
+    { "s": 2023, "c": 8478376, "p": 15, "g": 1 },
+    { "s": 2024, "c": 8478376, "p": 10, "g": 1 },
+    { "s": 2025, "c": 8478376, "p": 10 }
+  ]
+}

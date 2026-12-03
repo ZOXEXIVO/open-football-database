@@ -1,0 +1,31 @@
+{
+  "id": 2000567257,
+  "first_name": "Michalis",
+  "last_name": "Gargalas",
+  "birth_date": "2005-12-16",
+  "country_id": 772,
+  "club_id": 978,
+  "attrs": {
+    "player": {
+      "technical": {"tck": 12},
+      "physical": {"str": 11, "jum": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "current_ability": 75,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 678240, "p": 0 },
+    { "s": 2022, "c": 678240, "p": 0 }
+  ]
+}

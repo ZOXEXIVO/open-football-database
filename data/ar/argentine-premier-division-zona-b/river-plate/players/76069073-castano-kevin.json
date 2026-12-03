@@ -10,8 +10,8 @@
     "player": {
       "technical": {"cro": 9, "dri": 12, "fin": 9, "hea": 8, "lon": 12, "mar": 13, "pas": 14, "pen": 10, "tck": 12, "fir": 13, "tec": 14, "cor": 9, "lth": 4, "fre": 7},
       "mental": {"otb": 11, "vis": 13, "ant": 13, "dec": 13, "pos": 14, "fla": 8, "tea": 14, "wor": 11, "ldr": 13, "bra": 10, "agg": 13, "det": 13, "cmp": 13, "cnt": 13},
-      "physical": {"acc": 13, "str": 11, "sta": 15, "pac": 12, "jum": 10, "bal": 14, "agi": 13, "nat": 12},
-      "hidden": {"dir": 8, "cns": 12, "imp": 12, "ver": 12}
+      "physical": {"acc": 12, "str": 11, "sta": 14, "pac": 13, "jum": 10, "bal": 14, "agi": 13, "nat": 12},
+      "hidden": {"dir": 8, "cns": 12, "imp": 11, "ver": 12}
     }
   },
   "positions": [
@@ -53,7 +53,8 @@
     { "s": 2023, "c": 8830831, "p": 17, "g": 2 },
     { "s": 2023, "c": 58029064, "p": 9 },
     { "s": 2024, "c": 58029064, "p": 16, "g": 1 },
-    { "s": 2025, "c": 94, "p": 19 }
+    { "s": 2025, "c": 94, "p": 19 },
+    { "s": 2026, "c": 94, "p": 5 }
   ],
   "loan": {
     "to_club_id": 314,

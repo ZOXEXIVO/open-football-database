@@ -1,0 +1,38 @@
+{
+  "id": 2000488616,
+  "first_name": "Tin",
+  "last_name": "Bojadžija",
+  "birth_date": "2008-08-13",
+  "country_id": 761,
+  "club_id": 653229,
+  "attrs": {
+    "person": {"amb": 11},
+    "player": {
+      "technical": {"dri": 11, "fin": 10, "tck": 8, "tec": 9},
+      "mental": {"otb": 11, "ant": 9, "fla": 9, "wor": 13, "agg": 13, "det": 12},
+      "physical": {"acc": 12, "str": 7, "sta": 11, "pac": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 69,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2023, "c": 24013516, "p": 0 },
+    { "s": 2024, "c": 24005249, "p": 0 },
+    { "s": 2025, "c": 24005249, "p": 0 },
+    { "s": 2025, "c": 64019293, "p": 0 }
+  ]
+}

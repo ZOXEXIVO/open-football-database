@@ -1,0 +1,35 @@
+{
+  "id": 2000557045,
+  "first_name": "Daniel",
+  "last_name": "Nunes",
+  "birth_date": "2007-11-11",
+  "country_id": 1651,
+  "club_id": 107240,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "pas": 10},
+      "physical": {"acc": 12, "pac": 12, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 76,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-09-23",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

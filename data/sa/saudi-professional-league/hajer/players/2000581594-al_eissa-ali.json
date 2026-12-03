@@ -1,0 +1,36 @@
+{
+  "id": 2000581594,
+  "first_name": "Ali",
+  "last_name": "Al-Eissa",
+  "birth_date": "2005-01-18",
+  "country_id": 133,
+  "club_id": 7920296,
+  "attrs": {
+    "person": {"tem": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 5, "hea": 8, "lon": 5, "mar": 8, "pas": 10, "tck": 11, "fir": 9, "tec": 9, "cor": 3, "lth": 12, "fre": 4},
+      "mental": {"otb": 8, "vis": 7, "ant": 9, "dec": 8, "pos": 8, "fla": 6, "tea": 12, "wor": 12, "ldr": 5, "bra": 11, "agg": 13, "det": 12, "cmp": 7, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 12, "pac": 14, "jum": 8, "bal": 10, "agi": 14},
+      "hidden": {"dir": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 100,
+  "history": [
+    { "s": 2024, "c": 7920296, "p": 0 }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 47070670,
+  "first_name": "Raylon",
+  "last_name": "Paisley",
+  "birth_date": "1993-12-13",
+  "country_id": 377,
+  "club_id": 133178,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 16, "str": 15, "jum": 11, "nat": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 43,
+  "potential_ability": 65,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 133179, "p": 3 },
+    { "s": 2020, "c": 81043972, "p": 0 },
+    { "s": 2021, "c": 790980, "p": 14 },
+    { "s": 2022, "c": 790980, "p": 24, "g": 1 },
+    { "s": 2023, "c": 145915, "p": 8, "g": 1 },
+    { "s": 2023, "c": 790980, "p": 0 },
+    { "s": 2024, "c": 138168, "p": 19, "g": 8 },
+    { "s": 2025, "c": 138168, "p": 19, "g": 5 }
+  ]
+}

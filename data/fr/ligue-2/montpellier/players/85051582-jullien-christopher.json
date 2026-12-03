@@ -5,6 +5,15 @@
   "birth_date": "1993-03-22",
   "country_id": 917498,
   "club_id": 859,
+  "attrs": {
+    "person": {"ada": 7, "amb": 13, "loy": 12, "pre": 8, "pro": 14, "spo": 14, "tem": 14, "con": 10},
+    "player": {
+      "technical": {"cro": 7, "dri": 6, "fin": 11, "hea": 13, "lon": 7, "mar": 14, "pas": 12, "pen": 5, "tck": 12, "fir": 10, "tec": 10, "cor": 4, "lth": 10, "fre": 4},
+      "mental": {"otb": 6, "vis": 10, "ant": 13, "dec": 11, "pos": 12, "fla": 5, "tea": 13, "wor": 12, "ldr": 14, "bra": 14, "agg": 14, "det": 11, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 8, "str": 15, "sta": 14, "pac": 10, "jum": 15, "bal": 13, "agi": 9, "nat": 12},
+      "hidden": {"dir": 12, "cns": 12, "imp": 13, "inj": 12, "ver": 10}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -23,6 +32,7 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 0},
   "history": [
     { "s": 2009, "c": 824, "p": 0 },
     { "s": 2010, "c": 824, "p": 0 },
@@ -43,6 +53,7 @@
     { "s": 2022, "c": 1569, "p": 0 },
     { "s": 2023, "c": 859, "p": 20, "g": 1 },
     { "s": 2024, "c": 859, "p": 0 },
-    { "s": 2024, "c": 48038843, "p": 1 }
+    { "s": 2024, "c": 48038843, "p": 1 },
+    { "s": 2025, "c": 859, "p": 23, "g": 2 }
   ]
 }

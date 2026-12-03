@@ -1,0 +1,42 @@
+{
+  "id": 2000368318,
+  "first_name": "Arda",
+  "last_name": "Bahadır",
+  "birth_date": "2008-07-08",
+  "country_id": 799,
+  "club_id": 16046867,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 11, "pre": 11, "pro": 12, "spo": 12, "con": 3},
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 8, "mar": 6, "pas": 11, "pen": 8, "tck": 8, "fir": 11, "tec": 11, "cor": 9, "lth": 5, "fre": 9},
+      "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 9, "pos": 7, "fla": 11, "tea": 11, "wor": 11, "ldr": 7, "bra": 9, "agg": 9, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 9, "sta": 11, "pac": 10, "jum": 7, "bal": 10, "agi": 12, "nat": 12},
+      "hidden": {"dir": 5, "cns": 10, "imp": 11, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 6656,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 16002223, "p": 25, "g": 3 }
+  ]
+}

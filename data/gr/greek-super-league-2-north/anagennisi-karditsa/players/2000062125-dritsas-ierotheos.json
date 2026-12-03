@@ -1,0 +1,52 @@
+{
+  "id": 2000062125,
+  "first_name": "Ierotheos",
+  "last_name": "Dritsas",
+  "birth_date": "2000-07-01",
+  "country_id": 772,
+  "club_id": 129658,
+  "attrs": {
+    "person": {"amb": 15},
+    "player": {
+      "technical": {"fin": 11, "hea": 10, "lon": 10, "pas": 7},
+      "mental": {"otb": 12, "dec": 7, "det": 12, "cnt": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": 85,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 685440, "p": 2, "g": 1 },
+    { "s": 2016, "c": 685440, "p": 17, "g": 6 },
+    { "s": 2017, "c": 685440, "p": 27, "g": 14 },
+    { "s": 2018, "c": 685440, "p": 24, "g": 9 },
+    { "s": 2020, "c": 984, "p": 3 },
+    { "s": 2021, "c": 984, "p": 16, "g": 4 },
+    { "s": 2022, "c": 129707, "p": 26, "g": 7 },
+    { "s": 2023, "c": 975, "p": 20, "g": 1 },
+    { "s": 2024, "c": 129657, "p": 22, "g": 2 },
+    { "s": 2025, "c": 975, "p": 26, "g": 9 }
+  ]
+}

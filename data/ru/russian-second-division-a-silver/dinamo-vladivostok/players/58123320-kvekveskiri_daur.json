@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"pro": 15, "tem": 12},
     "player": {
-      "technical": {"cro": 7, "dri": 11, "fin": 8, "hea": 9, "lon": 10, "mar": 6, "pas": 10, "pen": 11, "tck": 6, "fir": 10, "tec": 11, "cor": 9, "lth": 9, "fre": 9},
-      "mental": {"otb": 9, "vis": 11, "ant": 8, "dec": 8, "pos": 8, "fla": 10, "tea": 7, "wor": 10, "ldr": 9, "bra": 8, "agg": 10, "cmp": 9, "cnt": 8},
-      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 12, "jum": 7, "bal": 10, "agi": 12},
+      "technical": {"cro": 7, "dri": 11, "fin": 8, "hea": 9, "lon": 10, "mar": 6, "pas": 10, "pen": 11, "tck": 6, "fir": 11, "tec": 12, "cor": 9, "lth": 9, "fre": 9},
+      "mental": {"otb": 9, "vis": 11, "ant": 8, "dec": 8, "pos": 8, "fla": 10, "tea": 8, "wor": 10, "ldr": 9, "bra": 8, "agg": 10, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 12, "str": 8, "sta": 11, "pac": 12, "jum": 7, "bal": 11, "agi": 12},
       "hidden": {"cns": 12, "ver": 8}
     }
   },
@@ -61,7 +61,8 @@
     { "s": 2024, "c": 477540, "p": 17, "g": 1 },
     { "s": 2024, "c": 58117053, "p": 1 },
     { "s": 2024, "c": 2000023737, "p": 8, "g": 1 },
-    { "s": 2025, "c": 477540, "p": 14, "g": 1 }
+    { "s": 2025, "c": 477540, "p": 14, "g": 1 },
+    { "s": 2025, "c": 58001661, "p": 18, "g": 3 }
   ],
   "ids": {
     "transfermarkt.com": "423928"

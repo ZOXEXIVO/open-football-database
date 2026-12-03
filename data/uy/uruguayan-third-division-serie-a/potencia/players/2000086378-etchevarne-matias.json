@@ -1,0 +1,48 @@
+{
+  "id": 2000086378,
+  "first_name": "Matías",
+  "last_name": "Etchevarne",
+  "birth_date": "2002-06-22",
+  "country_id": 1657,
+  "club_id": 78041593,
+  "attrs": {
+    "person": {"amb": 5},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 8, "hea": 6, "lon": 5, "mar": 6, "pas": 8, "tck": 5, "fir": 9, "tec": 10},
+      "mental": {"otb": 8, "vis": 10, "ant": 8, "dec": 10, "pos": 9, "tea": 10, "wor": 10, "ldr": 5, "bra": 9, "agg": 7, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 10, "str": 8, "sta": 10, "pac": 10, "jum": 9, "bal": 10, "agi": 11, "nat": 11},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 70,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 84,
+  "history": [
+    { "s": 2018, "c": 78014831, "p": 0 },
+    { "s": 2019, "c": 78014831, "p": 0 },
+    { "s": 2020, "c": 78014831, "p": 0 },
+    { "s": 2021, "c": 78014831, "p": 2 },
+    { "s": 2022, "c": 78014831, "p": 4, "g": 2 },
+    { "s": 2023, "c": 78014831, "p": 8, "g": 2 },
+    { "s": 2023, "c": 78014928, "p": 10, "g": 3 },
+    { "s": 2024, "c": 78014917, "p": 3 },
+    { "s": 2025, "c": 78014928, "p": 3, "g": 1 }
+  ]
+}

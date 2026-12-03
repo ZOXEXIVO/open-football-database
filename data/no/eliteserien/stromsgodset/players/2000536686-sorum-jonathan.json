@@ -1,0 +1,33 @@
+{
+  "id": 2000536686,
+  "first_name": "Jonathan",
+  "last_name": "Sørum",
+  "birth_date": "2009-05-19",
+  "country_id": 786,
+  "club_id": 1404,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 12, "pre": 11, "pro": 12, "spo": 10, "tem": 11, "con": 9},
+    "player": {
+      "technical": {"cro": 8, "dri": 7, "fin": 7, "hea": 8, "lon": 9, "mar": 8, "pas": 11, "pen": 7, "tck": 9, "fir": 11, "tec": 11, "cor": 10, "lth": 7, "fre": 9},
+      "mental": {"otb": 8, "vis": 11, "ant": 10, "dec": 9, "pos": 10, "fla": 9, "tea": 12, "wor": 11, "ldr": 9, "bra": 8, "agg": 10, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 10, "str": 7, "sta": 11, "pac": 10, "jum": 10, "bal": 8, "agi": 9, "nat": 12},
+      "hidden": {"dir": 9, "cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -55
+}

@@ -10,7 +10,7 @@
     "player": {
       "technical": {"cro": 10, "dri": 10, "fin": 10, "hea": 9, "lon": 9, "mar": 5, "pas": 9, "pen": 9, "tck": 6, "fir": 10, "tec": 10, "cor": 7, "lth": 5, "fre": 7},
       "mental": {"otb": 12, "vis": 10, "ant": 9, "dec": 9, "pos": 5, "fla": 11, "tea": 10, "wor": 11, "bra": 11, "agg": 12, "det": 14, "cmp": 9, "cnt": 8},
-      "physical": {"acc": 13, "str": 9, "sta": 9, "pac": 13, "jum": 13, "bal": 11, "agi": 11, "nat": 11},
+      "physical": {"acc": 12, "str": 9, "sta": 9, "pac": 14, "jum": 13, "bal": 11, "agi": 11, "nat": 11},
       "hidden": {"cns": 10, "ver": 11}
     }
   },
@@ -48,7 +48,8 @@
     { "s": 2024, "c": 816, "p": 1, "g": 1 },
     { "s": 2024, "c": 7681958, "p": 12, "g": 1 },
     { "s": 2024, "c": 8503181, "p": 14, "g": 4 },
-    { "s": 2025, "c": 816, "p": 23, "g": 8 }
+    { "s": 2025, "c": 816, "p": 2 },
+    { "s": 2025, "c": 8503181, "p": 21, "g": 8 }
   ],
   "ids": {
     "transfermarkt.com": "944834"

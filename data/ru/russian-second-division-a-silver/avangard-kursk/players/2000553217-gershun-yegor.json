@@ -1,0 +1,31 @@
+{
+  "id": 2000553217,
+  "first_name": "Yegor",
+  "last_name": "Gershun",
+  "birth_date": "2008-02-08",
+  "country_id": 791,
+  "club_id": 477421,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 8, "tec": 10},
+      "mental": {"ant": 6},
+      "physical": {"acc": 10, "str": 7, "sta": 5, "pac": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 40,
+  "potential_ability": -45
+}

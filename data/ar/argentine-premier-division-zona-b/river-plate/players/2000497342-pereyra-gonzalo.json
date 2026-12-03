@@ -7,8 +7,10 @@
   "club_id": 94,
   "attrs": {
     "player": {
-      "technical": {"dri": 13},
-      "mental": {"vis": 12}
+      "technical": {"dri": 13, "fin": 9, "fir": 10},
+      "mental": {"vis": 12},
+      "physical": {"acc": 13, "bal": 8, "agi": 11},
+      "hidden": {"ver": 14}
     }
   },
   "positions": [

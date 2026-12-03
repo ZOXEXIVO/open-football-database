@@ -5,6 +5,15 @@
   "birth_date": "1999-01-08",
   "country_id": 1651,
   "club_id": 301321,
+  "attrs": {
+    "person": {"amb": 9, "pre": 10, "pro": 11, "tem": 12},
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 11, "hea": 8, "lon": 9, "mar": 10, "pas": 12, "pen": 11, "tck": 11, "fir": 12, "tec": 12, "cor": 13, "lth": 6, "fre": 13},
+      "mental": {"otb": 9, "vis": 12, "ant": 11, "dec": 10, "pos": 10, "tea": 13, "wor": 13, "ldr": 8, "bra": 12, "agg": 11, "det": 10, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 11, "jum": 10, "bal": 11, "agi": 11, "nat": 11},
+      "hidden": {"cns": 9, "imp": 10}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -28,6 +37,7 @@
   "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
   "history": [
     { "s": 2020, "c": 326, "p": 0 },
-    { "s": 2020, "c": 311028, "p": 0 }
+    { "s": 2020, "c": 311028, "p": 0 },
+    { "s": 2026, "c": 107240, "p": 11, "g": 1 }
   ]
 }

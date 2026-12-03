@@ -1,0 +1,30 @@
+{
+  "id": 2000089307,
+  "first_name": "Georg",
+  "last_name": "Vende",
+  "birth_date": "2004-02-03",
+  "country_id": 766,
+  "club_id": 31000544,
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 50,
+  "potential_ability": -35,
+  "history": [
+    { "s": 2020, "c": 750, "p": 1, "g": 1 },
+    { "s": 2021, "c": 750, "p": 19, "g": 4 },
+    { "s": 2022, "c": 750, "p": 16, "g": 11 },
+    { "s": 2023, "c": 31000544, "p": 5, "g": 1 }
+  ]
+}

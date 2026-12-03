@@ -7,7 +7,10 @@
   "club_id": 1300113,
   "attrs": {
     "player": {
-      "hidden": {"cns": 9}
+      "technical": {"cro": 2, "dri": 4, "fin": 4, "hea": 13, "lon": 8, "mar": 8, "pas": 8, "tck": 13, "fir": 10, "tec": 8},
+      "mental": {"otb": 4, "vis": 4, "ant": 8, "dec": 10, "pos": 13, "fla": 8, "tea": 10, "wor": 8, "ldr": 12, "bra": 8, "agg": 8, "cmp": 7, "cnt": 7},
+      "physical": {"acc": 11, "str": 13, "sta": 10, "pac": 11, "jum": 13, "bal": 12, "agi": 8, "nat": 12},
+      "hidden": {"dir": 8, "cns": 9, "imp": 8, "inj": 8, "ver": 4}
     }
   },
   "positions": [
@@ -35,6 +38,7 @@
   },
   "history": [
     { "s": 2023, "c": 17004083, "p": 2 },
-    { "s": 2024, "c": 17004083, "p": 4 }
+    { "s": 2024, "c": 17004083, "p": 4 },
+    { "s": 2026, "c": 2000355531, "p": 10 }
   ]
 }

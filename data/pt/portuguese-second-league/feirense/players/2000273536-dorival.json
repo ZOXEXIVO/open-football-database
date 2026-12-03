@@ -1,0 +1,42 @@
+{
+  "id": 2000273536,
+  "first_name": "Dorival",
+  "last_name": "",
+  "birth_date": "2004-02-06",
+  "country_id": 1651,
+  "club_id": 2387,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 9, "hea": 12, "mar": 11, "pas": 10, "tck": 11, "fir": 10, "tec": 9},
+      "mental": {"otb": 7, "vis": 8, "ant": 10, "dec": 10, "pos": 11, "tea": 11, "wor": 12, "bra": 13, "agg": 13, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 12, "jum": 12, "bal": 10, "agi": 12, "nat": 11},
+      "hidden": {"dir": 11, "cns": 11, "inj": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 66976,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

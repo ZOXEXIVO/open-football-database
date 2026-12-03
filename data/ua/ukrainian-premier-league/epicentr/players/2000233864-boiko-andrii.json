@@ -1,0 +1,36 @@
+{
+  "id": 2000233864,
+  "first_name": "Andrii",
+  "last_name": "Boiko",
+  "birth_date": "2005-04-11",
+  "country_id": 800,
+  "club_id": 71017165,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 68,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 484460, "p": 0 },
+    { "s": 2023, "c": 484460, "p": 0 },
+    { "s": 2024, "c": 71063212, "p": 0 },
+    { "s": 2025, "c": 71096040, "p": 19 }
+  ]
+}

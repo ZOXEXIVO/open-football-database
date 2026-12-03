@@ -5,6 +5,14 @@
   "birth_date": "2003-11-23",
   "country_id": 38,
   "club_id": 25001307,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 7, "dri": 10, "fin": 11, "hea": 10, "lon": 8, "mar": 3, "pas": 9, "pen": 11, "tck": 4, "fir": 10, "tec": 10, "cor": 4, "lth": 4, "fre": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 11, "dec": 10, "pos": 5, "fla": 9, "tea": 11, "wor": 12, "ldr": 12, "bra": 11, "agg": 11, "det": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 13, "str": 11, "sta": 11, "pac": 11, "jum": 10, "bal": 10, "agi": 11, "nat": 12},
+      "hidden": {"dir": 8, "cns": 11, "imp": 11, "inj": 5, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -21,5 +29,11 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2023, "c": 2000476860, "p": 0 },
+    { "s": 2024, "c": 2000476860, "p": 0 },
+    { "s": 2025, "c": 13174363, "p": 9, "g": 1 },
+    { "s": 2025, "c": 25001307, "p": 1 }
+  ]
 }

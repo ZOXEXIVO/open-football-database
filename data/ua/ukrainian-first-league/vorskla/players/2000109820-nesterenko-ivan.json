@@ -6,10 +6,12 @@
   "country_id": 800,
   "club_id": 1301293,
   "attrs": {
+    "person": {"amb": 12},
     "player": {
       "technical": {"cro": 9, "dri": 10, "fin": 7, "hea": 8, "lon": 8, "mar": 7, "pas": 12, "tck": 11, "fir": 12, "tec": 12, "cor": 11, "fre": 10},
-      "mental": {"otb": 10, "vis": 8, "dec": 11, "pos": 8, "tea": 11, "wor": 12, "cmp": 11},
-      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 12, "jum": 9, "bal": 12, "agi": 12}
+      "mental": {"otb": 10, "vis": 8, "dec": 11, "pos": 8, "tea": 11, "wor": 12, "det": 10, "cmp": 11},
+      "physical": {"acc": 12, "str": 10, "sta": 12, "pac": 12, "jum": 9, "bal": 12, "agi": 12},
+      "hidden": {"ver": 14}
     }
   },
   "positions": [
@@ -45,6 +47,10 @@
     "transfermarkt.com": "887142"
   },
   "history": [
+    { "s": 2016, "c": 71044399, "p": 0 },
+    { "s": 2017, "c": 71044399, "p": 0 },
+    { "s": 2018, "c": 71030618, "p": 0 },
+    { "s": 2019, "c": 71030618, "p": 0 },
     { "s": 2020, "c": 1301293, "p": 1 },
     { "s": 2020, "c": 2000032132, "p": 13, "g": 6 },
     { "s": 2021, "c": 1301293, "p": 1 },

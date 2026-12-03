@@ -1,0 +1,31 @@
+{
+  "id": 2000200710,
+  "first_name": "Máximo",
+  "last_name": "Pereira",
+  "birth_date": "2004-08-24",
+  "country_id": 1649,
+  "club_id": 102474,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 13},
+      "physical": {"acc": 13, "str": 10, "pac": 12, "jum": 11, "bal": 11, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 106,
+  "history": [
+    { "s": 2024, "c": 108574, "p": 5 },
+    { "s": 2025, "c": 102474, "p": 0 },
+    { "s": 2026, "c": 5385098, "p": 17, "g": 3 }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 2000331714,
+  "first_name": "Raúl",
+  "last_name": "Cepêda",
+  "birth_date": "2004-10-27",
+  "country_id": 788,
+  "club_id": 2428,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 8, "hea": 6, "lon": 6, "pas": 10, "tck": 6, "fir": 11, "tec": 13, "cor": 10, "lth": 4, "fre": 10},
+      "mental": {"otb": 10, "vis": 10, "ant": 9, "dec": 10, "pos": 8, "tea": 11, "wor": 12, "ldr": 6, "bra": 8, "agg": 9, "cmp": 7, "cnt": 10},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 11, "jum": 5, "bal": 10, "agi": 12, "nat": 10},
+      "hidden": {"cns": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 81,
+  "potential_ability": 106,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 2749, "p": 0 },
+    { "s": 2022, "c": 2393, "p": 0 },
+    { "s": 2023, "c": 84107052, "p": 26, "g": 2 },
+    { "s": 2024, "c": 2427, "p": 26, "g": 3 },
+    { "s": 2025, "c": 4100014, "p": 25, "g": 6 }
+  ]
+}

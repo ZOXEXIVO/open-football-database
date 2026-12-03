@@ -1,0 +1,31 @@
+{
+  "id": 2000563753,
+  "first_name": "Metehan",
+  "last_name": "Başar",
+  "birth_date": "2008-02-26",
+  "country_id": 799,
+  "club_id": 70042969,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 12},
+      "goalkeeping": {"aer": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2031-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

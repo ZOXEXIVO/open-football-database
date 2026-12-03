@@ -9,7 +9,8 @@
     "player": {
       "technical": {"cro": 8, "tck": 3, "cor": 9},
       "mental": {"vis": 6, "dec": 6, "wor": 8, "bra": 8},
-      "physical": {"acc": 11, "str": 5, "sta": 7, "pac": 11, "jum": 6, "agi": 13}
+      "physical": {"acc": 13, "str": 5, "sta": 7, "pac": 11, "jum": 6, "agi": 13},
+      "hidden": {"cns": 8}
     }
   },
   "positions": [
@@ -36,6 +37,7 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2025, "c": 1523, "p": 1 },
     { "s": 2025, "c": 58137496, "p": 14, "g": 1 }
   ]
 }

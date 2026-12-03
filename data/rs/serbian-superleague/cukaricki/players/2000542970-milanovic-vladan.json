@@ -1,0 +1,33 @@
+{
+  "id": 2000542970,
+  "first_name": "Vladan",
+  "last_name": "Milanović",
+  "birth_date": "2010-02-25",
+  "country_id": 802,
+  "club_id": 1301372,
+  "attrs": {
+    "person": {"amb": 11, "spo": 10},
+    "player": {
+      "technical": {"cro": 9, "fin": 11, "hea": 10, "tck": 11, "tec": 10},
+      "mental": {"otb": 11, "dec": 10, "pos": 10, "wor": 9, "bra": 10, "agg": 10, "det": 11, "cnt": 9},
+      "physical": {"str": 11, "sta": 10, "jum": 11, "bal": 11, "agi": 10, "nat": 10},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -7,
+  "history": [
+    { "s": 2024, "c": 120779, "p": 0 },
+    { "s": 2025, "c": 5745023, "p": 8, "g": 1 }
+  ]
+}

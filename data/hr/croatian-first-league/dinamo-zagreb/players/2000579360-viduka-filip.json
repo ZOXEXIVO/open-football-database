@@ -1,0 +1,45 @@
+{
+  "id": 2000579360,
+  "first_name": "Filip",
+  "last_name": "Viduka",
+  "birth_date": "2010-03-18",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "person": {"amb": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 8, "lon": 9, "mar": 4, "pas": 8, "pen": 9, "tck": 5, "fir": 11, "tec": 10, "cor": 10, "lth": 6},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 6, "pos": 6, "fla": 10, "tea": 8, "wor": 10, "ldr": 4, "bra": 8, "agg": 7, "cmp": 9, "cnt": 7},
+      "physical": {"acc": 11, "str": 8, "sta": 12, "pac": 10, "jum": 10, "bal": 10, "agi": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

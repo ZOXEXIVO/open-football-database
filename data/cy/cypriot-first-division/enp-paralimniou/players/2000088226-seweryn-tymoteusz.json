@@ -1,0 +1,37 @@
+{
+  "id": 2000088226,
+  "first_name": "Tymoteusz",
+  "last_name": "Seweryn",
+  "birth_date": "2004-01-23",
+  "country_id": 787,
+  "club_id": 461,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 11},
+      "goalkeeping": {"aer": 10, "one": 9, "ref": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "current_ability": 73,
+  "potential_ability": 90,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 96083276, "p": 4 },
+    { "s": 2021, "c": 96124938, "p": 0 },
+    { "s": 2021, "c": 2000039544, "p": 12 },
+    { "s": 2022, "c": 2000039544, "p": 2 },
+    { "s": 2023, "c": 2000039544, "p": 8 },
+    { "s": 2024, "c": 2000105620, "p": 2 },
+    { "s": 2025, "c": 96161398, "p": 4 },
+    { "s": 2025, "c": 2000341789, "p": 4 }
+  ]
+}

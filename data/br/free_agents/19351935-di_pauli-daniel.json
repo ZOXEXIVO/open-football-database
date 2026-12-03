@@ -4,6 +4,14 @@
   "last_name": "di Pauli",
   "birth_date": "1999-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 8, "hea": 10, "lon": 10, "mar": 10, "pas": 12, "tck": 10, "fir": 12, "tec": 12, "cor": 9, "lth": 9, "fre": 10},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 11, "pos": 10, "tea": 13, "wor": 12, "bra": 13, "agg": 12, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 13, "pac": 12, "jum": 10, "bal": 11, "agi": 12, "nat": 12},
+      "hidden": {"cns": 11, "ver": 15}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -23,5 +31,13 @@
     "right": 50
   },
   "current_ability": 98,
-  "potential_ability": 120
+  "potential_ability": 120,
+  "history": [
+    { "s": 2020, "c": 102555, "p": 18 },
+    { "s": 2021, "c": 102555, "p": 7 },
+    { "s": 2022, "c": 319141, "p": 10 },
+    { "s": 2024, "c": 22087833, "p": 12 },
+    { "s": 2025, "c": 20502997, "p": 7 },
+    { "s": 2026, "c": 301159, "p": 16 }
+  ]
 }

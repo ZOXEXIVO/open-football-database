@@ -1,0 +1,36 @@
+{
+  "id": 2000569820,
+  "first_name": "Genairo",
+  "last_name": "Louisa",
+  "birth_date": "2009-10-01",
+  "country_id": 380,
+  "club_id": 1010,
+  "attrs": {
+    "person": {"pro": 14},
+    "player": {
+      "mental": {"det": 14},
+      "physical": {"acc": 12, "pac": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

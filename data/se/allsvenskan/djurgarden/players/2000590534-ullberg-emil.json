@@ -1,0 +1,32 @@
+{
+  "id": 2000590534,
+  "first_name": "Emil",
+  "last_name": "Ullberg",
+  "birth_date": "2009-03-13",
+  "country_id": 797,
+  "club_id": 1787,
+  "attrs": {
+    "person": {"amb": 10, "loy": 11, "pre": 10, "pro": 11, "spo": 12, "tem": 12, "con": 2},
+    "player": {
+      "technical": {"cro": 10, "lon": 9, "cor": 10},
+      "mental": {"det": 11},
+      "physical": {"acc": 12, "agi": 12},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 1787, "p": 0 }
+  ]
+}

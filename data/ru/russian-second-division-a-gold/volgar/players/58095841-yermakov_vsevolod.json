@@ -7,9 +7,9 @@
   "club_id": 130515,
   "attrs": {
     "player": {
-      "mental": {"vis": 8, "ant": 8, "dec": 9, "pos": 10, "ldr": 11, "bra": 10, "cnt": 10},
+      "mental": {"vis": 8, "ant": 8, "dec": 11, "pos": 12, "ldr": 11, "bra": 10, "cmp": 9, "cnt": 11},
       "physical": {"acc": 7, "str": 11, "sta": 11, "pac": 8, "jum": 13, "bal": 10, "agi": 10},
-      "goalkeeping": {"han": 4, "aer": 10, "cmd": 11, "com": 11, "kic": 9, "thr": 8, "one": 6, "ref": 10, "ecc": 4, "rus": 5, "pun": 15},
+      "goalkeeping": {"han": 6, "aer": 10, "cmd": 12, "com": 11, "kic": 11, "thr": 9, "one": 6, "ref": 11, "ecc": 4, "rus": 5, "pun": 13},
       "hidden": {"cns": 10, "imp": 14}
     }
   },
@@ -49,7 +49,7 @@
     { "s": 2021, "c": 99, "p": 34 },
     { "s": 2023, "c": 59006806, "p": 11 },
     { "s": 2023, "c": 59136074, "p": 7 },
-    { "s": 2025, "c": 130515, "p": 2 },
+    { "s": 2025, "c": 130515, "p": 5 },
     { "s": 2025, "c": 2000434092, "p": 4 }
   ]
 }

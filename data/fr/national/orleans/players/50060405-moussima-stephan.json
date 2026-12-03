@@ -1,0 +1,42 @@
+{
+  "id": 50060405,
+  "first_name": "Stéphan",
+  "last_name": "Moussima",
+  "birth_date": "1992-04-24",
+  "country_id": 11,
+  "club_id": 2075,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "loy": 12, "pre": 12, "pro": 15, "spo": 11, "tem": 13, "con": 7},
+    "player": {
+      "technical": {"hea": 5, "pas": 5, "fir": 5, "tec": 5},
+      "mental": {"vis": 7, "ant": 12, "dec": 12, "pos": 12, "tea": 12, "wor": 7, "ldr": 6, "bra": 12, "agg": 10, "det": 14, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 7, "str": 12, "sta": 6, "pac": 7, "jum": 14, "bal": 12, "agi": 9, "nat": 13},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 11, "kic": 10, "thr": 10, "one": 12, "ref": 11, "ecc": 7, "rus": 10, "pun": 8},
+      "hidden": {"dir": 7, "cns": 10, "imp": 10, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 84,
+  "potential_ability": 88,
+  "history": [
+    { "s": 2008, "c": 855, "p": 0 },
+    { "s": 2016, "c": 914551, "p": 3 },
+    { "s": 2017, "c": 914551, "p": 5 },
+    { "s": 2018, "c": 914551, "p": 3 },
+    { "s": 2019, "c": 914551, "p": 17 },
+    { "s": 2020, "c": 2091, "p": 0 },
+    { "s": 2021, "c": 2091, "p": 15 },
+    { "s": 2022, "c": 52072528, "p": 28 },
+    { "s": 2023, "c": 52072528, "p": 28 },
+    { "s": 2025, "c": 8162173, "p": 26 }
+  ]
+}

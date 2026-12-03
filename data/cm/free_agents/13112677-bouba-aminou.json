@@ -4,6 +4,14 @@
   "last_name": "Bouba",
   "birth_date": "1991-01-01",
   "country_id": 11,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 3, "dri": 3, "fin": 3, "hea": 12, "lon": 2, "mar": 13, "pas": 4, "tck": 14, "fir": 6, "tec": 2},
+      "mental": {"otb": 5, "vis": 2, "ant": 12, "dec": 7, "pos": 15, "fla": 3, "tea": 6, "wor": 8, "ldr": 12, "agg": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 18, "sta": 12, "pac": 7, "jum": 17, "bal": 10, "agi": 8},
+      "hidden": {"cns": 12}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -21,6 +29,19 @@
   "current_ability": 90,
   "potential_ability": 100,
   "international": {"apps": 3, "goals": 0, "u21_apps": 8, "u21_goals": 0},
+  "history": [
+    { "s": 2013, "c": 106858, "p": 6, "g": 1 },
+    { "s": 2014, "c": 5340071, "p": 11 },
+    { "s": 2014, "c": 7920260, "p": 11, "g": 3 },
+    { "s": 2015, "c": 7920260, "p": 19, "g": 3 },
+    { "s": 2016, "c": 135427, "p": 23, "g": 1 },
+    { "s": 2017, "c": 106780, "p": 2 },
+    { "s": 2021, "c": 40035631, "p": 18, "g": 2 },
+    { "s": 2022, "c": 40035631, "p": 21, "g": 1 },
+    { "s": 2023, "c": 40035631, "p": 12 },
+    { "s": 2024, "c": 40030275, "p": 20, "g": 3 },
+    { "s": 2025, "c": 40035631, "p": 6, "g": 1 }
+  ],
   "ids": {
     "transfermarkt.com": "263233"
   }

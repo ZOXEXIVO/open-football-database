@@ -1,0 +1,38 @@
+{
+  "id": 2000535208,
+  "first_name": "Niall",
+  "last_name": "Thom",
+  "birth_date": "2006-08-10",
+  "country_id": 1435,
+  "club_id": 130220,
+  "attrs": {
+    "player": {
+      "physical": {"str": 14, "jum": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 79,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 130220, "p": 6, "g": 1 },
+    { "s": 2026, "c": 15071774, "p": 18, "g": 5 }
+  ]
+}

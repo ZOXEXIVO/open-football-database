@@ -7,7 +7,10 @@
   "club_id": 130561,
   "attrs": {
     "player": {
-      "mental": {"ldr": 12},
+      "technical": {"pas": 8, "fir": 5, "tec": 7},
+      "mental": {"vis": 6, "ant": 9, "pos": 10, "ldr": 12, "bra": 11, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 9, "str": 11, "pac": 12, "jum": 13, "bal": 11, "agi": 13},
+      "goalkeeping": {"han": 12, "aer": 10, "cmd": 12, "com": 13, "kic": 10, "one": 9, "ref": 13, "pun": 7},
       "hidden": {"cns": 13}
     }
   },

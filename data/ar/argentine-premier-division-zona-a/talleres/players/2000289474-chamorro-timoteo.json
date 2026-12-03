@@ -7,8 +7,10 @@
   "club_id": 102489,
   "attrs": {
     "player": {
-      "mental": {"otb": 13},
-      "physical": {"acc": 13, "str": 12, "jum": 7}
+      "technical": {"cro": 13, "dri": 8, "hea": 6, "mar": 11, "pas": 12, "tck": 12},
+      "mental": {"otb": 14, "pos": 9, "ldr": 4},
+      "physical": {"acc": 14, "str": 12, "sta": 14, "pac": 14, "jum": 7, "bal": 9, "agi": 10, "nat": 14},
+      "hidden": {"ver": 13}
     }
   },
   "positions": [

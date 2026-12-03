@@ -5,6 +5,13 @@
   "birth_date": "2007-02-02",
   "country_id": 387,
   "club_id": 1043,
+  "attrs": {
+    "player": {
+      "technical": {"tec": 11},
+      "mental": {"wor": 12},
+      "physical": {"acc": 14, "str": 12, "pac": 14}
+    }
+  },
   "positions": [
     {
       "code": "DR",
@@ -25,5 +32,8 @@
     "expiration": "2025-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 1043, "p": 0 }
+  ]
 }

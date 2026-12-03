@@ -7,8 +7,10 @@
   "club_id": 1918,
   "attrs": {
     "player": {
-      "mental": {"otb": 11},
-      "physical": {"acc": 9, "pac": 12, "jum": 10}
+      "technical": {"fir": 10, "tec": 12},
+      "mental": {"otb": 11, "bra": 8},
+      "physical": {"acc": 9, "str": 7, "pac": 12, "jum": 10},
+      "hidden": {"ver": 15}
     }
   },
   "positions": [

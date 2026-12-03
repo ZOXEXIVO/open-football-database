@@ -7,8 +7,10 @@
   "club_id": 477174,
   "attrs": {
     "player": {
-      "physical": {"agi": 12},
-      "goalkeeping": {"com": 5, "one": 4, "ref": 12}
+      "mental": {"cnt": 5},
+      "physical": {"str": 12, "agi": 12},
+      "goalkeeping": {"aer": 11, "cmd": 7, "com": 5, "one": 6, "ref": 12, "ecc": 14},
+      "hidden": {"cns": 9}
     }
   },
   "positions": [

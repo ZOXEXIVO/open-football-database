@@ -1,0 +1,47 @@
+{
+  "id": 2000582962,
+  "first_name": "Viktor",
+  "last_name": "Sudar",
+  "birth_date": "2009-12-30",
+  "country_id": 761,
+  "club_id": 24013516,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "tck": 7, "tec": 10},
+      "mental": {"fla": 12},
+      "physical": {"str": 7, "pac": 12, "jum": 7, "agi": 12},
+      "hidden": {"ver": 17}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 61,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 24013516, "p": 0 }
+  ]
+}

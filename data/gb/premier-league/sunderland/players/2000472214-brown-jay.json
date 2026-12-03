@@ -7,7 +7,7 @@
   "club_id": 722,
   "attrs": {
     "player": {
-      "technical": {"cro": 8, "dri": 10, "fin": 7, "mar": 7, "pas": 10, "tck": 6, "fir": 10, "tec": 10},
+      "technical": {"cro": 8, "dri": 10, "fin": 7, "hea": 4, "mar": 7, "pas": 10, "tck": 6, "fir": 10, "tec": 10},
       "mental": {"cmp": 8},
       "physical": {"acc": 10, "str": 4, "pac": 10, "agi": 12}
     }
@@ -30,5 +30,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 722, "p": 0 }
+  ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": 14152769,
+  "first_name": "Agustín",
+  "last_name": "Graneros",
+  "birth_date": "1996-04-28",
+  "country_id": 1649,
+  "club_id": 952707,
+  "attrs": {
+    "person": {"ada": 6, "amb": 10, "loy": 10, "pre": 9, "pro": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 13, "hea": 7, "lon": 11, "mar": 6, "pas": 11, "pen": 9, "tck": 6, "fir": 12, "tec": 13, "cor": 10, "lth": 7, "fre": 12},
+      "mental": {"otb": 11, "vis": 12, "ant": 11, "dec": 12, "pos": 8, "fla": 6, "tea": 10, "wor": 11, "ldr": 7, "bra": 7, "agg": 9, "det": 10, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 13, "str": 13, "sta": 13, "pac": 13, "jum": 9, "bal": 13, "agi": 12, "nat": 11},
+      "hidden": {"dir": 6, "cns": 10, "imp": 10, "inj": 8, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 112,
+  "contract": {
+    "salary": 25844,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 950231, "p": 4 },
+    { "s": 2016, "c": 950231, "p": 38, "g": 4 },
+    { "s": 2017, "c": 950231, "p": 4 },
+    { "s": 2018, "c": 3101518, "p": 19 },
+    { "s": 2019, "c": 3101496, "p": 19, "g": 2 },
+    { "s": 2020, "c": 3101502, "p": 2 },
+    { "s": 2021, "c": 3101502, "p": 16 },
+    { "s": 2022, "c": 3101514, "p": 26, "g": 5 },
+    { "s": 2023, "c": 86076284, "p": 31, "g": 6 },
+    { "s": 2024, "c": 86076284, "p": 37, "g": 15 },
+    { "s": 2025, "c": 308104, "p": 36, "g": 14 },
+    { "s": 2026, "c": 5290593, "p": 14 }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 75015578,
+  "first_name": "Luis",
+  "last_name": "Casanova",
+  "birth_date": "1992-07-01",
+  "country_id": 1652,
+  "club_id": 104363,
+  "attrs": {
+    "person": {"amb": 11, "loy": 10, "pre": 11, "pro": 13, "spo": 12, "tem": 10, "con": 10},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 5, "hea": 11, "lon": 7, "mar": 12, "pas": 10, "pen": 5, "tck": 11, "fir": 9, "tec": 10, "cor": 5, "lth": 7, "fre": 6},
+      "mental": {"otb": 5, "vis": 8, "ant": 12, "dec": 11, "pos": 13, "fla": 6, "tea": 13, "wor": 14, "ldr": 13, "bra": 14, "agg": 14, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 10, "str": 13, "sta": 11, "pac": 8, "jum": 12, "bal": 13, "agi": 9, "nat": 13},
+      "hidden": {"dir": 11, "cns": 10, "imp": 10, "inj": 8, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 123,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 5, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2010, "c": 400, "p": 26, "g": 2 },
+    { "s": 2011, "c": 400, "p": 16, "g": 1 },
+    { "s": 2012, "c": 400, "p": 17 },
+    { "s": 2013, "c": 120064, "p": 1 },
+    { "s": 2013, "c": 5250019, "p": 18, "g": 1 },
+    { "s": 2014, "c": 400, "p": 0 },
+    { "s": 2014, "c": 5250019, "p": 17 },
+    { "s": 2015, "c": 130785, "p": 17, "g": 2 },
+    { "s": 2016, "c": 104363, "p": 15 },
+    { "s": 2017, "c": 104363, "p": 9, "g": 1 },
+    { "s": 2018, "c": 104363, "p": 22 },
+    { "s": 2019, "c": 104363, "p": 20, "g": 5 },
+    { "s": 2020, "c": 404, "p": 24 },
+    { "s": 2021, "c": 404, "p": 15, "g": 1 },
+    { "s": 2022, "c": 404, "p": 5 },
+    { "s": 2023, "c": 404, "p": 28, "g": 1 },
+    { "s": 2024, "c": 130787, "p": 24 },
+    { "s": 2025, "c": 130787, "p": 20 }
+  ]
+}

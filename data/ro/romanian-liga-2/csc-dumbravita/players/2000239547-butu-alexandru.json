@@ -1,0 +1,41 @@
+{
+  "id": 2000239547,
+  "first_name": "Alexandru",
+  "last_name": "Buţu",
+  "birth_date": "2008-09-26",
+  "country_id": 790,
+  "club_id": 57065617,
+  "attrs": {
+    "person": {"ada": 10, "amb": 14, "loy": 10, "pre": 12, "pro": 14, "spo": 11, "tem": 11, "con": 6},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 12, "hea": 11, "lon": 9, "mar": 6, "pas": 8, "pen": 10, "tck": 8, "fir": 9, "tec": 10, "cor": 6, "lth": 5, "fre": 8},
+      "mental": {"otb": 8, "vis": 8, "ant": 8, "dec": 8, "pos": 5, "fla": 10, "tea": 11, "wor": 12, "ldr": 4, "bra": 12, "agg": 12, "det": 13, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 11, "jum": 12, "bal": 12, "agi": 11, "nat": 12},
+      "hidden": {"dir": 5, "cns": 13, "imp": 12, "inj": 5, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 57107762, "p": 6, "g": 1 },
+    { "s": 2023, "c": 57107762, "p": 22, "g": 9 },
+    { "s": 2024, "c": 57065617, "p": 7, "g": 1 },
+    { "s": 2024, "c": 57107762, "p": 11 },
+    { "s": 2025, "c": 57065617, "p": 20 }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 2000082335,
+  "first_name": "Nikita",
+  "last_name": "Matyunin",
+  "birth_date": "2004-04-27",
+  "country_id": 791,
+  "club_id": 58070696,
+  "attrs": {
+    "player": {
+      "mental": {"pos": 7},
+      "physical": {"acc": 8, "str": 15, "sta": 8, "pac": 9, "jum": 15, "agi": 10, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 9, "com": 9, "kic": 7, "thr": 10, "one": 9, "ref": 8, "ecc": 8, "rus": 11, "pun": 8},
+      "hidden": {"cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 72,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2026-12-10",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1525, "p": 0 },
+    { "s": 2021, "c": 1525, "p": 0 },
+    { "s": 2022, "c": 1525, "p": 0 },
+    { "s": 2023, "c": 1525, "p": 0 },
+    { "s": 2024, "c": 130556, "p": 2 },
+    { "s": 2024, "c": 2000013955, "p": 7 },
+    { "s": 2026, "c": 2000533931, "p": 16 }
+  ]
+}

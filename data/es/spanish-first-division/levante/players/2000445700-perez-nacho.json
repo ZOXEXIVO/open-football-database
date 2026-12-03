@@ -1,0 +1,44 @@
+{
+  "id": 2000445700,
+  "first_name": "Nacho",
+  "last_name": "Pérez",
+  "birth_date": "2008-09-01",
+  "country_id": 796,
+  "club_id": 1717,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 15, "pre": 15, "pro": 14, "spo": 13, "tem": 15, "con": 6},
+    "player": {
+      "technical": {"cro": 12, "dri": 12, "fin": 9, "hea": 10, "lon": 7, "mar": 10, "pas": 12, "pen": 8, "tck": 13, "fir": 12, "tec": 12, "cor": 7, "lth": 12, "fre": 7},
+      "mental": {"otb": 12, "vis": 11, "ant": 13, "dec": 12, "pos": 10, "fla": 10, "tea": 14, "wor": 14, "ldr": 8, "bra": 13, "agg": 13, "det": 15, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 14, "str": 11, "sta": 12, "pac": 14, "jum": 10, "bal": 14, "agi": 12, "nat": 13},
+      "hidden": {"dir": 8, "cns": 14, "imp": 14, "inj": 6, "ver": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 113,
+  "potential_ability": -8,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 1717, "p": 0 },
+    { "s": 2024, "c": 814092, "p": 18, "g": 1 },
+    { "s": 2025, "c": 1717, "p": 3 },
+    { "s": 2025, "c": 814092, "p": 15, "g": 3 }
+  ]
+}

@@ -5,6 +5,15 @@
   "birth_date": "1996-03-11",
   "country_id": 1655,
   "club_id": 79012659,
+  "attrs": {
+    "person": {"tem": 8},
+    "player": {
+      "technical": {"dri": 8, "mar": 10, "pas": 11, "tck": 12, "fir": 10, "tec": 8},
+      "mental": {"otb": 9, "vis": 8, "ant": 12, "dec": 9, "pos": 11, "tea": 13, "wor": 15, "ldr": 10, "bra": 13, "agg": 13, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 11, "sta": 13, "pac": 12, "jum": 12, "bal": 12, "agi": 11, "nat": 12},
+      "hidden": {"dir": 14, "cns": 11, "inj": 7, "ver": 14}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -29,6 +38,7 @@
   "history": [
     { "s": 2020, "c": 79024244, "p": 1 },
     { "s": 2023, "c": 5280357, "p": 29, "g": 6 },
-    { "s": 2024, "c": 79012659, "p": 27, "g": 2 }
+    { "s": 2024, "c": 79012659, "p": 27, "g": 2 },
+    { "s": 2025, "c": 79012659, "p": 20 }
   ]
 }

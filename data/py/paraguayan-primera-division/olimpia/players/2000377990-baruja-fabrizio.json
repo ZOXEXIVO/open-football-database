@@ -5,6 +5,11 @@
   "birth_date": "2006-08-12",
   "country_id": 1655,
   "club_id": 102924,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 11, "jum": 8, "bal": 9, "agi": 13}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -27,7 +32,8 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 5, "u21_goals": 0},
   "history": [
-    { "s": 2025, "c": 102924, "p": 0 }
+    { "s": 2025, "c": 102924, "p": 0 },
+    { "s": 2026, "c": 5280216, "p": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1124284"

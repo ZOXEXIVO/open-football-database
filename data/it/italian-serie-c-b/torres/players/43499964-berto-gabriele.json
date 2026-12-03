@@ -1,0 +1,39 @@
+{
+  "id": 43499964,
+  "first_name": "Gabriele",
+  "last_name": "Berto",
+  "birth_date": "2003-03-20",
+  "country_id": 776,
+  "club_id": 2222,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "loy": 10, "pre": 10, "pro": 10, "spo": 10, "tem": 10, "con": 10},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 5, "hea": 13, "lon": 8, "mar": 12, "pas": 9, "pen": 7, "tck": 12, "fir": 10, "tec": 8, "cor": 5, "lth": 9, "fre": 7},
+      "mental": {"otb": 7, "vis": 9, "ant": 12, "dec": 10, "pos": 11, "fla": 6, "tea": 10, "wor": 10, "ldr": 9, "bra": 10, "agg": 8, "det": 10, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 10, "str": 11, "sta": 11, "pac": 10, "jum": 13, "bal": 12, "agi": 11, "nat": 10},
+      "hidden": {"dir": 6, "cns": 10, "imp": 10, "inj": 10, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 114,
+  "history": [
+    { "s": 2018, "c": 1106, "p": 0 },
+    { "s": 2019, "c": 1106, "p": 0 },
+    { "s": 2020, "c": 1106, "p": 0 },
+    { "s": 2021, "c": 1106, "p": 0 },
+    { "s": 2022, "c": 700206, "p": 29, "g": 1 },
+    { "s": 2023, "c": 2000277208, "p": 16 },
+    { "s": 2024, "c": 2000277208, "p": 4 },
+    { "s": 2025, "c": 2000277208, "p": 29, "g": 1 }
+  ]
+}

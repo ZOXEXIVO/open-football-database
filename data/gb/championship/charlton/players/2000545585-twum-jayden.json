@@ -1,0 +1,34 @@
+{
+  "id": 2000545585,
+  "first_name": "Jayden",
+  "last_name": "Twum",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 628,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 8, "fin": 10, "lon": 8, "pas": 6, "fir": 8, "tec": 8},
+      "mental": {"otb": 7, "vis": 3, "ant": 5, "dec": 3, "fla": 12, "tea": 3, "wor": 8, "bra": 5, "agg": 4, "cmp": 6, "cnt": 5},
+      "physical": {"acc": 13, "str": 8, "sta": 8, "pac": 12, "jum": 7, "bal": 6, "agi": 12},
+      "hidden": {"ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 44,
+  "potential_ability": -5,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -5,6 +5,15 @@
   "birth_date": "2004-05-18",
   "country_id": 1657,
   "club_id": 78014928,
+  "attrs": {
+    "person": {"amb": 8},
+    "player": {
+      "technical": {"dri": 10, "fin": 8, "fir": 13, "tec": 12},
+      "mental": {"otb": 10, "ant": 8, "fla": 11, "tea": 7, "wor": 7, "bra": 7, "cnt": 6},
+      "physical": {"acc": 13, "str": 12, "pac": 13, "jum": 9, "bal": 8, "agi": 13},
+      "hidden": {"cns": 6, "ver": 16}
+    }
+  },
   "positions": [
     {
       "code": "AMR",

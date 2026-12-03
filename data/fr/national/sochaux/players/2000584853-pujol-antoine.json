@@ -1,0 +1,30 @@
+{
+  "id": 2000584853,
+  "first_name": "Antoine",
+  "last_name": "Pujol",
+  "birth_date": "2010-02-03",
+  "country_id": 769,
+  "club_id": 2009,
+  "attrs": {
+    "person": {"ada": 10, "amb": 12, "loy": 11, "pre": 12, "pro": 12, "spo": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"hea": 5, "pas": 5, "fir": 5, "tec": 5},
+      "mental": {"vis": 7, "ant": 10, "dec": 8, "pos": 10, "tea": 12, "wor": 5, "ldr": 7, "bra": 12, "agg": 10, "det": 10, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 7, "str": 10, "sta": 5, "pac": 7, "jum": 12, "bal": 10, "agi": 8, "nat": 12},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 10, "com": 10, "kic": 8, "thr": 8, "one": 12, "ref": 10, "ecc": 8, "rus": 13, "pun": 8},
+      "hidden": {"inj": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -55
+}

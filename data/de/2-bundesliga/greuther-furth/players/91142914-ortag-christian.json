@@ -1,0 +1,53 @@
+{
+  "id": 91142914,
+  "first_name": "Christian",
+  "last_name": "Ortag",
+  "birth_date": "1995-01-14",
+  "country_id": 771,
+  "club_id": 2253,
+  "attrs": {
+    "person": {"ada": 4, "amb": 12, "loy": 16, "pre": 16, "pro": 16, "spo": 12, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"hea": 7, "pas": 8, "fir": 7, "tec": 8},
+      "mental": {"otb": 6, "vis": 8, "ant": 13, "dec": 11, "pos": 12, "fla": 4, "tea": 16, "wor": 12, "ldr": 16, "bra": 13, "agg": 13, "det": 13, "cmp": 13, "cnt": 12},
+      "physical": {"acc": 7, "str": 12, "sta": 10, "pac": 8, "jum": 17, "bal": 12, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 12, "aer": 14, "cmd": 11, "com": 14, "kic": 11, "thr": 14, "one": 13, "ref": 14, "ecc": 10, "rus": 12, "pun": 12},
+      "hidden": {"dir": 6, "cns": 14, "imp": 15, "inj": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 112,
+  "potential_ability": 120,
+  "contract": {
+    "salary": 171340,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2011, "c": 931, "p": 0 },
+    { "s": 2012, "c": 931, "p": 0 },
+    { "s": 2013, "c": 35007252, "p": 8 },
+    { "s": 2014, "c": 35007252, "p": 20 },
+    { "s": 2015, "c": 35007252, "p": 14 },
+    { "s": 2016, "c": 35007252, "p": 7 },
+    { "s": 2017, "c": 954, "p": 18 },
+    { "s": 2018, "c": 957, "p": 21 },
+    { "s": 2019, "c": 957, "p": 22 },
+    { "s": 2020, "c": 957, "p": 6 },
+    { "s": 2021, "c": 957, "p": 16 },
+    { "s": 2022, "c": 957, "p": 33 },
+    { "s": 2023, "c": 957, "p": 36 },
+    { "s": 2024, "c": 957, "p": 19 },
+    { "s": 2025, "c": 957, "p": 27 }
+  ]
+}

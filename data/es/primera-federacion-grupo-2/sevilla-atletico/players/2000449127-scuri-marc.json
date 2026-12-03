@@ -1,0 +1,59 @@
+{
+  "id": 2000449127,
+  "first_name": "Marc",
+  "last_name": "Scuri",
+  "birth_date": "2005-08-21",
+  "country_id": 796,
+  "club_id": 4202262,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12},
+      "mental": {"wor": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 1725, "p": 0 },
+    { "s": 2021, "c": 1725, "p": 0 },
+    { "s": 2022, "c": 6706380, "p": 4, "g": 1 },
+    { "s": 2023, "c": 1726, "p": 0 },
+    { "s": 2024, "c": 2098, "p": 22 },
+    { "s": 2025, "c": 4212105, "p": 27, "g": 5 }
+  ]
+}

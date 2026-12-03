@@ -1,0 +1,44 @@
+{
+  "id": 2000538914,
+  "first_name": "Martin",
+  "last_name": "Jørstad Hagevik",
+  "birth_date": "2008-04-17",
+  "country_id": 786,
+  "club_id": 1336,
+  "attrs": {
+    "person": {"ada": 11, "amb": 13, "loy": 10, "pre": 11, "pro": 12, "spo": 11, "tem": 12, "con": 7},
+    "player": {
+      "technical": {"cro": 8, "dri": 7, "fin": 6, "hea": 6, "lon": 6, "mar": 11, "pas": 9, "pen": 6, "tck": 10, "fir": 10, "tec": 9, "cor": 8, "lth": 10, "fre": 7},
+      "mental": {"otb": 7, "vis": 9, "ant": 10, "dec": 8, "pos": 10, "fla": 9, "tea": 11, "wor": 11, "ldr": 8, "bra": 9, "agg": 10, "det": 13, "cmp": 10, "cnt": 8},
+      "physical": {"acc": 11, "str": 7, "sta": 11, "pac": 11, "jum": 10, "bal": 9, "agi": 8, "nat": 12},
+      "hidden": {"dir": 8, "cns": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1336, "p": 0 },
+    { "s": 2024, "c": 1398, "p": 3 },
+    { "s": 2025, "c": 53087568, "p": 5 },
+    { "s": 2026, "c": 6500025, "p": 8 }
+  ]
+}

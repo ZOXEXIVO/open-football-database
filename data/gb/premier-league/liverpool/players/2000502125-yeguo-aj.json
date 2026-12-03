@@ -7,8 +7,9 @@
   "club_id": 676,
   "attrs": {
     "player": {
-      "technical": {"pas": 12},
-      "mental": {"vis": 11}
+      "technical": {"dri": 14, "pas": 12},
+      "mental": {"vis": 11},
+      "physical": {"bal": 13, "agi": 15}
     }
   },
   "positions": [
@@ -37,5 +38,8 @@
     "expiration": "2026-06-30",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 676, "p": 0 }
+  ]
 }

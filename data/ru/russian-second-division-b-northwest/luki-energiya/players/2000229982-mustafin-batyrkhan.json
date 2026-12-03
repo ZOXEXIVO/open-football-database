@@ -1,0 +1,35 @@
+{
+  "id": 2000229982,
+  "first_name": "Batyrkhan",
+  "last_name": "Mustafin",
+  "birth_date": "2005-03-26",
+  "country_id": 119,
+  "club_id": 58011250,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 5, "dri": 12, "fin": 11, "hea": 10, "lon": 9, "mar": 4, "pas": 9, "pen": 10, "tck": 6, "fir": 9, "tec": 11, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 8, "pos": 6, "fla": 11, "tea": 11, "wor": 11, "ldr": 10, "bra": 12, "agg": 13, "det": 11, "cmp": 8, "cnt": 7},
+      "physical": {"acc": 12, "str": 10, "sta": 8, "pac": 10, "jum": 12, "bal": 9, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 90,
+  "history": [
+    { "s": 2023, "c": 59041139, "p": 2 },
+    { "s": 2023, "c": 59130200, "p": 20, "g": 4 },
+    { "s": 2024, "c": 59041139, "p": 0 },
+    { "s": 2024, "c": 59130200, "p": 17, "g": 11 },
+    { "s": 2025, "c": 59093264, "p": 8, "g": 2 },
+    { "s": 2026, "c": 59130200, "p": 11, "g": 3 }
+  ]
+}

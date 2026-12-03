@@ -1,0 +1,33 @@
+{
+  "id": 2000582547,
+  "first_name": "Luka",
+  "last_name": "Petrić",
+  "birth_date": "2010-04-30",
+  "country_id": 761,
+  "club_id": 658353,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12, "tec": 11},
+      "physical": {"str": 9, "jum": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 59,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 658353, "p": 0 }
+  ]
+}

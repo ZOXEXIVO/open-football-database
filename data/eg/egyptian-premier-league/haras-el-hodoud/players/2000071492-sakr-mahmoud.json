@@ -1,0 +1,47 @@
+{
+  "id": 2000071492,
+  "first_name": "Mahmoud",
+  "last_name": "Sakr",
+  "birth_date": "1994-08-01",
+  "country_id": 16,
+  "club_id": 616875,
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 90,
+  "contract": {
+    "salary": 65000,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 12040891, "p": 11, "g": 1 },
+    { "s": 2020, "c": 13183943, "p": 4 },
+    { "s": 2021, "c": 12040896, "p": 4 }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 2000579354,
+  "first_name": "Danilo",
+  "last_name": "Kisić",
+  "birth_date": "2010-07-15",
+  "country_id": 62002127,
+  "club_id": 432,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 7, "mar": 6, "tck": 7, "fir": 11, "tec": 10},
+      "mental": {"vis": 10, "fla": 10},
+      "physical": {"acc": 9, "str": 10, "pac": 8, "jum": 9, "bal": 8, "agi": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 63,
+  "potential_ability": -55,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000383392, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 },
+    { "s": 2025, "c": 2000256871, "p": 0 }
+  ]
+}

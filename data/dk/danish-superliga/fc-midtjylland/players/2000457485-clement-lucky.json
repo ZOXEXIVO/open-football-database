@@ -5,6 +5,13 @@
   "birth_date": "2007-04-19",
   "country_id": 38,
   "club_id": 526,
+  "attrs": {
+    "player": {
+      "mental": {"agg": 17},
+      "physical": {"sta": 11},
+      "hidden": {"dir": 15, "cns": 10}
+    }
+  },
   "positions": [
     {
       "code": "DM",
@@ -27,6 +34,7 @@
     "contract_type": "PartTime"
   },
   "history": [
-    { "s": 2024, "c": 8632134, "p": 0 }
+    { "s": 2024, "c": 8632134, "p": 0 },
+    { "s": 2025, "c": 526, "p": 0 }
   ]
 }

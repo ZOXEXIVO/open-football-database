@@ -1,0 +1,40 @@
+{
+  "id": 2000562606,
+  "first_name": "Mezian",
+  "last_name": "Mesloub",
+  "birth_date": "2009-11-08",
+  "country_id": 788,
+  "club_id": 871,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 13, "fin": 10, "hea": 7, "mar": 5, "pas": 13, "tck": 6, "fir": 13, "tec": 15},
+      "mental": {"otb": 11, "vis": 12, "ant": 9, "dec": 11, "pos": 6, "fla": 13, "tea": 11, "wor": 13, "bra": 10, "agg": 12, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 11, "jum": 10, "bal": 10, "agi": 13, "nat": 11},
+      "hidden": {"inj": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 100,
+  "potential_ability": -8,
+  "contract": {
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 871, "p": 1, "g": 1 }
+  ]
+}

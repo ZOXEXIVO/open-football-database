@@ -1,0 +1,41 @@
+{
+  "id": 2000068021,
+  "first_name": "Noah",
+  "last_name": "Pušić",
+  "birth_date": "2004-09-20",
+  "country_id": 784,
+  "club_id": 5777059,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 12, "fir": 13, "tec": 14},
+      "mental": {"wor": 14, "det": 14},
+      "physical": {"acc": 11, "str": 10, "sta": 13, "pac": 10, "jum": 14, "agi": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 109,
+  "history": [
+    { "s": 2023, "c": 1013, "p": 0 },
+    { "s": 2024, "c": 1000, "p": 0 },
+    { "s": 2025, "c": 1104133, "p": 1 },
+    { "s": 2025, "c": 5753149, "p": 12, "g": 2 }
+  ]
+}

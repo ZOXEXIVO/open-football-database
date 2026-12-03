@@ -5,6 +5,14 @@
   "birth_date": "2008-08-21",
   "country_id": 798,
   "club_id": 859,
+  "attrs": {
+    "person": {"amb": 13, "pre": 13, "pro": 14},
+    "player": {
+      "technical": {"pas": 11, "tec": 12},
+      "mental": {"ant": 13, "det": 14},
+      "physical": {"str": 10}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -16,5 +24,9 @@
     "right": 5
   },
   "current_ability": 70,
-  "potential_ability": -65
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 859, "p": 0 },
+    { "s": 2025, "c": 48038843, "p": 3 }
+  ]
 }

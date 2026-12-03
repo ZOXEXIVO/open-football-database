@@ -5,7 +5,13 @@
   "birth_date": "2003-01-01",
   "country_id": 390,
   "attrs": {
-    "person": {"ada": 10, "amb": 8, "spo": 8}
+    "person": {"ada": 10, "amb": 8, "spo": 10},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 12, "hea": 8, "lon": 9, "mar": 7, "pas": 9, "pen": 10, "tck": 6, "fir": 9, "tec": 10, "cor": 6, "lth": 4, "fre": 10},
+      "mental": {"otb": 11, "vis": 8, "ant": 10, "dec": 9, "pos": 6, "fla": 13, "tea": 10, "wor": 10, "ldr": 5, "bra": 8, "agg": 12, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 14, "str": 12, "sta": 11, "pac": 14, "jum": 11, "bal": 8, "agi": 10, "nat": 16},
+      "hidden": {"dir": 10, "cns": 8, "imp": 11}
+    }
   },
   "positions": [
     {
@@ -22,5 +28,15 @@
     "right": 100
   },
   "current_ability": 88,
-  "potential_ability": 106
+  "potential_ability": 106,
+  "history": [
+    { "s": 2021, "c": 981817, "p": 13, "g": 5 },
+    { "s": 2022, "c": 981817, "p": 17, "g": 12 },
+    { "s": 2023, "c": 981817, "p": 16, "g": 4 },
+    { "s": 2024, "c": 108911, "p": 13, "g": 3 },
+    { "s": 2024, "c": 981817, "p": 0 },
+    { "s": 2025, "c": 108911, "p": 12, "g": 5 },
+    { "s": 2025, "c": 981817, "p": 20, "g": 7 },
+    { "s": 2026, "c": 2000152191, "p": 7 }
+  ]
 }

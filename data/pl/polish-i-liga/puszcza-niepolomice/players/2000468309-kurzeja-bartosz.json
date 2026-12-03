@@ -1,0 +1,41 @@
+{
+  "id": 2000468309,
+  "first_name": "Bartosz",
+  "last_name": "Kurzeja",
+  "birth_date": "2003-08-12",
+  "country_id": 787,
+  "club_id": 96012813,
+  "attrs": {
+    "person": {"ada": 10, "amb": 14, "loy": 11, "pre": 5, "pro": 10, "spo": 10, "tem": 7, "con": 6},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 11, "hea": 12, "lon": 8, "mar": 8, "pas": 9, "pen": 11, "tck": 9, "fir": 9, "tec": 9, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 10, "vis": 7, "ant": 12, "dec": 12, "pos": 12, "fla": 8, "tea": 10, "wor": 11, "ldr": 7, "bra": 9, "agg": 9, "det": 12, "cmp": 9, "cnt": 12},
+      "physical": {"acc": 10, "str": 13, "sta": 12, "pac": 11, "jum": 12, "bal": 13, "agi": 8, "nat": 12},
+      "hidden": {"dir": 5, "imp": 12, "inj": 3, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 96067046, "p": 23, "g": 8 },
+    { "s": 2023, "c": 96130290, "p": 33, "g": 18 },
+    { "s": 2024, "c": 96093176, "p": 33, "g": 6 },
+    { "s": 2025, "c": 96093176, "p": 33, "g": 11 },
+    { "s": 2026, "c": 96093176, "p": 5, "g": 2 }
+  ]
+}

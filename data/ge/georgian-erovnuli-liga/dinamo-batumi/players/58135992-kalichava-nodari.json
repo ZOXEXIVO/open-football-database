@@ -1,0 +1,51 @@
+{
+  "id": 58135992,
+  "first_name": "Nodari",
+  "last_name": "Kalichava",
+  "birth_date": "2000-11-24",
+  "country_id": 770,
+  "club_id": 891,
+  "attrs": {
+    "person": {"amb": 11, "pre": 9, "pro": 12, "spo": 10, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"pas": 10, "fir": 6, "tec": 3},
+      "mental": {"otb": 4, "vis": 8, "ant": 12, "dec": 10, "pos": 11, "fla": 5, "tea": 12, "wor": 11, "ldr": 6, "bra": 12, "agg": 10, "det": 12, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 2, "str": 12, "sta": 8, "pac": 6, "jum": 16, "bal": 5, "agi": 12, "nat": 11},
+      "goalkeeping": {"han": 12, "aer": 16, "cmd": 10, "com": 9, "kic": 10, "thr": 8, "one": 12, "ref": 13, "ecc": 7, "rus": 8, "pun": 10},
+      "hidden": {"cns": 13, "inj": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 80
+  },
+  "current_ability": 90,
+  "potential_ability": 105,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 1, "u21_goals": 0},
+  "history": [
+    { "s": 2016, "c": 1301108, "p": 0 },
+    { "s": 2017, "c": 1301108, "p": 0 },
+    { "s": 2018, "c": 495359, "p": 5 },
+    { "s": 2019, "c": 495359, "p": 2 },
+    { "s": 2019, "c": 58070690, "p": 7 },
+    { "s": 2020, "c": 130548, "p": 13 },
+    { "s": 2020, "c": 47001127, "p": 0 },
+    { "s": 2021, "c": 130556, "p": 15 },
+    { "s": 2022, "c": 1300530, "p": 0 },
+    { "s": 2023, "c": 1300530, "p": 13 },
+    { "s": 2024, "c": 1300530, "p": 26 },
+    { "s": 2025, "c": 1300530, "p": 31 },
+    { "s": 2026, "c": 498464, "p": 10 }
+  ]
+}

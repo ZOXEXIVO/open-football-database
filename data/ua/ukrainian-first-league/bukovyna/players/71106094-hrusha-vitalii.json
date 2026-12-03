@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 10, "loy": 15, "pre": 12, "pro": 13, "spo": 13, "tem": 14, "con": 5},
     "player": {
-      "technical": {"cro": 6, "dri": 14, "fin": 9, "hea": 8, "lon": 11, "mar": 8, "pas": 12, "pen": 9, "tck": 6, "fir": 12, "tec": 11, "cor": 8, "lth": 5, "fre": 10},
+      "technical": {"cro": 6, "dri": 14, "fin": 9, "hea": 8, "lon": 11, "mar": 8, "pas": 13, "pen": 9, "tck": 6, "fir": 12, "tec": 12, "cor": 8, "lth": 5, "fre": 10},
       "mental": {"otb": 11, "vis": 13, "ant": 11, "dec": 11, "pos": 10, "fla": 12, "tea": 12, "wor": 10, "ldr": 8, "bra": 12, "agg": 5, "det": 10, "cmp": 11, "cnt": 11},
-      "physical": {"acc": 12, "str": 12, "sta": 12, "pac": 12, "jum": 8, "bal": 9, "agi": 12, "nat": 8},
+      "physical": {"acc": 12, "str": 12, "sta": 11, "pac": 12, "jum": 8, "bal": 9, "agi": 12, "nat": 8},
       "hidden": {"dir": 6, "cns": 13, "imp": 11, "inj": 5}
     }
   },
@@ -40,6 +40,12 @@
     "contract_type": "FullTime"
   },
   "history": [
+    { "s": 2006, "c": 71045249, "p": 0 },
+    { "s": 2007, "c": 71029941, "p": 0 },
+    { "s": 2008, "c": 2000475245, "p": 0 },
+    { "s": 2009, "c": 2000475245, "p": 0 },
+    { "s": 2010, "c": 2000475245, "p": 0 },
+    { "s": 2013, "c": 71024235, "p": 0 },
     { "s": 2014, "c": 71017793, "p": 14, "g": 1 },
     { "s": 2015, "c": 71017763, "p": 13 },
     { "s": 2016, "c": 71017763, "p": 9, "g": 2 },

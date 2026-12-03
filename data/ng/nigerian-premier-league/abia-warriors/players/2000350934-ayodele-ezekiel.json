@@ -1,0 +1,43 @@
+{
+  "id": 2000350934,
+  "first_name": "Ezekiel",
+  "last_name": "Ayodele",
+  "birth_date": "2004-11-16",
+  "country_id": 38,
+  "club_id": 13145304,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 7, "hea": 7, "lon": 7, "mar": 6, "pas": 8, "tck": 6, "fir": 9, "tec": 9, "cor": 9, "lth": 6},
+      "mental": {"otb": 14, "vis": 8, "ant": 9, "dec": 7, "pos": 5, "tea": 8, "wor": 10, "ldr": 4, "bra": 11, "agg": 7, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 15, "str": 8, "sta": 13, "pac": 13, "jum": 8, "bal": 8, "agi": 12, "nat": 12},
+      "hidden": {"cns": 9, "imp": 4, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 45
+  },
+  "current_ability": 86,
+  "potential_ability": 109,
+  "contract": {
+    "salary": 1300,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 13145304, "p": 9 },
+    { "s": 2024, "c": 13145304, "p": 31, "g": 1 },
+    { "s": 2025, "c": 13145304, "p": 0 }
+  ]
+}

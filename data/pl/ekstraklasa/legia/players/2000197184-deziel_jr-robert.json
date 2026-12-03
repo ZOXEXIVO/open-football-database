@@ -1,0 +1,48 @@
+{
+  "id": 2000197184,
+  "first_name": "Robert",
+  "last_name": "Deziel Jr.",
+  "birth_date": "2005-06-30",
+  "country_id": 390,
+  "club_id": 1456,
+  "attrs": {
+    "person": {"ada": 17, "amb": 15},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 6, "hea": 13, "lon": 7, "mar": 10, "pas": 10, "pen": 6, "tck": 12, "fir": 8, "tec": 10, "cor": 4, "lth": 11, "fre": 5},
+      "mental": {"otb": 8, "vis": 5, "ant": 12, "dec": 10, "pos": 10, "fla": 5, "tea": 12, "wor": 12, "ldr": 7, "bra": 11, "agg": 15, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 13, "sta": 12, "pac": 13, "jum": 12, "bal": 13, "agi": 10, "nat": 14},
+      "hidden": {"dir": 13, "inj": 2, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 97,
+  "potential_ability": 123,
+  "contract": {
+    "salary": 77376,
+    "expiration": "2030-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 915, "p": 0 },
+    { "s": 2021, "c": 915, "p": 0 },
+    { "s": 2022, "c": 915, "p": 0 },
+    { "s": 2023, "c": 35116217, "p": 6, "g": 1 },
+    { "s": 2023, "c": 2000269643, "p": 3 },
+    { "s": 2024, "c": 35116217, "p": 27 },
+    { "s": 2025, "c": 103287, "p": 28, "g": 4 }
+  ]
+}

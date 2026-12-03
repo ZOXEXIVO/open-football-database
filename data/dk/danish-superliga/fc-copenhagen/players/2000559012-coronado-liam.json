@@ -1,0 +1,31 @@
+{
+  "id": 2000559012,
+  "first_name": "Liam",
+  "last_name": "Coronado",
+  "birth_date": "2010-01-25",
+  "country_id": 764,
+  "club_id": 505,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 8, "fin": 3, "hea": 6, "lon": 4, "mar": 7, "pas": 10, "pen": 5, "tck": 8, "fir": 9, "tec": 9, "cor": 6, "lth": 6, "fre": 5},
+      "mental": {"otb": 7, "vis": 10, "ant": 10, "dec": 9, "pos": 8, "fla": 8, "tea": 10, "wor": 9, "bra": 8, "agg": 8, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 10, "str": 8, "sta": 10, "pac": 10, "jum": 7, "bal": 8, "agi": 8, "nat": 10},
+      "hidden": {"dir": 5, "cns": 9, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 40
+  },
+  "current_ability": 50,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2025, "c": 505, "p": 0 }
+  ]
+}

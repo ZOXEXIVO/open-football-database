@@ -4,6 +4,15 @@
   "last_name": "",
   "birth_date": "1989-01-01",
   "country_id": 1651,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 6, "pas": 7, "fir": 7, "tec": 7},
+      "mental": {"otb": 8, "vis": 9, "ant": 11, "dec": 11, "pos": 11, "fla": 8, "tea": 10, "wor": 10, "ldr": 12, "bra": 12, "cmp": 7, "cnt": 11},
+      "physical": {"acc": 10, "str": 10, "sta": 9, "pac": 9, "jum": 14, "bal": 9, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 11, "com": 10, "kic": 5, "one": 11, "ref": 12},
+      "hidden": {"cns": 11, "imp": 11}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -16,6 +25,16 @@
   },
   "current_ability": 92,
   "potential_ability": 106,
+  "history": [
+    { "s": 2005, "c": 107218, "p": 0 },
+    { "s": 2006, "c": 107218, "p": 0 },
+    { "s": 2021, "c": 333, "p": 15 },
+    { "s": 2022, "c": 107205, "p": 0 },
+    { "s": 2022, "c": 311028, "p": 10 },
+    { "s": 2023, "c": 19145268, "p": 16 },
+    { "s": 2024, "c": 19145268, "p": 22 },
+    { "s": 2025, "c": 19270038, "p": 9 }
+  ],
   "ids": {
     "transfermarkt.com": "555432"
   }

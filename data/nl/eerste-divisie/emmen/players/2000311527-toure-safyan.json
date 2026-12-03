@@ -1,0 +1,45 @@
+{
+  "id": 2000311527,
+  "first_name": "Safyan",
+  "last_name": "Touré",
+  "birth_date": "2006-06-06",
+  "country_id": 769,
+  "club_id": 1003,
+  "attrs": {
+    "person": {"ada": 7, "amb": 13, "loy": 13, "pre": 13, "pro": 13, "spo": 13, "tem": 13, "con": 7},
+    "player": {
+      "mental": {"det": 13},
+      "physical": {"acc": 16, "pac": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 91,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 61412,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 918, "p": 0 },
+    { "s": 2025, "c": 6002512, "p": 30, "g": 5 }
+  ]
+}

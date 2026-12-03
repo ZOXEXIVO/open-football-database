@@ -1,0 +1,40 @@
+{
+  "id": 2000129202,
+  "first_name": "Arif",
+  "last_name": "Şimşir",
+  "birth_date": "2005-05-31",
+  "country_id": 799,
+  "club_id": 70055738,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 6, "pas": 8, "fir": 8, "tec": 6},
+      "mental": {"vis": 8, "ant": 13, "dec": 8, "pos": 11, "tea": 10, "wor": 6, "ldr": 5, "bra": 12, "det": 15, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 5, "str": 12, "sta": 7, "pac": 6, "jum": 16, "bal": 11, "agi": 7},
+      "goalkeeping": {"han": 12, "aer": 13, "cmd": 12, "com": 7, "kic": 10, "thr": 8, "one": 11, "ref": 13, "ecc": 12, "rus": 12, "pun": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 8478376, "p": 0 },
+    { "s": 2022, "c": 8478376, "p": 0 },
+    { "s": 2023, "c": 8478376, "p": 0 },
+    { "s": 2024, "c": 8478376, "p": 1 },
+    { "s": 2025, "c": 8478376, "p": 23 }
+  ]
+}

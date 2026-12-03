@@ -1,0 +1,30 @@
+{
+  "id": 2000547132,
+  "first_name": "Axel",
+  "last_name": "Mattsson",
+  "birth_date": "2009-05-11",
+  "country_id": 797,
+  "club_id": 1806,
+  "attrs": {
+    "person": {"pro": 14, "spo": 18, "tem": 17},
+    "player": {
+      "technical": {"hea": 5, "pas": 8, "fir": 8, "tec": 8},
+      "mental": {"otb": 4, "vis": 8, "ant": 8, "dec": 8, "pos": 9, "fla": 5, "tea": 10, "wor": 7, "ldr": 3, "bra": 10, "agg": 7, "det": 14, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 8, "str": 7, "sta": 8, "pac": 8, "bal": 7, "agi": 11},
+      "goalkeeping": {"han": 10, "cmd": 10, "com": 8, "kic": 10, "thr": 8, "one": 9, "ref": 11, "rus": 10, "pun": 11},
+      "hidden": {"dir": 6, "cns": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 35
+  },
+  "current_ability": 56,
+  "potential_ability": -5
+}

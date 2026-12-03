@@ -6,6 +6,7 @@
   "country_id": 1657,
   "club_id": 5512780,
   "attrs": {
+    "person": {"amb": 2},
     "player": {
       "mental": {"pos": 10, "tea": 13, "wor": 12},
       "physical": {"jum": 8}
@@ -32,7 +33,11 @@
   "current_ability": 88,
   "potential_ability": 88,
   "history": [
-    { "s": 2025, "c": 5512780, "p": 11 }
+    { "s": 2024, "c": 78045970, "p": 9, "g": 1 },
+    { "s": 2024, "c": 78073489, "p": 3, "g": 2 },
+    { "s": 2025, "c": 5512780, "p": 10 },
+    { "s": 2025, "c": 78045970, "p": 5 },
+    { "s": 2025, "c": 78073489, "p": 0 }
   ],
   "ids": {
     "transfermarkt.com": "1428900"

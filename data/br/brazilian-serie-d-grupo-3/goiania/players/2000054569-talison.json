@@ -1,0 +1,36 @@
+{
+  "id": 2000054569,
+  "first_name": "Talison",
+  "last_name": "",
+  "birth_date": "1997-09-01",
+  "country_id": 1651,
+  "club_id": 301157,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "tec": 11},
+      "mental": {"pos": 5, "fla": 11},
+      "physical": {"acc": 13, "str": 6, "pac": 11, "jum": 8, "bal": 6, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 74,
+  "potential_ability": 85,
+  "history": [
+    { "s": 2024, "c": 1242, "p": 19, "g": 3 },
+    { "s": 2025, "c": 301148, "p": 7 },
+    { "s": 2026, "c": 303018, "p": 7 }
+  ]
+}

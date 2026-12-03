@@ -1,0 +1,61 @@
+{
+  "id": 29087366,
+  "first_name": "Paul",
+  "last_name": "Digby",
+  "birth_date": "1995-02-02",
+  "country_id": 765,
+  "club_id": 636,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 12, "pre": 10, "pro": 15, "spo": 11, "tem": 12, "con": 3},
+    "player": {
+      "technical": {"cro": 7, "dri": 6, "fin": 5, "hea": 14, "lon": 7, "mar": 10, "pas": 10, "pen": 10, "tck": 13, "fir": 10, "tec": 10, "cor": 7, "lth": 13, "fre": 7},
+      "mental": {"otb": 9, "vis": 8, "ant": 11, "dec": 9, "pos": 12, "fla": 7, "tea": 13, "wor": 13, "ldr": 12, "bra": 12, "agg": 13, "det": 14, "cmp": 12, "cnt": 12},
+      "physical": {"acc": 5, "str": 14, "sta": 12, "pac": 7, "jum": 14, "bal": 12, "agi": 6, "nat": 14},
+      "hidden": {"dir": 6, "cns": 10, "imp": 11, "inj": 8, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 101,
+  "contract": {
+    "salary": 93600,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2011, "c": 606, "p": 4 },
+    { "s": 2012, "c": 606, "p": 0 },
+    { "s": 2013, "c": 606, "p": 5 },
+    { "s": 2014, "c": 606, "p": 11 },
+    { "s": 2015, "c": 606, "p": 1 },
+    { "s": 2015, "c": 667, "p": 4 },
+    { "s": 2016, "c": 667, "p": 4 },
+    { "s": 2017, "c": 681, "p": 15 },
+    { "s": 2018, "c": 109206, "p": 37, "g": 1 },
+    { "s": 2019, "c": 719, "p": 17 },
+    { "s": 2020, "c": 624, "p": 35 },
+    { "s": 2021, "c": 624, "p": 44, "g": 1 },
+    { "s": 2022, "c": 624, "p": 46, "g": 1 },
+    { "s": 2023, "c": 624, "p": 42, "g": 1 },
+    { "s": 2024, "c": 624, "p": 31, "g": 1 },
+    { "s": 2025, "c": 1555, "p": 14 }
+  ]
+}

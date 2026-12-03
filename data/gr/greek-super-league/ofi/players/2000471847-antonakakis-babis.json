@@ -7,8 +7,9 @@
   "club_id": 980,
   "attrs": {
     "player": {
-      "technical": {"fin": 6, "hea": 5, "lon": 5, "fir": 5},
+      "technical": {"fin": 6, "hea": 5, "lon": 5, "pas": 4, "pen": 11, "fir": 4},
       "mental": {"otb": 11, "bra": 11, "cmp": 11},
+      "physical": {"acc": 9},
       "hidden": {"dir": 11}
     }
   },
@@ -30,6 +31,7 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2024, "c": 980, "p": 0 }
+    { "s": 2024, "c": 980, "p": 0 },
+    { "s": 2025, "c": 980, "p": 0 }
   ]
 }

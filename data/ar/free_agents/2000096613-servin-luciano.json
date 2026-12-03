@@ -4,6 +4,12 @@
   "last_name": "Servín",
   "birth_date": "2004-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 11, "dri": 11, "fin": 9, "hea": 7, "lon": 10, "mar": 9, "pas": 13, "tck": 9, "fir": 13, "tec": 13, "cor": 11, "lth": 6, "fre": 10},
+      "physical": {"acc": 10, "str": 9, "sta": 11, "pac": 9, "jum": 6, "bal": 10, "agi": 11}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -20,6 +26,9 @@
   },
   "current_ability": 92,
   "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 67077476, "p": 3 }
+  ],
   "ids": {
     "transfermarkt.com": "1406199"
   }

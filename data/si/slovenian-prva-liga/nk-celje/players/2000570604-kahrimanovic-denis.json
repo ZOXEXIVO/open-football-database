@@ -1,0 +1,36 @@
+{
+  "id": 2000570604,
+  "first_name": "Denis",
+  "last_name": "Kahrimanović",
+  "birth_date": "2010-02-11",
+  "country_id": 795,
+  "club_id": 1637,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "hea": 10, "fir": 8},
+      "mental": {"otb": 9, "ant": 12, "dec": 12, "fla": 14, "cmp": 12},
+      "physical": {"acc": 10, "str": 10, "sta": 7, "pac": 12, "jum": 13, "bal": 8, "agi": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1637, "p": 0 },
+    { "s": 2025, "c": 7583590, "p": 0 }
+  ]
+}

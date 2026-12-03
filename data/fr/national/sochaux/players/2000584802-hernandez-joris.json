@@ -1,0 +1,30 @@
+{
+  "id": 2000584802,
+  "first_name": "Joris",
+  "last_name": "Hernandez",
+  "birth_date": "2010-07-20",
+  "country_id": 769,
+  "club_id": 2009,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 12, "pre": 12, "pro": 12, "spo": 12, "tem": 10, "con": 8},
+    "player": {
+      "technical": {"hea": 7, "pas": 7, "fir": 7, "tec": 7},
+      "mental": {"vis": 8, "ant": 10, "dec": 8, "pos": 10, "tea": 10, "wor": 8, "ldr": 5, "bra": 12, "agg": 10, "det": 12, "cmp": 10, "cnt": 10},
+      "physical": {"acc": 8, "str": 12, "sta": 5, "pac": 8, "jum": 13, "bal": 12, "agi": 10, "nat": 13},
+      "goalkeeping": {"han": 10, "aer": 13, "cmd": 10, "com": 10, "kic": 7, "thr": 7, "one": 12, "ref": 11, "ecc": 8, "rus": 13, "pun": 8},
+      "hidden": {"cns": 10, "imp": 10, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 25,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -65
+}

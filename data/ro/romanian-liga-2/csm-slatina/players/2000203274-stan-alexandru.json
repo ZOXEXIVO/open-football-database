@@ -1,0 +1,42 @@
+{
+  "id": 2000203274,
+  "first_name": "Alexandru",
+  "last_name": "Stan",
+  "birth_date": "2005-09-25",
+  "country_id": 790,
+  "club_id": 57055056,
+  "attrs": {
+    "person": {"ada": 7, "amb": 13, "pre": 10, "pro": 13, "spo": 13, "tem": 13, "con": 7},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 11, "lon": 8, "mar": 7, "pas": 10, "pen": 10, "tck": 8, "fir": 10, "tec": 10, "cor": 6, "lth": 4, "fre": 8},
+      "mental": {"otb": 10, "vis": 11, "ant": 9, "dec": 9, "pos": 11, "fla": 9, "tea": 12, "wor": 13, "ldr": 6, "bra": 11, "agg": 11, "det": 14, "cmp": 8, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 9, "pac": 11, "jum": 12, "bal": 12, "agi": 12, "nat": 13},
+      "hidden": {"dir": 6, "cns": 10, "imp": 7, "inj": 5, "ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 110,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 57171586, "p": 2 },
+    { "s": 2023, "c": 57080206, "p": 13, "g": 2 },
+    { "s": 2023, "c": 57171586, "p": 3 },
+    { "s": 2024, "c": 57152989, "p": 7 },
+    { "s": 2024, "c": 57161868, "p": 11, "g": 1 },
+    { "s": 2025, "c": 57066631, "p": 11, "g": 1 }
+  ]
+}

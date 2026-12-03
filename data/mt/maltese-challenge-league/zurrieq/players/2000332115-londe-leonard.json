@@ -5,6 +5,12 @@
   "birth_date": "2003-02-27",
   "country_id": 53,
   "club_id": 1251,
+  "attrs": {
+    "player": {
+      "mental": {"dec": 7},
+      "physical": {"str": 10, "jum": 9, "bal": 11}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -24,6 +30,7 @@
   },
   "history": [
     { "s": 2024, "c": 20047516, "p": 0 },
+    { "s": 2025, "c": 1251, "p": 8, "g": 4 },
     { "s": 2025, "c": 1300343, "p": 22, "g": 15 }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": 24059523,
+  "first_name": "Ivan",
+  "last_name": "Posavec",
+  "birth_date": "1998-07-05",
+  "country_id": 761,
+  "club_id": 447,
+  "attrs": {
+    "person": {"amb": 10, "pre": 10, "pro": 12, "spo": 9, "tem": 11, "con": 6},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 9, "hea": 10, "lon": 9, "mar": 8, "pas": 12, "tck": 11, "fir": 12, "tec": 13, "lth": 6},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 11, "pos": 8, "fla": 12, "tea": 11, "wor": 10, "ldr": 8, "bra": 8, "agg": 7, "det": 12, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 10, "str": 10, "sta": 12, "pac": 10, "jum": 12, "bal": 8, "agi": 11, "nat": 9},
+      "hidden": {"dir": 6, "cns": 10, "inj": 9, "ver": 16}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 55,
+    "right": 100
+  },
+  "current_ability": 96,
+  "potential_ability": 99,
+  "contract": {
+    "expiration": "2028-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 432, "p": 0 },
+    { "s": 2016, "c": 432, "p": 0 },
+    { "s": 2016, "c": 658353, "p": 3 },
+    { "s": 2016, "c": 24014012, "p": 1 },
+    { "s": 2017, "c": 4212156, "p": 0 },
+    { "s": 2017, "c": 24005249, "p": 15 },
+    { "s": 2018, "c": 447, "p": 3 },
+    { "s": 2019, "c": 447, "p": 32 },
+    { "s": 2020, "c": 447, "p": 26, "g": 2 },
+    { "s": 2021, "c": 447, "p": 24, "g": 4 },
+    { "s": 2022, "c": 447, "p": 10, "g": 1 },
+    { "s": 2022, "c": 1639, "p": 10 },
+    { "s": 2023, "c": 1639, "p": 25 },
+    { "s": 2024, "c": 650047, "p": 5 },
+    { "s": 2025, "c": 650047, "p": 1 },
+    { "s": 2025, "c": 652657, "p": 7 }
+  ]
+}

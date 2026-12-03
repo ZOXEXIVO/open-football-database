@@ -1,0 +1,33 @@
+{
+  "id": 2000580510,
+  "first_name": "Edi",
+  "last_name": "Ivančić",
+  "birth_date": "2010-07-07",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "physical": {"str": 7, "jum": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 75
+  },
+  "current_ability": 60,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 }
+  ]
+}

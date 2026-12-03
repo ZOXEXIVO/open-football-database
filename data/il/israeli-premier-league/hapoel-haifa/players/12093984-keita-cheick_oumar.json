@@ -1,0 +1,46 @@
+{
+  "id": 12093984,
+  "first_name": "Cheick Oumar",
+  "last_name": "Keïta",
+  "birth_date": "2005-05-26",
+  "country_id": 31,
+  "club_id": 1087,
+  "attrs": {
+    "person": {"ada": 12, "pro": 14},
+    "player": {
+      "technical": {"mar": 11, "pas": 11, "tck": 12, "fir": 11, "tec": 12},
+      "mental": {"vis": 10, "ant": 11, "dec": 12, "pos": 12, "tea": 12, "wor": 12, "agg": 12},
+      "physical": {"acc": 11, "str": 12, "pac": 13, "bal": 12, "agi": 11, "nat": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 103,
+  "potential_ability": 125,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 135434, "p": 5 },
+    { "s": 2025, "c": 135434, "p": 16, "g": 1 },
+    { "s": 2025, "c": 23154119, "p": 11 }
+  ]
+}

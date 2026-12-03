@@ -1,0 +1,38 @@
+{
+  "id": 2000481984,
+  "first_name": "Caio",
+  "last_name": "Hones",
+  "birth_date": "2001-10-28",
+  "country_id": 1651,
+  "club_id": 301316,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 9, "mar": 7, "pas": 10, "tck": 7, "fir": 13, "tec": 13},
+      "mental": {"otb": 11, "vis": 10, "pos": 8, "fla": 13, "tea": 8, "wor": 13, "bra": 12},
+      "physical": {"acc": 14, "str": 10, "sta": 10, "jum": 6, "bal": 12, "agi": 14, "nat": 10},
+      "hidden": {"ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 97,
+  "contract": {
+    "expiration": "2027-03-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 107203, "p": 7, "g": 1 },
+    { "s": 2025, "c": 311107, "p": 12 },
+    { "s": 2026, "c": 309670, "p": 2 }
+  ]
+}

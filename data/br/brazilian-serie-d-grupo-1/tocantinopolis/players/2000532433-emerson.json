@@ -5,6 +5,14 @@
   "birth_date": "1999-06-16",
   "country_id": 1651,
   "club_id": 301331,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 11, "fin": 8, "hea": 4, "lon": 11, "mar": 7, "pas": 12, "pen": 11, "tck": 6, "fir": 8, "tec": 11, "cor": 11, "lth": 3, "fre": 10},
+      "mental": {"otb": 10, "vis": 12, "dec": 9, "pos": 10},
+      "physical": {"acc": 11, "str": 6, "sta": 7, "pac": 12, "agi": 12, "nat": 8},
+      "hidden": {"ver": 8}
+    }
+  },
   "positions": [
     {
       "code": "MC",
@@ -22,6 +30,7 @@
   "current_ability": 80,
   "potential_ability": 87,
   "history": [
-    { "s": 2025, "c": 107234, "p": 13 }
+    { "s": 2025, "c": 107234, "p": 13 },
+    { "s": 2026, "c": 301331, "p": 8 }
   ]
 }

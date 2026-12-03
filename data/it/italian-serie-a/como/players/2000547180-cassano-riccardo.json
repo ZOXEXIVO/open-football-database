@@ -1,0 +1,35 @@
+{
+  "id": 2000547180,
+  "first_name": "Riccardo",
+  "last_name": "Cassano",
+  "birth_date": "2009-03-18",
+  "country_id": 776,
+  "club_id": 1123,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 7, "hea": 6, "lon": 8, "mar": 7, "pas": 12, "tck": 11, "fir": 11, "tec": 11, "lth": 5},
+      "mental": {"otb": 8, "vis": 13, "ant": 11, "dec": 11, "pos": 9, "fla": 11, "tea": 10, "wor": 11, "ldr": 7, "bra": 10, "agg": 11, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 11, "str": 7, "sta": 10, "pac": 10, "jum": 11, "bal": 11, "agi": 10},
+      "hidden": {"dir": 8, "cns": 10, "imp": 10, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -75,
+  "history": [
+    { "s": 2025, "c": 1123, "p": 0 }
+  ]
+}

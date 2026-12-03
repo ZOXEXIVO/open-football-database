@@ -1,0 +1,50 @@
+{
+  "id": 2000551908,
+  "first_name": "Tomo",
+  "last_name": "Mujanović",
+  "birth_date": "2009-09-17",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "person": {"amb": 12, "pro": 11},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 9, "hea": 5, "lon": 7, "mar": 3, "pas": 9, "pen": 11, "tck": 4, "fir": 10, "tec": 11, "lth": 5},
+      "mental": {"otb": 10, "vis": 9, "ant": 9, "dec": 7, "pos": 4, "fla": 10, "tea": 10, "wor": 10, "ldr": 5, "bra": 7, "agg": 8, "cnt": 7},
+      "physical": {"acc": 13, "str": 5, "sta": 8, "pac": 13, "jum": 6, "bal": 10, "agi": 14},
+      "hidden": {"ver": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

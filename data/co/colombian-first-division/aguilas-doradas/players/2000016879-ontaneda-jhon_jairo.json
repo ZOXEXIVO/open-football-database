@@ -1,0 +1,48 @@
+{
+  "id": 2000016879,
+  "first_name": "Jhon Jairo",
+  "last_name": "Ontaneda",
+  "birth_date": "1996-06-02",
+  "country_id": 1654,
+  "club_id": 8830831,
+  "attrs": {
+    "person": {"ada": 10, "amb": 10, "loy": 13, "pre": 14, "pro": 13, "spo": 13, "tem": 10, "con": 6},
+    "player": {
+      "technical": {"cro": 6, "dri": 7, "fin": 6, "hea": 12, "lon": 6, "mar": 14, "pas": 10, "pen": 7, "tck": 15, "fir": 10, "tec": 9, "cor": 6, "lth": 8, "fre": 5},
+      "mental": {"otb": 7, "vis": 8, "ant": 14, "dec": 11, "pos": 16, "fla": 8, "tea": 9, "wor": 8, "ldr": 14, "bra": 12, "agg": 12, "det": 10, "cmp": 11, "cnt": 8},
+      "physical": {"acc": 9, "str": 15, "sta": 12, "pac": 11, "jum": 13, "bal": 14, "agi": 13, "nat": 12},
+      "hidden": {"dir": 13, "cns": 12, "imp": 11, "ver": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 116,
+  "potential_ability": 117,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 80000718, "p": 0 },
+    { "s": 2016, "c": 2000457481, "p": 0 },
+    { "s": 2017, "c": 2000086323, "p": 4 },
+    { "s": 2018, "c": 2000075053, "p": 8 },
+    { "s": 2019, "c": 86042790, "p": 0 },
+    { "s": 2020, "c": 86042790, "p": 17, "g": 1 },
+    { "s": 2021, "c": 86030096, "p": 25 },
+    { "s": 2022, "c": 86030096, "p": 29, "g": 2 },
+    { "s": 2023, "c": 86030096, "p": 27 },
+    { "s": 2024, "c": 308091, "p": 29, "g": 1 },
+    { "s": 2025, "c": 308091, "p": 36, "g": 4 },
+    { "s": 2026, "c": 308091, "p": 16 }
+  ]
+}

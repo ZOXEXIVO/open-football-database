@@ -1,0 +1,64 @@
+{
+  "id": 53177207,
+  "first_name": "Karl Martin",
+  "last_name": "Rolstad",
+  "birth_date": "2001-01-31",
+  "country_id": 786,
+  "club_id": 1300612,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 16, "pre": 15, "pro": 12, "spo": 10, "tem": 14, "con": 8},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 8, "hea": 8, "lon": 7, "mar": 9, "pas": 9, "pen": 4, "tck": 9, "fir": 10, "tec": 10, "cor": 11, "lth": 9, "fre": 7},
+      "mental": {"otb": 10, "vis": 6, "ant": 9, "dec": 9, "pos": 10, "fla": 13, "tea": 14, "wor": 14, "ldr": 12, "bra": 14, "agg": 14, "det": 15, "cmp": 8, "cnt": 9},
+      "physical": {"acc": 13, "str": 7, "sta": 14, "pac": 12, "jum": 8, "bal": 7, "agi": 11, "nat": 7},
+      "hidden": {"dir": 13, "cns": 14, "inj": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": 103,
+  "contract": {
+    "salary": 24752,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 1399, "p": 0 },
+    { "s": 2018, "c": 1399, "p": 0 },
+    { "s": 2018, "c": 53153483, "p": 13, "g": 3 },
+    { "s": 2019, "c": 1399, "p": 2 },
+    { "s": 2019, "c": 53153483, "p": 17, "g": 2 },
+    { "s": 2020, "c": 1399, "p": 18 },
+    { "s": 2021, "c": 1357, "p": 4 },
+    { "s": 2021, "c": 1399, "p": 7 },
+    { "s": 2021, "c": 53153483, "p": 1 },
+    { "s": 2022, "c": 1399, "p": 19 },
+    { "s": 2022, "c": 53153483, "p": 9, "g": 3 },
+    { "s": 2023, "c": 1399, "p": 22, "g": 2 },
+    { "s": 2024, "c": 1399, "p": 9, "g": 2 },
+    { "s": 2025, "c": 1399, "p": 19, "g": 1 },
+    { "s": 2026, "c": 1399, "p": 7 }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 76065232,
+  "first_name": "Leonardo",
+  "last_name": "Ospino",
+  "birth_date": "2000-08-06",
+  "country_id": 1653,
+  "club_id": 5300361,
+  "attrs": {
+    "person": {"amb": 10, "pro": 9},
+    "player": {
+      "mental": {"dec": 10, "det": 10, "cnt": 10},
+      "physical": {"acc": 13, "str": 10, "sta": 11, "pac": 12, "jum": 7, "bal": 10, "agi": 10, "nat": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 75,
+  "potential_ability": 100,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 76058672, "p": 0 },
+    { "s": 2019, "c": 309353, "p": 0 },
+    { "s": 2022, "c": 2000094829, "p": 7, "g": 1 }
+  ]
+}

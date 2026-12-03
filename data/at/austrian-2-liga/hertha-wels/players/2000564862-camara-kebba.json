@@ -1,0 +1,35 @@
+{
+  "id": 2000564862,
+  "first_name": "Kebba",
+  "last_name": "Camara",
+  "birth_date": "2008-01-26",
+  "country_id": 20,
+  "club_id": 2000263051,
+  "attrs": {
+    "person": {"ada": 14, "amb": 14, "loy": 11, "pre": 12, "pro": 14, "spo": 13, "tem": 13, "con": 3},
+    "player": {
+      "technical": {"cro": 6, "dri": 9, "fin": 7, "hea": 6, "lon": 8, "mar": 8, "pas": 11, "pen": 7, "tck": 9, "fir": 10, "tec": 10, "cor": 7, "lth": 4, "fre": 7},
+      "mental": {"otb": 10, "vis": 10, "ant": 10, "dec": 9, "pos": 10, "fla": 9, "tea": 11, "wor": 11, "ldr": 8, "bra": 9, "agg": 10, "det": 13, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 14, "str": 9, "sta": 11, "pac": 12, "jum": 7, "bal": 10, "agi": 14, "nat": 12},
+      "hidden": {"dir": 6, "cns": 12, "imp": 11, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 42432,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": 2000535913,
+  "first_name": "Yeiner",
+  "last_name": "Romero",
+  "birth_date": "2008-01-25",
+  "country_id": 1653,
+  "club_id": 426,
+  "attrs": {
+    "player": {
+      "technical": {"lth": 14},
+      "physical": {"acc": 14, "pac": 14, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000365098, "p": 6, "g": 1 },
+    { "s": 2025, "c": 426, "p": 0 }
+  ]
+}

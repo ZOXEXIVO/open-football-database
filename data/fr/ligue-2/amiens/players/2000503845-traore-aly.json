@@ -5,6 +5,11 @@
   "birth_date": "2009-02-02",
   "country_id": 769,
   "club_id": 831,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 13}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -12,5 +17,9 @@
     }
   ],
   "current_ability": 65,
-  "potential_ability": -65
+  "potential_ability": -65,
+  "history": [
+    { "s": 2025, "c": 831, "p": 5 },
+    { "s": 2025, "c": 49034755, "p": 1 }
+  ]
 }

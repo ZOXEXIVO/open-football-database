@@ -1,0 +1,46 @@
+{
+  "id": 2000297440,
+  "first_name": "Quim",
+  "last_name": "Junyent",
+  "birth_date": "2007-03-25",
+  "country_id": 796,
+  "club_id": 1661,
+  "attrs": {
+    "person": {"ada": 8, "amb": 12, "loy": 14, "pre": 12, "pro": 14, "spo": 12, "tem": 14, "con": 6},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 9, "hea": 6, "lon": 9, "mar": 6, "pas": 13, "pen": 8, "tck": 7, "fir": 13, "tec": 14, "cor": 10, "lth": 6, "fre": 10},
+      "mental": {"otb": 10, "vis": 14, "ant": 10, "dec": 13, "pos": 7, "fla": 14, "tea": 11, "wor": 9, "ldr": 8, "bra": 9, "agg": 8, "det": 14, "cmp": 12, "cnt": 8},
+      "physical": {"acc": 11, "str": 8, "sta": 11, "pac": 10, "jum": 6, "bal": 12, "agi": 12, "nat": 14},
+      "hidden": {"dir": 12, "cns": 12, "imp": 12, "inj": 6, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 108,
+  "potential_ability": -75,
+  "contract": {
+    "salary": 214396,
+    "expiration": "2032-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 1708, "p": 0 },
+    { "s": 2023, "c": 1708, "p": 0 },
+    { "s": 2024, "c": 1708, "p": 0 },
+    { "s": 2025, "c": 1668, "p": 6 },
+    { "s": 2025, "c": 1708, "p": 0 }
+  ]
+}

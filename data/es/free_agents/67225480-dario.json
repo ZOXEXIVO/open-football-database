@@ -4,6 +4,15 @@
   "last_name": "",
   "birth_date": "1999-01-01",
   "country_id": 796,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 9},
+      "mental": {"otb": 2, "vis": 6, "ant": 12, "dec": 11, "pos": 10, "fla": 4, "tea": 12, "ldr": 7, "bra": 7, "agg": 8, "det": 13, "cmp": 6, "cnt": 12},
+      "physical": {"acc": 8, "str": 12, "sta": 12, "pac": 9, "jum": 13, "bal": 11, "agi": 12, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 13, "cmd": 12, "com": 11, "kic": 13, "thr": 11, "one": 12, "ref": 13, "ecc": 6, "rus": 11, "pun": 11},
+      "hidden": {"cns": 8, "imp": 7, "inj": 6}
+    }
+  },
   "positions": [
     {
       "code": "GK",
@@ -15,5 +24,19 @@
     "right": 40
   },
   "current_ability": 96,
-  "potential_ability": 126
+  "potential_ability": 126,
+  "history": [
+    { "s": 2014, "c": 1749, "p": 0 },
+    { "s": 2015, "c": 1736, "p": 0 },
+    { "s": 2016, "c": 1736, "p": 0 },
+    { "s": 2017, "c": 1736, "p": 0 },
+    { "s": 2018, "c": 4212216, "p": 28 },
+    { "s": 2019, "c": 1503308, "p": 6 },
+    { "s": 2020, "c": 1503308, "p": 12 },
+    { "s": 2021, "c": 4200564, "p": 26 },
+    { "s": 2022, "c": 4200564, "p": 9 },
+    { "s": 2023, "c": 4200564, "p": 3 },
+    { "s": 2024, "c": 67060765, "p": 0 },
+    { "s": 2025, "c": 4212275, "p": 9 }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": 2000450134,
+  "first_name": "Marcel",
+  "last_name": "Alphonsus",
+  "birth_date": "2009-04-09",
+  "country_id": 755,
+  "club_id": 16273047,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 6, "fir": 7, "tec": 6},
+      "mental": {"otb": 5, "vis": 9, "ant": 10, "dec": 10, "pos": 10, "fla": 7, "tea": 10, "wor": 10, "ldr": 8, "bra": 10, "agg": 7, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 10, "str": 11, "sta": 10, "pac": 10, "jum": 13, "bal": 9, "agi": 9, "nat": 10},
+      "goalkeeping": {"han": 11, "aer": 11, "cmd": 10, "com": 9, "kic": 11, "thr": 9, "one": 10, "ref": 12, "ecc": 5, "rus": 10, "pun": 8},
+      "hidden": {"dir": 5, "cns": 9, "imp": 10, "inj": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 8892,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 152, "p": 0 }
+  ]
+}

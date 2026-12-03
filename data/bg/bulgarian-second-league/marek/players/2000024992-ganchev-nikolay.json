@@ -1,0 +1,41 @@
+{
+  "id": 2000024992,
+  "first_name": "Nikolay",
+  "last_name": "Ganchev",
+  "birth_date": "1999-10-16",
+  "country_id": 760,
+  "club_id": 138447,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 12, "dri": 9, "fin": 9, "hea": 11, "lon": 8, "mar": 5, "pas": 9, "tck": 8, "fir": 12, "tec": 10, "cor": 11},
+      "mental": {"otb": 11, "vis": 8, "ant": 9, "dec": 11, "pos": 6, "fla": 13, "tea": 11, "wor": 12, "ldr": 9, "det": 11},
+      "physical": {"acc": 12, "str": 13, "sta": 10, "pac": 11, "bal": 10, "agi": 11},
+      "hidden": {"dir": 8, "cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 89,
+  "potential_ability": 108,
+  "history": [
+    { "s": 2020, "c": 7506018, "p": 11, "g": 2 },
+    { "s": 2020, "c": 22070174, "p": 4 },
+    { "s": 2021, "c": 138447, "p": 12 },
+    { "s": 2023, "c": 138447, "p": 31, "g": 10 },
+    { "s": 2024, "c": 138447, "p": 33, "g": 8 },
+    { "s": 2025, "c": 353, "p": 1 },
+    { "s": 2025, "c": 7500388, "p": 14, "g": 2 }
+  ]
+}

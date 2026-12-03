@@ -6,8 +6,11 @@
   "country_id": 1649,
   "club_id": 89,
   "attrs": {
+    "person": {"tem": 9},
     "player": {
-      "physical": {"jum": 8}
+      "mental": {"fla": 13},
+      "physical": {"jum": 6},
+      "hidden": {"ver": 10}
     }
   },
   "positions": [
@@ -34,7 +37,8 @@
   "history": [
     { "s": 2022, "c": 67035574, "p": 0 },
     { "s": 2023, "c": 1736, "p": 0 },
-    { "s": 2024, "c": 1736, "p": 0 }
+    { "s": 2024, "c": 1736, "p": 0 },
+    { "s": 2026, "c": 89, "p": 7 }
   ],
   "ids": {
     "transfermarkt.com": "1298533"

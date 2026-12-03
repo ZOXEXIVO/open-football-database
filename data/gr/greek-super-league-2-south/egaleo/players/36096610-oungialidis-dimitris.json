@@ -5,6 +5,15 @@
   "birth_date": "1994-10-24",
   "country_id": 772,
   "club_id": 129657,
+  "attrs": {
+    "person": {"amb": 12, "loy": 12, "pre": 16, "pro": 13, "spo": 4, "tem": 7, "con": 7},
+    "player": {
+      "technical": {"cro": 9, "dri": 8, "fin": 4, "hea": 4, "lon": 7, "mar": 8, "pas": 7, "pen": 4, "tck": 8, "fir": 8, "tec": 8, "cor": 8, "lth": 12, "fre": 3},
+      "mental": {"otb": 7, "vis": 6, "ant": 8, "dec": 11, "pos": 11, "fla": 8, "tea": 12, "wor": 13, "ldr": 10, "bra": 14, "agg": 13, "det": 16, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 13, "str": 8, "sta": 12, "pac": 11, "jum": 7, "bal": 13, "agi": 14, "nat": 13},
+      "hidden": {"dir": 16, "cns": 12, "imp": 13, "inj": 6, "ver": 9}
+    }
+  },
   "positions": [
     {
       "code": "DL",
@@ -45,6 +54,7 @@
     { "s": 2022, "c": 676958, "p": 10 },
     { "s": 2022, "c": 686660, "p": 4 },
     { "s": 2023, "c": 677885, "p": 17 },
-    { "s": 2024, "c": 129657, "p": 16 }
+    { "s": 2024, "c": 129657, "p": 16 },
+    { "s": 2025, "c": 129657, "p": 18 }
   ]
 }

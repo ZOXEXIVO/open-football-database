@@ -1,0 +1,48 @@
+{
+  "id": 2000095194,
+  "first_name": "Dan",
+  "last_name": "Spătaru",
+  "birth_date": "2005-03-29",
+  "country_id": 790,
+  "club_id": 57111101,
+  "attrs": {
+    "person": {"ada": 8, "amb": 13, "loy": 12, "pre": 9, "pro": 13, "spo": 13, "tem": 13, "con": 7},
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 11, "hea": 7, "lon": 10, "mar": 8, "pas": 12, "pen": 8, "tck": 8, "fir": 12, "tec": 12, "cor": 9, "lth": 3, "fre": 5},
+      "mental": {"otb": 11, "vis": 12, "ant": 10, "dec": 10, "pos": 7, "fla": 13, "tea": 10, "wor": 10, "ldr": 5, "bra": 9, "agg": 9, "det": 13, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 12, "str": 8, "sta": 8, "pac": 12, "jum": 8, "bal": 9, "agi": 12, "nat": 12},
+      "hidden": {"dir": 7, "cns": 9, "imp": 10, "inj": 7, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 83,
+  "potential_ability": 92,
+  "contract": {
+    "salary": 22308,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 57187799, "p": 24, "g": 5 },
+    { "s": 2022, "c": 2000105297, "p": 22, "g": 4 },
+    { "s": 2023, "c": 1513, "p": 0 },
+    { "s": 2024, "c": 57000252, "p": 2 },
+    { "s": 2024, "c": 57053599, "p": 17, "g": 6 },
+    { "s": 2025, "c": 57053599, "p": 16, "g": 1 },
+    { "s": 2025, "c": 57117617, "p": 12, "g": 5 }
+  ]
+}

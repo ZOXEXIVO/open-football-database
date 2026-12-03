@@ -1,0 +1,52 @@
+{
+  "id": 2000085053,
+  "first_name": "Kenneth",
+  "last_name": "Semakula",
+  "birth_date": "2002-11-04",
+  "country_id": 52,
+  "club_id": 529014,
+  "attrs": {
+    "person": {"ada": 11, "amb": 12, "loy": 8},
+    "player": {
+      "technical": {"cro": 7, "dri": 8, "fin": 5, "hea": 11, "lon": 6, "mar": 11, "pas": 12, "tck": 12, "fir": 11, "tec": 11, "cor": 5, "fre": 5},
+      "mental": {"otb": 10, "vis": 13, "ant": 13, "dec": 12, "pos": 12, "fla": 10, "tea": 13, "wor": 12, "ldr": 12, "bra": 13, "agg": 12, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 11, "str": 13, "sta": 13, "pac": 12, "jum": 11, "bal": 13, "agi": 12, "nat": 10},
+      "hidden": {"cns": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 100,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 36, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2020, "c": 13227883, "p": 7 },
+    { "s": 2020, "c": 39036495, "p": 10 },
+    { "s": 2021, "c": 131246, "p": 18 },
+    { "s": 2022, "c": 131246, "p": 23 },
+    { "s": 2023, "c": 131246, "p": 28, "g": 1 },
+    { "s": 2024, "c": 401149, "p": 19 },
+    { "s": 2025, "c": 7920361, "p": 11 }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 57141082,
+  "first_name": "Andreas",
+  "last_name": "Mihaiu",
+  "birth_date": "1998-08-19",
+  "country_id": 790,
+  "club_id": 57055056,
+  "attrs": {
+    "person": {"ada": 13, "amb": 12, "loy": 14, "pre": 8, "pro": 12, "spo": 12, "tem": 10, "con": 3},
+    "player": {
+      "technical": {"cro": 13, "dri": 11, "fin": 10, "hea": 8, "lon": 11, "mar": 7, "pas": 11, "pen": 11, "tck": 7, "fir": 12, "tec": 11, "cor": 11, "lth": 4, "fre": 11},
+      "mental": {"otb": 12, "vis": 11, "ant": 11, "dec": 9, "pos": 7, "fla": 13, "tea": 10, "wor": 10, "ldr": 7, "bra": 10, "agg": 10, "det": 10, "cmp": 9, "cnt": 9},
+      "physical": {"acc": 11, "str": 7, "sta": 8, "pac": 11, "jum": 8, "bal": 9, "agi": 12, "nat": 13},
+      "hidden": {"dir": 5, "cns": 8, "imp": 10, "inj": 5, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": 108,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 7540046, "p": 5 },
+    { "s": 2017, "c": 57057253, "p": 24, "g": 7 },
+    { "s": 2018, "c": 57066631, "p": 29, "g": 1 },
+    { "s": 2019, "c": 1500, "p": 17 },
+    { "s": 2020, "c": 1500, "p": 16, "g": 1 },
+    { "s": 2020, "c": 7540046, "p": 6, "g": 4 },
+    { "s": 2021, "c": 1500, "p": 10, "g": 1 },
+    { "s": 2021, "c": 7540046, "p": 1, "g": 1 },
+    { "s": 2022, "c": 57066631, "p": 11, "g": 1 },
+    { "s": 2023, "c": 57161868, "p": 14, "g": 3 },
+    { "s": 2024, "c": 57055056, "p": 19, "g": 2 },
+    { "s": 2024, "c": 57161868, "p": 2 },
+    { "s": 2025, "c": 57055056, "p": 13 },
+    { "s": 2025, "c": 57142845, "p": 11, "g": 5 }
+  ]
+}

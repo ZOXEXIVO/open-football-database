@@ -1,0 +1,38 @@
+{
+  "id": 2000547099,
+  "first_name": "Lautaro",
+  "last_name": "Blengio",
+  "birth_date": "2009-08-14",
+  "country_id": 1657,
+  "club_id": 1926,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "fir": 11, "tec": 12},
+      "mental": {"dec": 6},
+      "physical": {"acc": 12, "str": 5, "pac": 8, "jum": 6, "agi": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 5
+  },
+  "current_ability": 77,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2025, "c": 1926, "p": 0 }
+  ]
+}

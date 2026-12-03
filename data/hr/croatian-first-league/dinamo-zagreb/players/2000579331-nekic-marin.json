@@ -1,0 +1,36 @@
+{
+  "id": 2000579331,
+  "first_name": "Marin",
+  "last_name": "Nekić",
+  "birth_date": "2010-02-16",
+  "country_id": 761,
+  "club_id": 432,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 11, "fin": 11, "mar": 3, "pas": 8, "tck": 5, "fir": 10, "tec": 10},
+      "mental": {"vis": 10, "dec": 7, "fla": 10, "agg": 8},
+      "physical": {"acc": 13, "str": 7, "sta": 9, "pac": 11, "jum": 12, "agi": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 50
+  },
+  "current_ability": 72,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-01-18",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 432, "p": 0 },
+    { "s": 2025, "c": 432, "p": 0 }
+  ]
+}

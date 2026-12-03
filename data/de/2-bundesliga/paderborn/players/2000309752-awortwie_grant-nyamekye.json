@@ -1,0 +1,47 @@
+{
+  "id": 2000309752,
+  "first_name": "Nyamekye",
+  "last_name": "Awortwie-Grant",
+  "birth_date": "2000-08-07",
+  "country_id": 771,
+  "club_id": 121198,
+  "attrs": {
+    "person": {"ada": 8, "amb": 13, "loy": 3, "pre": 12, "pro": 12, "spo": 12, "tem": 12, "con": 8},
+    "player": {
+      "technical": {"cro": 8, "dri": 12, "fin": 6, "hea": 12, "lon": 7, "mar": 13, "pas": 10, "pen": 6, "tck": 13, "fir": 9, "tec": 9, "cor": 3, "lth": 8, "fre": 4},
+      "mental": {"otb": 8, "vis": 9, "ant": 12, "dec": 11, "pos": 13, "fla": 8, "tea": 11, "wor": 13, "ldr": 8, "bra": 14, "agg": 14, "det": 14, "cmp": 10, "cnt": 12},
+      "physical": {"acc": 13, "str": 15, "sta": 11, "pac": 15, "jum": 16, "bal": 15, "agi": 12, "nat": 8},
+      "hidden": {"dir": 10, "cns": 13, "imp": 10, "inj": 12, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 116,
+  "potential_ability": 125,
+  "contract": {
+    "salary": 299780,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2018, "c": 2000074585, "p": 2 },
+    { "s": 2019, "c": 35102288, "p": 3 },
+    { "s": 2020, "c": 91174427, "p": 7, "g": 1 },
+    { "s": 2021, "c": 91174427, "p": 33, "g": 3 },
+    { "s": 2022, "c": 880284, "p": 8 },
+    { "s": 2022, "c": 91156642, "p": 6, "g": 2 },
+    { "s": 2023, "c": 880284, "p": 17, "g": 1 },
+    { "s": 2023, "c": 91156642, "p": 1 },
+    { "s": 2024, "c": 954, "p": 20, "g": 1 },
+    { "s": 2025, "c": 2240, "p": 33 }
+  ]
+}

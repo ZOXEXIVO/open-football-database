@@ -1,0 +1,52 @@
+{
+  "id": 2000171013,
+  "first_name": "Vincent",
+  "last_name": "Manuba",
+  "birth_date": "2005-07-01",
+  "country_id": 771,
+  "club_id": 915,
+  "attrs": {
+    "person": {"amb": 10, "loy": 16, "pro": 12, "spo": 12, "tem": 18, "con": 4},
+    "player": {
+      "technical": {"cro": 11, "dri": 10, "fin": 6, "hea": 8, "lon": 6, "mar": 10, "pas": 11, "pen": 6, "tck": 11, "fir": 11, "tec": 11, "cor": 8, "lth": 15, "fre": 6},
+      "mental": {"otb": 10, "vis": 9, "ant": 11, "dec": 9, "pos": 11, "fla": 10, "tea": 12, "wor": 12, "ldr": 7, "bra": 11, "agg": 6, "det": 12, "cmp": 9, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 13, "pac": 12, "jum": 11, "bal": 11, "agi": 11, "nat": 8},
+      "hidden": {"dir": 4, "cns": 10, "imp": 10, "inj": 14, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 115,
+  "contract": {
+    "salary": 128492,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2015, "c": 91149159, "p": 0 },
+    { "s": 2016, "c": 915, "p": 0 },
+    { "s": 2017, "c": 915, "p": 0 },
+    { "s": 2018, "c": 915, "p": 0 },
+    { "s": 2019, "c": 915, "p": 0 },
+    { "s": 2020, "c": 915, "p": 0 },
+    { "s": 2021, "c": 915, "p": 0 },
+    { "s": 2022, "c": 915, "p": 0 },
+    { "s": 2023, "c": 103287, "p": 22 },
+    { "s": 2024, "c": 103287, "p": 8 },
+    { "s": 2025, "c": 103287, "p": 18 }
+  ]
+}

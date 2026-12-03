@@ -1,0 +1,35 @@
+{
+  "id": 2000572309,
+  "first_name": "Jack",
+  "last_name": "Duffy",
+  "birth_date": "2009-11-23",
+  "country_id": 765,
+  "club_id": 691,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 11, "pro": 13, "spo": 12, "tem": 12, "con": 5},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 6, "hea": 6, "lon": 8, "mar": 5, "pas": 11, "pen": 6, "tck": 7, "fir": 10, "tec": 9, "cor": 7, "lth": 4, "fre": 7},
+      "mental": {"otb": 8, "vis": 10, "ant": 7, "dec": 7, "pos": 8, "fla": 6, "tea": 10, "wor": 13, "ldr": 6, "bra": 6, "agg": 7, "det": 13, "cmp": 9, "cnt": 6},
+      "physical": {"acc": 11, "str": 8, "sta": 14, "pac": 11, "jum": 11, "bal": 9, "agi": 9, "nat": 14},
+      "hidden": {"dir": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 30,
+    "right": 100
+  },
+  "current_ability": 58,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

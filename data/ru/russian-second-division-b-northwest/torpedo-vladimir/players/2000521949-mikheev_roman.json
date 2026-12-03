@@ -8,7 +8,8 @@
   "attrs": {
     "player": {
       "mental": {"cnt": 9},
-      "goalkeeping": {"kic": 7, "ref": 10}
+      "goalkeeping": {"aer": 11, "cmd": 6, "kic": 7, "ref": 10},
+      "hidden": {"cns": 11}
     }
   },
   "positions": [
@@ -30,7 +31,8 @@
     "contract_type": "FullTime"
   },
   "history": [
-    { "s": 2025, "c": 477429, "p": 1 }
+    { "s": 2025, "c": 477429, "p": 1 },
+    { "s": 2025, "c": 8060973, "p": 8 }
   ],
   "ids": {
     "transfermarkt.com": "1465970"

@@ -8,7 +8,7 @@
   "attrs": {
     "player": {
       "mental": {"dec": 8, "cnt": 7},
-      "goalkeeping": {"han": 10, "cmd": 11, "kic": 7, "one": 10, "ref": 12, "ecc": 3}
+      "goalkeeping": {"han": 12, "cmd": 11, "com": 10, "kic": 7, "thr": 11, "one": 10, "ref": 12, "ecc": 3, "rus": 9}
     }
   },
   "positions": [
@@ -30,6 +30,10 @@
     "started": "2025-07-01",
     "contract_type": "FullTime"
   },
+  "history": [
+    { "s": 2025, "c": 722, "p": 0 },
+    { "s": 2025, "c": 2000026827, "p": 2 }
+  ],
   "ids": {
     "transfermarkt.com": "1170888"
   }

@@ -1,0 +1,42 @@
+{
+  "id": 2000431722,
+  "first_name": "Alvin",
+  "last_name": "Doucet",
+  "birth_date": "2003-05-21",
+  "country_id": 769,
+  "club_id": 831,
+  "attrs": {
+    "person": {"amb": 11, "loy": 11, "pre": 11, "pro": 11, "spo": 12, "tem": 10, "con": 7},
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 11, "hea": 14, "lon": 10, "mar": 6, "pas": 11, "pen": 12, "tck": 6, "fir": 11, "tec": 10, "cor": 5, "lth": 7, "fre": 7},
+      "mental": {"otb": 11, "vis": 10, "ant": 11, "dec": 10, "pos": 7, "fla": 10, "tea": 12, "wor": 13, "ldr": 7, "bra": 13, "agg": 12, "det": 12, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 8, "str": 14, "sta": 11, "pac": 10, "jum": 16, "bal": 13, "agi": 9, "nat": 14},
+      "hidden": {"dir": 7, "cns": 12, "inj": 7, "ver": 6}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 87,
+  "potential_ability": 96,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 34009637, "p": 0 },
+    { "s": 2022, "c": 1965, "p": 5 },
+    { "s": 2022, "c": 50046316, "p": 0 },
+    { "s": 2023, "c": 860, "p": 3 },
+    { "s": 2024, "c": 854, "p": 21, "g": 8 },
+    { "s": 2025, "c": 8426573, "p": 29, "g": 7 }
+  ]
+}

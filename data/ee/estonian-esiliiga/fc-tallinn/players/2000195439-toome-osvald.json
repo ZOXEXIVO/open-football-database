@@ -1,0 +1,45 @@
+{
+  "id": 2000195439,
+  "first_name": "Osvald",
+  "last_name": "Toome",
+  "birth_date": "2005-11-07",
+  "country_id": 766,
+  "club_id": 2000085398,
+  "attrs": {
+    "player": {
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "current_ability": 33,
+  "potential_ability": 45,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 31000549, "p": 1 },
+    { "s": 2023, "c": 47081040, "p": 16, "g": 10 },
+    { "s": 2024, "c": 47081040, "p": 2 },
+    { "s": 2025, "c": 31000549, "p": 14 },
+    { "s": 2025, "c": 47081040, "p": 12, "g": 1 }
+  ]
+}

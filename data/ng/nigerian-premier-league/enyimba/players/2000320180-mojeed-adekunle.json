@@ -7,7 +7,10 @@
   "club_id": 12016125,
   "attrs": {
     "player": {
-      "hidden": {"cns": 11}
+      "technical": {"cro": 8, "dri": 12, "fin": 12, "hea": 7, "lon": 9, "mar": 2, "pas": 9, "pen": 11, "tck": 3, "fir": 11, "tec": 11, "cor": 6, "lth": 4, "fre": 7},
+      "mental": {"otb": 12, "vis": 9, "ant": 12, "dec": 11, "pos": 3, "fla": 12, "tea": 9, "wor": 11, "ldr": 5, "bra": 10, "agg": 10, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 13, "str": 8, "sta": 10, "pac": 11, "jum": 6, "bal": 10, "agi": 14, "nat": 12},
+      "hidden": {"dir": 4, "cns": 11, "imp": 11, "inj": 5, "ver": 12}
     }
   },
   "positions": [
@@ -34,5 +37,8 @@
   "loan": {
     "to_club_id": 5340749,
     "expiration": "2027-06-30",    "wage_contribution_pct": 100
-  }
+  },
+  "history": [
+    { "s": 2025, "c": 5340749, "p": 3 }
+  ]
 }

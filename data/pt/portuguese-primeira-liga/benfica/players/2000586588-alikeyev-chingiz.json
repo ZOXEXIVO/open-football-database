@@ -1,0 +1,40 @@
+{
+  "id": 2000586588,
+  "first_name": "Chingiz",
+  "last_name": "Alikeyev",
+  "birth_date": "2010-03-24",
+  "country_id": 119,
+  "club_id": 1487,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 11, "fin": 6, "hea": 6, "lon": 8, "mar": 6, "pas": 8, "pen": 8, "tck": 5, "fir": 8, "tec": 9, "cor": 7, "lth": 6, "fre": 8},
+      "mental": {"otb": 10, "vis": 9, "ant": 8, "dec": 8, "pos": 8, "fla": 8, "tea": 11, "wor": 12, "ldr": 5, "bra": 9, "agg": 9, "cmp": 7, "cnt": 8},
+      "physical": {"acc": 12, "str": 9, "sta": 8, "pac": 12, "jum": 7, "bal": 10, "agi": 11, "nat": 13},
+      "hidden": {"dir": 7, "cns": 9, "imp": 9, "inj": 5, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 70,
+  "potential_ability": -6,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 1487, "p": 0 }
+  ]
+}

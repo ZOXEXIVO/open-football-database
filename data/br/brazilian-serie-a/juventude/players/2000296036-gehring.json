@@ -6,12 +6,7 @@
   "country_id": 1651,
   "club_id": 327,
   "attrs": {
-    "person": {"pre": 7},
-    "player": {
-      "mental": {"det": 8},
-      "physical": {"jum": 10},
-      "hidden": {"dir": 13}
-    }
+    "person": {"pre": 7}
   },
   "positions": [
     {
@@ -43,6 +38,7 @@
     "wage_contribution_pct": 100
   },
   "history": [
-    { "s": 2023, "c": 327, "p": 12 }
+    { "s": 2023, "c": 327, "p": 12 },
+    { "s": 2026, "c": 301316, "p": 2 }
   ]
 }

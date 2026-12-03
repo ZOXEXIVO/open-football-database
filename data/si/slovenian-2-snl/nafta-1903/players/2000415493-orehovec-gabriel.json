@@ -5,6 +5,12 @@
   "birth_date": "2008-07-15",
   "country_id": 761,
   "club_id": 5410637,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 10, "tec": 9},
+      "physical": {"pac": 10, "jum": 8}
+    }
+  },
   "positions": [
     {
       "code": "ML",
@@ -30,6 +36,7 @@
   "current_ability": 58,
   "potential_ability": -5,
   "history": [
-    { "s": 2024, "c": 5410637, "p": 0 }
+    { "s": 2024, "c": 5410637, "p": 0 },
+    { "s": 2025, "c": 5410637, "p": 0 }
   ]
 }

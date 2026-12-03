@@ -1,0 +1,35 @@
+{
+  "id": 2000584422,
+  "first_name": "Matteus",
+  "last_name": "Nguyen",
+  "birth_date": "2008-02-23",
+  "country_id": 786,
+  "club_id": 1378,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 5, "hea": 7, "lon": 5, "mar": 8, "pas": 10, "tck": 11, "fir": 8, "tec": 10, "cor": 10},
+      "mental": {"otb": 10, "ant": 10, "dec": 10, "pos": 10, "ldr": 5},
+      "physical": {"acc": 13, "str": 6, "sta": 9, "pac": 10, "jum": 6, "bal": 8, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 71,
+  "potential_ability": -6,
+  "history": [
+    { "s": 2024, "c": 53072646, "p": 0 },
+    { "s": 2025, "c": 53072646, "p": 0 }
+  ]
+}

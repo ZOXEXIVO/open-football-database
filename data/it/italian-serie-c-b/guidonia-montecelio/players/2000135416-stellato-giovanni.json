@@ -8,11 +8,11 @@
   "attrs": {
     "person": {"ada": 10, "amb": 12},
     "player": {
-      "technical": {"hea": 5, "pas": 9, "fir": 10, "tec": 11},
-      "mental": {"otb": 6, "vis": 7, "ant": 10, "dec": 10, "pos": 11, "fla": 7, "tea": 9, "wor": 10, "ldr": 6, "bra": 8, "agg": 9, "det": 11, "cmp": 11, "cnt": 12},
-      "physical": {"acc": 10, "str": 9, "sta": 12, "pac": 9, "jum": 11, "bal": 15, "agi": 11, "nat": 10},
-      "goalkeeping": {"han": 10, "aer": 10, "cmd": 8, "com": 12, "kic": 10, "thr": 10, "one": 12, "ref": 13},
-      "hidden": {"imp": 7}
+      "technical": {"hea": 5, "pas": 9, "fir": 10, "tec": 10},
+      "mental": {"otb": 6, "vis": 8, "ant": 8, "dec": 8, "pos": 13, "fla": 7, "tea": 11, "wor": 11, "ldr": 6, "bra": 10, "agg": 9, "det": 11, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 11, "str": 9, "sta": 12, "pac": 10, "jum": 11, "bal": 13, "agi": 11, "nat": 11},
+      "goalkeeping": {"han": 9, "aer": 11, "cmd": 8, "com": 12, "kic": 11, "thr": 11, "one": 12, "ref": 13},
+      "hidden": {"cns": 7, "imp": 7}
     }
   },
   "positions": [
@@ -36,7 +36,8 @@
     { "s": 2021, "c": 2199, "p": 0 },
     { "s": 2022, "c": 2199, "p": 0 },
     { "s": 2023, "c": 6100223, "p": 31 },
-    { "s": 2024, "c": 6100223, "p": 32 }
+    { "s": 2024, "c": 6100223, "p": 32 },
+    { "s": 2025, "c": 2000384267, "p": 18 }
   ],
   "ids": {
     "transfermarkt.com": "901035"

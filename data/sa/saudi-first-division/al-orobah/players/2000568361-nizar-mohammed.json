@@ -1,0 +1,35 @@
+{
+  "id": 2000568361,
+  "first_name": "Mohammed",
+  "last_name": "Nizar",
+  "birth_date": "2006-07-11",
+  "country_id": 46,
+  "club_id": 7920357,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"dri": 11, "fir": 10},
+      "mental": {"otb": 9, "ant": 8, "dec": 7, "ldr": 4, "cmp": 8},
+      "physical": {"acc": 13, "str": 7, "sta": 10, "pac": 10, "jum": 7, "bal": 13, "agi": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -4,
+  "history": [
+    { "s": 2025, "c": 7920357, "p": 0 }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 2000232164,
+  "first_name": "Gonzalo",
+  "last_name": "Fernández",
+  "birth_date": "2003-08-03",
+  "country_id": 1649,
+  "club_id": 102479,
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 101,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 952710, "p": 3 },
+    { "s": 2024, "c": 2000325495, "p": 6, "g": 1 },
+    { "s": 2025, "c": 952704, "p": 6 },
+    { "s": 2025, "c": 2000325495, "p": 5, "g": 2 }
+  ]
+}

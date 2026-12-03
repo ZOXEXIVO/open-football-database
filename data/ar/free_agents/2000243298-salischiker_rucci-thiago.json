@@ -4,6 +4,12 @@
   "last_name": "Salischiker Rucci",
   "birth_date": "2005-01-01",
   "country_id": 1649,
+  "attrs": {
+    "player": {
+      "technical": {"pen": 12},
+      "physical": {"acc": 12, "pac": 13, "jum": 11, "bal": 14, "agi": 12}
+    }
+  },
   "positions": [
     {
       "code": "ST",
@@ -15,5 +21,8 @@
     "right": 100
   },
   "current_ability": 92,
-  "potential_ability": -6
+  "potential_ability": -6,
+  "history": [
+    { "s": 2026, "c": 5512556, "p": 8, "g": 3 }
+  ]
 }

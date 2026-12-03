@@ -1,0 +1,57 @@
+{
+  "id": 2000568923,
+  "first_name": "Deivid",
+  "last_name": "Vieira",
+  "birth_date": "2008-01-04",
+  "country_id": 1651,
+  "club_id": 109037,
+  "attrs": {
+    "person": {"ada": 16, "amb": 15, "loy": 6, "pre": 13, "pro": 16, "spo": 15, "tem": 16, "con": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 12, "fin": 10, "hea": 4, "lon": 9, "mar": 6, "pas": 12, "pen": 9, "tck": 8, "fir": 12, "tec": 12, "cor": 10, "lth": 6, "fre": 10},
+      "mental": {"otb": 11, "vis": 14, "ant": 12, "dec": 12, "pos": 6, "fla": 15, "tea": 9, "wor": 10, "ldr": 5, "bra": 13, "agg": 12, "det": 16, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 12, "str": 7, "sta": 9, "pac": 13, "jum": 6, "bal": 10, "agi": 12, "nat": 13},
+      "hidden": {"dir": 14, "cns": 14, "imp": 13, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": -7,
+  "contract": {
+    "salary": 33488,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 2000483802, "p": 0 },
+    { "s": 2025, "c": 2000483802, "p": 0 },
+    { "s": 2026, "c": 109037, "p": 1, "g": 1 },
+    { "s": 2026, "c": 2000483802, "p": 0 }
+  ]
+}

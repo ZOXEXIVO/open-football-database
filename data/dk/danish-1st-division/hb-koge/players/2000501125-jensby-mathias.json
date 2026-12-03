@@ -1,0 +1,35 @@
+{
+  "id": 2000501125,
+  "first_name": "Mathias",
+  "last_name": "Jensby",
+  "birth_date": "2009-04-06",
+  "country_id": 764,
+  "club_id": 27035536,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 11, "hea": 8, "pen": 9},
+      "mental": {"ant": 10},
+      "physical": {"sta": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 70,
+    "right": 100
+  },
+  "current_ability": 48,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 497, "p": 1 },
+    { "s": 2025, "c": 943835, "p": 0 }
+  ]
+}

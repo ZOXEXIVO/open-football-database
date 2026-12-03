@@ -1,0 +1,38 @@
+{
+  "id": 2000243448,
+  "first_name": "Bogdan",
+  "last_name": "Veljić",
+  "birth_date": "2004-01-19",
+  "country_id": 62002127,
+  "club_id": 1300241,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 10, "hea": 12, "tec": 9},
+      "mental": {"otb": 10, "dec": 9, "cmp": 10},
+      "physical": {"acc": 7, "str": 12, "sta": 10, "pac": 9, "jum": 15, "bal": 8, "agi": 6},
+      "hidden": {"cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": 95,
+  "history": [
+    { "s": 2020, "c": 1952, "p": 0 },
+    { "s": 2021, "c": 1952, "p": 0 },
+    { "s": 2022, "c": 1952, "p": 0 },
+    { "s": 2022, "c": 7560016, "p": 0 },
+    { "s": 2022, "c": 63011669, "p": 2 },
+    { "s": 2024, "c": 5756200, "p": 29, "g": 6 },
+    { "s": 2025, "c": 5742995, "p": 0 },
+    { "s": 2025, "c": 2000023101, "p": 0 }
+  ]
+}

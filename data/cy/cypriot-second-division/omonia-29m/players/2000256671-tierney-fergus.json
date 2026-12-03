@@ -1,0 +1,42 @@
+{
+  "id": 2000256671,
+  "first_name": "Fergus",
+  "last_name": "Tierney",
+  "birth_date": "2003-03-19",
+  "country_id": 125,
+  "club_id": 2000106823,
+  "attrs": {
+    "player": {
+      "technical": {"lth": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 104,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 23195015, "p": 0 },
+    { "s": 2023, "c": 23195015, "p": 0 },
+    { "s": 2024, "c": 5637855, "p": 13, "g": 1 },
+    { "s": 2024, "c": 5637859, "p": 11, "g": 3 },
+    { "s": 2024, "c": 23195015, "p": 0 },
+    { "s": 2025, "c": 106696, "p": 24, "g": 6 }
+  ]
+}

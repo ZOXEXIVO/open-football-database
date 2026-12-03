@@ -5,6 +5,14 @@
   "birth_date": "1999-01-15",
   "country_id": 1651,
   "club_id": 104874,
+  "attrs": {
+    "player": {
+      "technical": {"hea": 10, "tck": 10},
+      "mental": {"otb": 9},
+      "physical": {"jum": 10},
+      "hidden": {"cns": 11}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -14,6 +22,7 @@
   "current_ability": 78,
   "potential_ability": 103,
   "history": [
-    { "s": 2017, "c": 311973, "p": 0 }
+    { "s": 2017, "c": 311973, "p": 0 },
+    { "s": 2026, "c": 104874, "p": 11 }
   ]
 }

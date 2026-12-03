@@ -1,0 +1,45 @@
+{
+  "id": 89062571,
+  "first_name": "Maltos",
+  "last_name": "Becker",
+  "birth_date": "2000-04-03",
+  "country_id": 1651,
+  "club_id": 8351384,
+  "attrs": {
+    "player": {
+      "technical": {"pas": 8, "fir": 7, "tec": 9},
+      "mental": {"otb": 7, "vis": 6, "ant": 9, "dec": 8, "pos": 8, "fla": 3, "tea": 7, "wor": 9, "ldr": 10, "bra": 10, "agg": 7, "det": 9, "cmp": 11, "cnt": 9},
+      "physical": {"acc": 12, "str": 12, "sta": 9, "pac": 10, "jum": 13, "bal": 7, "agi": 12, "nat": 11},
+      "goalkeeping": {"han": 11, "aer": 12, "cmd": 11, "com": 8, "kic": 9, "thr": 8, "one": 9, "ref": 11, "ecc": 4, "rus": 7, "pun": 11},
+      "hidden": {"dir": 3, "imp": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 30
+  },
+  "current_ability": 75,
+  "potential_ability": 80,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2014, "c": 326, "p": 0 },
+    { "s": 2015, "c": 319, "p": 0 },
+    { "s": 2016, "c": 319, "p": 0 },
+    { "s": 2017, "c": 319, "p": 0 },
+    { "s": 2018, "c": 319, "p": 0 },
+    { "s": 2020, "c": 2397, "p": 0 },
+    { "s": 2020, "c": 900678, "p": 1 },
+    { "s": 2025, "c": 485297, "p": 6 },
+    { "s": 2026, "c": 485297, "p": 0 }
+  ]
+}

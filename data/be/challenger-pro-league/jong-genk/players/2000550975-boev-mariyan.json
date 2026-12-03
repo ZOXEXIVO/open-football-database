@@ -1,0 +1,35 @@
+{
+  "id": 2000550975,
+  "first_name": "Mariyan",
+  "last_name": "Boev",
+  "birth_date": "2008-04-02",
+  "country_id": 760,
+  "club_id": 2000173149,
+  "attrs": {
+    "person": {"ada": 12, "amb": 14, "loy": 10, "pre": 12, "tem": 13, "con": 8},
+    "player": {
+      "technical": {"hea": 8, "pas": 10, "fir": 9, "tec": 10},
+      "mental": {"vis": 8, "ant": 8, "dec": 9, "pos": 8, "fla": 8, "tea": 9, "wor": 11, "bra": 10, "det": 11, "cmp": 9},
+      "physical": {"acc": 10, "str": 11, "sta": 10, "pac": 12, "jum": 18, "bal": 9, "agi": 12},
+      "goalkeeping": {"han": 9, "aer": 15, "com": 9, "kic": 9, "one": 10, "ref": 12},
+      "hidden": {"cns": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

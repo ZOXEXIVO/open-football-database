@@ -1,0 +1,34 @@
+{
+  "id": 2000565312,
+  "first_name": "Rubik",
+  "last_name": "Movsisyan",
+  "birth_date": "2008-03-09",
+  "country_id": 754,
+  "club_id": 59006214,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12, "fin": 10, "fir": 11},
+      "mental": {"dec": 11},
+      "physical": {"agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 60,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2025, "c": 59006214, "p": 14, "g": 1 }
+  ]
+}

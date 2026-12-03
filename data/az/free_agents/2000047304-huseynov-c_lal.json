@@ -5,11 +5,11 @@
   "birth_date": "2003-01-02",
   "country_id": 756,
   "attrs": {
-    "person": {"ada": 13},
+    "person": {"ada": 13, "amb": 12, "loy": 12, "pre": 13, "pro": 13, "spo": 11, "tem": 12, "con": 5},
     "player": {
       "technical": {"cro": 8, "dri": 9, "fin": 5, "hea": 11, "lon": 8, "mar": 11, "pas": 11, "tck": 12, "fir": 10, "tec": 10, "cor": 5},
-      "mental": {"otb": 10, "vis": 8, "ant": 12, "dec": 10, "pos": 12, "fla": 8, "tea": 13, "wor": 11, "ldr": 12, "bra": 9, "agg": 8, "cmp": 11, "cnt": 12},
-      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 11, "jum": 13, "bal": 12, "agi": 12, "nat": 12},
+      "mental": {"otb": 10, "vis": 8, "ant": 12, "dec": 10, "pos": 12, "fla": 8, "tea": 13, "wor": 11, "ldr": 12, "bra": 11, "agg": 12, "det": 13, "cmp": 11, "cnt": 12},
+      "physical": {"acc": 10, "str": 11, "sta": 12, "pac": 12, "jum": 13, "bal": 12, "agi": 12, "nat": 12},
       "hidden": {"dir": 5, "cns": 14, "imp": 13, "inj": 8}
     }
   },
@@ -30,5 +30,17 @@
   "current_ability": 102,
   "potential_ability": 116,
   "value": 442000,
-  "international": {"apps": 7, "goals": 0, "u21_apps": 0, "u21_goals": 0}
+  "international": {"apps": 7, "goals": 0, "u21_apps": 0, "u21_goals": 0},
+  "history": [
+    { "s": 2019, "c": 59091534, "p": 0 },
+    { "s": 2019, "c": 59136627, "p": 6 },
+    { "s": 2020, "c": 59091534, "p": 9 },
+    { "s": 2021, "c": 59091534, "p": 26, "g": 1 },
+    { "s": 2021, "c": 59136627, "p": 0 },
+    { "s": 2022, "c": 2000172513, "p": 33 },
+    { "s": 2023, "c": 7506471, "p": 32, "g": 1 },
+    { "s": 2024, "c": 7506471, "p": 13 },
+    { "s": 2024, "c": 2000172513, "p": 17 },
+    { "s": 2025, "c": 7506471, "p": 28, "g": 3 }
+  ]
 }

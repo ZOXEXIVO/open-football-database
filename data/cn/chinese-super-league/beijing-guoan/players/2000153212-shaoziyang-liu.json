@@ -1,0 +1,51 @@
+{
+  "id": 2000153212,
+  "first_name": "Liu",
+  "last_name": "Shaoziyang",
+  "birth_date": "2003-12-11",
+  "country_id": 110,
+  "club_id": 406,
+  "attrs": {
+    "person": {"ada": 15, "amb": 14, "loy": 12, "pre": 16, "pro": 12, "spo": 12, "tem": 18, "con": 1},
+    "player": {
+      "technical": {"cro": 2, "dri": 3, "fin": 2, "hea": 6, "lon": 8, "mar": 5, "pas": 9, "pen": 5, "tck": 6, "fir": 8, "tec": 8, "cor": 3, "lth": 9, "fre": 5},
+      "mental": {"otb": 3, "vis": 8, "ant": 9, "dec": 9, "pos": 12, "fla": 4, "tea": 9, "wor": 10, "ldr": 7, "bra": 12, "agg": 6, "det": 14, "cmp": 10, "cnt": 11},
+      "physical": {"acc": 9, "str": 12, "sta": 9, "pac": 9, "jum": 16, "bal": 12, "agi": 11, "nat": 12},
+      "goalkeeping": {"han": 11, "aer": 14, "cmd": 10, "com": 9, "kic": 10, "thr": 10, "one": 11, "ref": 11, "ecc": 7, "rus": 12, "pun": 11},
+      "hidden": {"dir": 6, "cns": 11, "imp": 7, "inj": 6, "ver": 4}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": 111,
+  "contract": {
+    "expiration": "2026-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2017, "c": 23461822, "p": 0 },
+    { "s": 2018, "c": 23461822, "p": 0 },
+    { "s": 2019, "c": 23487243, "p": 0 },
+    { "s": 2020, "c": 23487243, "p": 0 },
+    { "s": 2021, "c": 915, "p": 0 },
+    { "s": 2021, "c": 16114548, "p": 8 },
+    { "s": 2021, "c": 23487243, "p": 0 },
+    { "s": 2022, "c": 16114548, "p": 13 },
+    { "s": 2022, "c": 16309710, "p": 0 },
+    { "s": 2023, "c": 16238407, "p": 13 },
+    { "s": 2024, "c": 103287, "p": 0 },
+    { "s": 2024, "c": 5609646, "p": 14 },
+    { "s": 2025, "c": 2000152205, "p": 0 },
+    { "s": 2026, "c": 2000152205, "p": 2 }
+  ]
+}

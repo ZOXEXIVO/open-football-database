@@ -1,0 +1,32 @@
+{
+  "id": 2000594170,
+  "first_name": "Ali",
+  "last_name": "Khaled",
+  "birth_date": "2005-11-12",
+  "country_id": 16,
+  "club_id": 8101334,
+  "attrs": {
+    "person": {"amb": 13, "spo": 14},
+    "player": {
+      "technical": {"pas": 10, "tec": 11},
+      "mental": {"tea": 10, "det": 14},
+      "hidden": {"inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 73,
+  "potential_ability": -55
+}

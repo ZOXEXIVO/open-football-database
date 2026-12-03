@@ -1,0 +1,50 @@
+{
+  "id": 13209603,
+  "first_name": "Cyril",
+  "last_name": "Olisema",
+  "birth_date": "1995-03-04",
+  "country_id": 38,
+  "club_id": 5340759,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 10, "fin": 12, "hea": 7, "lon": 8, "mar": 6, "pas": 11, "pen": 8, "tck": 6, "fir": 11, "tec": 10, "cor": 6, "lth": 5, "fre": 8},
+      "mental": {"otb": 13, "vis": 11, "ant": 11, "dec": 9, "pos": 8, "fla": 8, "tea": 13, "wor": 12, "ldr": 9, "bra": 11, "agg": 7, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 12, "str": 9, "sta": 10, "pac": 11, "jum": 8, "bal": 11, "agi": 13, "nat": 12},
+      "hidden": {"dir": 8, "cns": 13, "imp": 7, "inj": 8, "ver": 5}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 88,
+  "potential_ability": 110,
+  "contract": {
+    "salary": 3328,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2016, "c": 23017476, "p": 31, "g": 5 },
+    { "s": 2017, "c": 23017476, "p": 26, "g": 2 },
+    { "s": 2018, "c": 23017476, "p": 16, "g": 2 },
+    { "s": 2019, "c": 5340749, "p": 17, "g": 1 },
+    { "s": 2019, "c": 23017476, "p": 19, "g": 2 },
+    { "s": 2020, "c": 5340749, "p": 24, "g": 2 },
+    { "s": 2021, "c": 5340749, "p": 23, "g": 1 },
+    { "s": 2022, "c": 23017476, "p": 13, "g": 5 },
+    { "s": 2023, "c": 5340863, "p": 10 },
+    { "s": 2025, "c": 5512115, "p": 21, "g": 1 }
+  ]
+}

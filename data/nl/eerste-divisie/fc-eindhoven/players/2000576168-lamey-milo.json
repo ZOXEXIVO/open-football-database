@@ -1,0 +1,31 @@
+{
+  "id": 2000576168,
+  "first_name": "Milo",
+  "last_name": "Lamey",
+  "birth_date": "2010-08-06",
+  "country_id": 784,
+  "club_id": 1002,
+  "attrs": {
+    "player": {
+      "physical": {"jum": 16},
+      "goalkeeping": {"aer": 16, "cmd": 6, "ref": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 100,
+    "right": 15
+  },
+  "current_ability": 70,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

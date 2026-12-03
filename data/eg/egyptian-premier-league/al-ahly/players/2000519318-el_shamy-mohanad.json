@@ -8,9 +8,9 @@
   "attrs": {
     "person": {"amb": 15, "loy": 12, "pre": 12, "pro": 12, "spo": 12},
     "player": {
-      "technical": {"cro": 11, "dri": 9, "mar": 11, "pas": 10, "tck": 11, "fir": 10},
-      "mental": {"pos": 10, "tea": 10, "wor": 8, "det": 15},
-      "physical": {"acc": 14, "sta": 10, "pac": 13, "agi": 9}
+      "technical": {"cro": 12, "dri": 9, "fin": 9, "mar": 11, "pas": 10, "tck": 11, "fir": 10},
+      "mental": {"dec": 9, "pos": 10, "tea": 10, "wor": 8, "det": 15},
+      "physical": {"acc": 15, "sta": 10, "pac": 13, "agi": 9}
     }
   },
   "positions": [
@@ -31,5 +31,6 @@
     "expiration": "2029-07-31",
     "started": "2025-07-01",
     "contract_type": "FullTime"
-  }
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 2, "u21_goals": 1}
 }

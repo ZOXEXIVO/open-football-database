@@ -1,0 +1,60 @@
+{
+  "id": 91180663,
+  "first_name": "Philipp",
+  "last_name": "Maier",
+  "birth_date": "1994-06-14",
+  "country_id": 771,
+  "club_id": 935,
+  "attrs": {
+    "person": {"ada": 11, "amb": 10, "loy": 12, "pre": 11, "pro": 12, "spo": 12, "tem": 11, "con": 3},
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 7, "hea": 13, "lon": 9, "mar": 12, "pas": 11, "pen": 7, "tck": 13, "fir": 11, "tec": 11, "cor": 6, "lth": 5, "fre": 7},
+      "mental": {"otb": 9, "vis": 11, "ant": 12, "dec": 12, "pos": 12, "fla": 7, "tea": 13, "wor": 13, "ldr": 11, "bra": 13, "agg": 13, "det": 13, "cmp": 11, "cnt": 11},
+      "physical": {"acc": 11, "str": 13, "sta": 12, "pac": 11, "jum": 14, "bal": 12, "agi": 9, "nat": 12},
+      "hidden": {"dir": 6, "cns": 12, "imp": 11, "inj": 5, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    },
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 75,
+    "right": 100
+  },
+  "current_ability": 108,
+  "potential_ability": 112,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2012, "c": 880467, "p": 9 },
+    { "s": 2013, "c": 880467, "p": 15 },
+    { "s": 2013, "c": 892924, "p": 11 },
+    { "s": 2014, "c": 880467, "p": 12, "g": 1 },
+    { "s": 2015, "c": 880467, "p": 30, "g": 1 },
+    { "s": 2016, "c": 880467, "p": 29, "g": 1 },
+    { "s": 2017, "c": 880467, "p": 29, "g": 2 },
+    { "s": 2018, "c": 880467, "p": 28 },
+    { "s": 2019, "c": 121209, "p": 15, "g": 1 },
+    { "s": 2020, "c": 121207, "p": 1 },
+    { "s": 2021, "c": 957, "p": 25 },
+    { "s": 2022, "c": 957, "p": 28, "g": 6 },
+    { "s": 2023, "c": 957, "p": 33, "g": 6 },
+    { "s": 2024, "c": 955, "p": 13 },
+    { "s": 2024, "c": 957, "p": 16 },
+    { "s": 2025, "c": 955, "p": 21, "g": 2 }
+  ]
+}

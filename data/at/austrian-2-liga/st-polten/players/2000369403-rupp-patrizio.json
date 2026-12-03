@@ -1,0 +1,38 @@
+{
+  "id": 2000369403,
+  "first_name": "Patrizio",
+  "last_name": "Rupp",
+  "birth_date": "2008-01-24",
+  "country_id": 755,
+  "club_id": 160,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 8, "dri": 9, "fin": 8, "hea": 10, "lon": 9, "mar": 8, "pas": 11, "pen": 7, "tck": 9, "fir": 11, "tec": 10, "cor": 7, "lth": 6, "fre": 7},
+      "mental": {"otb": 10, "vis": 10, "ant": 11, "dec": 9, "pos": 11, "fla": 8, "tea": 11, "wor": 12, "ldr": 10, "bra": 10, "agg": 11, "cmp": 9, "cnt": 11},
+      "physical": {"acc": 11, "str": 11, "sta": 11, "pac": 12, "jum": 10, "bal": 12, "agi": 10, "nat": 12},
+      "hidden": {"dir": 6, "cns": 7, "imp": 9, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 80,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 24544,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

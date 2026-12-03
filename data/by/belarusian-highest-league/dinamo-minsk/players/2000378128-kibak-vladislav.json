@@ -5,6 +5,11 @@
   "birth_date": "2007-09-05",
   "country_id": 758,
   "club_id": 303,
+  "attrs": {
+    "player": {
+      "hidden": {"cns": 11}
+    }
+  },
   "positions": [
     {
       "code": "DC",
@@ -29,7 +34,8 @@
   },
   "history": [
     { "s": 2024, "c": 7481171, "p": 0 },
-    { "s": 2025, "c": 303, "p": 29 }
+    { "s": 2025, "c": 303, "p": 29 },
+    { "s": 2025, "c": 7481171, "p": 29 }
   ],
   "ids": {
     "transfermarkt.com": "1141952"

@@ -1,0 +1,39 @@
+{
+  "id": 37076197,
+  "first_name": "Quincy",
+  "last_name": "Tavares Mojica",
+  "birth_date": "2001-02-01",
+  "country_id": 784,
+  "club_id": 5744631,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 9, "mar": 5, "tck": 5},
+      "mental": {"pos": 5, "tea": 8, "wor": 9, "ldr": 5},
+      "physical": {"acc": 15, "str": 7, "sta": 9, "pac": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 78,
+  "potential_ability": 81,
+  "history": [
+    { "s": 2018, "c": 1001, "p": 4 },
+    { "s": 2019, "c": 1001, "p": 19, "g": 2 },
+    { "s": 2020, "c": 1001, "p": 0 },
+    { "s": 2021, "c": 1024, "p": 1 },
+    { "s": 2024, "c": 2322, "p": 34, "g": 13 },
+    { "s": 2025, "c": 2340, "p": 33, "g": 15 }
+  ]
+}

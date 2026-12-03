@@ -1,0 +1,42 @@
+{
+  "id": 2000583528,
+  "first_name": "Gabrijel",
+  "last_name": "Čirjak",
+  "birth_date": "2008-09-05",
+  "country_id": 761,
+  "club_id": 24005249,
+  "attrs": {
+    "player": {
+      "physical": {"acc": 11, "str": 8, "jum": 9},
+      "hidden": {"ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 62,
+  "potential_ability": -5,
+  "history": [
+    { "s": 2024, "c": 24005249, "p": 0 },
+    { "s": 2025, "c": 24005249, "p": 0 }
+  ]
+}

@@ -7,10 +7,10 @@
   "club_id": 502,
   "attrs": {
     "player": {
-      "technical": {"dri": 11, "fin": 7, "hea": 7, "lon": 9, "mar": 8, "pas": 12, "tck": 8, "fir": 12, "tec": 12, "cor": 10, "lth": 6},
-      "mental": {"otb": 11, "vis": 11, "pos": 8, "fla": 12, "tea": 12, "wor": 13, "bra": 11, "agg": 8, "cmp": 10},
-      "physical": {"acc": 12, "str": 11, "sta": 10, "pac": 12, "jum": 10, "bal": 12, "agi": 12, "nat": 10},
-      "hidden": {"inj": 7, "ver": 12}
+      "technical": {"cro": 9, "dri": 11, "fin": 7, "hea": 7, "lon": 9, "mar": 8, "pas": 12, "tck": 8, "fir": 12, "tec": 13, "cor": 10, "lth": 6},
+      "mental": {"otb": 11, "vis": 11, "ant": 10, "dec": 11, "pos": 8, "fla": 12, "tea": 12, "wor": 13, "ldr": 4, "bra": 11, "agg": 8, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 12, "str": 11, "sta": 9, "pac": 12, "jum": 10, "bal": 12, "agi": 12, "nat": 10},
+      "hidden": {"cns": 9, "inj": 7, "ver": 12}
     }
   },
   "positions": [
@@ -35,7 +35,8 @@
     { "s": 2022, "c": 551, "p": 3 },
     { "s": 2023, "c": 551, "p": 7 },
     { "s": 2024, "c": 551, "p": 17 },
-    { "s": 2025, "c": 551, "p": 8 }
+    { "s": 2025, "c": 551, "p": 8 },
+    { "s": 2026, "c": 1396, "p": 4 }
   ],
   "ids": {
     "transfermarkt.com": "1070642"

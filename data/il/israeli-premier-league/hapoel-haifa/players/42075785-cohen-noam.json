@@ -1,0 +1,63 @@
+{
+  "id": 42075785,
+  "first_name": "Noam",
+  "last_name": "Cohen",
+  "birth_date": "1999-01-06",
+  "country_id": 775,
+  "club_id": 1087,
+  "attrs": {
+    "person": {"ada": 12, "amb": 13, "loy": 12, "pre": 11, "pro": 12, "spo": 9, "tem": 12, "con": 12},
+    "player": {
+      "technical": {"cro": 10, "dri": 10, "fin": 9, "hea": 10, "lon": 7, "mar": 11, "pas": 10, "tck": 11, "fir": 10, "tec": 10, "cor": 9},
+      "mental": {"otb": 12, "vis": 11, "ant": 12, "dec": 10, "pos": 11, "fla": 10, "tea": 11, "wor": 12, "bra": 12, "agg": 11, "det": 10, "cmp": 10, "cnt": 9},
+      "physical": {"acc": 10, "str": 13, "sta": 13, "pac": 12, "jum": 10, "bal": 11, "agi": 11},
+      "hidden": {"dir": 10, "cns": 12, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "DL",
+      "level": 20
+    },
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "WBL",
+      "level": 20
+    },
+    {
+      "code": "WBR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 65,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 115,
+  "contract": {
+    "expiration": "2027-05-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 7, "u21_goals": 0},
+  "history": [
+    { "s": 2014, "c": 1097, "p": 0 },
+    { "s": 2015, "c": 1097, "p": 0 },
+    { "s": 2016, "c": 1097, "p": 0 },
+    { "s": 2017, "c": 1097, "p": 0 },
+    { "s": 2018, "c": 42023935, "p": 30 },
+    { "s": 2019, "c": 1097, "p": 0 },
+    { "s": 2019, "c": 7862872, "p": 22 },
+    { "s": 2020, "c": 1097, "p": 0 },
+    { "s": 2020, "c": 42074476, "p": 26 },
+    { "s": 2021, "c": 1087, "p": 23 },
+    { "s": 2022, "c": 7861687, "p": 29 },
+    { "s": 2023, "c": 7861687, "p": 31, "g": 3 },
+    { "s": 2024, "c": 7861687, "p": 25 },
+    { "s": 2025, "c": 1089, "p": 24 }
+  ]
+}

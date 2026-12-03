@@ -1,0 +1,33 @@
+{
+  "id": 2000580514,
+  "first_name": "Oleg",
+  "last_name": "Šarić",
+  "birth_date": "2010-07-14",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "physical": {"str": 10, "jum": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "DM",
+      "level": 20
+    },
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 59,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 }
+  ]
+}

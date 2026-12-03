@@ -8,9 +8,10 @@
   "attrs": {
     "player": {
       "technical": {"pas": 6, "fir": 5},
-      "mental": {"vis": 7},
-      "physical": {"jum": 18},
-      "goalkeeping": {"aer": 17}
+      "mental": {"vis": 7, "ldr": 14},
+      "physical": {"sta": 7, "jum": 18, "nat": 14},
+      "goalkeeping": {"aer": 17},
+      "hidden": {"inj": 12}
     }
   },
   "positions": [

@@ -1,0 +1,42 @@
+{
+  "id": 2000147182,
+  "first_name": "Rikelmi",
+  "last_name": "",
+  "birth_date": "2001-08-14",
+  "country_id": 1651,
+  "club_id": 107205,
+  "attrs": {
+    "player": {
+      "technical": {"dri": 12},
+      "mental": {"fla": 12},
+      "physical": {"acc": 12, "str": 5, "pac": 12, "agi": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": 124,
+  "history": [
+    { "s": 2022, "c": 257, "p": 4 },
+    { "s": 2022, "c": 316, "p": 1 },
+    { "s": 2025, "c": 900678, "p": 2 },
+    { "s": 2025, "c": 19005469, "p": 8 },
+    { "s": 2026, "c": 107205, "p": 17, "g": 1 }
+  ]
+}

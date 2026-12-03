@@ -7,8 +7,10 @@
   "club_id": 2000044624,
   "attrs": {
     "player": {
-      "mental": {"tea": 12},
-      "physical": {"str": 8, "jum": 9}
+      "technical": {"cro": 10, "dri": 7, "hea": 8, "tck": 7, "cor": 9, "lth": 11},
+      "mental": {"vis": 7, "ant": 7, "tea": 12, "ldr": 9, "agg": 13, "cmp": 7},
+      "physical": {"acc": 11, "str": 10, "pac": 11, "jum": 9, "bal": 12},
+      "hidden": {"dir": 12, "ver": 13}
     }
   },
   "positions": [

@@ -1,0 +1,37 @@
+{
+  "id": 2000432006,
+  "first_name": "Djibril",
+  "last_name": "Sarr",
+  "birth_date": "2001-01-01",
+  "country_id": 769,
+  "club_id": 50034825,
+  "attrs": {
+    "person": {"ada": 12, "amb": 11, "pro": 12},
+    "player": {
+      "technical": {"dri": 11, "fin": 10, "hea": 11, "mar": 13, "pas": 11, "tck": 12, "tec": 11},
+      "mental": {"otb": 12, "ant": 12, "dec": 12, "pos": 12, "agg": 9, "det": 11, "cmp": 12},
+      "physical": {"acc": 13, "str": 14, "sta": 11, "pac": 11, "jum": 14, "agi": 12, "nat": 13},
+      "hidden": {"dir": 11, "cns": 12, "imp": 13}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": 110,
+  "history": [
+    { "s": 2020, "c": 873, "p": 0 },
+    { "s": 2021, "c": 34003188, "p": 0 },
+    { "s": 2022, "c": 50077184, "p": 12 },
+    { "s": 2023, "c": 50077184, "p": 13 },
+    { "s": 2024, "c": 50077184, "p": 30 },
+    { "s": 2025, "c": 860, "p": 19 }
+  ]
+}

@@ -6,11 +6,12 @@
   "country_id": 761,
   "club_id": 658353,
   "attrs": {
-    "person": {"amb": 12, "tem": 8},
+    "person": {"amb": 12, "pre": 10, "pro": 11, "tem": 8},
     "player": {
-      "technical": {"cro": 7, "dri": 12, "fin": 10, "hea": 9, "lon": 8, "pas": 7, "tck": 6, "fir": 9, "tec": 9},
-      "mental": {"otb": 10, "vis": 7, "ant": 10, "dec": 9, "pos": 6, "fla": 8, "tea": 9, "wor": 12, "bra": 12, "agg": 11, "det": 13, "cmp": 11, "cnt": 11},
-      "physical": {"acc": 10, "str": 12, "sta": 12, "pac": 11, "jum": 10, "bal": 14, "agi": 12}
+      "technical": {"cro": 7, "dri": 12, "fin": 12, "hea": 9, "lon": 8, "mar": 5, "pas": 9, "pen": 12, "tck": 6, "fir": 10, "tec": 9, "cor": 6, "lth": 6, "fre": 8},
+      "mental": {"otb": 13, "vis": 9, "ant": 11, "dec": 9, "pos": 6, "fla": 8, "tea": 9, "wor": 13, "ldr": 6, "bra": 12, "agg": 11, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 10, "str": 12, "sta": 13, "pac": 11, "jum": 10, "bal": 14, "agi": 12, "nat": 12},
+      "hidden": {"dir": 7, "cns": 11, "inj": 5, "ver": 5}
     }
   },
   "positions": [
@@ -32,6 +33,8 @@
   },
   "international": {"apps": 0, "goals": 0, "u21_apps": 3, "u21_goals": 0},
   "history": [
+    { "s": 2021, "c": 441, "p": 0 },
+    { "s": 2022, "c": 441, "p": 0 },
     { "s": 2023, "c": 658353, "p": 7, "g": 1 },
     { "s": 2024, "c": 658353, "p": 1 },
     { "s": 2025, "c": 658353, "p": 32, "g": 9 }

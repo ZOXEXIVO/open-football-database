@@ -1,0 +1,41 @@
+{
+  "id": 2000539604,
+  "first_name": "Mathis",
+  "last_name": "Vekeman",
+  "birth_date": "2010-03-01",
+  "country_id": 757,
+  "club_id": 256,
+  "attrs": {
+    "person": {"amb": 14, "loy": 14},
+    "player": {
+      "technical": {"cro": 8, "dri": 8, "fin": 8, "hea": 7, "lon": 9, "mar": 8, "pas": 10, "tck": 7, "fir": 10, "tec": 8},
+      "mental": {"otb": 8, "vis": 13, "ant": 12, "dec": 9, "pos": 8, "fla": 7, "tea": 12, "wor": 11, "ldr": 13, "bra": 9, "det": 15, "cmp": 12, "cnt": 9},
+      "physical": {"acc": 6, "str": 11, "sta": 10, "pac": 8, "jum": 12, "bal": 11, "agi": 10},
+      "goalkeeping": {"han": 10, "aer": 12, "cmd": 11, "com": 13, "kic": 9, "thr": 12, "one": 10, "ref": 10, "ecc": 7, "rus": 9},
+      "hidden": {"dir": 8, "cns": 12, "imp": 12, "ver": 8}
+    }
+  },
+  "positions": [
+    {
+      "code": "GK",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 77,
+  "potential_ability": -7,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2022, "c": 256, "p": 0 },
+    { "s": 2023, "c": 256, "p": 0 },
+    { "s": 2024, "c": 256, "p": 0 },
+    { "s": 2025, "c": 256, "p": 0 }
+  ]
+}

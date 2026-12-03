@@ -1,0 +1,34 @@
+{
+  "id": 2000545588,
+  "first_name": "Mikhail",
+  "last_name": "Simons",
+  "birth_date": "2010-08-31",
+  "country_id": 765,
+  "club_id": 628,
+  "attrs": {
+    "person": {"con": 5},
+    "player": {
+      "technical": {"dri": 8, "hea": 10, "pas": 8, "fir": 9, "tec": 9},
+      "mental": {"vis": 5, "ant": 7, "dec": 7, "pos": 7, "fla": 7, "tea": 10, "wor": 11, "agg": 10, "cmp": 9, "cnt": 6},
+      "physical": {"acc": 11, "str": 10, "sta": 8, "pac": 11, "jum": 12, "bal": 10, "agi": 9}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 40,
+    "right": 100
+  },
+  "current_ability": 55,
+  "potential_ability": -6,
+  "contract": {
+    "salary": 16640,
+    "expiration": "2028-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

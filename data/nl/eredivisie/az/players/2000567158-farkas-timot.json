@@ -1,0 +1,34 @@
+{
+  "id": 2000567158,
+  "first_name": "Timót",
+  "last_name": "Farkas",
+  "birth_date": "2010-05-16",
+  "country_id": 773,
+  "club_id": 991,
+  "attrs": {
+    "person": {"ada": 17, "amb": 15, "loy": 10, "pre": 15, "pro": 15, "spo": 14, "tem": 15, "con": 6},
+    "player": {
+      "technical": {"cro": 7, "dri": 9, "fin": 12, "hea": 13, "lon": 10, "mar": 5, "pas": 9, "pen": 12, "tck": 6, "fir": 11, "tec": 11, "cor": 7, "lth": 9, "fre": 9},
+      "mental": {"otb": 13, "vis": 11, "ant": 12, "dec": 10, "pos": 6, "fla": 12, "tea": 12, "wor": 11, "ldr": 15, "bra": 11, "agg": 11, "det": 17, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 11, "str": 10, "sta": 10, "pac": 13, "jum": 13, "bal": 12, "agi": 11, "nat": 12},
+      "hidden": {"cns": 11, "imp": 12, "inj": 9, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 94,
+  "potential_ability": -8,
+  "contract": {
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  }
+}

@@ -8,8 +8,9 @@
   "attrs": {
     "player": {
       "technical": {"tec": 10},
-      "physical": {"agi": 9},
-      "hidden": {"cns": 15}
+      "mental": {"ant": 10},
+      "physical": {"acc": 9, "str": 12, "agi": 9},
+      "hidden": {"cns": 16}
     }
   },
   "positions": [
@@ -43,7 +44,7 @@
     { "s": 2022, "c": 58022772, "p": 27, "g": 1 },
     { "s": 2023, "c": 130537, "p": 16 },
     { "s": 2024, "c": 130534, "p": 23, "g": 2 },
-    { "s": 2025, "c": 130534, "p": 32, "g": 1 }
+    { "s": 2025, "c": 130534, "p": 32 }
   ],
   "ids": {
     "transfermarkt.com": "593747"

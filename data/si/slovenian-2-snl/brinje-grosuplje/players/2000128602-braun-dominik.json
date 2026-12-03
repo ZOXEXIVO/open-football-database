@@ -1,0 +1,46 @@
+{
+  "id": 2000128602,
+  "first_name": "Dominik",
+  "last_name": "Braun",
+  "birth_date": "2003-12-03",
+  "country_id": 761,
+  "club_id": 7580709,
+  "attrs": {
+    "person": {"amb": 10, "loy": 14, "pre": 10, "pro": 11, "spo": 9, "tem": 8, "con": 6},
+    "player": {
+      "technical": {"cro": 6, "dri": 8, "fin": 8, "hea": 12, "lon": 10, "mar": 11, "pas": 11, "pen": 10, "tck": 13, "fir": 10, "tec": 11, "cor": 4, "lth": 8, "fre": 9},
+      "mental": {"otb": 7, "vis": 9, "ant": 11, "dec": 8, "pos": 10, "fla": 8, "tea": 14, "wor": 14, "ldr": 11, "bra": 14, "agg": 15, "det": 11, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 12, "str": 12, "sta": 10, "pac": 12, "jum": 14, "bal": 11, "agi": 12, "nat": 14},
+      "hidden": {"dir": 8, "cns": 12, "inj": 7}
+    }
+  },
+  "positions": [
+    {
+      "code": "DC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 95,
+  "potential_ability": 116,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2020, "c": 432, "p": 0 },
+    { "s": 2021, "c": 432, "p": 0 },
+    { "s": 2022, "c": 432, "p": 0 },
+    { "s": 2022, "c": 129859, "p": 0 },
+    { "s": 2022, "c": 1300241, "p": 14 },
+    { "s": 2023, "c": 432, "p": 0 },
+    { "s": 2023, "c": 24014012, "p": 21, "g": 3 },
+    { "s": 2024, "c": 126415, "p": 11 },
+    { "s": 2025, "c": 652657, "p": 7 },
+    { "s": 2025, "c": 7862562, "p": 14 }
+  ]
+}

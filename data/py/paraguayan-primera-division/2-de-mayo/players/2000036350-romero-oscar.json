@@ -5,6 +5,15 @@
   "birth_date": "1999-03-06",
   "country_id": 1655,
   "club_id": 5280214,
+  "attrs": {
+    "person": {"spo": 8},
+    "player": {
+      "technical": {"cro": 10, "dri": 13, "fin": 12, "lon": 13, "mar": 9, "pas": 12, "pen": 14, "tck": 9, "fir": 12, "tec": 13, "cor": 12},
+      "mental": {"otb": 11, "vis": 11, "ant": 9, "dec": 8, "pos": 9, "fla": 13, "tea": 13, "wor": 12, "ldr": 9, "bra": 9, "agg": 9, "cmp": 11, "cnt": 10},
+      "physical": {"acc": 15, "str": 7, "sta": 9, "pac": 12, "jum": 8, "bal": 7, "agi": 14, "nat": 8},
+      "hidden": {"cns": 9, "ver": 15}
+    }
+  },
   "positions": [
     {
       "code": "AMC",
@@ -17,6 +26,7 @@
     { "s": 2022, "c": 5280352, "p": 17 },
     { "s": 2023, "c": 5280352, "p": 1 },
     { "s": 2024, "c": 5280352, "p": 11 },
-    { "s": 2025, "c": 5280214, "p": 20, "g": 1 }
+    { "s": 2025, "c": 5280214, "p": 20, "g": 1 },
+    { "s": 2026, "c": 5280214, "p": 15 }
   ]
 }

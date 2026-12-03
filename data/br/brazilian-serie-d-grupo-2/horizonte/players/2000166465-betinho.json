@@ -1,0 +1,51 @@
+{
+  "id": 2000166465,
+  "first_name": "Betinho",
+  "last_name": "",
+  "birth_date": "2002-12-05",
+  "country_id": 1651,
+  "club_id": 19019881,
+  "attrs": {
+    "player": {
+      "technical": {"cro": 9, "dri": 12, "fin": 10, "hea": 6, "lon": 8, "mar": 8, "pas": 9, "pen": 6, "tck": 7, "fir": 12, "tec": 12, "cor": 7, "lth": 4, "fre": 11},
+      "mental": {"otb": 8, "vis": 11, "ant": 8, "dec": 8, "pos": 7, "fla": 17, "tea": 8, "wor": 7, "ldr": 7, "bra": 12, "cmp": 8, "cnt": 8},
+      "physical": {"acc": 13, "str": 7, "sta": 11, "pac": 12, "bal": 6, "agi": 12},
+      "hidden": {"cns": 8, "ver": 15}
+    }
+  },
+  "positions": [
+    {
+      "code": "DR",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 60,
+    "right": 100
+  },
+  "current_ability": 85,
+  "potential_ability": 99,
+  "contract": {
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 19009945, "p": 0 },
+    { "s": 2025, "c": 19019881, "p": 12, "g": 2 },
+    { "s": 2026, "c": 301321, "p": 12, "g": 5 },
+    { "s": 2026, "c": 19213392, "p": 5 }
+  ]
+}

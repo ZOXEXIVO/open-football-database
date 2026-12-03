@@ -1,0 +1,59 @@
+{
+  "id": 13197894,
+  "first_name": "Ayman",
+  "last_name": "El Hassouni",
+  "birth_date": "1995-02-22",
+  "country_id": 34,
+  "club_id": 1201001,
+  "attrs": {
+    "person": {"ada": 12, "amb": 7, "pre": 13, "pro": 8, "con": 14},
+    "player": {
+      "technical": {"cro": 13, "dri": 12, "fin": 9, "hea": 11, "lon": 14, "mar": 6, "pas": 13, "pen": 14, "tck": 7, "fir": 13, "tec": 14, "cor": 11, "lth": 6, "fre": 11},
+      "mental": {"otb": 12, "vis": 12, "ant": 12, "dec": 11, "pos": 6, "fla": 15, "tea": 10, "wor": 10, "ldr": 13, "bra": 10, "cmp": 12, "cnt": 10},
+      "physical": {"acc": 12, "str": 11, "sta": 12, "pac": 12, "jum": 11, "bal": 12, "agi": 14, "nat": 11},
+      "hidden": {"cns": 8, "imp": 11, "inj": 8, "ver": 14}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 110,
+  "potential_ability": 120,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "international": {"apps": 0, "goals": 0, "u21_apps": 13, "u21_goals": 2},
+  "history": [
+    { "s": 2014, "c": 1201001, "p": 1 },
+    { "s": 2015, "c": 1201001, "p": 10 },
+    { "s": 2016, "c": 1201001, "p": 6 },
+    { "s": 2017, "c": 1201001, "p": 13 },
+    { "s": 2017, "c": 5380015, "p": 9, "g": 4 },
+    { "s": 2018, "c": 1201001, "p": 23, "g": 5 },
+    { "s": 2019, "c": 1201001, "p": 22, "g": 2 },
+    { "s": 2020, "c": 1201001, "p": 22, "g": 2 },
+    { "s": 2021, "c": 1201001, "p": 27, "g": 2 },
+    { "s": 2022, "c": 1201001, "p": 22, "g": 8 },
+    { "s": 2023, "c": 1032767, "p": 21, "g": 5 },
+    { "s": 2024, "c": 5341594, "p": 21, "g": 2 },
+    { "s": 2024, "c": 7880311, "p": 4 },
+    { "s": 2025, "c": 5341594, "p": 12, "g": 4 }
+  ]
+}

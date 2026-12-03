@@ -1,0 +1,43 @@
+{
+  "id": 2000549940,
+  "first_name": "João",
+  "last_name": "Silva",
+  "birth_date": "2010-03-14",
+  "country_id": 788,
+  "club_id": 1487,
+  "attrs": {
+    "person": {"ada": 14, "amb": 18, "loy": 13, "pre": 12, "pro": 15, "spo": 15, "tem": 16, "con": 10},
+    "player": {
+      "technical": {"cro": 10, "dri": 11, "fin": 10, "hea": 7, "lon": 9, "mar": 8, "pas": 12, "pen": 9, "tck": 8, "fir": 13, "tec": 13, "cor": 10, "lth": 5, "fre": 9},
+      "mental": {"otb": 11, "vis": 13, "ant": 10, "dec": 11, "pos": 8, "fla": 14, "tea": 11, "wor": 10, "ldr": 7, "bra": 10, "agg": 9, "det": 13, "cmp": 12, "cnt": 11},
+      "physical": {"acc": 11, "str": 8, "sta": 8, "pac": 11, "jum": 8, "bal": 10, "agi": 9, "nat": 14},
+      "hidden": {"dir": 10, "cns": 14, "imp": 10, "inj": 6, "ver": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 86,
+  "potential_ability": -8,
+  "contract": {
+    "salary": 111644,
+    "expiration": "2029-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2024, "c": 1487, "p": 0 },
+    { "s": 2025, "c": 1487, "p": 0 }
+  ]
+}

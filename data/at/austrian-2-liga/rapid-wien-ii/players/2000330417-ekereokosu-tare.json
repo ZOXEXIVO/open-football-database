@@ -1,0 +1,46 @@
+{
+  "id": 2000330417,
+  "first_name": "Tare",
+  "last_name": "Ekereokosu",
+  "birth_date": "2008-04-19",
+  "country_id": 755,
+  "club_id": 5605434,
+  "attrs": {
+    "person": {"ada": 11, "amb": 14, "loy": 12, "pre": 11, "pro": 13, "spo": 11, "tem": 12, "con": 4},
+    "player": {
+      "technical": {"cro": 9, "dri": 10, "fin": 9, "hea": 12, "lon": 7, "mar": 3, "pas": 8, "pen": 8, "tck": 4, "fir": 8, "tec": 9, "cor": 6, "lth": 4, "fre": 5},
+      "mental": {"otb": 11, "vis": 9, "ant": 9, "dec": 8, "pos": 4, "fla": 11, "tea": 10, "wor": 12, "ldr": 7, "bra": 9, "agg": 9, "det": 15, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 11, "str": 12, "sta": 9, "pac": 14, "jum": 16, "bal": 13, "agi": 10, "nat": 12},
+      "hidden": {"dir": 5, "cns": 9, "imp": 11, "inj": 5, "ver": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 50,
+    "right": 100
+  },
+  "current_ability": 82,
+  "potential_ability": -65,
+  "contract": {
+    "salary": 17836,
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2025, "c": 5605434, "p": 13, "g": 2 }
+  ]
+}

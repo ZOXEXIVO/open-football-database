@@ -1,0 +1,43 @@
+{
+  "id": 2000579798,
+  "first_name": "Roko",
+  "last_name": "Iskra",
+  "birth_date": "2008-09-29",
+  "country_id": 761,
+  "club_id": 662735,
+  "attrs": {
+    "player": {
+      "physical": {"str": 8, "pac": 11, "jum": 8, "agi": 12}
+    }
+  },
+  "positions": [
+    {
+      "code": "ML",
+      "level": 20
+    },
+    {
+      "code": "MR",
+      "level": 20
+    },
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 35,
+    "right": 100
+  },
+  "current_ability": 67,
+  "potential_ability": -55,
+  "history": [
+    { "s": 2024, "c": 441, "p": 0 },
+    { "s": 2024, "c": 1300245, "p": 0 },
+    { "s": 2025, "c": 662735, "p": 0 },
+    { "s": 2025, "c": 1300245, "p": 0 }
+  ]
+}

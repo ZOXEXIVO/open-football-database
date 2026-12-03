@@ -1,0 +1,42 @@
+{
+  "id": 2000330179,
+  "first_name": "Kian",
+  "last_name": "Todorović",
+  "birth_date": "2007-04-18",
+  "country_id": 799,
+  "club_id": 2247,
+  "attrs": {
+    "person": {"amb": 12, "loy": 16, "pro": 12, "spo": 14, "tem": 18, "con": 4},
+    "player": {
+      "technical": {"cro": 10, "dri": 14, "fin": 8, "hea": 4, "lon": 12, "mar": 5, "pas": 13, "pen": 12, "tck": 5, "fir": 14, "tec": 15, "cor": 12, "lth": 4, "fre": 12},
+      "mental": {"otb": 10, "vis": 12, "ant": 8, "dec": 9, "pos": 6, "fla": 16, "tea": 10, "wor": 8, "ldr": 8, "bra": 7, "agg": 4, "det": 11, "cmp": 9, "cnt": 8},
+      "physical": {"acc": 12, "str": 6, "sta": 12, "pac": 10, "jum": 6, "bal": 10, "agi": 13, "nat": 4},
+      "hidden": {"dir": 3, "cns": 10, "inj": 16, "ver": 10}
+    }
+  },
+  "positions": [
+    {
+      "code": "MC",
+      "level": 20
+    },
+    {
+      "code": "AMC",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 45,
+    "right": 100
+  },
+  "current_ability": 90,
+  "potential_ability": -65,
+  "contract": {
+    "expiration": "2027-06-30",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2023, "c": 2247, "p": 0 },
+    { "s": 2025, "c": 121190, "p": 6 }
+  ]
+}

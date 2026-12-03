@@ -1,0 +1,46 @@
+{
+  "id": 2000154699,
+  "first_name": "Vladislav",
+  "last_name": "Malyutin",
+  "birth_date": "2005-03-20",
+  "country_id": 758,
+  "club_id": 17000059,
+  "attrs": {
+    "player": {
+      "technical": {"fin": 8},
+      "hidden": {"dir": 6, "cns": 11}
+    }
+  },
+  "positions": [
+    {
+      "code": "AML",
+      "level": 20
+    },
+    {
+      "code": "AMR",
+      "level": 20
+    },
+    {
+      "code": "ST",
+      "level": 20
+    }
+  ],
+  "foots": {
+    "left": 5,
+    "right": 100
+  },
+  "current_ability": 65,
+  "potential_ability": -45,
+  "contract": {
+    "salary": 3848,
+    "expiration": "2027-12-31",
+    "started": "2025-07-01",
+    "contract_type": "FullTime"
+  },
+  "history": [
+    { "s": 2021, "c": 17029528, "p": 9, "g": 4 },
+    { "s": 2022, "c": 2000015949, "p": 11, "g": 2 },
+    { "s": 2023, "c": 7481153, "p": 14 },
+    { "s": 2025, "c": 2000355522, "p": 16, "g": 5 }
+  ]
+}
